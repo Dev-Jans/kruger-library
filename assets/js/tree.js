@@ -42,7 +42,8 @@
     (function w(n) { if (n.s) return; n.open = n === view || r === 'species' || !!n.has[r]; n.k.forEach(w); })(view);
     if (rows() > CAP) { openTo(CAP); note = 'That is too much to draw at once, so only part of it is open. Tap a branch, then choose \u201cShow only this branch\u201d.'; }
   }
-  function start() { openTo(small ? 14 : 20); }
+  /* open as much as fits across the screen */
+  function start() { var l = small ? 14 : 20; openTo(l); if (!small) while (l > 7) { layout(); if (W <= box.clientWidth) break; l -= 3; openTo(l); } }
   function reveal(n) { for (var p = n.up; p; p = p.up) p.open = true; }
 
   /* ---- furniture ---- */

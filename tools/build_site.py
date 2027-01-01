@@ -28,6 +28,10 @@ TODAY = datetime.date.today().isoformat()
 # changes only when a style or script changes, so browsers fetch the new one
 VER = hashlib.md5(b''.join(open('assets/' + f, 'rb').read() for f in ('css/site.css', 'js/site.js', 'js/tree.js', 'js/record.js'))).hexdigest()[:8]
 
+# changes whenever the content does, so the menu and the search never run on an old copy
+import glob
+DVER = hashlib.md5(b''.join(open(f, 'rb').read() for f in sorted(glob.glob('data/**/*.*', recursive=True) + glob.glob('content/**/*.html', recursive=True) + ['tools/build_site.py']))).hexdigest()[:8]
+
 OUTLINE = {
  'mammals': ['How it got its name', 'Identification and anatomy', 'Behaviour and social life', 'Diet and foraging', 'Ecological role and niche', 'Symbiotic and other relationships', 'Movement, range and population history', 'Local names and beliefs', 'Diagrams and references'],
  'birds': ['How it got its name', 'Morphology (shape, plumage, bill, wings)', 'Biology and breeding', 'Behaviour and communication', 'Migration and movement', 'Ecological role and niche', 'Symbiotic and other relationships', 'Status and threats', 'Local names and beliefs', 'Diagrams and references'],
@@ -122,8 +126,8 @@ def shell(title, depth, body, desc='', about='', wide=False, script=''):
   </form>
 </dialog>
 <script src="{r}assets/js/config.js"></script>
-<script src="{r}assets/js/data.js"></script>
-<script src="{r}assets/js/qa-data.js"></script>
+<script src="{r}assets/js/data.js?v={DVER}"></script>
+<script src="{r}assets/js/qa-data.js?v={DVER}"></script>
 <script src="{r}assets/js/site.js?v={VER}"></script>{script}
 </body>
 </html>
@@ -387,8 +391,8 @@ TREE_NOTES = {
  'birds': 'Main branches follow the genome tree of ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC11111414/', 'Stiller et al. (2024)') + ', whose authors say some deep branches remain hard to resolve. The order of families among songbirds is simplified.' + SIMPLE,
  'reptiles': 'Lizard and snake branches follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC5627172', 'Streicher and Wiens (2017)') + ', who place snakes beside agamas, chameleons and monitors. Birds belong beside crocodiles but have their own page.' + SIMPLE,
  'amphibians': 'Families follow ' + A('https://amphibiansoftheworld.amnh.org/', 'Amphibian Species of the World') + '. Branches above the family level are simplified and still need a reference.' + SIMPLE,
- 'fish': 'A simplified tree. Its branches still need a reference.' + SIMPLE,
- 'arthropods': 'Insect orders follow ' + A('https://pubmed.ncbi.nlm.nih.gov/25378627/', 'Misof et al. (2014)') + ' and ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC4000048', 'Peters et al. (2014)') + '. The spider, scorpion and tick branches are simplified and still need references. Many entries are groups, so the tip shows a family.' + SIMPLE,
+ 'fish': 'A simplified tree. Orders and families follow FishBase. The larger groups follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC5501477', 'Betancur-R et al. (2017)') + ' where they could be checked; only part of that paper was read, so some branches still need checking. Land vertebrates belong beside the lungfishes but have their own pages.' + SIMPLE,
+ 'arthropods': 'Insect orders follow ' + A('https://pubmed.ncbi.nlm.nih.gov/25378627/', 'Misof et al. (2014)') + ' and ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC4000048', 'Peters et al. (2014)') + '. The main spider branches (Synspermiata, Araneoidea and the RTA clade) follow ' + A('https://peerj.com/articles/1719', 'Garrison et al. (2016)') + ' and ' + A('https://repository.naturalis.nl/pub/801250', 'Wheeler et al. (2017)') + ', read as abstracts. The scorpion, tick and crustacean branches are simplified and still need references. Many entries are groups, so the tip shows a family.' + SIMPLE,
  'invertebrates': 'A simplified tree of the animal phyla. Classes, orders and families follow SeaLifeBase, with some older order names replaced.' + SIMPLE,
  'plants': 'Orders and families follow ' + A('https://doi.org/10.1111/boj.12385', 'APG IV (2016)') + ', with each genus looked up in the ' + A('https://github.com/traitecoevo/taxonlookup', 'taxonlookup') + ' list. Obvious misspellings of genera on the original list are corrected here.' + SIMPLE,
  'diseases': 'This is not an evolutionary tree. It groups each disease by what causes it: a virus, a prion, a bacterium or a parasite.',
@@ -398,8 +402,8 @@ SAVER = {k: hashlib.md5(v.encode()).hexdigest()[:8] for k, v in SAJ.items()}
 COVER = {
  'mammals': f'The tree holds {{n}} South African mammals, on land and at sea, from {L_SANBI}.',
  'birds': f'The tree holds {{n}} birds recorded in South Africa, including {{v}} vagrants (rare visitors), from {L_SANBI}. Genera follow {L_AVI}.',
- 'reptiles': f'The tree holds {{n}} South African reptiles from {L_SANBI}. SANBI notes that six marine reptiles are missing from that list.',
- 'amphibians': f'The tree holds {{n}} South African frogs and toads from {L_SANBI}.',
+ 'reptiles': f'The tree holds {{n}} South African reptiles from {L_SANBI}. It lists reptiles by scientific name only, so most have no common name here yet.',
+ 'amphibians': f'The tree holds {{n}} South African frogs and toads from {L_SANBI}, which lists them by scientific name only.',
  'fish': f'The tree holds {{n}} fishes recorded in South Africa. Sharks, rays and indigenous freshwater fishes come from {L_SANBI}; sea fishes and introduced fishes come from {L_FB} (2021 release).',
  'arthropods': f'The tree holds {{n}} species. Spiders, butterflies, dragonflies, freshwater crabs and fairy shrimps come from {L_SANBI}, and {{l}} sea crustaceans and sea spiders from {L_SLB} (2021 release). <strong>It is not complete.</strong> No open national list was found for beetles, flies, bees, wasps, ants, moths, bugs, grasshoppers, scorpions, ticks, mites, millipedes or centipedes, so those branches show only what is on the Sabi Sand list.',
  'invertebrates': f'The tree holds {{n}} South African corals, molluscs, worms, starfishes, sea squirts and other animals without a backbone, mostly from {L_SLB} (2021 release), with reef corals from {L_SANBI}. <strong>It is not complete.</strong> Many sea creatures, and nearly all land snails, earthworms and microscopic animals, are missing.',

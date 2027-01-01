@@ -1,6 +1,5 @@
 + Pycnogonida|Sea spiders|class|Chelicerata
 + Pantopoda|Sea spiders|order|Pycnogonida
-+ Palpimanoidea|Palp-footed and pelican spiders|superfamily|Araneomorphae
 + Ichthyostraca|Fish lice|class|Pancrustacea
 + Arguloida|Fish lice|order|Ichthyostraca
 + Argulidae|Fish lice|family|Arguloida
@@ -44,7 +43,7 @@
 + Aegidae|Aegidae|family|Isopoda
 + Crangonidae|Crangonid shrimps|family|Caridea
 + Salticidae|Jumping spiders|family|RTA clade
-+ Archaeidae|Pelican spiders|family|Palpimanoidea
++ Archaeidae|Pelican spiders|family|Araneomorphae
 + Linyphiidae|Dwarf and hammock-web spiders|family|Araneoidea
 + Ctenidae|Wandering spiders|family|RTA clade
 + Talitridae|Sandhoppers|family|Amphipoda
@@ -118,7 +117,7 @@
 + Cyatholipidae|Tree sheet-web spiders|family|Araneoidea
 + Sphaeromatidae|Sphaeromatidae|family|Isopoda
 + Parthenopidae|Elbow crabs|family|Brachyura
-+ Palpimanidae|Palp-footed spiders|family|Palpimanoidea
++ Palpimanidae|Palp-footed spiders|family|Araneomorphae
 + Diastylidae|Diastylidae|family|Cumacea
 + Gynodiastylidae|Gynodiastylidae|family|Cumacea
 + Tetragnathidae|Long-jawed water orb-weavers|family|Araneoidea
