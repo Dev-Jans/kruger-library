@@ -90,7 +90,8 @@
     function add(cls, t, dx, size, wt) { h += '<tspan class="' + cls + '"' + (h ? ' dx="' + dx + '"' : '') + '>' + esc(t) + '</tspan>'; w += (w ? dx : 0) + tw(t, size, wt); }
     if (n.s) {
       if (PLAIN.test(n.i || '')) add('plain', n.i, 0, 12.5); else if (n.i && n.n) { if (rk(n)) add('rk', rk(n), 0, 12.5, 600); add('sc', n.i, 4, 12.5); }
-      L.forEach(function (x) { add('fo', x[0], 9, 12.5, 600); add('fs', x[1], 4, 12.5); });
+      var extra = L.reduce(function (t, x) { return t + 13 + tw(x[0], 12.5, 600) + tw(x[1], 12.5); }, flags(n) ? 9 + tw(flags(n), 12, 600) : 0);
+      if (!small || n.x + 34 + w + extra <= box.clientWidth) L.forEach(function (x) { add('fo', x[0], 9, 12.5, 600); add('fs', x[1], 4, 12.5); });
       if (flags(n)) add('fl', flags(n), 9, 12, 600);
     } else L.forEach(function (x) { add('rk', x[0], 9, 12.5, 600); add('sc', x[1], 4, 12.5); });
     return { h: h, w: w };
@@ -126,8 +127,25 @@
   }
   function hit(n) { if (!query) return false; if (n._q === undefined) n._q = norm(n.s ? n.n + ' ' + n.i + ' ' + (n.o || '') : n.n + ' ' + n.c + ' ' + (n.via || []).map(function (x) { return x.n + ' ' + x.c; }).join(' ')); return n._q.indexOf(query) !== -1; }
   function href(n) { return n.z && !n.p ? '../record.html?id=' + CAT + '/' + n.s : n.s + '.html'; }
-  function draw(keep) {
-    var vis = layout(), h = '', g = '', on = {};
+  /* where the view has to be so that a branch and everything just opened under it can be seen */
+  function aim(n, oldTop, oldY) {
+    var b = box.getBoundingClientRect(), v = svg.getBoundingClientRect(), dx = v.left - b.left + box.scrollLeft, cw = box.clientWidth, kids = []; if (!n.s && n.open) n.k.forEach(function w(c) { kids.push(c); if (!c.s && c.open) c.k.forEach(w); });
+    var left = (small || n === view ? n.x - 14 : n.up.x) + dx, right = n.x + 16 + dx + (small || n.s || !n.open ? labelW(n) : 0), top = n.y - 30, bottom = n.y + 26;
+    kids.forEach(function (c) { right = Math.max(right, c.x + dx + (small || c.s || !c.open ? labelW(c) : 0) + 12); top = Math.min(top, c.y - 30); bottom = Math.max(bottom, c.y + 26); });
+    var x = box.scrollLeft; if (right > x + cw) x = right - cw; if (left < x) x = left;
+    if (right > x + cw) x = Math.min(right - cw, kids.length ? kids[0].x + dx - 40 : left);
+    x = Math.max(0, Math.min(x, v.width + dx + 8 - cw));
+    var hd = document.querySelector('.site-header'), fab = document.querySelector('.fab'), up = (hd ? hd.offsetHeight : 0) + 8, dn = window.innerHeight - (fab && fab.offsetHeight ? fab.offsetHeight + 24 : 12), vt = v.top + window.scrollY;
+    var s0 = window.scrollY + (oldTop === undefined ? 0 : v.top - oldTop), y = oldY === undefined ? s0 : s0 + n.y - oldY;
+    if (bottom - top > dn - up) y = small ? vt + n.y - 30 - up : vt + n.y - (up + dn) / 2;
+    else { if (vt + bottom - y > dn) y = vt + bottom - dn; if (vt + top - y < up) y = vt + top - up; }
+    return { x0: box.scrollLeft, x: x, y0: s0, y: Math.max(0, y) };
+  }
+  /* sideways only: brings the label of one entry into view */
+  function across(n) { if (!n) return; var a = aim(n); box.scrollLeft = a.x; }
+  function firstShown(test) { var f = null; (function w(n) { if (f) return; if (test ? test(n) : n.s || !n.open) { f = n; return; } if (!n.s && n.open) n.k.forEach(w); })(view); return f; }
+  function draw(keep, follow) {
+    var was = svg.getBoundingClientRect().top, wasY = follow && old[follow.id] ? old[follow.id].y : undefined, vis = layout(), h = '', g = '', on = {};
     for (var p = sel; p; p = p.up) on[p.id] = 1;
     vis.forEach(function (n) {
       var cls = (n.col === undefined ? 'tcx' : 'tc' + n.col) + (on[n.id] ? ' on' : '') + (n === sel ? ' sel' : '') + (query && !hit(n) ? ' dim' : ''), l2 = line2(n), lw = labelW(n);
@@ -147,7 +165,10 @@
     svg.setAttribute('width', Math.ceil(W)); svg.setAttribute('height', Math.ceil(H)); svg.innerHTML = h + g;
     var P = {}, G = {}; svg.querySelectorAll('[data-p]').forEach(function (e) { P[e.getAttribute('data-p')] = e; }); svg.querySelectorAll('[data-n]').forEach(function (e) { G[e.getAttribute('data-n')] = e; });
     var from = {}; vis.forEach(function (n) { var q = n, o; while (q && !(o = old[q.id])) q = q.up; from[n.id] = o || { x: n.x, y: n.y }; });
+    say();
+    var go = follow ? aim(follow, was, wasY) : null;
     function frame(t) {
+      if (go) { box.scrollLeft = go.x0 + (go.x - go.x0) * t; window.scrollTo({ top: go.y0 + (go.y - go.y0) * t, behavior: 'instant' }); }
       var at = {}; vis.forEach(function (n) { var f = from[n.id]; at[n.id] = { x: f.x + (n.x - f.x) * t, y: f.y + (n.y - f.y) * t }; });
       vis.forEach(function (n) { var a = at[n.id]; G[n.id].setAttribute('transform', 'translate(' + a.x.toFixed(1) + ' ' + a.y.toFixed(1) + ')'); if (n !== view) { var u = at[n.up.id]; P[n.id].setAttribute('d', curve(u.x, u.y, a.x, a.y)); } });
     }
@@ -156,7 +177,6 @@
     if (calm || first || vis.length > 220 || document.hidden) frame(1);
     else { var t0 = 0; frame(0); raf = requestAnimationFrame(function step(ts) { t0 = t0 || ts; var t = Math.min(1, (ts - t0) / 260); frame(1 - Math.pow(1 - t, 3)); if (t < 1) raf = requestAnimationFrame(step); }); }
     if (keep !== undefined && G[keep]) { try { G[keep].focus({ preventScroll: true }); } catch (e) { } }
-    say();
   }
   function say() {
     var h = '', path = []; for (var p = view; p; p = p.up) path.unshift(p);
@@ -167,8 +187,8 @@
     if (note) h += '<p>' + esc(note) + '</p>';
     info.innerHTML = h || '<p>Tap a branch to open or close it. Tap a name at the tip for its page.</p><p class="key"><span><i class="d pub"></i>article published</span><span><i class="d soon"></i>' + (SEG ? 'on the Sabi Sand list' : 'no article yet') + '</span>' + (scope === 'sa' ? '<span><i class="d far"></i>elsewhere in South Africa</span><span><b class="fl">NT VU EN CR</b>Red List status</span>' : '') + '</p>';
   }
-  function setRoot(n) { view = n; sel = null; note = ''; old = {}; if (lvl) lvl.value = ''; start(); draw(); host.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }
-  function toggle(n) { note = ''; if (n === view && n.open) { sel = n; draw(n.id); return; } n.open = !n.open; sel = n; draw(n.id); }
+  function setRoot(n) { view = n; sel = null; note = ''; old = {}; if (lvl) lvl.value = ''; start(); draw(); box.scrollLeft = 0; host.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }
+  function toggle(n) { note = ''; if (n === view && n.open) { sel = n; draw(n.id); return; } n.open = !n.open; sel = n; draw(n.id, n); }
 
   svg.addEventListener('click', function (e) { var c = e.target.closest('.cl'); if (c) toggle(all[+c.getAttribute('data-n')]); });
   svg.addEventListener('keydown', function (e) {
@@ -184,12 +204,12 @@
     if (t.getAttribute('data-t') === 'all') openLevel('species'); else { inp.value = query = ''; sel = null; if (lvl) lvl.value = ''; if (view !== root) { view = root; old = {}; } openTo(small ? 9 : 12); }
     draw();
   });
-  if (lvl) lvl.addEventListener('change', function () { if (!lvl.value) return; inp.value = query = ''; sel = null; note = ''; openLevel(lvl.value); draw(); });
+  if (lvl) lvl.addEventListener('change', function () { if (!lvl.value) return; inp.value = query = ''; sel = null; note = ''; openLevel(lvl.value); draw(); across(firstShown()); });
   function find() {
     query = norm(inp.value); if (query.length < 2) query = ''; sel = null; note = ''; if (lvl) lvl.value = '';
     if (query) { view = root; all.forEach(function (n) { n.open = false; }); root.open = true; var m = tips.filter(hit), g = all.filter(function (n) { return !n.s && hit(n); }); g.slice(0, 80).forEach(reveal); if (!g.length || m.length <= 80) m.slice(0, 80).forEach(reveal); }
     else start();
-    draw();
+    draw(); if (query) across(firstShown(hit)); else box.scrollLeft = 0;
   }
   var tm; inp.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(find, 180); });
   var lastW = 0; window.addEventListener('resize', function () { if (root && Math.abs(box.clientWidth - lastW) > 20) { lastW = box.clientWidth; old = {}; draw(); } });
