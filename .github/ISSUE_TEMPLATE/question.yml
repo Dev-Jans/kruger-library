@@ -1,0 +1,24 @@
+name: Research question
+description: Ask a question about the animals, plants, rocks or sky of the Greater Kruger
+title: "Question: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Ask it the way you would ask a guide. The more specific, the better the answer.
+      placeholder: Why do hippos make their distinct call, and how?
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: Species or group it belongs to
+      description: Optional. Where should the answer be filed?
+      placeholder: Mammals › Hippopotamus
+  - type: input
+    id: page
+    attributes:
+      label: Page you were on
+      description: Filled in for you.

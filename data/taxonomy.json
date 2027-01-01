@@ -1,0 +1,5498 @@
+{
+ "categories": [
+  {
+   "id": "mammals",
+   "name": "Mammals",
+   "blurb": "The 68 mammals on the Sabi Sand list, from elephants to musk shrews.",
+   "subcats": [
+    {
+     "id": "elephant-rhinos-hippo-giraffe-and-buffalo",
+     "name": "Elephant, rhinos, hippo, giraffe and buffalo",
+     "species": [
+      {
+       "slug": "elephant",
+       "name": "Elephant",
+       "tags": [
+        "Big 5"
+       ]
+      },
+      {
+       "slug": "black-rhino",
+       "name": "Black Rhino",
+       "tags": [
+        "Big 5"
+       ]
+      },
+      {
+       "slug": "white-rhino",
+       "name": "White Rhino"
+      },
+      {
+       "slug": "hippopotamus",
+       "name": "Hippopotamus"
+      },
+      {
+       "slug": "giraffe",
+       "name": "Giraffe"
+      },
+      {
+       "slug": "buffalo",
+       "name": "Buffalo",
+       "tags": [
+        "Big 5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "zebra-and-warthog",
+     "name": "Zebra and warthog",
+     "species": [
+      {
+       "slug": "burchells-zebra",
+       "name": "Burchell's Zebra"
+      },
+      {
+       "slug": "warthog",
+       "name": "Warthog"
+      }
+     ]
+    },
+    {
+     "id": "antelope",
+     "name": "Antelope",
+     "species": [
+      {
+       "slug": "bushbuck",
+       "name": "Bushbuck"
+      },
+      {
+       "slug": "common-duiker",
+       "name": "Common Duiker"
+      },
+      {
+       "slug": "eland",
+       "name": "Eland"
+      },
+      {
+       "slug": "impala",
+       "name": "Impala"
+      },
+      {
+       "slug": "klipspringer",
+       "name": "Klipspringer"
+      },
+      {
+       "slug": "kudu",
+       "name": "Kudu"
+      },
+      {
+       "slug": "nyala",
+       "name": "Nyala"
+      },
+      {
+       "slug": "common-reedbuck",
+       "name": "Common Reedbuck"
+      },
+      {
+       "slug": "steenbok",
+       "name": "Steenbok"
+      },
+      {
+       "slug": "tsessebe",
+       "name": "Tsessebe"
+      },
+      {
+       "slug": "waterbuck",
+       "name": "Waterbuck"
+      },
+      {
+       "slug": "blue-wildebeest",
+       "name": "Blue Wildebeest"
+      }
+     ]
+    },
+    {
+     "id": "big-cats",
+     "name": "Big cats",
+     "species": [
+      {
+       "slug": "lion",
+       "name": "Lion",
+       "tags": [
+        "Big 5"
+       ]
+      },
+      {
+       "slug": "leopard",
+       "name": "Leopard",
+       "tags": [
+        "Big 5"
+       ]
+      },
+      {
+       "slug": "cheetah",
+       "name": "Cheetah"
+      }
+     ]
+    },
+    {
+     "id": "small-cats",
+     "name": "Small cats",
+     "species": [
+      {
+       "slug": "caracal",
+       "name": "Caracal"
+      },
+      {
+       "slug": "serval",
+       "name": "Serval",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      },
+      {
+       "slug": "african-wildcat",
+       "name": "African Wildcat",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hyena-wild-dog-and-jackals",
+     "name": "Hyena, wild dog and jackals",
+     "species": [
+      {
+       "slug": "spotted-hyena",
+       "name": "Spotted Hyena"
+      },
+      {
+       "slug": "african-wild-dog",
+       "name": "African Wild Dog"
+      },
+      {
+       "slug": "black-backed-jackal",
+       "name": "Black-backed Jackal"
+      },
+      {
+       "slug": "side-striped-jackal",
+       "name": "Side-striped Jackal"
+      }
+     ]
+    },
+    {
+     "id": "mongooses-genets-and-civet",
+     "name": "Mongooses, genets and civet",
+     "species": [
+      {
+       "slug": "banded-mongoose",
+       "name": "Banded Mongoose"
+      },
+      {
+       "slug": "dwarf-mongoose",
+       "name": "Dwarf Mongoose"
+      },
+      {
+       "slug": "mellers-mongoose",
+       "name": "Meller's Mongoose"
+      },
+      {
+       "slug": "slender-mongoose",
+       "name": "Slender Mongoose"
+      },
+      {
+       "slug": "white-tailed-mongoose",
+       "name": "White-tailed Mongoose"
+      },
+      {
+       "slug": "civet",
+       "name": "Civet",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      },
+      {
+       "slug": "large-spotted-genet",
+       "name": "Large Spotted Genet",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      },
+      {
+       "slug": "small-spotted-genet",
+       "name": "Small Spotted Genet"
+      }
+     ]
+    },
+    {
+     "id": "honey-badger-polecat-and-otter",
+     "name": "Honey badger, polecat and otter",
+     "species": [
+      {
+       "slug": "honey-badger",
+       "name": "Honey Badger"
+      },
+      {
+       "slug": "striped-polecat",
+       "name": "Striped Polecat"
+      },
+      {
+       "slug": "cape-clawless-otter",
+       "name": "Cape Clawless Otter"
+      }
+     ]
+    },
+    {
+     "id": "primates",
+     "name": "Primates",
+     "species": [
+      {
+       "slug": "chacma-baboon",
+       "name": "Chacma Baboon"
+      },
+      {
+       "slug": "vervet-monkey",
+       "name": "Vervet Monkey"
+      },
+      {
+       "slug": "lesser-galago-bush-baby",
+       "name": "Lesser Galago (Bush baby)"
+      },
+      {
+       "slug": "greater-galago-bush-baby",
+       "name": "Greater Galago (Bush baby)"
+      }
+     ]
+    },
+    {
+     "id": "bats",
+     "name": "Bats",
+     "species": [
+      {
+       "slug": "angola-free-tailed-bat",
+       "name": "Angola Free-tailed Bat"
+      },
+      {
+       "slug": "cape-serotine-bat",
+       "name": "Cape Serotine Bat"
+      },
+      {
+       "slug": "egyptian-slit-faced-bat",
+       "name": "Egyptian Slit-faced Bat"
+      },
+      {
+       "slug": "wahlbergs-epauletted-fruit-bat",
+       "name": "Wahlberg's Epauletted Fruit Bat"
+      },
+      {
+       "slug": "mauritian-tomb-bat",
+       "name": "Mauritian Tomb Bat"
+      },
+      {
+       "slug": "schlieffens-bat",
+       "name": "Schlieffen's Bat"
+      },
+      {
+       "slug": "schreibers-long-fingered-bat",
+       "name": "Schreiber's Long-fingered Bat"
+      },
+      {
+       "slug": "yellow-house-bat",
+       "name": "Yellow House Bat"
+      }
+     ]
+    },
+    {
+     "id": "rodents-hares-and-shrews",
+     "name": "Rodents, hares and shrews",
+     "species": [
+      {
+       "slug": "greater-cane-rat",
+       "name": "Greater Cane Rat"
+      },
+      {
+       "slug": "woodland-dormouse",
+       "name": "Woodland Dormouse"
+      },
+      {
+       "slug": "bushveld-gerbil",
+       "name": "Bushveld Gerbil"
+      },
+      {
+       "slug": "scrub-hare",
+       "name": "Scrub Hare"
+      },
+      {
+       "slug": "common-molerat",
+       "name": "Common Molerat"
+      },
+      {
+       "slug": "multimammate-mouse",
+       "name": "Multimammate Mouse"
+      },
+      {
+       "slug": "pouched-mouse",
+       "name": "Pouched Mouse"
+      },
+      {
+       "slug": "pygmy-mouse",
+       "name": "Pygmy Mouse"
+      },
+      {
+       "slug": "house-rat",
+       "name": "House Rat"
+      },
+      {
+       "slug": "vlei-rat",
+       "name": "Vlei Rat"
+      },
+      {
+       "slug": "cape-porcupine",
+       "name": "Cape Porcupine",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      },
+      {
+       "slug": "smiths-bush-squirrel",
+       "name": "Smith's Bush Squirrel"
+      },
+      {
+       "slug": "musk-shrew",
+       "name": "Musk Shrew"
+      }
+     ]
+    },
+    {
+     "id": "aardvark-and-pangolin",
+     "name": "Aardvark and pangolin",
+     "species": [
+      {
+       "slug": "aardvark",
+       "name": "Aardvark",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      },
+      {
+       "slug": "ground-pangolin",
+       "name": "Ground Pangolin",
+       "tags": [
+        "Africa's Secret Seven"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "birds",
+   "name": "Birds",
+   "blurb": "346 bird species from the list, with Palearctic and intra-African migrants marked.",
+   "subcats": [
+    {
+     "id": "eagles-hawks-and-other-raptors",
+     "name": "Eagles, hawks and other raptors",
+     "species": [
+      {
+       "slug": "lizard-buzzard",
+       "name": "Lizard Buzzard"
+      },
+      {
+       "slug": "steppe-buzzard",
+       "name": "Steppe Buzzard",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "amur-falcon",
+       "name": "Amur Falcon",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "lanner-falcon",
+       "name": "Lanner Falcon"
+      },
+      {
+       "slug": "african-fish-eagle",
+       "name": "African Fish Eagle"
+      },
+      {
+       "slug": "african-hawk-eagle",
+       "name": "African Hawk Eagle"
+      },
+      {
+       "slug": "bateleur",
+       "name": "Bateleur"
+      },
+      {
+       "slug": "black-chested-snake-eagle",
+       "name": "Black-chested Snake Eagle"
+      },
+      {
+       "slug": "brown-snake-eagle",
+       "name": "Brown Snake Eagle"
+      },
+      {
+       "slug": "booted-eagle",
+       "name": "Booted Eagle",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "lesser-spotted-eagle",
+       "name": "Lesser Spotted Eagle",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "long-crested-eagle",
+       "name": "Long-crested Eagle"
+      },
+      {
+       "slug": "martial-eagle",
+       "name": "Martial Eagle"
+      },
+      {
+       "slug": "steppe-eagle",
+       "name": "Steppe Eagle",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "tawny-eagle",
+       "name": "Tawny Eagle"
+      },
+      {
+       "slug": "wahlbergs-eagle",
+       "name": "Wahlberg’s Eagle",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "eurasian-hobby",
+       "name": "Eurasian Hobby",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "african-goshawk",
+       "name": "African Goshawk"
+      },
+      {
+       "slug": "dark-chanting-goshawk",
+       "name": "Dark Chanting Goshawk"
+      },
+      {
+       "slug": "gabar-goshawk",
+       "name": "Gabar Goshawk"
+      },
+      {
+       "slug": "little-sparrow-hawk",
+       "name": "Little Sparrow Hawk"
+      },
+      {
+       "slug": "african-cuckoo-hawk",
+       "name": "African Cuckoo Hawk"
+      },
+      {
+       "slug": "african-harrier-hawk",
+       "name": "African Harrier Hawk"
+      },
+      {
+       "slug": "bat-hawk",
+       "name": "Bat Hawk"
+      },
+      {
+       "slug": "lesser-kestrel",
+       "name": "Lesser Kestrel",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "rock-kestrel",
+       "name": "Rock Kestrel"
+      },
+      {
+       "slug": "black-kite",
+       "name": "Black Kite",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "black-shouldered-kite",
+       "name": "Black-shouldered Kite"
+      },
+      {
+       "slug": "yellow-billed-kite",
+       "name": "Yellow-billed Kite",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "western-osprey",
+       "name": "Western Osprey"
+      },
+      {
+       "slug": "secretarybird",
+       "name": "Secretarybird"
+      },
+      {
+       "slug": "shikra",
+       "name": "Shikra"
+      },
+      {
+       "slug": "black-sparrowhawk",
+       "name": "Black Sparrowhawk"
+      },
+      {
+       "slug": "little-sparrowhawk",
+       "name": "Little Sparrowhawk"
+      },
+      {
+       "slug": "ovambo-sparrowhawk",
+       "name": "Ovambo Sparrowhawk"
+      }
+     ]
+    },
+    {
+     "id": "vultures",
+     "name": "Vultures",
+     "species": [
+      {
+       "slug": "cape-vulture",
+       "name": "Cape Vulture"
+      },
+      {
+       "slug": "hooded-vulture",
+       "name": "Hooded Vulture"
+      },
+      {
+       "slug": "lappet-faced-vulture",
+       "name": "Lappet-faced Vulture"
+      },
+      {
+       "slug": "white-backed-vulture",
+       "name": "White-backed Vulture"
+      },
+      {
+       "slug": "white-headed-vulture",
+       "name": "White-headed Vulture"
+      }
+     ]
+    },
+    {
+     "id": "owls",
+     "name": "Owls",
+     "species": [
+      {
+       "slug": "african-barred-owlet",
+       "name": "African Barred Owlet"
+      },
+      {
+       "slug": "pearl-spotted-owlet",
+       "name": "Pearl-spotted Owlet"
+      },
+      {
+       "slug": "african-grass-owl",
+       "name": "African Grass Owl"
+      },
+      {
+       "slug": "african-scops-owl",
+       "name": "African Scops Owl"
+      },
+      {
+       "slug": "african-wood-owl",
+       "name": "African Wood Owl"
+      },
+      {
+       "slug": "marsh-owl",
+       "name": "Marsh Owl"
+      },
+      {
+       "slug": "southern-white-faced-owl",
+       "name": "Southern White-faced Owl"
+      },
+      {
+       "slug": "spotted-eagle-owl",
+       "name": "Spotted Eagle Owl"
+      },
+      {
+       "slug": "verreauxs-eagle-owl",
+       "name": "Verreaux’s Eagle Owl"
+      },
+      {
+       "slug": "western-barn-owl",
+       "name": "Western Barn Owl"
+      },
+      {
+       "slug": "pels-fishing-owl",
+       "name": "Pels Fishing Owl"
+      }
+     ]
+    },
+    {
+     "id": "nightjars",
+     "name": "Nightjars",
+     "species": [
+      {
+       "slug": "european-nightjar",
+       "name": "European Nightjar",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "fiery-necked-nightjar",
+       "name": "Fiery-necked Nightjar"
+      },
+      {
+       "slug": "freckled-nightjar",
+       "name": "Freckled Nightjar"
+      },
+      {
+       "slug": "pennant-winged-nightjar",
+       "name": "Pennant-winged Nightjar",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "square-tailed-nightjar",
+       "name": "Square-tailed Nightjar"
+      }
+     ]
+    },
+    {
+     "id": "hornbills",
+     "name": "Hornbills",
+     "species": [
+      {
+       "slug": "african-grey-hornbill",
+       "name": "African Grey Hornbill"
+      },
+      {
+       "slug": "crowned-hornbill",
+       "name": "Crowned Hornbill"
+      },
+      {
+       "slug": "red-billed-hornbill",
+       "name": "Red-billed Hornbill"
+      },
+      {
+       "slug": "southern-yellow-billed-hornbill",
+       "name": "Southern Yellow-billed Hornbill"
+      },
+      {
+       "slug": "trumpeter-hornbill",
+       "name": "Trumpeter Hornbill"
+      },
+      {
+       "slug": "southern-ground-hornbill",
+       "name": "Southern Ground Hornbill"
+      }
+     ]
+    },
+    {
+     "id": "kingfishers-bee-eaters-rollers-and-hoopoes",
+     "name": "Kingfishers, bee-eaters, rollers and hoopoes",
+     "species": [
+      {
+       "slug": "blue-cheeked-bee-eater",
+       "name": "Blue-cheeked Bee-eater",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "european-bee-eater",
+       "name": "European Bee-eater",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "southern-carmine-bee-eater",
+       "name": "Southern Carmine Bee-eater",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "little-bee-eater",
+       "name": "Little Bee-eater"
+      },
+      {
+       "slug": "white-fronted-bee-eater",
+       "name": "White-fronted Bee-eater",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "african-hoopoe",
+       "name": "African Hoopoe"
+      },
+      {
+       "slug": "green-wood-hoopoe",
+       "name": "Green wood Hoopoe"
+      },
+      {
+       "slug": "brown-hooded-kingfisher",
+       "name": "Brown-hooded Kingfisher"
+      },
+      {
+       "slug": "giant-kingfisher",
+       "name": "Giant Kingfisher"
+      },
+      {
+       "slug": "grey-headed-kingfisher",
+       "name": "Grey-headed Kingfisher",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "half-collared-kingfisher",
+       "name": "Half-collared Kingfisher"
+      },
+      {
+       "slug": "malachite-kingfisher",
+       "name": "Malachite Kingfisher"
+      },
+      {
+       "slug": "pied-kingfisher",
+       "name": "Pied Kingfisher"
+      },
+      {
+       "slug": "african-pygmy-kingfisher",
+       "name": "African Pygmy Kingfisher"
+      },
+      {
+       "slug": "striped-kingfisher",
+       "name": "Striped Kingfisher"
+      },
+      {
+       "slug": "woodland-kingfisher",
+       "name": "Woodland Kingfisher",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "broad-billed-roller",
+       "name": "Broad-billed Roller",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "european-roller",
+       "name": "European Roller",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "lilac-breasted-roller",
+       "name": "Lilac breasted Roller"
+      },
+      {
+       "slug": "purple-roller",
+       "name": "Purple Roller"
+      },
+      {
+       "slug": "common-scimitarbill",
+       "name": "Common Scimitarbill"
+      }
+     ]
+    },
+    {
+     "id": "woodpeckers-barbets-and-honeyguides",
+     "name": "Woodpeckers, barbets and honeyguides",
+     "species": [
+      {
+       "slug": "black-collared-barbet",
+       "name": "Black-collared Barbet"
+      },
+      {
+       "slug": "crested-barbet",
+       "name": "Crested Barbet"
+      },
+      {
+       "slug": "acacia-pied-barbet",
+       "name": "Acacia pied Barbet"
+      },
+      {
+       "slug": "yellow-fronted-tinkerbird",
+       "name": "Yellow fronted Tinkerbird"
+      },
+      {
+       "slug": "brown-backed-honeybird",
+       "name": "Brown-backed Honeybird"
+      },
+      {
+       "slug": "greater-honeyguide",
+       "name": "Greater Honeyguide"
+      },
+      {
+       "slug": "lesser-honeyguide",
+       "name": "Lesser Honeyguide"
+      },
+      {
+       "slug": "scaly-throated-honeyguide",
+       "name": "Scaly-throated Honeyguide"
+      },
+      {
+       "slug": "bearded-woodpecker",
+       "name": "Bearded Woodpecker"
+      },
+      {
+       "slug": "bennetts-woodpecker",
+       "name": "Bennett’s Woodpecker"
+      },
+      {
+       "slug": "cardinal-woodpecker",
+       "name": "Cardinal Woodpecker"
+      },
+      {
+       "slug": "golden-tailed-woodpecker",
+       "name": "Golden-tailed Woodpecker"
+      }
+     ]
+    },
+    {
+     "id": "cuckoos-coucals-turacos-and-parrots",
+     "name": "Cuckoos, coucals, turacos and parrots",
+     "species": [
+      {
+       "slug": "burchells-coucal",
+       "name": "Burchell’s Coucal"
+      },
+      {
+       "slug": "african-cuckoo",
+       "name": "African Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "black-cuckoo",
+       "name": "Black Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "common-cuckoo",
+       "name": "Common Cuckoo",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "diderick-cuckoo",
+       "name": "Diderick Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "great-spotted-cuckoo",
+       "name": "Great spotted Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "jacobin-cuckoo",
+       "name": "Jacobin Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "klaas-cuckoo",
+       "name": "Klaas’ Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "red-chested-cuckoo",
+       "name": "Red-chested Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "levaillants-cuckoo",
+       "name": "Levaillant’s Cuckoo",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "thick-billed-cuckoo",
+       "name": "Thick-billed Cuckoo"
+      },
+      {
+       "slug": "grey-go-away-bird",
+       "name": "Grey Go-away-bird"
+      },
+      {
+       "slug": "brown-headed-parrot",
+       "name": "Brown-headed Parrot"
+      },
+      {
+       "slug": "purple-crested-turaco",
+       "name": "Purple crested Turaco"
+      }
+     ]
+    },
+    {
+     "id": "mousebirds-and-trogons",
+     "name": "Mousebirds and trogons",
+     "species": [
+      {
+       "slug": "red-faced-mousebird",
+       "name": "Red-faced Mousebird"
+      },
+      {
+       "slug": "speckled-mousebird",
+       "name": "Speckled Mousebird"
+      },
+      {
+       "slug": "narina-trogon",
+       "name": "Narina Trogon"
+      }
+     ]
+    },
+    {
+     "id": "doves-and-pigeons",
+     "name": "Doves and pigeons",
+     "species": [
+      {
+       "slug": "african-mourning-dove",
+       "name": "African Mourning Dove"
+      },
+      {
+       "slug": "cape-turtle-dove",
+       "name": "Cape Turtle Dove"
+      },
+      {
+       "slug": "emerald-spotted-wood-dove",
+       "name": "Emerald-spotted wood Dove"
+      },
+      {
+       "slug": "laughing-dove",
+       "name": "Laughing Dove"
+      },
+      {
+       "slug": "namaqua-dove",
+       "name": "Namaqua Dove"
+      },
+      {
+       "slug": "red-eyed-dove",
+       "name": "Red-eyed Dove"
+      },
+      {
+       "slug": "rock-dove",
+       "name": "Rock Dove"
+      },
+      {
+       "slug": "tambourine-dove",
+       "name": "Tambourine Dove"
+      },
+      {
+       "slug": "african-green-pigeon",
+       "name": "African Green Pigeon"
+      }
+     ]
+    },
+    {
+     "id": "gamebirds-bustards-and-ground-birds",
+     "name": "Gamebirds, bustards and ground birds",
+     "species": [
+      {
+       "slug": "black-bellied-bustard",
+       "name": "Black-bellied Bustard"
+      },
+      {
+       "slug": "kori-bustard",
+       "name": "Kori Bustard"
+      },
+      {
+       "slug": "kurrichane-buttonquail",
+       "name": "Kurrichane Buttonquail"
+      },
+      {
+       "slug": "coqui-francolin",
+       "name": "Coqui Francolin"
+      },
+      {
+       "slug": "crested-francolin",
+       "name": "Crested Francolin"
+      },
+      {
+       "slug": "shelleys-francolin",
+       "name": "Shelley’s Francolin"
+      },
+      {
+       "slug": "crested-guineafowl",
+       "name": "Crested Guineafowl"
+      },
+      {
+       "slug": "helmeted-guineafowl",
+       "name": "Helmeted Guineafowl"
+      },
+      {
+       "slug": "red-crested-korhaan",
+       "name": "Red-crested Korhaan"
+      },
+      {
+       "slug": "common-ostrich",
+       "name": "Common Ostrich"
+      },
+      {
+       "slug": "common-quail",
+       "name": "Common Quail"
+      },
+      {
+       "slug": "harlequin-quail",
+       "name": "Harlequin Quail"
+      },
+      {
+       "slug": "double-banded-sandgrouse",
+       "name": "Double-banded Sandgrouse"
+      },
+      {
+       "slug": "natal-spurfowl",
+       "name": "Natal Spurfowl"
+      },
+      {
+       "slug": "swainsons-spurfowl",
+       "name": "Swainson’s Spurfowl"
+      }
+     ]
+    },
+    {
+     "id": "herons-egrets-storks-and-allies",
+     "name": "Herons, egrets, storks and allies",
+     "species": [
+      {
+       "slug": "dwarf-bittern",
+       "name": "Dwarf Bittern",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "little-bittern",
+       "name": "Little Bittern"
+      },
+      {
+       "slug": "cattle-egret",
+       "name": "Cattle Egret"
+      },
+      {
+       "slug": "great-egret",
+       "name": "Great Egret"
+      },
+      {
+       "slug": "little-egret",
+       "name": "Little Egret"
+      },
+      {
+       "slug": "yellow-billed-egret",
+       "name": "Yellow-billed Egret"
+      },
+      {
+       "slug": "hamerkop",
+       "name": "Hamerkop"
+      },
+      {
+       "slug": "black-heron",
+       "name": "Black Heron"
+      },
+      {
+       "slug": "black-headed-heron",
+       "name": "Black-headed Heron"
+      },
+      {
+       "slug": "green-backed-heron",
+       "name": "Green-backed Heron"
+      },
+      {
+       "slug": "grey-heron",
+       "name": "Grey Heron"
+      },
+      {
+       "slug": "goliath-heron",
+       "name": "Goliath Heron"
+      },
+      {
+       "slug": "purple-heron",
+       "name": "Purple Heron"
+      },
+      {
+       "slug": "squacco-heron",
+       "name": "Squacco Heron"
+      },
+      {
+       "slug": "black-crowned-night-heron",
+       "name": "Black crowned Night Heron"
+      },
+      {
+       "slug": "african-sacred-ibis",
+       "name": "African Sacred Ibis"
+      },
+      {
+       "slug": "hadeda-ibis",
+       "name": "Hadeda Ibis"
+      },
+      {
+       "slug": "african-openbill",
+       "name": "African Openbill"
+      },
+      {
+       "slug": "african-spoonbill",
+       "name": "African Spoonbill"
+      },
+      {
+       "slug": "abdims-stork",
+       "name": "Abdim’s Stork",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "black-stork",
+       "name": "Black Stork"
+      },
+      {
+       "slug": "marabou-stork",
+       "name": "Marabou Stork"
+      },
+      {
+       "slug": "saddle-billed-stork",
+       "name": "Saddle-billed Stork"
+      },
+      {
+       "slug": "white-stork",
+       "name": "White Stork"
+      },
+      {
+       "slug": "woolly-necked-stork",
+       "name": "Woolly-necked Stork"
+      },
+      {
+       "slug": "yellow-billed-stork",
+       "name": "Yellow-billed Stork",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ducks-geese-and-other-waterbirds",
+     "name": "Ducks, geese and other waterbirds",
+     "species": [
+      {
+       "slug": "african-crake",
+       "name": "African Crake",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "black-crake",
+       "name": "Black Crake"
+      },
+      {
+       "slug": "red-knobbed-coot",
+       "name": "Red-knobbed Coot"
+      },
+      {
+       "slug": "reed-cormorant",
+       "name": "Reed Cormorant"
+      },
+      {
+       "slug": "white-breasted-cormorant",
+       "name": "White-breasted Cormorant"
+      },
+      {
+       "slug": "corn-crake",
+       "name": "Corn Crake",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "african-darter",
+       "name": "African Darter"
+      },
+      {
+       "slug": "african-black-duck",
+       "name": "African Black Duck"
+      },
+      {
+       "slug": "comb-duck",
+       "name": "Comb Duck"
+      },
+      {
+       "slug": "white-faced-whistling-duck",
+       "name": "White-faced Whistling Duck"
+      },
+      {
+       "slug": "yellow-billed-duck",
+       "name": "Yellow-billed Duck"
+      },
+      {
+       "slug": "african-finfoot",
+       "name": "African Finfoot"
+      },
+      {
+       "slug": "red-chested-flufftail",
+       "name": "Red-chested Flufftail"
+      },
+      {
+       "slug": "egyptian-goose",
+       "name": "Egyptian Goose"
+      },
+      {
+       "slug": "spur-winged-goose",
+       "name": "Spur-winged Goose"
+      },
+      {
+       "slug": "little-grebe",
+       "name": "Little Grebe"
+      },
+      {
+       "slug": "african-jacana",
+       "name": "African Jacana"
+      },
+      {
+       "slug": "red-billed-teal",
+       "name": "Red-billed Teal"
+      }
+     ]
+    },
+    {
+     "id": "waders-plovers-and-thick-knees",
+     "name": "Waders, plovers and thick-knees",
+     "species": [
+      {
+       "slug": "bronze-winged-courser",
+       "name": "Bronze-winged Courser"
+      },
+      {
+       "slug": "temmincks-courser",
+       "name": "Temminck’s Courser"
+      },
+      {
+       "slug": "common-greenshank",
+       "name": "Common Greenshank",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "african-wattled-lapwing",
+       "name": "African Wattled Lapwing"
+      },
+      {
+       "slug": "blacksmith-lapwing",
+       "name": "Blacksmith Lapwing"
+      },
+      {
+       "slug": "crowned-lapwing",
+       "name": "Crowned Lapwing"
+      },
+      {
+       "slug": "senegal-lapwing",
+       "name": "Senegal Lapwing"
+      },
+      {
+       "slug": "white-crowned-lapwing",
+       "name": "White Crowned Lapwing"
+      },
+      {
+       "slug": "kittlitzs-plover",
+       "name": "Kittlitz’s Plover"
+      },
+      {
+       "slug": "three-banded-plover",
+       "name": "Three-banded Plover"
+      },
+      {
+       "slug": "ruff",
+       "name": "Ruff",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "common-sandpiper",
+       "name": "Common Sandpiper",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "green-sandpiper",
+       "name": "Green Sandpiper",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "marsh-sandpiper",
+       "name": "Marsh Sandpiper",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "wood-sandpiper",
+       "name": "Wood Sandpiper",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "african-snipe",
+       "name": "African Snipe"
+      },
+      {
+       "slug": "greater-painted-snipe",
+       "name": "Greater-Painted Snipe"
+      },
+      {
+       "slug": "little-stint",
+       "name": "Little Stint"
+      },
+      {
+       "slug": "spotted-thick-knee",
+       "name": "Spotted Thick-knee"
+      },
+      {
+       "slug": "water-thick-knee",
+       "name": "Water Thick-knee"
+      }
+     ]
+    },
+    {
+     "id": "swifts-swallows-and-martins",
+     "name": "Swifts, swallows and martins",
+     "species": [
+      {
+       "slug": "brown-throated-martin",
+       "name": "Brown-throated Martin"
+      },
+      {
+       "slug": "common-house-martin",
+       "name": "Common House Martin"
+      },
+      {
+       "slug": "barn-swallow",
+       "name": "Barn Swallow",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "lesser-striped-swallow",
+       "name": "Lesser Striped Swallow",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "red-breasted-swallow",
+       "name": "Red-breasted Swallow",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "wire-tailed-swallow",
+       "name": "Wire-tailed Swallow"
+      },
+      {
+       "slug": "mosque-swallow",
+       "name": "Mosque Swallow"
+      },
+      {
+       "slug": "pearl-breasted-swallow",
+       "name": "Pearl breasted Swallow"
+      },
+      {
+       "slug": "african-black-swift",
+       "name": "African Black Swift",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "alpine-swift",
+       "name": "Alpine Swift",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "little-swift",
+       "name": "Little Swift"
+      },
+      {
+       "slug": "african-palm-swift",
+       "name": "African Palm Swift"
+      },
+      {
+       "slug": "white-rumped-swift",
+       "name": "White-rumped Swift",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "larks-pipits-and-longclaws",
+     "name": "Larks, pipits and longclaws",
+     "species": [
+      {
+       "slug": "dusky-lark",
+       "name": "Dusky Lark"
+      },
+      {
+       "slug": "flappet-lark",
+       "name": "Flappet Lark"
+      },
+      {
+       "slug": "monotonous-lark",
+       "name": "Monotonous Lark"
+      },
+      {
+       "slug": "red-capped-lark",
+       "name": "Red-capped Lark"
+      },
+      {
+       "slug": "rufous-naped-lark",
+       "name": "Rufous-naped Lark"
+      },
+      {
+       "slug": "sabota-lark",
+       "name": "Sabota Lark"
+      },
+      {
+       "slug": "chestnut-backed-sparrow-lark",
+       "name": "Chestnut-backed Sparrow-Lark"
+      },
+      {
+       "slug": "yellow-throated-longclaw",
+       "name": "Yellow-throated Longclaw"
+      },
+      {
+       "slug": "african-pipit",
+       "name": "African Pipit"
+      },
+      {
+       "slug": "bushveld-pipit",
+       "name": "Bushveld Pipit"
+      },
+      {
+       "slug": "long-billed-pipit",
+       "name": "Long-billed Pipit"
+      },
+      {
+       "slug": "plain-backed-pipit",
+       "name": "Plain-backed Pipit"
+      }
+     ]
+    },
+    {
+     "id": "wagtails",
+     "name": "Wagtails",
+     "species": [
+      {
+       "slug": "african-pied-wagtail",
+       "name": "African Pied Wagtail"
+      },
+      {
+       "slug": "cape-wagtail",
+       "name": "Cape Wagtail"
+      }
+     ]
+    },
+    {
+     "id": "warblers-cisticolas-and-allies",
+     "name": "Warblers, cisticolas and allies",
+     "species": [
+      {
+       "slug": "yellow-breasted-apalis",
+       "name": "Yellow-breasted Apalis"
+      },
+      {
+       "slug": "green-backed-camaroptera",
+       "name": "Green-backed Camaroptera"
+      },
+      {
+       "slug": "croaking-cisticola",
+       "name": "Croaking Cisticola"
+      },
+      {
+       "slug": "cloud-cisticola",
+       "name": "Cloud Cisticola"
+      },
+      {
+       "slug": "lazy-cisticola",
+       "name": "Lazy Cisticola"
+      },
+      {
+       "slug": "neddicky",
+       "name": "Neddicky"
+      },
+      {
+       "slug": "rattling-cisticola",
+       "name": "Rattling Cisticola"
+      },
+      {
+       "slug": "red-faced-cisticola",
+       "name": "Red-faced Cisticola"
+      },
+      {
+       "slug": "zitting-cisticola",
+       "name": "Zitting Cisticola"
+      },
+      {
+       "slug": "long-billed-crombec",
+       "name": "Long-billed Crombec"
+      },
+      {
+       "slug": "burnt-necked-eremomela",
+       "name": "Burnt-necked Eremomela"
+      },
+      {
+       "slug": "yellow-bellied-eremomela",
+       "name": "Yellow-bellied Eremomela"
+      },
+      {
+       "slug": "tawny-flanked-prinia",
+       "name": "Tawny-flanked Prinia"
+      },
+      {
+       "slug": "african-reed-warbler",
+       "name": "African Reed Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "little-rush-warbler",
+       "name": "Little Rush Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "garden-warbler",
+       "name": "Garden Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "great-reed-warbler",
+       "name": "Great Reed Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "lesser-swamp-warbler",
+       "name": "Lesser Swamp Warbler"
+      },
+      {
+       "slug": "icterine-warbler",
+       "name": "Icterine Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "stierlings-wren-warbler",
+       "name": "Stierling’s Wren Warbler"
+      },
+      {
+       "slug": "willow-warbler",
+       "name": "Willow Warbler",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flycatchers-batis-and-wattle-eyes",
+     "name": "Flycatchers, batis and wattle-eyes",
+     "species": [
+      {
+       "slug": "chinspot-batis",
+       "name": "Chinspot Batis"
+      },
+      {
+       "slug": "african-dusky-flycatcher",
+       "name": "African Dusky Flycatcher"
+      },
+      {
+       "slug": "african-paradise-flycatcher",
+       "name": "African Paradise Flycatcher"
+      },
+      {
+       "slug": "ashy-flycatcher",
+       "name": "Ashy Flycatcher"
+      },
+      {
+       "slug": "grey-tit-flycatcher",
+       "name": "Grey Tit Flycatcher"
+      },
+      {
+       "slug": "pale-flycatcher",
+       "name": "Pale Flycatcher"
+      },
+      {
+       "slug": "spotted-flycatcher",
+       "name": "Spotted Flycatcher"
+      },
+      {
+       "slug": "southern-black-flycatcher",
+       "name": "Southern Black Flycatcher"
+      }
+     ]
+    },
+    {
+     "id": "chats-thrushes-and-robins",
+     "name": "Chats, thrushes and robins",
+     "species": [
+      {
+       "slug": "mocking-cliff-chat",
+       "name": "Mocking-cliff Chat"
+      },
+      {
+       "slug": "african-stone-chat",
+       "name": "African Stone Chat"
+      },
+      {
+       "slug": "familiar-chat",
+       "name": "Familiar Chat"
+      },
+      {
+       "slug": "bearded-scrub-robin",
+       "name": "Bearded Scrub Robin"
+      },
+      {
+       "slug": "white-browed-scrub-robin",
+       "name": "White-browed Scrub Robin"
+      },
+      {
+       "slug": "white-throated-robin-chat",
+       "name": "White-throated Robin-Chat"
+      },
+      {
+       "slug": "white-browed-robin-chat",
+       "name": "White-browed Robin-Chat"
+      },
+      {
+       "slug": "red-capped-robin-chat",
+       "name": "Red-capped Robin-Chat"
+      },
+      {
+       "slug": "groundscraper-thrush",
+       "name": "Groundscraper Thrush"
+      },
+      {
+       "slug": "kurrichane-thrush",
+       "name": "Kurrichane Thrush"
+      }
+     ]
+    },
+    {
+     "id": "shrikes-drongos-orioles-and-crows",
+     "name": "Shrikes, drongos, orioles and crows",
+     "species": [
+      {
+       "slug": "southern-boubou",
+       "name": "Southern BouBou"
+      },
+      {
+       "slug": "brubru",
+       "name": "Brubru"
+      },
+      {
+       "slug": "gorgeous-bush-shrike",
+       "name": "Gorgeous Bush-Shrike"
+      },
+      {
+       "slug": "grey-headed-bush-shrike",
+       "name": "Grey-headed Bush-Shrike"
+      },
+      {
+       "slug": "orange-breasted-bush-shrike",
+       "name": "Orange-breasted Bush-Shrike"
+      },
+      {
+       "slug": "pied-crow",
+       "name": "Pied Crow"
+      },
+      {
+       "slug": "black-cuckooshrike",
+       "name": "Black Cuckooshrike"
+      },
+      {
+       "slug": "white-breasted-cuckooshrike",
+       "name": "White-breasted Cuckooshrike"
+      },
+      {
+       "slug": "fork-tailed-drongo",
+       "name": "Fork-tailed Drongo"
+      },
+      {
+       "slug": "common-fiscal",
+       "name": "Common Fiscal"
+      },
+      {
+       "slug": "retzs-helmet-shrike",
+       "name": "Retz’s Helmet-shrike"
+      },
+      {
+       "slug": "white-crested-helmet-shrike",
+       "name": "White-crested Helmet-shrike"
+      },
+      {
+       "slug": "black-headed-oriole",
+       "name": "Black-headed Oriole"
+      },
+      {
+       "slug": "eurasian-golden-oriole",
+       "name": "Eurasian Golden Oriole"
+      },
+      {
+       "slug": "black-backed-puffback",
+       "name": "Black-backed Puffback"
+      },
+      {
+       "slug": "lesser-grey-shrike",
+       "name": "Lesser Grey Shrike",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "magpie-shrike",
+       "name": "Magpie Shrike"
+      },
+      {
+       "slug": "red-backed-shrike",
+       "name": "Red-backed Shrike",
+       "tags": [
+        "Palearctic migrant"
+       ]
+      },
+      {
+       "slug": "southern-white-crowned-shrike",
+       "name": "Southern White-crowned Shrike"
+      },
+      {
+       "slug": "black-crowned-tchagra",
+       "name": "Black-crowned Tchagra"
+      },
+      {
+       "slug": "brown-crowned-tchagra",
+       "name": "Brown-crowned Tchagra"
+      }
+     ]
+    },
+    {
+     "id": "bulbuls-babblers-tits-and-white-eyes",
+     "name": "Bulbuls, babblers, tits and white-eyes",
+     "species": [
+      {
+       "slug": "arrow-marked-babbler",
+       "name": "Arrow-marked Babbler"
+      },
+      {
+       "slug": "dark-capped-bulbul",
+       "name": "Dark-capped Bulbul"
+      },
+      {
+       "slug": "terrestrial-brownbul",
+       "name": "Terrestrial Brownbul"
+      },
+      {
+       "slug": "sombre-greenbul",
+       "name": "Sombre Greenbul"
+      },
+      {
+       "slug": "yellow-streaked-greenbul",
+       "name": "Yellow-streaked Greenbul"
+      },
+      {
+       "slug": "yellow-bellied-greenbul",
+       "name": "Yellow bellied Greenbul"
+      },
+      {
+       "slug": "eastern-nicator",
+       "name": "Eastern Nicator"
+      },
+      {
+       "slug": "grey-penduline-tit",
+       "name": "Grey Penduline Tit"
+      },
+      {
+       "slug": "southern-black-tit",
+       "name": "Southern Black Tit"
+      },
+      {
+       "slug": "cape-white-eye",
+       "name": "Cape White-eye"
+      }
+     ]
+    },
+    {
+     "id": "starlings-oxpeckers-and-mynas",
+     "name": "Starlings, oxpeckers and mynas",
+     "species": [
+      {
+       "slug": "common-myna",
+       "name": "Common Myna"
+      },
+      {
+       "slug": "red-billed-oxpecker",
+       "name": "Red-billed Oxpecker"
+      },
+      {
+       "slug": "yellow-billed-oxpecker",
+       "name": "Yellow-billed Oxpecker"
+      },
+      {
+       "slug": "burchells-starling",
+       "name": "Burchell’s Starling"
+      },
+      {
+       "slug": "cape-glossy-starling",
+       "name": "Cape Glossy Starling"
+      },
+      {
+       "slug": "greater-blue-eared-starling",
+       "name": "Greater Blue-eared Starling"
+      },
+      {
+       "slug": "violet-backed-starling",
+       "name": "Violet-backed Starling",
+       "tags": [
+        "Intra-African migrant"
+       ]
+      },
+      {
+       "slug": "wattled-starling",
+       "name": "Wattled Starling"
+      },
+      {
+       "slug": "red-winged-starling",
+       "name": "Red Winged Starling"
+      }
+     ]
+    },
+    {
+     "id": "sunbirds",
+     "name": "Sunbirds",
+     "species": [
+      {
+       "slug": "amethyst-sunbird",
+       "name": "Amethyst Sunbird"
+      },
+      {
+       "slug": "collared-sunbird",
+       "name": "Collared Sunbird"
+      },
+      {
+       "slug": "marico-sunbird",
+       "name": "Marico Sunbird"
+      },
+      {
+       "slug": "scarlet-chested-sunbird",
+       "name": "Scarlet-chested Sunbird"
+      },
+      {
+       "slug": "white-bellied-sunbird",
+       "name": "White-bellied Sunbird"
+      }
+     ]
+    },
+    {
+     "id": "weavers-and-sparrows",
+     "name": "Weavers and sparrows",
+     "species": [
+      {
+       "slug": "southern-red-bishop",
+       "name": "Southern red Bishop"
+      },
+      {
+       "slug": "yellow-throated-petronia",
+       "name": "Yellow-throated Petronia"
+      },
+      {
+       "slug": "red-billed-quelea",
+       "name": "Red-billed Quelea"
+      },
+      {
+       "slug": "house-sparrow",
+       "name": "House Sparrow"
+      },
+      {
+       "slug": "southern-grey-headed-sparrow",
+       "name": "Southern Grey-headed Sparrow"
+      },
+      {
+       "slug": "lesser-masked-weaver",
+       "name": "Lesser Masked Weaver"
+      },
+      {
+       "slug": "red-billed-buffalo-weaver",
+       "name": "Red-billed Buffalo Weaver"
+      },
+      {
+       "slug": "red-headed-weaver",
+       "name": "Red-headed Weaver"
+      },
+      {
+       "slug": "southern-masked-weaver",
+       "name": "Southern Masked Weaver"
+      },
+      {
+       "slug": "spectacled-weaver",
+       "name": "Spectacled Weaver"
+      },
+      {
+       "slug": "thick-billed-weaver",
+       "name": "Thick-billed Weaver"
+      },
+      {
+       "slug": "village-weaver",
+       "name": "Village Weaver"
+      },
+      {
+       "slug": "long-tailed-paradise-whydah",
+       "name": "Long-tailed Paradise Whydah"
+      },
+      {
+       "slug": "pin-tailed-whydah",
+       "name": "Pin-tailed Whydah"
+      },
+      {
+       "slug": "shaft-tailed-whydah",
+       "name": "Shaft-tailed Whydah"
+      },
+      {
+       "slug": "white-winged-widowbird",
+       "name": "White-winged Widowbird"
+      }
+     ]
+    },
+    {
+     "id": "finches-waxbills-and-buntings",
+     "name": "Finches, waxbills and buntings",
+     "species": [
+      {
+       "slug": "golden-breasted-bunting",
+       "name": "Golden-breasted Bunting"
+      },
+      {
+       "slug": "cinnamon-breasted-bunting",
+       "name": "Cinnamon-breasted Bunting"
+      },
+      {
+       "slug": "yellow-fronted-canary",
+       "name": "Yellow-fronted Canary"
+      },
+      {
+       "slug": "streaky-headed-seedeater",
+       "name": "Streaky-headed Seedeater"
+      },
+      {
+       "slug": "african-quail-finch",
+       "name": "African Quail Finch"
+      },
+      {
+       "slug": "cut-throat-finch",
+       "name": "Cut-throat Finch"
+      },
+      {
+       "slug": "african-firefinch",
+       "name": "African Firefinch"
+      },
+      {
+       "slug": "jamesons-firefinch",
+       "name": "Jameson’s Firefinch"
+      },
+      {
+       "slug": "red-billed-firefinch",
+       "name": "Red-billed Firefinch"
+      },
+      {
+       "slug": "dusky-indigobird",
+       "name": "Dusky Indigobird"
+      },
+      {
+       "slug": "village-indigobird",
+       "name": "Village Indigobird"
+      },
+      {
+       "slug": "bronze-mannikin",
+       "name": "Bronze Mannikin"
+      },
+      {
+       "slug": "red-backed-mannikin",
+       "name": "Red-backed Mannikin"
+      },
+      {
+       "slug": "green-winged-pytilia",
+       "name": "Green-winged Pytilia"
+      },
+      {
+       "slug": "green-twinspot",
+       "name": "Green Twinspot"
+      },
+      {
+       "slug": "blue-waxbill",
+       "name": "Blue Waxbill"
+      },
+      {
+       "slug": "common-waxbill",
+       "name": "Common Waxbill"
+      },
+      {
+       "slug": "orange-breasted-waxbill",
+       "name": "Orange-breasted Waxbill"
+      },
+      {
+       "slug": "violet-eared-waxbill",
+       "name": "Violet-eared Waxbill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reptiles",
+   "name": "Reptiles",
+   "blurb": "Tortoises, terrapins, crocodile, lizards and snakes.",
+   "subcats": [
+    {
+     "id": "tortoises-and-terrapins",
+     "name": "Tortoises and terrapins",
+     "species": [
+      {
+       "slug": "leopard-tortoise",
+       "name": "Leopard Tortoise"
+      },
+      {
+       "slug": "spekes-hinged-tortoise",
+       "name": "Speke's Hinged Tortoise"
+      },
+      {
+       "slug": "marsh-helmeted-terrapin",
+       "name": "Marsh (Helmeted) Terrapin"
+      },
+      {
+       "slug": "serrated-hinged-terrapin",
+       "name": "Serrated Hinged Terrapin"
+      }
+     ]
+    },
+    {
+     "id": "crocodile",
+     "name": "Crocodile",
+     "species": [
+      {
+       "slug": "nile-crocodile",
+       "name": "Nile Crocodile"
+      }
+     ]
+    },
+    {
+     "id": "monitors",
+     "name": "Monitors",
+     "species": [
+      {
+       "slug": "rock-monitor",
+       "name": "Rock Monitor"
+      },
+      {
+       "slug": "nile-monitor",
+       "name": "Nile Monitor"
+      }
+     ]
+    },
+    {
+     "id": "agamas-and-chameleon",
+     "name": "Agamas and chameleon",
+     "species": [
+      {
+       "slug": "southern-tree-agama",
+       "name": "Southern Tree Agama"
+      },
+      {
+       "slug": "sun-basking-agama",
+       "name": "Sun-basking Agama",
+       "listed_as": "Sun-basking agama"
+      },
+      {
+       "slug": "flap-necked-chameleon",
+       "name": "Flap-necked Chameleon"
+      }
+     ]
+    },
+    {
+     "id": "plated-lizards",
+     "name": "Plated lizards",
+     "species": [
+      {
+       "slug": "black-lined-plated-lizard",
+       "name": "Black-lined Plated Lizard"
+      },
+      {
+       "slug": "giant-plated-lizard",
+       "name": "Giant Plated Lizard"
+      },
+      {
+       "slug": "rough-scaled-plated-lizard",
+       "name": "Rough-scaled Plated Lizard"
+      }
+     ]
+    },
+    {
+     "id": "skinks",
+     "name": "Skinks",
+     "species": [
+      {
+       "slug": "rainbow-skink",
+       "name": "Rainbow Skink"
+      },
+      {
+       "slug": "striped-skink",
+       "name": "Striped Skink"
+      },
+      {
+       "slug": "variable-skink",
+       "name": "Variable Skink"
+      },
+      {
+       "slug": "burrowing-writhing-skink",
+       "name": "Burrowing (Writhing) Skink"
+      },
+      {
+       "slug": "legless-skink",
+       "name": "Legless Skink"
+      }
+     ]
+    },
+    {
+     "id": "geckos-and-other-lizards",
+     "name": "Geckos and other lizards",
+     "species": [
+      {
+       "slug": "wahlbergs-velvet-gecko",
+       "name": "Wahlberg's Velvet Gecko"
+      },
+      {
+       "slug": "thick-toed-gecko",
+       "name": "Thick-toed Gecko"
+      },
+      {
+       "slug": "sandveld-lizard",
+       "name": "Sandveld Lizard"
+      }
+     ]
+    },
+    {
+     "id": "snakes",
+     "name": "Snakes",
+     "species": [
+      {
+       "slug": "puff-adder",
+       "name": "Puff Adder"
+      },
+      {
+       "slug": "rhombic-night-adder",
+       "name": "Rhombic Night Adder"
+      },
+      {
+       "slug": "black-mamba",
+       "name": "Black Mamba"
+      },
+      {
+       "slug": "snouted-cobra",
+       "name": "Snouted Cobra"
+      },
+      {
+       "slug": "mozambique-spitting-cobra",
+       "name": "Mozambique Spitting Cobra"
+      },
+      {
+       "slug": "boomslang",
+       "name": "Boomslang"
+      },
+      {
+       "slug": "vine-snake",
+       "name": "Vine Snake"
+      },
+      {
+       "slug": "bibrons-stiletto-snake",
+       "name": "Bibron's Stiletto Snake"
+      },
+      {
+       "slug": "southern-african-python",
+       "name": "Southern African Python"
+      },
+      {
+       "slug": "brown-house-snake",
+       "name": "Brown House Snake"
+      },
+      {
+       "slug": "rhombic-egg-eater",
+       "name": "Rhombic Egg-eater"
+      },
+      {
+       "slug": "mole-snake",
+       "name": "Mole Snake"
+      },
+      {
+       "slug": "spotted-bush-snake",
+       "name": "Spotted Bush Snake"
+      },
+      {
+       "slug": "natal-green-snake",
+       "name": "Natal Green Snake"
+      },
+      {
+       "slug": "marbled-tree-snake",
+       "name": "Marbled Tree Snake"
+      },
+      {
+       "slug": "black-file-snake",
+       "name": "Black File Snake"
+      },
+      {
+       "slug": "common-egg-eater",
+       "name": "Common Egg-eater"
+      },
+      {
+       "slug": "eastern-tiger-snake",
+       "name": "Eastern Tiger Snake"
+      },
+      {
+       "slug": "common-purple-glossed-snake",
+       "name": "Common Purple-glossed Snake"
+      },
+      {
+       "slug": "western-yellow-bellied-sand-snake",
+       "name": "Western Yellow-bellied Sand Snake"
+      },
+      {
+       "slug": "green-water-snake",
+       "name": "Green Water Snake"
+      },
+      {
+       "slug": "red-lipped-herald",
+       "name": "Red-lipped Herald"
+      },
+      {
+       "slug": "peters-thread-snake",
+       "name": "Peters' Thread Snake"
+      },
+      {
+       "slug": "snouted-night-adder",
+       "name": "Snouted Night Adder"
+      },
+      {
+       "slug": "spotted-skaapsteker",
+       "name": "Spotted Skaapsteker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amphibians",
+   "name": "Amphibians",
+   "blurb": "28 frogs and toads from the Sabi Sand list.",
+   "subcats": [
+    {
+     "id": "frogs",
+     "name": "Frogs",
+     "species": [
+      {
+       "slug": "boettgers-caco",
+       "name": "Boettger's Caco"
+      },
+      {
+       "slug": "african-bullfrog",
+       "name": "African Bullfrog"
+      },
+      {
+       "slug": "bubbling-kassina",
+       "name": "Bubbling Kassina"
+      },
+      {
+       "slug": "broad-banded-grass-frog",
+       "name": "Broad-banded Grass Frog"
+      },
+      {
+       "slug": "plain-grass-frog",
+       "name": "Plain Grass Frog"
+      },
+      {
+       "slug": "sharp-nosed-grass-frog",
+       "name": "Sharp-nosed Grass Frog"
+      },
+      {
+       "slug": "golden-leaf-folding-frog",
+       "name": "Golden Leaf-folding Frog"
+      },
+      {
+       "slug": "dwarf-puddle-frog",
+       "name": "Dwarf Puddle Frog"
+      },
+      {
+       "slug": "snoring-puddle-frog",
+       "name": "Snoring Puddle Frog"
+      },
+      {
+       "slug": "bushveld-rain-frog",
+       "name": "Bushveld Rain Frog"
+      },
+      {
+       "slug": "painted-reed-frog",
+       "name": "Painted Reed Frog"
+      },
+      {
+       "slug": "waterlily-reed-frog",
+       "name": "Waterlily Reed Frog"
+      },
+      {
+       "slug": "common-river-frog",
+       "name": "Common River Frog"
+      },
+      {
+       "slug": "banded-rubber-frog",
+       "name": "Banded Rubber Frog"
+      },
+      {
+       "slug": "natal-sand-frog",
+       "name": "Natal Sand Frog"
+      },
+      {
+       "slug": "russet-backed-sand-frog",
+       "name": "Russet-backed Sand Frog"
+      },
+      {
+       "slug": "tremolo-sand-frog",
+       "name": "Tremolo Sand Frog"
+      },
+      {
+       "slug": "mottled-shovel-nosed-frog",
+       "name": "Mottled Shovel-nosed Frog"
+      },
+      {
+       "slug": "brown-backed-tree-frog",
+       "name": "Brown-backed Tree Frog"
+      },
+      {
+       "slug": "painted-tree-frog",
+       "name": "Painted Tree Frog",
+       "note": "Spelled \"Paited Tree Frog\" in the uploaded list; the exact species is to be confirmed."
+      },
+      {
+       "slug": "mullers-platanna",
+       "name": "Müller's Platanna"
+      },
+      {
+       "slug": "tropical-platanna",
+       "name": "Tropical Platanna"
+      }
+     ]
+    },
+    {
+     "id": "toads",
+     "name": "Toads",
+     "species": [
+      {
+       "slug": "northern-pygmy-toad",
+       "name": "Northern Pygmy Toad"
+      },
+      {
+       "slug": "eastern-olive-toad",
+       "name": "Eastern Olive Toad"
+      },
+      {
+       "slug": "flat-backed-toad",
+       "name": "Flat-backed Toad"
+      },
+      {
+       "slug": "guttural-toad",
+       "name": "Guttural Toad"
+      },
+      {
+       "slug": "raucous-toad",
+       "name": "Raucous Toad"
+      },
+      {
+       "slug": "red-toad",
+       "name": "Red Toad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "blurb": "Indigenous and introduced fish of the Sabi Sand rivers and dams.",
+   "subcats": [
+    {
+     "id": "indigenous-fish",
+     "name": "Indigenous fish",
+     "species": [
+      {
+       "slug": "bard",
+       "name": "Bard",
+       "note": "Listed as \"Bard\"; the species is to be confirmed."
+      },
+      {
+       "slug": "mudfish",
+       "name": "Mudfish"
+      },
+      {
+       "slug": "sharptooth-catfish",
+       "name": "Sharptooth Catfish"
+      },
+      {
+       "slug": "banded-tilapia",
+       "name": "Banded Tilapia"
+      },
+      {
+       "slug": "mozambique-tilapia",
+       "name": "Mozambique Tilapia"
+      },
+      {
+       "slug": "red-breasted-tilapia",
+       "name": "Red-breasted Tilapia"
+      }
+     ]
+    },
+    {
+     "id": "exotic-introduced-fish",
+     "name": "Exotic (introduced) fish",
+     "species": [
+      {
+       "slug": "bass",
+       "name": "Bass"
+      },
+      {
+       "slug": "carp",
+       "name": "Carp"
+      },
+      {
+       "slug": "trout",
+       "name": "Trout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arthropods",
+   "name": "Arthropods and other invertebrates",
+   "blurb": "Spiders, scorpions, ticks, mantids and the insect orders from the list.",
+   "subcats": [
+    {
+     "id": "spiders-araneomorphae",
+     "name": "Spiders (Araneomorphae)",
+     "species": [
+      {
+       "slug": "african-bolas-spider",
+       "name": "African Bolas Spider"
+      },
+      {
+       "slug": "banded-argiope-community-nest",
+       "name": "Banded Argiope Community-nest",
+       "note": "Listed as one entry (\"Banded Argiope Community-nest\"); it may be two spiders, to be confirmed."
+      },
+      {
+       "slug": "banded-legged-nephila",
+       "name": "Banded-legged Nephila"
+      },
+      {
+       "slug": "bark-spider",
+       "name": "Bark Spider",
+       "listed_as": "Bark"
+      },
+      {
+       "slug": "bird-dropping-spider",
+       "name": "Bird-dropping Spider",
+       "listed_as": "Bird-dropping"
+      },
+      {
+       "slug": "cannibal-spider",
+       "name": "Cannibal Spider",
+       "listed_as": "Cannibal"
+      },
+      {
+       "slug": "crab-spider",
+       "name": "Crab Spider",
+       "listed_as": "Crab"
+      },
+      {
+       "slug": "daddy-long-legs-spider",
+       "name": "Daddy Long-legs Spider",
+       "listed_as": "Daddy Long-legs"
+      },
+      {
+       "slug": "dew-drop-spider",
+       "name": "Dew-drop Spider",
+       "listed_as": "Dew drop"
+      },
+      {
+       "slug": "dome-web-spider",
+       "name": "Dome-web Spider",
+       "listed_as": "Dome-web"
+      },
+      {
+       "slug": "garden-orb-web-spider-common",
+       "name": "Garden Orb-web Spider (Common)",
+       "listed_as": "Garden Orb-web/Common"
+      },
+      {
+       "slug": "hackled-web-spider",
+       "name": "Hackled-web Spider",
+       "listed_as": "Hackled-web"
+      },
+      {
+       "slug": "hedgehog-spider",
+       "name": "Hedgehog Spider",
+       "listed_as": "Hedgehog"
+      },
+      {
+       "slug": "kite-spider",
+       "name": "Kite Spider",
+       "listed_as": "Kite"
+      },
+      {
+       "slug": "lynx-spider",
+       "name": "Lynx Spider",
+       "listed_as": "Lynx"
+      },
+      {
+       "slug": "net-casting-spider",
+       "name": "Net-casting Spider",
+       "listed_as": "Net-casting"
+      },
+      {
+       "slug": "orb-weaver",
+       "name": "Orb Weaver",
+       "listed_as": "Orb weaver"
+      },
+      {
+       "slug": "sac-spider",
+       "name": "Sac Spider",
+       "listed_as": "Sac"
+      },
+      {
+       "slug": "tropical-tent-spider",
+       "name": "Tropical Tent Spider",
+       "listed_as": "Tropical Tent"
+      },
+      {
+       "slug": "violin-spider",
+       "name": "Violin Spider",
+       "listed_as": "Violin"
+      },
+      {
+       "slug": "wall-crab-flattie-spider",
+       "name": "Wall Crab (Flattie) Spider",
+       "listed_as": "Wall Crab/Flattie"
+      }
+     ]
+    },
+    {
+     "id": "spiders-mygalomorpha",
+     "name": "Spiders (Mygalomorpha)",
+     "species": [
+      {
+       "slug": "baboon-spider",
+       "name": "Baboon Spider"
+      },
+      {
+       "slug": "wolf-spider",
+       "name": "Wolf Spider",
+       "note": "Listed under Mygalomorpha in the uploaded list; wolf spiders are normally placed elsewhere, so the classification is to be checked."
+      }
+     ]
+    },
+    {
+     "id": "scorpions",
+     "name": "Scorpions",
+     "species": [
+      {
+       "slug": "olive-thick-tailed-scorpion",
+       "name": "Olive Thick-tailed Scorpion"
+      },
+      {
+       "slug": "giant-rock-scorpion",
+       "name": "Giant Rock Scorpion"
+      },
+      {
+       "slug": "jones-burrowing-scorpion",
+       "name": "Jones' Burrowing Scorpion"
+      },
+      {
+       "slug": "shiny-burrowing-scorpion",
+       "name": "Shiny Burrowing Scorpion"
+      },
+      {
+       "slug": "transvaal-burrowing-scorpion",
+       "name": "Transvaal Burrowing Scorpion"
+      },
+      {
+       "slug": "yellow-legged-tree-scorpion",
+       "name": "Yellow-legged Tree Scorpion"
+      }
+     ]
+    },
+    {
+     "id": "solifuges",
+     "name": "Solifuges",
+     "species": [
+      {
+       "slug": "sunspider-solifuge",
+       "name": "Sunspider (Solifuge)",
+       "listed_as": "Sunspider/Solifuge"
+      }
+     ]
+    },
+    {
+     "id": "ticks",
+     "name": "Ticks",
+     "species": [
+      {
+       "slug": "red-eartick",
+       "name": "Red Eartick"
+      },
+      {
+       "slug": "blue-tick",
+       "name": "Blue Tick"
+      },
+      {
+       "slug": "bont-tick",
+       "name": "Bont Tick"
+      },
+      {
+       "slug": "bont-legged-tick",
+       "name": "Bont-legged Tick"
+      },
+      {
+       "slug": "red-legged-tick",
+       "name": "Red-legged Tick"
+      }
+     ]
+    },
+    {
+     "id": "millipedes-centipedes-and-crustaceans",
+     "name": "Millipedes, centipedes and crustaceans",
+     "species": [
+      {
+       "slug": "millipede",
+       "name": "Millipede"
+      },
+      {
+       "slug": "centipede",
+       "name": "Centipede"
+      },
+      {
+       "slug": "woodlouse",
+       "name": "Woodlouse"
+      },
+      {
+       "slug": "freshwater-crab",
+       "name": "Freshwater Crab"
+      }
+     ]
+    },
+    {
+     "id": "mantids",
+     "name": "Mantids",
+     "species": [
+      {
+       "slug": "bark-mantid",
+       "name": "Bark Mantid"
+      },
+      {
+       "slug": "common-green-giant-mantid",
+       "name": "Common Green / Giant Mantid"
+      },
+      {
+       "slug": "flower-mantid",
+       "name": "Flower Mantid"
+      },
+      {
+       "slug": "grass-mantid",
+       "name": "Grass Mantid"
+      },
+      {
+       "slug": "sybillid-mantid",
+       "name": "Sybillid Mantid"
+      },
+      {
+       "slug": "cone-headed-mantid",
+       "name": "Cone-headed Mantid"
+      }
+     ]
+    },
+    {
+     "id": "stick-insects",
+     "name": "Stick insects",
+     "species": [
+      {
+       "slug": "grass-stick-insect",
+       "name": "Grass Stick Insect"
+      },
+      {
+       "slug": "giant-stick-insect",
+       "name": "Giant Stick Insect"
+      }
+     ]
+    },
+    {
+     "id": "damselflies",
+     "name": "Damselflies",
+     "species": [
+      {
+       "slug": "glistening-demoiselle",
+       "name": "Glistening Demoiselle"
+      },
+      {
+       "slug": "dancing-jewel",
+       "name": "Dancing Jewel"
+      },
+      {
+       "slug": "spreadwings",
+       "name": "Spreadwings"
+      },
+      {
+       "slug": "white-malachite",
+       "name": "White Malachite"
+      },
+      {
+       "slug": "grey-threadtail",
+       "name": "Grey Threadtail"
+      },
+      {
+       "slug": "gold-tail-featherlegs",
+       "name": "Gold-tail Featherlegs"
+      },
+      {
+       "slug": "common-pond-damsel",
+       "name": "Common Pond Damsel"
+      },
+      {
+       "slug": "painted-sprite",
+       "name": "Painted Sprite"
+      },
+      {
+       "slug": "riffle-sprite",
+       "name": "Riffle Sprite"
+      },
+      {
+       "slug": "march-bluetail",
+       "name": "March Bluetail"
+      },
+      {
+       "slug": "kerstens-sprite",
+       "name": "Kersten's Sprite"
+      },
+      {
+       "slug": "swamp-bluet",
+       "name": "Swamp Bluet"
+      }
+     ]
+    },
+    {
+     "id": "dragonflies",
+     "name": "Dragonflies",
+     "species": [
+      {
+       "slug": "common-tigertail",
+       "name": "Common Tigertail"
+      },
+      {
+       "slug": "common-thorntail",
+       "name": "Common Thorntail"
+      },
+      {
+       "slug": "friendly-hawkers",
+       "name": "Friendly Hawkers"
+      },
+      {
+       "slug": "blue-emperor",
+       "name": "Blue Emperor"
+      },
+      {
+       "slug": "piedspot-skimmer",
+       "name": "Piedspot Skimmer"
+      },
+      {
+       "slug": "red-veined-dropwing",
+       "name": "Red-veined Dropwing"
+      },
+      {
+       "slug": "dark-dropwing",
+       "name": "Dark Dropwing"
+      },
+      {
+       "slug": "jaunty-dropwing",
+       "name": "Jaunty Dropwing"
+      },
+      {
+       "slug": "violet-dropwing",
+       "name": "Violet Dropwing"
+      },
+      {
+       "slug": "small-scarlet",
+       "name": "Small Scarlet"
+      },
+      {
+       "slug": "grizzled-pintail",
+       "name": "Grizzled Pintail"
+      },
+      {
+       "slug": "julia-skimmer",
+       "name": "Julia Skimmer"
+      },
+      {
+       "slug": "banded-groundling",
+       "name": "Banded Groundling"
+      }
+     ]
+    },
+    {
+     "id": "katydids-and-crickets",
+     "name": "Katydids and crickets",
+     "species": [
+      {
+       "slug": "leaf-katydid",
+       "name": "Leaf Katydid"
+      },
+      {
+       "slug": "meadow-katydid",
+       "name": "Meadow Katydid"
+      },
+      {
+       "slug": "cone-headed-katydid",
+       "name": "Cone-headed Katydid"
+      },
+      {
+       "slug": "winged-predatory-katydid",
+       "name": "Winged Predatory Katydid"
+      },
+      {
+       "slug": "armoured-ground-cricket",
+       "name": "Armoured Ground Cricket"
+      },
+      {
+       "slug": "king-cricket",
+       "name": "King Cricket"
+      },
+      {
+       "slug": "leaf-rolling-cricket",
+       "name": "Leaf-rolling Cricket"
+      },
+      {
+       "slug": "brown-cricket",
+       "name": "Brown Cricket"
+      },
+      {
+       "slug": "common-garden-cricket",
+       "name": "Common Garden Cricket"
+      },
+      {
+       "slug": "tree-crickets",
+       "name": "Tree Crickets"
+      },
+      {
+       "slug": "mole-cricket",
+       "name": "Mole Cricket"
+      }
+     ]
+    },
+    {
+     "id": "locusts-and-grasshoppers",
+     "name": "Locusts and grasshoppers",
+     "species": [
+      {
+       "slug": "bush-hopper",
+       "name": "Bush Hopper"
+      },
+      {
+       "slug": "rain-locust",
+       "name": "Rain Locust"
+      },
+      {
+       "slug": "common-milkweed-locust",
+       "name": "Common Milkweed Locust"
+      },
+      {
+       "slug": "green-milkweed-locust",
+       "name": "Green Milkweed Locust"
+      },
+      {
+       "slug": "desert-locust",
+       "name": "Desert Locust"
+      },
+      {
+       "slug": "green-tree-locust",
+       "name": "Green Tree Locust"
+      },
+      {
+       "slug": "red-locust",
+       "name": "Red Locust"
+      },
+      {
+       "slug": "garden-locust",
+       "name": "Garden Locust"
+      },
+      {
+       "slug": "common-stick-grasshopper",
+       "name": "Common Stick Grasshopper"
+      },
+      {
+       "slug": "elegant-grasshopper",
+       "name": "Elegant Grasshopper"
+      },
+      {
+       "slug": "koppie-foam-grasshopper",
+       "name": "Koppie Foam Grasshopper"
+      },
+      {
+       "slug": "grass-mimicking-grasshopper",
+       "name": "Grass-mimicking Grasshopper"
+      },
+      {
+       "slug": "tmetanota-grasshopper",
+       "name": "Tmetanota Grasshopper"
+      },
+      {
+       "slug": "short-horned-grasshopper",
+       "name": "Short-horned Grasshopper",
+       "listed_as": "Short-horned"
+      },
+      {
+       "slug": "yellow-wings-hopper",
+       "name": "Yellow-wings Hopper",
+       "listed_as": "Yellow wings Hopper"
+      }
+     ]
+    },
+    {
+     "id": "true-bugs-hemiptera",
+     "name": "True bugs (Hemiptera)",
+     "species": [
+      {
+       "slug": "assassin-bug",
+       "name": "Assassin Bug"
+      },
+      {
+       "slug": "backswimmers",
+       "name": "Backswimmers"
+      },
+      {
+       "slug": "cotton-stainer",
+       "name": "Cotton Stainer"
+      },
+      {
+       "slug": "ground-bug",
+       "name": "Ground Bug"
+      },
+      {
+       "slug": "leafhoppers",
+       "name": "Leafhoppers"
+      },
+      {
+       "slug": "spittle-bugs",
+       "name": "Spittle Bugs"
+      },
+      {
+       "slug": "twig-wilters",
+       "name": "Twig Wilters"
+      },
+      {
+       "slug": "water-boatmen",
+       "name": "Water Boatmen"
+      },
+      {
+       "slug": "water-scorpions",
+       "name": "Water Scorpions"
+      },
+      {
+       "slug": "water-strider",
+       "name": "Water Strider"
+      }
+     ]
+    },
+    {
+     "id": "wasps",
+     "name": "Wasps",
+     "species": [
+      {
+       "slug": "acacia-gall-wasp",
+       "name": "Acacia Gall Wasp"
+      },
+      {
+       "slug": "cuckoo-wasp",
+       "name": "Cuckoo Wasp"
+      },
+      {
+       "slug": "fig-wasp",
+       "name": "Fig Wasp"
+      },
+      {
+       "slug": "paper-wasp",
+       "name": "Paper Wasp"
+      },
+      {
+       "slug": "spider-hunting-wasp",
+       "name": "Spider-hunting Wasp"
+      }
+     ]
+    },
+    {
+     "id": "bees-and-ants",
+     "name": "Bees and ants",
+     "species": [
+      {
+       "slug": "carpenter-bee",
+       "name": "Carpenter Bee"
+      },
+      {
+       "slug": "honey-bee",
+       "name": "Honey Bee"
+      },
+      {
+       "slug": "fire-ant",
+       "name": "Fire Ant"
+      },
+      {
+       "slug": "red-driver-ant",
+       "name": "Red Driver Ant"
+      },
+      {
+       "slug": "velvet-ant",
+       "name": "Velvet Ant"
+      }
+     ]
+    },
+    {
+     "id": "flies-midges-and-mosquitoes",
+     "name": "Flies, midges and mosquitoes",
+     "species": [
+      {
+       "slug": "bee-fly",
+       "name": "Bee Fly"
+      },
+      {
+       "slug": "bromophila-fly",
+       "name": "Bromophila Fly"
+      },
+      {
+       "slug": "crane-fly",
+       "name": "Crane Fly"
+      },
+      {
+       "slug": "flesh-fly",
+       "name": "Flesh Fly"
+      },
+      {
+       "slug": "louse-fly",
+       "name": "Louse Fly"
+      },
+      {
+       "slug": "nasal-fly",
+       "name": "Nasal Fly"
+      },
+      {
+       "slug": "natal-fruit-fly",
+       "name": "Natal Fruit Fly"
+      },
+      {
+       "slug": "robber-fly",
+       "name": "Robber Fly"
+      },
+      {
+       "slug": "stalk-eyed-fly",
+       "name": "Stalk-eyed Fly"
+      },
+      {
+       "slug": "biting-midge",
+       "name": "Biting Midge"
+      },
+      {
+       "slug": "harlequin-midge",
+       "name": "Harlequin Midge"
+      },
+      {
+       "slug": "bush-mosquito",
+       "name": "Bush Mosquito"
+      },
+      {
+       "slug": "house-mosquito",
+       "name": "House Mosquito"
+      },
+      {
+       "slug": "anopheles-mosquito-malaria",
+       "name": "Anopheles Mosquito (Malaria)"
+      },
+      {
+       "slug": "horsefly",
+       "name": "Horsefly"
+      }
+     ]
+    },
+    {
+     "id": "lacewings-antlions-and-mantidflies",
+     "name": "Lacewings, antlions and mantidflies",
+     "species": [
+      {
+       "slug": "brown-lacewing",
+       "name": "Brown Lacewing"
+      },
+      {
+       "slug": "dusty-winged-lacewing",
+       "name": "Dusty-winged Lacewing"
+      },
+      {
+       "slug": "green-lacewing",
+       "name": "Green Lacewing"
+      },
+      {
+       "slug": "yellow-lacewing",
+       "name": "Yellow Lacewing"
+      },
+      {
+       "slug": "bark-antlions",
+       "name": "Bark Antlions"
+      },
+      {
+       "slug": "tree-hole-antlions",
+       "name": "Tree-hole Antlions"
+      },
+      {
+       "slug": "gregarious-antlions",
+       "name": "Gregarious Antlions"
+      },
+      {
+       "slug": "pit-building-antlions",
+       "name": "Pit-building Antlions"
+      },
+      {
+       "slug": "white-tip-grassland-antlion",
+       "name": "White-tip Grassland Antlion"
+      },
+      {
+       "slug": "dotted-mottled-veld-antlion",
+       "name": "Dotted & Mottled Veld Antlion"
+      },
+      {
+       "slug": "blotched-long-horned-antlion",
+       "name": "Blotched Long-horned Antlion"
+      },
+      {
+       "slug": "giant-mantispid",
+       "name": "Giant Mantispid"
+      }
+     ]
+    },
+    {
+     "id": "ground-tiger-and-water-beetles",
+     "name": "Ground, tiger and water beetles",
+     "species": [
+      {
+       "slug": "ant-mimicking-ground-beetle",
+       "name": "Ant-mimicking Ground Beetle"
+      },
+      {
+       "slug": "starred-ground-beetle",
+       "name": "Starred Ground Beetle"
+      },
+      {
+       "slug": "peaceful-giant-ground-beetle",
+       "name": "Peaceful Giant Ground Beetle"
+      },
+      {
+       "slug": "two-spotted-ground-beetle",
+       "name": "Two-spotted Ground Beetle"
+      },
+      {
+       "slug": "marsh-ground-beetle",
+       "name": "Marsh Ground Beetle"
+      },
+      {
+       "slug": "yellow-spotted-ground-beetle",
+       "name": "Yellow-spotted Ground Beetle"
+      },
+      {
+       "slug": "royal-tiger-beetle",
+       "name": "Royal Tiger Beetle"
+      },
+      {
+       "slug": "monster-tiger-beetle",
+       "name": "Monster Tiger Beetle"
+      },
+      {
+       "slug": "ants-guest-beetle",
+       "name": "Ant's Guest Beetle"
+      },
+      {
+       "slug": "predaceous-water-beetle",
+       "name": "Predaceous Water Beetle"
+      },
+      {
+       "slug": "water-scavenger-beetle",
+       "name": "Water Scavenger Beetle"
+      },
+      {
+       "slug": "whirligig-beetle",
+       "name": "Whirligig Beetle"
+      }
+     ]
+    },
+    {
+     "id": "dung-beetles",
+     "name": "Dung beetles",
+     "species": [
+      {
+       "slug": "green-dung-beetle",
+       "name": "Green Dung Beetle"
+      },
+      {
+       "slug": "bronze-dung-beetle",
+       "name": "Bronze Dung Beetle"
+      },
+      {
+       "slug": "spider-dung-beetle",
+       "name": "Spider Dung Beetle"
+      },
+      {
+       "slug": "trident-dung-beetle",
+       "name": "Trident Dung Beetle"
+      },
+      {
+       "slug": "three-horned-dung-beetle",
+       "name": "Three-horned Dung Beetle"
+      },
+      {
+       "slug": "plum-dung-beetle",
+       "name": "Plum Dung Beetle"
+      },
+      {
+       "slug": "large-copper-dung-beetle",
+       "name": "Large Copper Dung Beetle"
+      },
+      {
+       "slug": "flattened-giant-dung-beetle",
+       "name": "Flattened Giant Dung Beetle"
+      }
+     ]
+    },
+    {
+     "id": "chafers-rhino-and-jewel-beetles",
+     "name": "Chafers, rhino and jewel beetles",
+     "species": [
+      {
+       "slug": "flower-chafer",
+       "name": "Flower Chafer"
+      },
+      {
+       "slug": "wild-potato-fruit-chafer",
+       "name": "Wild-potato Fruit Chafer"
+      },
+      {
+       "slug": "garden-fruit-chafer",
+       "name": "Garden Fruit Chafer"
+      },
+      {
+       "slug": "yellow-belted-fruit-chafer",
+       "name": "Yellow-belted Fruit Chafer"
+      },
+      {
+       "slug": "gleaming-fruit-chafer",
+       "name": "Gleaming Fruit Chafer"
+      },
+      {
+       "slug": "regal-fruit-chafer",
+       "name": "Regal Fruit Chafer"
+      },
+      {
+       "slug": "fork-horned-rhino-beetle",
+       "name": "Fork-horned Rhino Beetle"
+      },
+      {
+       "slug": "rhinoceros-beetle",
+       "name": "Rhinoceros Beetle"
+      },
+      {
+       "slug": "protea-borer-jewel-beetle",
+       "name": "Protea-borer Jewel Beetle"
+      },
+      {
+       "slug": "glittering-jewel-beetle",
+       "name": "Glittering Jewel Beetle"
+      }
+     ]
+    },
+    {
+     "id": "other-beetles",
+     "name": "Other beetles",
+     "species": [
+      {
+       "slug": "steel-beetle",
+       "name": "Steel Beetle"
+      },
+      {
+       "slug": "carrion-beetle",
+       "name": "Carrion Beetle"
+      },
+      {
+       "slug": "rove-beetle",
+       "name": "Rove Beetle"
+      },
+      {
+       "slug": "parasitic-comb-beetle",
+       "name": "Parasitic Comb Beetle"
+      },
+      {
+       "slug": "darkling-beetle",
+       "name": "Darkling Beetle"
+      },
+      {
+       "slug": "blister-beetle",
+       "name": "Blister Beetle"
+      },
+      {
+       "slug": "click-beetle",
+       "name": "Click Beetle"
+      },
+      {
+       "slug": "fireflies-glow-worms",
+       "name": "Fireflies / Glow-worms"
+      },
+      {
+       "slug": "ladybird",
+       "name": "Ladybird"
+      },
+      {
+       "slug": "longhorn-beetle",
+       "name": "Longhorn Beetle"
+      },
+      {
+       "slug": "net-winged-beetle",
+       "name": "Net-winged Beetle"
+      },
+      {
+       "slug": "spotted-maize-beetle",
+       "name": "Spotted Maize Beetle"
+      },
+      {
+       "slug": "white-legged-toktokkie",
+       "name": "White-legged Toktokkie"
+      },
+      {
+       "slug": "fungus-weevil",
+       "name": "Fungus Weevil"
+      }
+     ]
+    },
+    {
+     "id": "moths",
+     "name": "Moths",
+     "species": [
+      {
+       "slug": "swift-moths",
+       "name": "Swift Moths"
+      },
+      {
+       "slug": "long-horn-moths",
+       "name": "Long-horn Moths"
+      },
+      {
+       "slug": "goat-moths",
+       "name": "Goat Moths"
+      },
+      {
+       "slug": "little-bear-moths",
+       "name": "Little-bear Moths"
+      },
+      {
+       "slug": "flower-moths",
+       "name": "Flower Moths"
+      },
+      {
+       "slug": "bagworm-moths",
+       "name": "Bagworm Moths"
+      },
+      {
+       "slug": "clothes-moths",
+       "name": "Clothes Moths"
+      },
+      {
+       "slug": "clear-wing-moths",
+       "name": "Clear-wing Moths"
+      },
+      {
+       "slug": "burnets",
+       "name": "Burnets"
+      },
+      {
+       "slug": "handmaidens",
+       "name": "Handmaidens"
+      },
+      {
+       "slug": "slug-moths",
+       "name": "Slug Moths"
+      },
+      {
+       "slug": "window-wings",
+       "name": "Window Wings"
+      },
+      {
+       "slug": "diamond-back-moths",
+       "name": "Diamond-back Moths"
+      },
+      {
+       "slug": "snout-moths",
+       "name": "Snout Moths"
+      },
+      {
+       "slug": "grass-moths",
+       "name": "Grass Moths"
+      },
+      {
+       "slug": "loopers",
+       "name": "Loopers"
+      },
+      {
+       "slug": "emperor-moths",
+       "name": "Emperor Moths"
+      },
+      {
+       "slug": "monkey-moths",
+       "name": "Monkey Moths"
+      },
+      {
+       "slug": "hawk-moths",
+       "name": "Hawk Moths"
+      },
+      {
+       "slug": "processionary-moths",
+       "name": "Processionary Moths"
+      },
+      {
+       "slug": "tiger-moths",
+       "name": "Tiger Moths"
+      },
+      {
+       "slug": "owlet-moths",
+       "name": "Owlet Moths"
+      },
+      {
+       "slug": "apricot-playboy",
+       "name": "Apricot Playboy",
+       "note": "Listed under moths in the uploaded list; the Apricot Playboy is normally treated as a butterfly, so the grouping is to be checked."
+      }
+     ]
+    },
+    {
+     "id": "butterflies",
+     "name": "Butterflies",
+     "species": [
+      {
+       "slug": "dancing-acraea",
+       "name": "Dancing Acraea"
+      },
+      {
+       "slug": "dusky-acraea",
+       "name": "Dusky Acraea"
+      },
+      {
+       "slug": "garden-acraea",
+       "name": "Garden Acraea"
+      },
+      {
+       "slug": "natal-acraea",
+       "name": "Natal Acraea"
+      },
+      {
+       "slug": "common-dotted-border",
+       "name": "Common Dotted Border"
+      },
+      {
+       "slug": "common-bush-brown",
+       "name": "Common Bush Brown"
+      },
+      {
+       "slug": "evening-brown",
+       "name": "Evening Brown"
+      },
+      {
+       "slug": "pearl-spotted-charaxes",
+       "name": "Pearl-spotted Charaxes"
+      },
+      {
+       "slug": "white-barred-charaxes",
+       "name": "White-barred Charaxes"
+      },
+      {
+       "slug": "spotted-joker",
+       "name": "Spotted Joker"
+      },
+      {
+       "slug": "common-leopard",
+       "name": "Common Leopard"
+      },
+      {
+       "slug": "blue-pansy",
+       "name": "Blue Pansy"
+      },
+      {
+       "slug": "yellow-pansy",
+       "name": "Yellow Pansy"
+      },
+      {
+       "slug": "african-monarch",
+       "name": "African Monarch"
+      },
+      {
+       "slug": "citrus-swallowtail",
+       "name": "Citrus Swallowtail"
+      },
+      {
+       "slug": "green-banded-swallowtail",
+       "name": "Green-banded Swallowtail"
+      },
+      {
+       "slug": "orange-tip",
+       "name": "Orange Tip"
+      },
+      {
+       "slug": "purple-tip",
+       "name": "Purple Tip"
+      },
+      {
+       "slug": "scarlet-tip",
+       "name": "Scarlet Tip"
+      },
+      {
+       "slug": "sulphur-orange-tip",
+       "name": "Sulphur Orange Tip"
+      },
+      {
+       "slug": "autumn-leaf-vagrant",
+       "name": "Autumn-leaf Vagrant"
+      },
+      {
+       "slug": "brown-veined-white",
+       "name": "Brown-veined White"
+      },
+      {
+       "slug": "meadow-white",
+       "name": "Meadow White"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plants",
+   "name": "Plants: grasses, trees and shrubs",
+   "blurb": "Reeds, sedges, grasses, trees and shrubs recorded at Sabi Sand.",
+   "subcats": [
+    {
+     "id": "reeds-and-cereals",
+     "name": "Reeds and cereals",
+     "species": [
+      {
+       "slug": "common-reed",
+       "name": "Common Reed",
+       "sci": "Phragmites mauritianus",
+       "listed_as": "Phragmites mauritianus"
+      },
+      {
+       "slug": "common-wild-sorghum",
+       "name": "Common Wild Sorghum",
+       "sci": "Sorghum bicolor",
+       "listed_as": "Sorghum bicolor"
+      },
+      {
+       "slug": "bulrush",
+       "name": "Bulrush",
+       "sci": "Typha capensis",
+       "listed_as": "Typha capensis"
+      }
+     ]
+    },
+    {
+     "id": "sedges",
+     "name": "Sedges",
+     "species": [
+      {
+       "slug": "giant-sedge",
+       "name": "Giant Sedge",
+       "sci": "Cyperus dives",
+       "listed_as": "Cyperus dives"
+      },
+      {
+       "slug": "yellow-sedge",
+       "name": "Yellow Sedge",
+       "sci": "Cyperus obtusiflorus sphaerocephalus",
+       "listed_as": "Cyperus obtusiflorus sphaerocephalus"
+      },
+      {
+       "slug": "thornicroft-sedge",
+       "name": "Thornicroft Sedge",
+       "sci": "Cyprus thornicrofti",
+       "listed_as": "Cyprus thornicrofti"
+      },
+      {
+       "slug": "white-button-sedge",
+       "name": "White Button Sedge",
+       "sci": "Kyllinga alba",
+       "listed_as": "Kyllinga alba"
+      }
+     ]
+    },
+    {
+     "id": "grasses",
+     "name": "Grasses",
+     "species": [
+      {
+       "slug": "spreading-three-awn",
+       "name": "Spreading Three-awn",
+       "sci": "Aristida congesta barbicollis",
+       "listed_as": "Aristida congesta barbicollis"
+      },
+      {
+       "slug": "tassel-three-awn",
+       "name": "Tassel Three-awn",
+       "sci": "Aristida congesta congesta",
+       "listed_as": "Aristida congesta congesta"
+      },
+      {
+       "slug": "giant-three-awn",
+       "name": "Giant Three-awn",
+       "sci": "Aristida meridionalis",
+       "listed_as": "Aristida meridionalis"
+      },
+      {
+       "slug": "purple-plume-grass",
+       "name": "Purple Plume Grass",
+       "sci": "Bothriochloa bladdhii",
+       "listed_as": "Bothriochloa bladdhii"
+      },
+      {
+       "slug": "pinhole-grass",
+       "name": "Pinhole Grass",
+       "sci": "Bothriochloa insculpta",
+       "listed_as": "Bothriochloa insculpta"
+      },
+      {
+       "slug": "false-panicum",
+       "name": "False Panicum",
+       "sci": "Brachiaria deflexa",
+       "listed_as": "Brachiaria deflexa"
+      },
+      {
+       "slug": "black-footed-grass",
+       "name": "Black-footed Grass",
+       "sci": "Brachiaria nigropedata",
+       "listed_as": "Brachiaria nigropedata"
+      },
+      {
+       "slug": "blue-buffalo-grass",
+       "name": "Blue Buffalo Grass",
+       "sci": "Cenchrus ciliaris",
+       "listed_as": "Cenchrus ciliaris"
+      },
+      {
+       "slug": "feather-top-chloris",
+       "name": "Feather-top Chloris",
+       "sci": "Chloris virgate",
+       "listed_as": "Chloris virgate"
+      },
+      {
+       "slug": "broad-leaved-turpentine",
+       "name": "Broad-leaved Turpentine",
+       "sci": "Cymbopogon caesius",
+       "listed_as": "Cymbopogon caesius"
+      },
+      {
+       "slug": "narrow-leaved-turpentine",
+       "name": "Narrow-leaved Turpentine",
+       "sci": "Cymbopogon pospischilii",
+       "listed_as": "Cymbopogon pospischilii"
+      },
+      {
+       "slug": "couch-grass",
+       "name": "Couch Grass",
+       "sci": "Cynodon dactylon",
+       "listed_as": "Cynodon dactylon"
+      },
+      {
+       "slug": "dactyloctenium-austral-common-name-not-given-in-list",
+       "name": "Dactyloctenium austral (common name not given in list)",
+       "sci": "Dactyloctenium austral",
+       "note": "The common name is missing in the uploaded list.",
+       "listed_as": "Dactyloctenium austral"
+      },
+      {
+       "slug": "giant-crowfoot",
+       "name": "Giant Crowfoot",
+       "sci": "Dactyloctenium giganteum",
+       "listed_as": "Dactyloctenium giganteum"
+      },
+      {
+       "slug": "finger-grass",
+       "name": "Finger Grass",
+       "sci": "Digitaria eriantha",
+       "listed_as": "Digitaria eriantha"
+      },
+      {
+       "slug": "goose-grass",
+       "name": "Goose Grass",
+       "sci": "Eleusine coracana",
+       "listed_as": "Eleusine coracana"
+      },
+      {
+       "slug": "wire-grass",
+       "name": "Wire Grass",
+       "sci": "Elionurus muticus",
+       "listed_as": "Elionurus muticus"
+      },
+      {
+       "slug": "sticky-love-grass",
+       "name": "Sticky Love-grass",
+       "sci": "Eragrostis gummiflua",
+       "listed_as": "Eragrostis gummiflua"
+      },
+      {
+       "slug": "lehmanns-love-grass",
+       "name": "Lehmann’s Love-grass",
+       "sci": "Eragrostis lehmanniana",
+       "listed_as": "Eragrostis lehmanniana"
+      },
+      {
+       "slug": "curly-leaf-love-grass",
+       "name": "Curly leaf Love-grass",
+       "sci": "Eragrostis rigidior",
+       "listed_as": "Eragrostis rigidior"
+      },
+      {
+       "slug": "saw-tooth-love-grass",
+       "name": "Saw-tooth Love-grass",
+       "sci": "Eragrostis superba",
+       "listed_as": "Eragrostis superba"
+      },
+      {
+       "slug": "spear-grass",
+       "name": "Spear Grass",
+       "sci": "Heteropogon contortus",
+       "listed_as": "Heteropogon contortus"
+      },
+      {
+       "slug": "yellow-thatching-grass",
+       "name": "Yellow Thatching Grass",
+       "sci": "Hyperthelia dissolute",
+       "listed_as": "Hyperthelia dissolute"
+      },
+      {
+       "slug": "cottonwool-grass",
+       "name": "Cottonwool Grass",
+       "sci": "Imperata cylindrica",
+       "listed_as": "Imperata cylindrica"
+      },
+      {
+       "slug": "natal-red-top",
+       "name": "Natal Red-Top",
+       "sci": "Melinis repens",
+       "listed_as": "Melinis repens"
+      },
+      {
+       "slug": "broad-leaved-grass",
+       "name": "Broad-leaved Grass",
+       "sci": "Panicum deustum",
+       "listed_as": "Panicum deustum"
+      },
+      {
+       "slug": "guinea-grass",
+       "name": "Guinea Grass",
+       "sci": "Panicum maxima",
+       "listed_as": "Panicum maxima"
+      },
+      {
+       "slug": "cats-tail",
+       "name": "Cat’s Tail",
+       "sci": "Perotis patens",
+       "listed_as": "Perotis patens"
+      },
+      {
+       "slug": "herringbone-grass",
+       "name": "Herringbone Grass",
+       "sci": "Pognarthria squarrosa",
+       "listed_as": "Pognarthria squarrosa"
+      },
+      {
+       "slug": "sand-quick",
+       "name": "Sand Quick",
+       "sci": "Schmidtia pappophoroides",
+       "listed_as": "Schmidtia pappophoroides"
+      },
+      {
+       "slug": "vlei-bristle-grass",
+       "name": "Vlei Bristle Grass",
+       "sci": "Setaria incrassate",
+       "listed_as": "Setaria incrassate"
+      },
+      {
+       "slug": "black-seed-bristle-grass",
+       "name": "Black Seed Bristle Grass",
+       "sci": "Setaria nigrirostris",
+       "listed_as": "Setaria nigrirostris"
+      },
+      {
+       "slug": "common-bristle-grass",
+       "name": "Common Bristle Grass",
+       "sci": "Setaria sphacelate",
+       "listed_as": "Setaria sphacelate"
+      },
+      {
+       "slug": "rats-tail-dropseed",
+       "name": "Rat’s-Tail Dropseed",
+       "sci": "Sporobolus africanus",
+       "listed_as": "Sporobolus africanus"
+      },
+      {
+       "slug": "pan-dropseed",
+       "name": "Pan Dropseed",
+       "sci": "Sporobolus ioclados",
+       "listed_as": "Sporobolus ioclados"
+      },
+      {
+       "slug": "curly-dropseed",
+       "name": "Curly Dropseed",
+       "sci": "Sporobolus nitens",
+       "listed_as": "Sporobolus nitens"
+      },
+      {
+       "slug": "cats-tail-dropseed",
+       "name": "Cat’s-Tail Dropseed",
+       "sci": "Sporobolus pyramidalis",
+       "listed_as": "Sporobolus pyramidalis"
+      },
+      {
+       "slug": "red-grass",
+       "name": "Red Grass",
+       "sci": "Themeda triandra",
+       "listed_as": "Themeda triandra"
+      },
+      {
+       "slug": "carrot-seed",
+       "name": "Carrot-seed",
+       "sci": "Tragus berteronianus",
+       "listed_as": "Tragus berteronianus"
+      },
+      {
+       "slug": "blue-seed-grass",
+       "name": "Blue-seed Grass",
+       "sci": "Tricholaena monachne",
+       "listed_as": "Tricholaena monachne"
+      },
+      {
+       "slug": "bushveld-signal-grass",
+       "name": "Bushveld Signal Grass",
+       "sci": "Urochloa mosambicensis",
+       "listed_as": "Urochloa mosambicensis"
+      },
+      {
+       "slug": "perennial-signal",
+       "name": "Perennial Signal",
+       "sci": "Urochloa oligotricha",
+       "listed_as": "Urochloa oligotricha"
+      }
+     ]
+    },
+    {
+     "id": "trees",
+     "name": "Trees",
+     "species": [
+      {
+       "slug": "black-monkey-thorn",
+       "name": "Black Monkey thorn",
+       "sci": "Senegalia burkei",
+       "note": "Listed as \"Acacia = Senegalia burkei\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia burkei"
+      },
+      {
+       "slug": "common-hook-thorn",
+       "name": "Common hook thorn",
+       "sci": "Senegalia caffra",
+       "note": "Listed as \"Acacia = Senegalia caffra\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia caffra"
+      },
+      {
+       "slug": "knob-thorn",
+       "name": "Knob thorn",
+       "sci": "Senegalia nigrescens",
+       "note": "Listed as \"Acacia = Senegalia nigrescens\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia nigrescens"
+      },
+      {
+       "slug": "bushy-three-hooked-thorn",
+       "name": "Bushy three-hooked thorn",
+       "sci": "Senegalia senegal rostrata",
+       "note": "Listed as \"Acacia = Senegalia senegal rostrata\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia senegal rostrata"
+      },
+      {
+       "slug": "flaky-barked-thorn",
+       "name": "Flaky-barked thorn",
+       "sci": "Vachellia exuvialis",
+       "note": "Listed as \"Acacia = Vachellia exuvialis\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia exuvialis"
+      },
+      {
+       "slug": "red-thorn",
+       "name": "Red thorn",
+       "sci": "Vachellia gerrardii",
+       "note": "Listed as \"Acacia = Vachellia gerrardii\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia gerrardii"
+      },
+      {
+       "slug": "horned-thorn",
+       "name": "Horned thorn",
+       "sci": "Vachellia grandicornuta",
+       "note": "Listed as \"Acacia = Vachellia grandicornuta\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia grandicornuta"
+      },
+      {
+       "slug": "sweet-thorn",
+       "name": "Sweet thorn",
+       "sci": "Vachellia karroo",
+       "note": "Listed as \"Acacia = Vachellia karroo\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia karroo"
+      },
+      {
+       "slug": "scented-pod-acacia",
+       "name": "Scented-pod Acacia",
+       "sci": "Vachellia nilotica",
+       "note": "Listed as \"Acacia = Vachellia nilotica\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia nilotica"
+      },
+      {
+       "slug": "umbrella-thorn",
+       "name": "Umbrella thorn",
+       "sci": "Vachellia tortilis",
+       "note": "Listed as \"Acacia = Vachellia tortilis\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia tortilis"
+      },
+      {
+       "slug": "fever-tree",
+       "name": "Fever tree",
+       "sci": "Vachellia xanthophloea",
+       "note": "Listed as \"Acacia = Vachellia xanthophloea\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia xanthophloea"
+      },
+      {
+       "slug": "sticky-thorn",
+       "name": "Sticky thorn",
+       "sci": "Vachillia borleae",
+       "note": "Listed as \"Acacia = Vachillia borleae\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachillia borleae"
+      },
+      {
+       "slug": "river-thorn",
+       "name": "River thorn",
+       "sci": "Vachillia robusta clavigera",
+       "note": "Listed as \"Acacia = Vachillia robusta clavigera\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachillia robusta clavigera"
+      },
+      {
+       "slug": "worm-bark-false-thorn",
+       "name": "Worm-bark false thorn",
+       "sci": "Albizia anthelmintica",
+       "listed_as": "Albizia anthelmintica"
+      },
+      {
+       "slug": "bushveld-albizia",
+       "name": "Bushveld Albizia",
+       "sci": "Albizia harveyi",
+       "listed_as": "Albizia harveyi"
+      },
+      {
+       "slug": "mountain-aloe",
+       "name": "Mountain Aloe",
+       "sci": "Aloe marlothi",
+       "listed_as": "Aloe marlothi"
+      },
+      {
+       "slug": "tasselberry",
+       "name": "Tasselberry",
+       "sci": "Antidesma venosum",
+       "listed_as": "Antidesma venosum"
+      },
+      {
+       "slug": "greenthorn-torchwood",
+       "name": "Greenthorn/Torchwood",
+       "sci": "Balanites maughamii",
+       "listed_as": "Balanites maughamii"
+      },
+      {
+       "slug": "pride-of-de-kaap",
+       "name": "Pride-of-De Kaap",
+       "sci": "Bauhinia galpinii",
+       "listed_as": "Bauhinia galpinii"
+      },
+      {
+       "slug": "yellow-bauhinia",
+       "name": "Yellow Bauhinia",
+       "sci": "Bauhinia tomentosa",
+       "listed_as": "Bauhinia tomentosa"
+      },
+      {
+       "slug": "brown-ivory",
+       "name": "Brown Ivory",
+       "sci": "Berchemia discolor",
+       "listed_as": "Berchemia discolor"
+      },
+      {
+       "slug": "red-ivory",
+       "name": "Red Ivory",
+       "sci": "Berchemia zeyheri",
+       "listed_as": "Berchemia zeyheri"
+      },
+      {
+       "slug": "tree-wisteria",
+       "name": "Tree Wisteria",
+       "sci": "Bolusanthus speciosus",
+       "listed_as": "Bolusanthus speciosus"
+      },
+      {
+       "slug": "shepherds-tree",
+       "name": "Shepherd’s tree",
+       "sci": "Boscia albitrunca",
+       "listed_as": "Boscia albitrunca"
+      },
+      {
+       "slug": "matumi",
+       "name": "Matumi",
+       "sci": "Breonadia salicina",
+       "listed_as": "Breonadia salicina"
+      },
+      {
+       "slug": "mitzeeri",
+       "name": "Mitzeeri",
+       "sci": "Bridelia micrantha",
+       "listed_as": "Bridelia micrantha"
+      },
+      {
+       "slug": "grey-leaved-wormbush",
+       "name": "Grey-leaved Wormbush",
+       "sci": "Cadaba termitaria",
+       "listed_as": "Cadaba termitaria"
+      },
+      {
+       "slug": "false-turkeyberry",
+       "name": "False Turkeyberry",
+       "sci": "Canthium armatum",
+       "listed_as": "Canthium armatum"
+      },
+      {
+       "slug": "woolly-capper-bush",
+       "name": "Woolly Capper-bush",
+       "sci": "Capparis tomentosa",
+       "listed_as": "Capparis tomentosa"
+      },
+      {
+       "slug": "lowveld-num-num",
+       "name": "Lowveld Num-num",
+       "sci": "Carissa bispinosa",
+       "listed_as": "Carissa bispinosa"
+      },
+      {
+       "slug": "climbing-num-num",
+       "name": "Climbing Num-num",
+       "sci": "Carissa edulis",
+       "listed_as": "Carissa edulis"
+      },
+      {
+       "slug": "long-tailed-cassia",
+       "name": "Long tailed Cassia",
+       "sci": "Cassia abbreviate",
+       "listed_as": "Cassia abbreviate"
+      },
+      {
+       "slug": "river-climbing-thorn",
+       "name": "River climbing thorn",
+       "sci": "Senegalia schweinfurthii",
+       "note": "Listed as \"Acacia = Senegalia schweinfurthii\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia schweinfurthii"
+      },
+      {
+       "slug": "thorny-bone-apple",
+       "name": "Thorny Bone-apple",
+       "sci": "Catunaregam spinosa",
+       "listed_as": "Catunaregam spinosa"
+      },
+      {
+       "slug": "white-stinkwood",
+       "name": "White Stinkwood",
+       "sci": "Celtis africana",
+       "listed_as": "Celtis africana"
+      },
+      {
+       "slug": "ivy-grape",
+       "name": "Ivy-grape",
+       "sci": "Cissus cornifolia",
+       "listed_as": "Cissus cornifolia"
+      },
+      {
+       "slug": "red-bushwillow",
+       "name": "Red Bushwillow",
+       "sci": "Combretum apiculatum",
+       "listed_as": "Combretum apiculatum"
+      },
+      {
+       "slug": "weeping-bushwillow",
+       "name": "Weeping Bushwillow",
+       "sci": "Combretum collinum suluense",
+       "listed_as": "Combretum collinum suluense"
+      },
+      {
+       "slug": "river-bushwillow",
+       "name": "River Bushwillow",
+       "sci": "Combretum erythrophyllum",
+       "listed_as": "Combretum erythrophyllum"
+      },
+      {
+       "slug": "russet-bushwillow",
+       "name": "Russet Bushwillow",
+       "sci": "Combretum hereroense",
+       "listed_as": "Combretum hereroense"
+      },
+      {
+       "slug": "leadwood",
+       "name": "Leadwood",
+       "sci": "Combretum imberbe",
+       "listed_as": "Combretum imberbe"
+      },
+      {
+       "slug": "flamecreeper-bushwillow",
+       "name": "Flamecreeper Bushwillow",
+       "sci": "Combretum microphyllum",
+       "listed_as": "Combretum microphyllum"
+      },
+      {
+       "slug": "velvet-bushwillow",
+       "name": "Velvet Bushwillow",
+       "sci": "Combretum mole",
+       "listed_as": "Combretum mole"
+      },
+      {
+       "slug": "knobbly-creeper-bushwillow",
+       "name": "Knobbly-creeper Bushwillow",
+       "sci": "Combretum mossambicense",
+       "listed_as": "Combretum mossambicense"
+      },
+      {
+       "slug": "large-fruited-bushwillow",
+       "name": "Large-fruited Bushwillow",
+       "sci": "Combretum zeyheri",
+       "listed_as": "Combretum zeyheri"
+      },
+      {
+       "slug": "poison-grub-corkwood",
+       "name": "Poison-grub Corkwood",
+       "sci": "Commiphora africana",
+       "listed_as": "Commiphora africana"
+      },
+      {
+       "slug": "tall-firethorn-corkwood",
+       "name": "Tall Firethorn Corkwood",
+       "sci": "Commiphora glandulosa",
+       "listed_as": "Commiphora glandulosa"
+      },
+      {
+       "slug": "velvet-corkwood",
+       "name": "Velvet Corkwood",
+       "sci": "Commiphora mollis",
+       "listed_as": "Commiphora mollis"
+      },
+      {
+       "slug": "common-corkwood",
+       "name": "Common Corkwood",
+       "sci": "Commiphora pyracanthoides",
+       "listed_as": "Commiphora pyracanthoides"
+      },
+      {
+       "slug": "glossy-leaved-corkwood",
+       "name": "Glossy-leaved Corkwood",
+       "sci": "Commiphora schimperi",
+       "listed_as": "Commiphora schimperi"
+      },
+      {
+       "slug": "feverberry-croton",
+       "name": "Feverberry Croton",
+       "sci": "Croton megalobotrys",
+       "listed_as": "Croton megalobotrys"
+      },
+      {
+       "slug": "thorny-rope",
+       "name": "Thorny-rope",
+       "sci": "Dalbergia armata",
+       "listed_as": "Dalbergia armata"
+      },
+      {
+       "slug": "zebrawood",
+       "name": "Zebrawood",
+       "sci": "Dalbergia melanoxylon",
+       "listed_as": "Dalbergia melanoxylon"
+      },
+      {
+       "slug": "sicklebush",
+       "name": "Sicklebush",
+       "sci": "Dichrostachys cinerea",
+       "listed_as": "Dichrostachys cinerea"
+      },
+      {
+       "slug": "bushveld-bluebush",
+       "name": "Bushveld Bluebush",
+       "sci": "Diospyros lyciodes",
+       "listed_as": "Diospyros lyciodes"
+      },
+      {
+       "slug": "jackalberry",
+       "name": "Jackalberry",
+       "sci": "Diospyros mespiliformis",
+       "listed_as": "Diospyros mespiliformis"
+      },
+      {
+       "slug": "wild-pear",
+       "name": "Wild Pear",
+       "sci": "Dombeya rotundifolia",
+       "listed_as": "Dombeya rotundifolia"
+      },
+      {
+       "slug": "sandpaper-bush",
+       "name": "Sandpaper bush",
+       "sci": "Ehretia amoena",
+       "listed_as": "Ehretia amoena"
+      },
+      {
+       "slug": "puzzlebush",
+       "name": "Puzzlebush",
+       "sci": "Ehretia rigida",
+       "listed_as": "Ehretia rigida"
+      },
+      {
+       "slug": "bushveld-saffron",
+       "name": "Bushveld Saffron",
+       "sci": "Elaeodendron transvaalense",
+       "listed_as": "Elaeodendron transvaalense"
+      },
+      {
+       "slug": "dwarf-coraltree",
+       "name": "Dwarf Coraltree",
+       "sci": "Erythrina humeana",
+       "listed_as": "Erythrina humeana"
+      },
+      {
+       "slug": "sacred-coraltree",
+       "name": "Sacred Coraltree",
+       "sci": "Erythrina lysistemon",
+       "listed_as": "Erythrina lysistemon"
+      },
+      {
+       "slug": "khat",
+       "name": "Khat",
+       "sci": "Catha edulis",
+       "listed_as": "Catha edulis"
+      },
+      {
+       "slug": "natal-hairy-guarri",
+       "name": "Natal / Hairy Guarri",
+       "sci": "Euclea natalensis angustifolia",
+       "listed_as": "Euclea natalensis angustifolia"
+      },
+      {
+       "slug": "common-guarri",
+       "name": "Common Guarri",
+       "sci": "Euclea undulata",
+       "listed_as": "Euclea undulata"
+      },
+      {
+       "slug": "bushveld-candelabra",
+       "name": "Bushveld Candelabra",
+       "sci": "Euphorbia cooperi",
+       "listed_as": "Euphorbia cooperi"
+      },
+      {
+       "slug": "naboom-tree-euphorbia",
+       "name": "Naboom Tree-euphorbia",
+       "sci": "Euphorbia ingens",
+       "listed_as": "Euphorbia ingens"
+      },
+      {
+       "slug": "rubber-hedge-euphorbia",
+       "name": "Rubber Hedge-euphorbia",
+       "sci": "Euphorbia tirucalli",
+       "listed_as": "Euphorbia tirucalli"
+      },
+      {
+       "slug": "large-leaved-rock-fig",
+       "name": "Large-leaved rock Fig",
+       "sci": "Ficus abutilifolia",
+       "listed_as": "Ficus abutilifolia"
+      },
+      {
+       "slug": "common-wild-fig",
+       "name": "Common Wild Fig",
+       "sci": "Ficus burkei",
+       "listed_as": "Ficus burkei"
+      },
+      {
+       "slug": "red-leaved-fig",
+       "name": "Red-leaved Fig",
+       "sci": "Ficus ingens",
+       "listed_as": "Ficus ingens"
+      },
+      {
+       "slug": "lowveld-fig",
+       "name": "Lowveld Fig",
+       "sci": "Ficus stuhlmanni",
+       "listed_as": "Ficus stuhlmanni"
+      },
+      {
+       "slug": "sycomore-fig",
+       "name": "Sycomore Fig",
+       "sci": "Ficus sycomorus",
+       "listed_as": "Ficus sycomorus"
+      },
+      {
+       "slug": "governors-plum",
+       "name": "Governor’s Plum",
+       "sci": "Flacourtia indica",
+       "listed_as": "Flacourtia indica"
+      },
+      {
+       "slug": "whiteberry-bush",
+       "name": "Whiteberry-bush",
+       "sci": "Flueggea virosa",
+       "listed_as": "Flueggea virosa"
+      },
+      {
+       "slug": "bushveld-gardenia",
+       "name": "Bushveld Gardenia",
+       "sci": "Gardenia volkensii volkensii",
+       "listed_as": "Gardenia volkensii volkensii"
+      },
+      {
+       "slug": "white-raisin",
+       "name": "White Raisin",
+       "sci": "Grewia bicolor",
+       "listed_as": "Grewia bicolor"
+      },
+      {
+       "slug": "climbing-raisin",
+       "name": "Climbing Raisin",
+       "sci": "Grewia caffra",
+       "listed_as": "Grewia caffra"
+      },
+      {
+       "slug": "velvet-raisin",
+       "name": "Velvet Raisin",
+       "sci": "Grewia flava",
+       "listed_as": "Grewia flava"
+      },
+      {
+       "slug": "sandpaper-raisin",
+       "name": "Sandpaper Raisin",
+       "sci": "Grewia flavescens",
+       "listed_as": "Grewia flavescens"
+      },
+      {
+       "slug": "giant-raisin",
+       "name": "Giant Raisin",
+       "sci": "Grewia Hexamita",
+       "listed_as": "Grewia Hexamita"
+      },
+      {
+       "slug": "grey-raisin",
+       "name": "Grey Raisin",
+       "sci": "Grewia monticola",
+       "listed_as": "Grewia monticola"
+      },
+      {
+       "slug": "crossberry-raisin",
+       "name": "Crossberry Raisin",
+       "sci": "Grewia occidentalis",
+       "listed_as": "Grewia occidentalis"
+      },
+      {
+       "slug": "mallow-raisin",
+       "name": "Mallow Raisin",
+       "sci": "Grewia villosa",
+       "listed_as": "Grewia villosa"
+      },
+      {
+       "slug": "common-spikethorn",
+       "name": "Common Spikethorn",
+       "sci": "Gymnosporia buxifolia",
+       "listed_as": "Gymnosporia buxifolia"
+      },
+      {
+       "slug": "hedge-spikethorn",
+       "name": "Hedge Spikethorn",
+       "sci": "Gymnosporia polyacanthus",
+       "listed_as": "Gymnosporia polyacanthus"
+      },
+      {
+       "slug": "red-spikethorn",
+       "name": "Red Spikethorn",
+       "sci": "Gymnosporia senegalensis",
+       "listed_as": "Gymnosporia senegalensis"
+      },
+      {
+       "slug": "lavendertree",
+       "name": "Lavendertree",
+       "sci": "Heteropyxis natalensis",
+       "listed_as": "Heteropyxis natalensis"
+      },
+      {
+       "slug": "sausage-tree",
+       "name": "Sausage tree",
+       "sci": "Kigelia africana",
+       "listed_as": "Kigelia africana"
+      },
+      {
+       "slug": "false-marula",
+       "name": "False-marula",
+       "sci": "Lannea schweinfurthii stuhlmannii",
+       "listed_as": "Lannea schweinfurthii stuhlmannii"
+      },
+      {
+       "slug": "large-fruited-koobooberry",
+       "name": "Large-fruited Koobooberry",
+       "sci": "Mystoxylon aethiopicum",
+       "listed_as": "Mystoxylon aethiopicum"
+      },
+      {
+       "slug": "beadbean",
+       "name": "Beadbean",
+       "sci": "Maerua angloensis",
+       "listed_as": "Maerua angloensis"
+      },
+      {
+       "slug": "magic-guarri",
+       "name": "Magic Guarri",
+       "sci": "Euclea divinorum",
+       "listed_as": "Euclea divinorum"
+      },
+      {
+       "slug": "lowveld-milkberry",
+       "name": "Lowveld Milkberry",
+       "sci": "Manilkara mochisia",
+       "listed_as": "Manilkara mochisia"
+      },
+      {
+       "slug": "moepel",
+       "name": "Moepel",
+       "sci": "Mimusops zeyheri",
+       "listed_as": "Mimusops zeyheri"
+      },
+      {
+       "slug": "corkbush",
+       "name": "Corkbush",
+       "sci": "Mundulea sericea",
+       "listed_as": "Mundulea sericea"
+      },
+      {
+       "slug": "water-elder",
+       "name": "Water-elder",
+       "sci": "Nuxia oppositifolia",
+       "listed_as": "Nuxia oppositifolia"
+      },
+      {
+       "slug": "boat-fruited-plane",
+       "name": "Boat-fruited Plane",
+       "sci": "Ochna inermis",
+       "listed_as": "Ochna inermis"
+      },
+      {
+       "slug": "showy-plane",
+       "name": "Showy Plane",
+       "sci": "Ochna natalitia",
+       "listed_as": "Ochna natalitia"
+      },
+      {
+       "slug": "hairy-caterpillar-pod",
+       "name": "Hairy Caterpillar-pod",
+       "sci": "Ormocarpum trichocarpum",
+       "listed_as": "Ormocarpum trichocarpum"
+      },
+      {
+       "slug": "bushveld-resintree",
+       "name": "Bushveld Resintree",
+       "sci": "Ozoroa paniculosa",
+       "listed_as": "Ozoroa paniculosa"
+      },
+      {
+       "slug": "currant-resintree",
+       "name": "Currant Resintree",
+       "sci": "Ozoroa sphaerocarpa",
+       "listed_as": "Ozoroa sphaerocarpa"
+      },
+      {
+       "slug": "jacketplum",
+       "name": "Jacketplum",
+       "sci": "Pappea capensis",
+       "listed_as": "Pappea capensis"
+      },
+      {
+       "slug": "african-weeping-wattle",
+       "name": "African Weeping-wattle",
+       "sci": "Peltophorum africanum",
+       "listed_as": "Peltophorum africanum"
+      },
+      {
+       "slug": "apple-leaf",
+       "name": "Apple-leaf",
+       "sci": "Philenoptera violacea",
+       "listed_as": "Philenoptera violacea"
+      },
+      {
+       "slug": "wild-date-palm",
+       "name": "Wild Date-palm",
+       "sci": "Phoenix reclinata",
+       "listed_as": "Phoenix reclinata"
+      },
+      {
+       "slug": "potato-bush",
+       "name": "Potato-bush",
+       "sci": "Phyllanthus reticulatus",
+       "listed_as": "Phyllanthus reticulatus"
+      },
+      {
+       "slug": "soap-nettle",
+       "name": "Soap-nettle",
+       "sci": "Pouzolzia mixta",
+       "listed_as": "Pouzolzia mixta"
+      },
+      {
+       "slug": "sneezewood",
+       "name": "Sneezewood",
+       "sci": "Ptaeroxylon obliquum",
+       "listed_as": "Ptaeroxylon obliquum"
+      },
+      {
+       "slug": "kiaat-bloodwood",
+       "name": "Kiaat Bloodwood",
+       "sci": "Pterocarpus angolensis",
+       "listed_as": "Pterocarpus angolensis"
+      },
+      {
+       "slug": "round-leaved-teak",
+       "name": "Round-leaved Teak",
+       "sci": "Pterocarpus rotundifolius",
+       "listed_as": "Pterocarpus rotundifolius"
+      },
+      {
+       "slug": "porcupine-bush",
+       "name": "Porcupine-bush",
+       "sci": "Pyrostria hystrix",
+       "listed_as": "Pyrostria hystrix"
+      },
+      {
+       "slug": "mopane-pomegranate",
+       "name": "Mopane Pomegranate",
+       "sci": "Rhigozum zambesiacum",
+       "listed_as": "Rhigozum zambesiacum"
+      },
+      {
+       "slug": "northern-bushmans-grape",
+       "name": "Northern Bushman’s Grape",
+       "sci": "Rhoicissus tridentata",
+       "listed_as": "Rhoicissus tridentata"
+      },
+      {
+       "slug": "weeping-boerbean",
+       "name": "Weeping Boerbean",
+       "sci": "Schotia brachypetala",
+       "listed_as": "Schotia brachypetala"
+      },
+      {
+       "slug": "dwarf-boerbean",
+       "name": "Dwarf Boerbean",
+       "sci": "Schotia capitata",
+       "listed_as": "Schotia capitata"
+      },
+      {
+       "slug": "marula",
+       "name": "Marula",
+       "sci": "Sclerocarya birrea",
+       "listed_as": "Sclerocarya birrea"
+      },
+      {
+       "slug": "eared-senna",
+       "name": "Eared Senna",
+       "sci": "Senna petersiana",
+       "listed_as": "Senna petersiana"
+      },
+      {
+       "slug": "spikethorn-crowberry",
+       "name": "Spikethorn Crowberry",
+       "sci": "Sersia gueinzii",
+       "listed_as": "Sersia gueinzii"
+      },
+      {
+       "slug": "mountain-karee",
+       "name": "Mountain Karee",
+       "sci": "Sersia leptodictya",
+       "listed_as": "Sersia leptodictya"
+      },
+      {
+       "slug": "firethorn-crowberry",
+       "name": "Firethorn Crowberry",
+       "sci": "Sersia pyroides",
+       "listed_as": "Sersia pyroides"
+      },
+      {
+       "slug": "northern-white-milkwood",
+       "name": "Northern White Milkwood",
+       "sci": "Sideroxylon inerme",
+       "listed_as": "Sideroxylon inerme"
+      },
+      {
+       "slug": "dwarf-bush-cherry",
+       "name": "Dwarf Bush-cherry",
+       "sci": "Maerua parvifolia",
+       "listed_as": "Maerua parvifolia"
+      },
+      {
+       "slug": "star-chestnut",
+       "name": "Star-chestnut",
+       "sci": "Sterculia rogersii",
+       "listed_as": "Sterculia rogersii"
+      },
+      {
+       "slug": "black-monkey-orange",
+       "name": "Black Monkey-orange",
+       "sci": "Strychnos madagascariensis",
+       "listed_as": "Strychnos madagascariensis"
+      },
+      {
+       "slug": "waterberry",
+       "name": "Waterberry",
+       "sci": "Syzygium cordatum",
+       "listed_as": "Syzygium cordatum"
+      },
+      {
+       "slug": "waterpear",
+       "name": "Waterpear",
+       "sci": "Syzygium guineense",
+       "listed_as": "Syzygium guineense"
+      },
+      {
+       "slug": "winged-cherry-orange",
+       "name": "Winged Cherry-orange",
+       "sci": "Teclea pilosa",
+       "listed_as": "Teclea pilosa"
+      },
+      {
+       "slug": "cape-honeysuckle",
+       "name": "Cape Honeysuckle",
+       "sci": "Tecoma capensis",
+       "listed_as": "Tecoma capensis"
+      },
+      {
+       "slug": "lebombo-cluster-leaf",
+       "name": "Lebombo Cluster-leaf",
+       "sci": "Terminalia phanerophlebia",
+       "listed_as": "Terminalia phanerophlebia"
+      },
+      {
+       "slug": "purplepod-cluster-leaf",
+       "name": "Purplepod Cluster-leaf",
+       "sci": "Terminalia prunioides",
+       "listed_as": "Terminalia prunioides"
+      },
+      {
+       "slug": "silver-cluster-leaf",
+       "name": "Silver Cluster-leaf",
+       "sci": "Terminalia sericea",
+       "listed_as": "Terminalia sericea"
+      },
+      {
+       "slug": "tamboti",
+       "name": "Tamboti",
+       "sci": "Spirostachys Africana",
+       "listed_as": "Spirostachys Africana"
+      },
+      {
+       "slug": "pigeonwood",
+       "name": "Pigeonwood",
+       "sci": "Trema orientalis",
+       "listed_as": "Trema orientalis"
+      },
+      {
+       "slug": "bushveld-natal-mahogany",
+       "name": "Bushveld Natal-mahogany",
+       "sci": "Trichilia emetic",
+       "listed_as": "Trichilia emetic"
+      },
+      {
+       "slug": "lowveld-honeysuckle",
+       "name": "Lowveld Honeysuckle",
+       "sci": "Turraea nilotica",
+       "listed_as": "Turraea nilotica"
+      },
+      {
+       "slug": "wild-medlar",
+       "name": "Wild Medlar",
+       "sci": "Vangueria infausta",
+       "listed_as": "Vangueria infausta"
+      },
+      {
+       "slug": "pepperbark-tree",
+       "name": "Pepperbark-tree",
+       "sci": "Warburgia salutaris",
+       "listed_as": "Warburgia salutaris"
+      },
+      {
+       "slug": "sourplum",
+       "name": "Sourplum",
+       "sci": "Ximenia caffra",
+       "listed_as": "Ximenia caffra"
+      },
+      {
+       "slug": "small-knobwood",
+       "name": "Small Knobwood",
+       "sci": "Zanthoxylum capense",
+       "listed_as": "Zanthoxylum capense"
+      },
+      {
+       "slug": "buffalo-thorn",
+       "name": "Buffalo-thorn",
+       "sci": "Ziziphus mucronate",
+       "listed_as": "Ziziphus mucronate"
+      }
+     ]
+    },
+    {
+     "id": "shrubs-and-non-woody-plants",
+     "name": "Shrubs and non-woody plants",
+     "species": [
+      {
+       "slug": "lucky-bean-creeper-witches-eye",
+       "name": "Lucky bean creeper/witches eye",
+       "sci": "Abrus precatorius",
+       "listed_as": "Abrus precatorius"
+      },
+      {
+       "slug": "impala-lily",
+       "name": "Impala Lily",
+       "sci": "Adenium multiflorum",
+       "listed_as": "Adenium multiflorum"
+      },
+      {
+       "slug": "blue-weed",
+       "name": "Blue weed",
+       "sci": "Ageratum houstonianum",
+       "listed_as": "Ageratum houstonianum"
+      },
+      {
+       "slug": "leopard-orchid",
+       "name": "Leopard Orchid",
+       "sci": "Ansellia gigantea",
+       "listed_as": "Ansellia gigantea"
+      },
+      {
+       "slug": "transvaal-anthericum",
+       "name": "Transvaal Anthericum",
+       "sci": "Anthericum transvaalense",
+       "listed_as": "Anthericum transvaalense"
+      },
+      {
+       "slug": "carpet-flower-wild-violet",
+       "name": "Carpet Flower/Wild Violet",
+       "sci": "Aptosimum lineare",
+       "listed_as": "Aptosimum lineare"
+      },
+      {
+       "slug": "milkweed",
+       "name": "Milkweed",
+       "sci": "Asclepias decipiens",
+       "listed_as": "Asclepias decipiens"
+      },
+      {
+       "slug": "cape-smilax",
+       "name": "Cape Smilax",
+       "sci": "Asparagus asparagoides",
+       "listed_as": "Asparagus asparagoides"
+      },
+      {
+       "slug": "violet-bush",
+       "name": "Violet bush",
+       "sci": "Barleria obtuse",
+       "listed_as": "Barleria obtuse"
+      },
+      {
+       "slug": "saxatillis",
+       "name": "Saxatillis",
+       "sci": "Barleria saxatilis",
+       "listed_as": "Barleria saxatilis"
+      },
+      {
+       "slug": "poison-bulb",
+       "name": "Poison Bulb",
+       "sci": "Boophane disticha",
+       "listed_as": "Boophane disticha"
+      },
+      {
+       "slug": "natal-candelabra",
+       "name": "Natal Candelabra",
+       "sci": "Brunsvigia natalensis",
+       "listed_as": "Brunsvigia natalensis"
+      },
+      {
+       "slug": "wild-foxglove",
+       "name": "Wild Foxglove",
+       "sci": "Ceratotheca triloba",
+       "listed_as": "Ceratotheca triloba"
+      },
+      {
+       "slug": "trailing-dwarf-cassia",
+       "name": "Trailing Dwarf Cassia",
+       "sci": "Chamaecrista comosa",
+       "listed_as": "Chamaecrista comosa"
+      },
+      {
+       "slug": "chironia",
+       "name": "Chironia",
+       "sci": "Chironia purpurascens",
+       "listed_as": "Chironia purpurascens"
+      },
+      {
+       "slug": "yellow-cleome",
+       "name": "Yellow Cleome",
+       "sci": "Cleome augustifolia",
+       "listed_as": "Cleome augustifolia"
+      },
+      {
+       "slug": "yellow-commelina",
+       "name": "Yellow Commelina",
+       "sci": "Commelina Africana",
+       "listed_as": "Commelina Africana"
+      },
+      {
+       "slug": "benghal-commelina",
+       "name": "Benghal Commelina",
+       "sci": "Commelina benghalensis",
+       "listed_as": "Commelina benghalensis"
+      },
+      {
+       "slug": "igusha",
+       "name": "Igusha",
+       "sci": "Corchorus asplenifolius",
+       "listed_as": "Corchorus asplenifolius"
+      },
+      {
+       "slug": "indian-hemp-leaved-hibiscus",
+       "name": "Indian hemp-leaved Hibiscus",
+       "sci": "Hibiscus cannabinus",
+       "listed_as": "Hibiscus cannabinus"
+      },
+      {
+       "slug": "dwarf-hibiscus",
+       "name": "Dwarf Hibiscus",
+       "sci": "Hibiscus pusillus",
+       "listed_as": "Hibiscus pusillus"
+      },
+      {
+       "slug": "star-flower-wild-potato",
+       "name": "Star flower/Wild potato",
+       "sci": "Hypoxis hemerocallidea",
+       "listed_as": "Hypoxis hemerocallidea"
+      },
+      {
+       "slug": "narrow-leaved-morning-glory",
+       "name": "Narrow-leaved Morning Glory",
+       "sci": "Ipomoea bolusiana",
+       "listed_as": "Ipomoea bolusiana"
+      },
+      {
+       "slug": "wild-petunia",
+       "name": "Wild Petunia",
+       "sci": "Ipomoea obscura",
+       "listed_as": "Ipomoea obscura"
+      },
+      {
+       "slug": "purple-ipomoea",
+       "name": "Purple Ipomoea",
+       "sci": "Ipomoea purpurea",
+       "listed_as": "Ipomoea purpurea"
+      },
+      {
+       "slug": "wild-morning-glory",
+       "name": "Wild Morning Glory",
+       "sci": "Ipomoea rugosa",
+       "listed_as": "Ipomoea rugosa"
+      },
+      {
+       "slug": "common-wild-jasmine",
+       "name": "Common Wild Jasmine",
+       "sci": "Jasminum multipartitum",
+       "listed_as": "Jasminum multipartitum"
+      },
+      {
+       "slug": "verfbol",
+       "name": "Verfbol",
+       "sci": "Jatropha zeyheri",
+       "listed_as": "Jatropha zeyheri"
+      },
+      {
+       "slug": "yellow-justicia",
+       "name": "Yellow Justicia",
+       "sci": "Justicia flava",
+       "listed_as": "Justicia flava"
+      },
+      {
+       "slug": "common-kalanchoe",
+       "name": "Common Kalanchoe",
+       "sci": "Kalanchoe rotundifolia",
+       "listed_as": "Kalanchoe rotundifolia"
+      },
+      {
+       "slug": "wild-melon",
+       "name": "Wild Melon",
+       "sci": "Lagenaria sphaerica",
+       "listed_as": "Lagenaria sphaerica"
+      },
+      {
+       "slug": "birds-brandy",
+       "name": "Bird’s Brandy",
+       "sci": "Lantana rugosa",
+       "listed_as": "Lantana rugosa"
+      },
+      {
+       "slug": "wild-dagga",
+       "name": "Wild Dagga",
+       "sci": "Leonotis dysophylla",
+       "listed_as": "Leonotis dysophylla"
+      },
+      {
+       "slug": "wild-fever-tea",
+       "name": "Wild Fever tea",
+       "sci": "Lippia javanica",
+       "listed_as": "Lippia javanica"
+      },
+      {
+       "slug": "prickly-malvastrum",
+       "name": "Prickly Malvastrum",
+       "sci": "Malvastrum coromandelianum",
+       "listed_as": "Malvastrum coromandelianum"
+      },
+      {
+       "slug": "lobelia-butterfly",
+       "name": "Lobelia Butterfly",
+       "sci": "Monopsis decipiens",
+       "listed_as": "Monopsis decipiens"
+      },
+      {
+       "slug": "blue-waterlily",
+       "name": "Blue Waterlily",
+       "sci": "Nymphaea noucha",
+       "listed_as": "Nymphaea noucha"
+      },
+      {
+       "slug": "wild-basil",
+       "name": "Wild Basil",
+       "sci": "Ocimum americanum Americanum",
+       "listed_as": "Ocimum americanum Americanum"
+      },
+      {
+       "slug": "pigs-ears",
+       "name": "Pig’s ears",
+       "sci": "Cotyledon orbiculate",
+       "listed_as": "Cotyledon orbiculate"
+      },
+      {
+       "slug": "white-crassula",
+       "name": "White Crassula",
+       "sci": "Crassula alba",
+       "listed_as": "Crassula alba"
+      },
+      {
+       "slug": "grass-lily",
+       "name": "Grass Lily",
+       "sci": "Crinum gramicola",
+       "listed_as": "Crinum gramicola"
+      },
+      {
+       "slug": "moores-crinum",
+       "name": "Moore’s Crinum",
+       "sci": "Crinum moorei",
+       "listed_as": "Crinum moorei"
+      },
+      {
+       "slug": "horned-cucumber",
+       "name": "Horned Cucumber",
+       "sci": "Cucumis metuliferus",
+       "listed_as": "Cucumis metuliferus"
+      },
+      {
+       "slug": "wild-cucumber",
+       "name": "Wild Cucumber",
+       "sci": "Cucumis zeyheri",
+       "listed_as": "Cucumis zeyheri"
+      },
+      {
+       "slug": "ink-plant",
+       "name": "Ink Plant",
+       "sci": "Cycnium adonense",
+       "listed_as": "Cycnium adonense"
+      },
+      {
+       "slug": "wild-hop",
+       "name": "Wild Hop",
+       "sci": "Dalechampia capensis",
+       "listed_as": "Dalechampia capensis"
+      },
+      {
+       "slug": "devils-thorn",
+       "name": "Devil’s thorn",
+       "sci": "Dicerocaryum senecioides",
+       "listed_as": "Dicerocaryum senecioides"
+      },
+      {
+       "slug": "protea-dolls",
+       "name": "Protea Doll’s",
+       "sci": "Dicoma zeyheri",
+       "listed_as": "Dicoma zeyheri"
+      },
+      {
+       "slug": "blue-haze",
+       "name": "Blue Haze",
+       "sci": "Evolvulus alsinoides",
+       "listed_as": "Evolvulus alsinoides"
+      },
+      {
+       "slug": "tick-bush",
+       "name": "Tick-bush",
+       "sci": "Fadogia tetraquetra",
+       "listed_as": "Fadogia tetraquetra"
+      },
+      {
+       "slug": "white-carpet",
+       "name": "White Carpet",
+       "sci": "Falckia oblonga",
+       "listed_as": "Falckia oblonga"
+      },
+      {
+       "slug": "vermeersiektebossie",
+       "name": "Vermeersiektebossie",
+       "sci": "Geigeria burkei",
+       "listed_as": "Geigeria burkei"
+      },
+      {
+       "slug": "barberton-daisy",
+       "name": "Barberton Daisy",
+       "sci": "Gerbera jamesonii",
+       "listed_as": "Gerbera jamesonii"
+      },
+      {
+       "slug": "flame-lily",
+       "name": "Flame Lily",
+       "sci": "Gloriosa superba",
+       "listed_as": "Gloriosa superba"
+      },
+      {
+       "slug": "bachelors-button",
+       "name": "Bachelor’s Button",
+       "sci": "Gomphrena celosioides",
+       "listed_as": "Gomphrena celosioides"
+      },
+      {
+       "slug": "wild-cotton",
+       "name": "Wild Cotton",
+       "sci": "Gossypium herbaceum",
+       "listed_as": "Gossypium herbaceum"
+      },
+      {
+       "slug": "grappel-thorn-devils-claw",
+       "name": "Grappel-thorn/Devil’s Claw",
+       "sci": "Harpagophytum procumbens",
+       "listed_as": "Harpagophytum procumbens"
+      },
+      {
+       "slug": "string-of-stars",
+       "name": "String of Stars",
+       "sci": "Helitropium steudneri",
+       "listed_as": "Helitropium steudneri"
+      },
+      {
+       "slug": "dwarf-sage-bush",
+       "name": "Dwarf Sage-bush",
+       "sci": "Hemizygia pretoriae",
+       "listed_as": "Hemizygia pretoriae"
+      },
+      {
+       "slug": "gumbush",
+       "name": "Gumbush",
+       "sci": "Hermannia boraginiflora",
+       "listed_as": "Hermannia boraginiflora"
+      },
+      {
+       "slug": "kudu-lily",
+       "name": "Kudu Lily",
+       "sci": "Pachypodium saundersii",
+       "listed_as": "Pachypodium saundersii"
+      },
+      {
+       "slug": "bride-poison-bush",
+       "name": "Bride poison bush",
+       "sci": "Pavetta lanceolata",
+       "listed_as": "Pavetta lanceolata"
+      },
+      {
+       "slug": "veld-violet",
+       "name": "Veld Violet",
+       "sci": "Ruellia cordata",
+       "listed_as": "Ruellia cordata"
+      },
+      {
+       "slug": "fireball-lily",
+       "name": "Fireball Lily",
+       "sci": "Scadoxus multiflorus",
+       "listed_as": "Scadoxus multiflorus"
+      },
+      {
+       "slug": "blood-lily",
+       "name": "Blood Lily",
+       "sci": "Scadoxus puniceus",
+       "listed_as": "Scadoxus puniceus"
+      },
+      {
+       "slug": "white-scilla",
+       "name": "White Scilla",
+       "sci": "Scilla nervosa",
+       "listed_as": "Scilla nervosa"
+      },
+      {
+       "slug": "elands-pea",
+       "name": "Eland’s Pea",
+       "sci": "Senna italica arachoides",
+       "listed_as": "Senna italica arachoides"
+      },
+      {
+       "slug": "wingseeded-sesame",
+       "name": "Wingseeded Sesame",
+       "sci": "Sesamum alatum",
+       "listed_as": "Sesamum alatum"
+      },
+      {
+       "slug": "sesbania",
+       "name": "Sesbania",
+       "sci": "Sesbania bispinosa",
+       "listed_as": "Sesbania bispinosa"
+      },
+      {
+       "slug": "flannel-weed",
+       "name": "Flannel Weed",
+       "sci": "Sida cordifolia",
+       "listed_as": "Sida cordifolia"
+      },
+      {
+       "slug": "poison-apple",
+       "name": "Poison apple",
+       "sci": "Solanum panduriforme",
+       "listed_as": "Solanum panduriforme"
+      },
+      {
+       "slug": "matches",
+       "name": "Matches",
+       "sci": "Tapinanthus kraussianus",
+       "listed_as": "Tapinanthus kraussianus"
+      },
+      {
+       "slug": "black-eyed-susan",
+       "name": "Black-eyed Susan",
+       "sci": "Thunbergia alata",
+       "listed_as": "Thunbergia alata"
+      },
+      {
+       "slug": "haarbossie",
+       "name": "Haarbossie",
+       "sci": "Thunbergia dregeana",
+       "listed_as": "Thunbergia dregeana"
+      },
+      {
+       "slug": "lions-eye",
+       "name": "Lion’s Eye",
+       "sci": "Tricliceras longipedunculatum",
+       "listed_as": "Tricliceras longipedunculatum"
+      },
+      {
+       "slug": "gemsbok-bean",
+       "name": "Gemsbok Bean",
+       "sci": "Tylosema fassoglense",
+       "listed_as": "Tylosema fassoglense"
+      },
+      {
+       "slug": "tall-white-squill",
+       "name": "Tall White Squill",
+       "sci": "Urginea altissima",
+       "listed_as": "Urginea altissima"
+      },
+      {
+       "slug": "silver-vernonia",
+       "name": "Silver Vernonia",
+       "sci": "Vernonia natalensis",
+       "listed_as": "Vernonia natalensis"
+      },
+      {
+       "slug": "wild-cow-pea",
+       "name": "Wild Cow Pea",
+       "sci": "Vigna unguiculata",
+       "listed_as": "Vigna unguiculata"
+      },
+      {
+       "slug": "mistletoe",
+       "name": "Mistletoe",
+       "sci": "Viscum rotundifolium",
+       "listed_as": "Viscum rotundifolium"
+      },
+      {
+       "slug": "meidebossie",
+       "name": "Meidebossie",
+       "sci": "Waltheria indica",
+       "listed_as": "Waltheria indica"
+      },
+      {
+       "slug": "black-stick-lily",
+       "name": "Black-stick Lily",
+       "sci": "Xerophyta retinervis",
+       "listed_as": "Xerophyta retinervis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diseases",
+   "name": "Diseases",
+   "blurb": "Wildlife and zoonotic diseases from the list, with how each spreads.",
+   "subcats": [
+    {
+     "id": "bacterial-diseases",
+     "name": "Bacterial diseases",
+     "species": [
+      {
+       "slug": "anthrax",
+       "name": "Anthrax",
+       "facts": {
+        "Transmission": "Direct contact, inhalation, ingestion",
+        "Organism type (as listed)": "Bacterium",
+        "Contagious (as listed)": "Yes"
+       }
+      },
+      {
+       "slug": "botulism",
+       "name": "Botulism",
+       "facts": {
+        "Transmission": "Ingestion and direct contact",
+        "Organism type (as listed)": "Bacterium",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "brucellosis",
+       "name": "Brucellosis",
+       "facts": {
+        "Transmission": "Direct contact, ingestion",
+        "Organism type (as listed)": "Bacterium",
+        "Contagious (as listed)": "Yes"
+       }
+      },
+      {
+       "slug": "tuberculosis",
+       "name": "Tuberculosis",
+       "facts": {
+        "Transmission": "Inhalation, ingestion, direct contact",
+        "Organism type (as listed)": "Mycobacterium",
+        "Contagious (as listed)": "Yes"
+       }
+      }
+     ]
+    },
+    {
+     "id": "viral-diseases",
+     "name": "Viral diseases",
+     "species": [
+      {
+       "slug": "bmc",
+       "name": "BMC",
+       "note": "Abbreviation used as listed; the full name is to be confirmed.",
+       "facts": {
+        "Transmission": "Inhalation and ingestion",
+        "Organism type (as listed)": "Virus",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "foot-and-mouth-disease",
+       "name": "Foot and Mouth Disease",
+       "facts": {
+        "Transmission": "Direct contact, ingestion",
+        "Organism type (as listed)": "Virus",
+        "Contagious (as listed)": "Yes"
+       }
+      },
+      {
+       "slug": "rabies",
+       "name": "Rabies",
+       "facts": {
+        "Transmission": "Vectored",
+        "Organism type (as listed)": "Virus",
+        "Contagious (as listed)": "Yes"
+       }
+      },
+      {
+       "slug": "bse",
+       "name": "BSE",
+       "note": "The list calls the cause a slow virus; the article will check this against current science.",
+       "facts": {
+        "Transmission": "Ingestion",
+        "Organism type (as listed)": "Slow virus",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "covid-19-coronaviruses",
+       "name": "Covid-19 (coronaviruses)",
+       "note": "Listed in the notes but not in the table.",
+       "facts": {
+        "Transmission": "Not given in the table",
+        "Organism type (as listed)": "Virus",
+        "Contagious (as listed)": "Not given"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tick-borne-and-protozoal-diseases",
+     "name": "Tick-borne and protozoal diseases",
+     "species": [
+      {
+       "slug": "babesiosis",
+       "name": "Babesiosis",
+       "facts": {
+        "Transmission": "Vectored",
+        "Organism type (as listed)": "Protozoa",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "corridor-disease",
+       "name": "Corridor Disease",
+       "facts": {
+        "Transmission": "Vectored",
+        "Organism type (as listed)": "Protozoa",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "nagana",
+       "name": "Nagana",
+       "facts": {
+        "Transmission": "Vectored",
+        "Organism type (as listed)": "Protozoa",
+        "Contagious (as listed)": "No"
+       }
+      },
+      {
+       "slug": "heartwater",
+       "name": "Heartwater",
+       "facts": {
+        "Transmission": "Vectored",
+        "Organism type (as listed)": "Rickettsia",
+        "Contagious (as listed)": "No"
+       }
+      }
+     ]
+    },
+    {
+     "id": "parasitic-diseases",
+     "name": "Parasitic diseases",
+     "species": [
+      {
+       "slug": "demodectic-mange",
+       "name": "Demodectic Mange",
+       "facts": {
+        "Transmission": "Direct contact",
+        "Organism type (as listed)": "Mite",
+        "Contagious (as listed)": "Yes"
+       }
+      }
+     ]
+    },
+    {
+     "id": "overview-articles",
+     "name": "Overview articles",
+     "species": [
+      {
+       "slug": "mechanisms-of-infection",
+       "name": "Mechanisms of infection"
+      },
+      {
+       "slug": "zoonotic-diseases",
+       "name": "Zoonotic diseases"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
