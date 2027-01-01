@@ -353,7 +353,7 @@ Abraliopsis atlantica|Atlantic firefly squid|Enoploteuthidae||||L||
 Abraliopsis gilchristi|Gilchrist's firefly squid|Enoploteuthidae||||L||
 Abraliopsis hoylei|Hoyle's enope squid|Enoploteuthidae||||L||
 Abyssothauma psilarosis||Turridae||||L||
-Acanthastrea echinata|purple bullseye|Lobophylliidae|LC|2024||S||
+Acanthastrea echinata|Purple bullseye|Lobophylliidae|LC|2024||S||
 Acanthobasiliola doederleini||Basiliolidae||||L||
 Acanthocephaloides cyrusi||Arhythmacanthidae||||L||
 Acar plicata||Arcidae||||L||
@@ -362,43 +362,43 @@ Acinodrillia amazimba||Turridae||||L||
 Acinodrillia paula||Turridae||||L||
 Acinodrillia viscum||Turridae||||L||
 Acropora abrotanoides||Acroporidae|EN|2024||S||
-Acropora aculeus|bottlebrush acropora|Acroporidae|EN|2024||S||
+Acropora aculeus|Bottlebrush acropora|Acroporidae|EN|2024||S||
 Acropora anthocercis||Acroporidae|EN|2024||S||
 Acropora appressa||Acroporidae||||L||
-Acropora austera|stony coral colonies|Acroporidae|EN|2024||S||
+Acropora austera|Stony coral colonies|Acroporidae|EN|2024||S||
 Acropora branchi||Acroporidae|DD|2024||S||
-Acropora clathrata|table coral|Acroporidae|EN|2024||S||
-Acropora cytherea|tabling acropora|Acroporidae||||L||
+Acropora clathrata|Table coral|Acroporidae|EN|2024||S||
+Acropora cytherea|Tabling acropora|Acroporidae||||L||
 Acropora danai|Pacific elkhorn coral|Acroporidae||||L||
 Acropora digitifera||Acroporidae||||L||
-Acropora divaricata|small polyp stone coral|Acroporidae||||L||
+Acropora divaricata|Small polyp stone coral|Acroporidae||||L||
 Acropora florida|Branch Coral|Acroporidae|EN|2024||S||
 Acropora formosa||Acroporidae||||L||
 Acropora forskali||Acroporidae||||L||
 Acropora glauca||Acroporidae||||L||
-Acropora horrida|blue staghorn|Acroporidae||||L||
+Acropora horrida|Blue staghorn|Acroporidae||||L||
 Acropora humilis|Finger Coral|Acroporidae|EN|2024||S||
 Acropora hyacinthus|Brush Coral|Acroporidae|EN|2024||S||
 Acropora latistella|Staghorn Coral|Acroporidae|EN|2024||S||
-Acropora microphthalma|small staghorn species|Acroporidae||||L||
-Acropora millepora|plate acropora|Acroporidae|EN|2024||S||
+Acropora microphthalma|Small staghorn species|Acroporidae||||L||
+Acropora millepora|Plate acropora|Acroporidae|EN|2024||S||
 Acropora monticulosa||Acroporidae||||L||
 Acropora mossambica||Acroporidae|EN|2024||S||
-Acropora nana|purple nana|Acroporidae||||L||
-Acropora nasuta|branching staghorn coral|Acroporidae|EN|2024||S||
+Acropora nana|Purple nana|Acroporidae||||L||
+Acropora nasuta|Branching staghorn coral|Acroporidae|EN|2024||S||
 Acropora natalensis||Acroporidae|DD|2024||S||
 Acropora retusa||Acroporidae||||L||
 Acropora robusta||Acroporidae|EN|2024||S||
-Acropora secale|purple tipped acropora|Acroporidae||||L||
+Acropora secale|Purple tipped acropora|Acroporidae||||L||
 Acropora sordiensis||Acroporidae|EN|2024||S||
 Acropora tenuis||Acroporidae|EN|2024||S||
 Acropora valida||Acroporidae||||L||
 Acropora variabilis||Acroporidae||||L||
 Actinopyga crassa||Holothuriidae||||L||
-Actinopyga mauritiana|surf redfish|Holothuriidae||||L||
+Actinopyga mauritiana|Surf redfish|Holothuriidae||||L||
 Actinoscyphia plebeia||Actinoscyphiidae||||L||
-Aeolidiella indica|vermillion Japanese aeolis|Aeolidiidae||||L||
-Aequorea aequorea|many-ribbed jellyfish|Aequoreidae||||L||
+Aeolidiella indica|Vermillion Japanese aeolis|Aeolidiidae||||L||
+Aequorea aequorea|Many-ribbed jellyfish|Aequoreidae||||L||
 Aforia multispiralis||Turridae||||L||
 Afrolittorina africana|African periwinkle|Littorinidae||||L||
 Afrolittorina knysnaensis||Littorinidae||||L||
@@ -412,7 +412,7 @@ Aglaura hemistoma||Rhopalonematidae||||L||
 Agnezia capensis||Agneziidae||||L||
 Agnezia glaciata||Agneziidae||||L||
 Agulhasia davidsoni||Chlidonophoridae||||L||
-Akera soluta|solute Akera|Akeridae||||L||
+Akera soluta|Solute Akera|Akeridae||||L||
 Aldisa benguelae||Aldisidae||||L||
 Aldisa trimaculata||Aldisidae|||e|L||
 Alloeocarpa capensis||Styelidae||||L||
@@ -420,26 +420,26 @@ Alloeocarpa loculosa||Styelidae||||L||
 Alveopora allingi||Acroporidae|EN|2024||S||
 Alveopora daedalea||Acroporidae|EN|2024||S||
 Alveopora spongiosa||Acroporidae|VU|2024||S||
-Amathina tricarinata|common amathina|Amathinidae||||L||
+Amathina tricarinata|Common amathina|Amathinidae||||L||
 Ampharete octocirrata||Ampharetidae||||L||
-Amphioctopus marginatus|veined octopus|Octopodidae||||L||
-Amphipholis squamata|dwarf brittle star|Amphiuridae||||L||
-Amphitretus pelagicus|telescope octopod|Amphitretidae||||L||
+Amphioctopus marginatus|Veined octopus|Octopodidae||||L||
+Amphipholis squamata|Dwarf brittle star|Amphiuridae||||L||
+Amphitretus pelagicus|Telescope octopod|Amphitretidae||||L||
 Amphoriscus capsula||Amphoriscidae||||L||
 Anacithara angulicostata||Turridae||||L||
 Anacithara simplex||Turridae||||L||
 Anacithara subrissoina||Turridae||||L||
 Anatoma japonica||Anatomidae||||L||
 Anatoma yaroni||Anatomidae||||L||
-Ancistrocheirus lesueurii|sharpear enope squid|Ancistrocheiridae||||L||
-Anodontia edentula|toothless lucine|Lucinidae||||L||
-Anomastraea irregularis|crisp pillow coral|Coscinaraeidae|LC|2024||S||
+Ancistrocheirus lesueurii|Sharpear enope squid|Ancistrocheiridae||||L||
+Anodontia edentula|Toothless lucine|Lucinidae||||L||
+Anomastraea irregularis|Crisp pillow coral|Coscinaraeidae|LC|2024||S||
 Anomocora marchadi||Caryophylliidae||||L||
 Antalis inflexa||Dentaliidae||||L||
 Anteaeolidiella indica|Indian Ocean aeolid|Aeolidiidae||||L||
 Anthopleura anneae||Actiniidae||||L||
-Anthopleura michaelseni|long-tentacled anemone|Actiniidae||||L||
-Anthothoe chilensis|white stinging anemone|Sagartiidae||||L||
+Anthopleura michaelseni|Long-tentacled anemone|Actiniidae||||L||
+Anthothoe chilensis|White stinging anemone|Sagartiidae||||L||
 Anthothoe stimpsoni||Sagartiidae||||L||
 Antiguraleus galatea||Turridae||||L||
 Antiguraleus morgana||Turridae||||L||
@@ -448,7 +448,7 @@ Antiguraleus perfluans||Turridae||||L||
 Antiguraleus sericeus||Turridae||||L||
 Aphelodoris brunnea||Asteronotidae||||L||
 Apionsoma trichocephalus||Phascolosomatidae||||L||
-Aplidiopsis tubiferus|tubiferus ascidian|Polyclinidae||||L||
+Aplidiopsis tubiferus|Tubiferus ascidian|Polyclinidae||||L||
 Aplidium africanum||Polyclinidae||||L||
 Aplidium agulhaense||Polyclinidae||||L||
 Aplidium circulatum||Polyclinidae||||L||
@@ -456,8 +456,8 @@ Aplidium circumvolutum||Polyclinidae||||L||
 Aplidium colelloides||Polyclinidae||||L||
 Aplidium crustatum||Polyclinidae||||L||
 Aplidium exiguun||Polyclinidae||||L||
-Aplidium flavolineatum|rosette sea squirt|Polyclinidae||||L||
-Aplidium fuegiense|orange ascidian|Polyclinidae||||L||
+Aplidium flavolineatum|Rosette sea squirt|Polyclinidae||||L||
+Aplidium fuegiense|Orange ascidian|Polyclinidae||||L||
 Aplidium galeritum||Polyclinidae||||L||
 Aplidium haesitans||Polyclinidae||||L||
 Aplidium lubricum||Polyclinidae||||L||
@@ -466,16 +466,16 @@ Aplidium monile||Polyclinidae||||L||
 Aplidium pantherinum||Polyclinidae||||L||
 Aplidium retiforme||Polyclinidae||||L||
 Aplidium sarasinorum||Polyclinidae||||L||
-Aplysia dactylomela|black spotted seahare|Aplysiidae||||L||
+Aplysia dactylomela|Black spotted seahare|Aplysiidae||||L||
 Aplysia juliana|Juliana's seahare|Aplysiidae||||L||
-Aplysia oculifera|ocellated sea hare|Aplysiidae||||L||
-Aplysia parvula|little sea hare|Aplysiidae||||L||
+Aplysia oculifera|Ocellated sea hare|Aplysiidae||||L||
+Aplysia parvula|Little sea hare|Aplysiidae||||L||
 Aplysiopsis sinusmensalis||Stiligeridae|||e|L||
-Arca avellana|hazelnut ark|Arcidae||||L||
-Argobuccinum pustulosum|swollen trumpet|Ranellidae||||L||
-Argonauta argo|greater argonaut|Argonautidae||||L||
-Argonauta hians|winged argonaut|Argonautidae||||L||
-Argonauta nodosus|knobbed argonaut|Argonautidae||||L||
+Arca avellana|Hazelnut ark|Arcidae||||L||
+Argobuccinum pustulosum|Swollen trumpet|Ranellidae||||L||
+Argonauta argo|Greater argonaut|Argonautidae||||L||
+Argonauta hians|Winged argonaut|Argonautidae||||L||
+Argonauta nodosus|Knobbed argonaut|Argonautidae||||L||
 Aricidea capensis||Paraonidae||||L||
 Aricidea curviseta||Paraonidae||||L||
 Armina gilchristi||Arminidae||||L||
@@ -486,30 +486,30 @@ Ascidia canaliculata||Ascidiidae||||L||
 Ascidia caudata||Ascidiidae||||L||
 Ascidia challengeri||Ascidiidae||||L||
 Ascidia compta||Ascidiidae||||L||
-Ascidia incrassata|red spotted ascidian|Ascidiidae||||L||
+Ascidia incrassata|Red spotted ascidian|Ascidiidae||||L||
 Ascidia krechi||Ascidiidae||||L||
 Ascidia multitentaculata||Ascidiidae||||L||
 Ascidia stenodes||Ascidiidae||||L||
-Ascidia sydneiensis|yellow-green sea squirt|Ascidiidae||||L||
-Ascidiella aspersa|dirty sea squirt|Ascidiidae||||L||
+Ascidia sydneiensis|Yellow-green sea squirt|Ascidiidae||||L||
+Ascidiella aspersa|Dirty sea squirt|Ascidiidae||||L||
 Ascobulla fischeri||Volvatellidae||||L||
 Aspidosiphon laevis||Aspidosiphonidae||||L||
 Aspidosiphon muelleri||Aspidosiphonidae||||L||
-Assiminea globulus|globular mud snail|Assimineidae||||L||
+Assiminea globulus|Globular mud snail|Assimineidae||||L||
 Asterocarpa humilis||Styelidae||||L||
 Astrea annuligera||Merulinidae|LC|2024||S||
 Astreopora listeri||Acroporidae|EN|2024||S||
-Astreopora myriophthalma|porous star coral|Acroporidae|LC|2024||S||
-Astropecten aranciacus|comb star|Astropectinidae||||L||
-Astropecten polyacanthus|brown spotted combstar|Astropectinidae||||L||
-Astrothorax waitei|waite's snake-star|Gorgonocephalidae||||L||
+Astreopora myriophthalma|Porous star coral|Acroporidae|LC|2024||S||
+Astropecten aranciacus|Comb star|Astropectinidae||||L||
+Astropecten polyacanthus|Brown spotted combstar|Astropectinidae||||L||
+Astrothorax waitei|Waite's snake-star|Gorgonocephalidae||||L||
 Atagema gibba||Archidorididae||||L||
 Atagema rugosa||Archidorididae||||L||
 Atolla chuni||Atollidae||||L||
 Atolla parva||Atollidae||||L||
 Atolla valdiviae||Atollidae||||L||
 Atolla wyvillei|Wyville's crownjelly|Atollidae||||L||
-Atrina pectinata|comb pen shell|Pinnidae||||L||
+Atrina pectinata|Comb pen shell|Pinnidae||||L||
 Atrina saccata||Pinnidae||||L||
 Atriolum marsupialis||Diazonidae||||L||
 Aulacomya ater|Chilean ribbed mussel|Mytilidae||||L||
@@ -518,20 +518,20 @@ Aurelia colpata||Ulmaridae||||L||
 Aurelia solida||Ulmaridae||||L||
 Austropusilla simoniana||Turridae||||L||
 Austrorossia enigmatica||Sepiolidae||||L||
-Austrorossia mastigophora|whip-bearing bobtail|Sepiolidae||||L||
+Austrorossia mastigophora|Whip-bearing bobtail|Sepiolidae||||L||
 Autolytus bondei||Syllidae||||L||
 Baeolidia palythoae||Aeolidiidae||||L||
 Balanoglossus australiensis||Ptychoderidae||||L||
 Balanoglossus capensis||Ptychoderidae||||L||
 Balanoglossus natalensis||Ptychoderidae||||L||
 Balanoglossus stephensoni||Ptychoderidae||||L||
-Balanophyllia bonaespei|small cup coral|Dendrophylliidae||||L||
+Balanophyllia bonaespei|Small cup coral|Dendrophylliidae||||L||
 Balanophyllia capensis||Dendrophylliidae||||L||
 Balanophyllia diademata||Dendrophylliidae||||L||
 Balanophyllia diffusa||Dendrophylliidae||||L||
 Balanophyllia ponderosa||Dendrophylliidae||||L||
 Balanophyllia stimpsonii||Dendrophylliidae||||L||
-Bankia carinata|shipworm|Teredinidae||||L||
+Bankia carinata|Shipworm|Teredinidae||||L||
 Bankia martensi||Teredinidae||||L||
 Barentsia discreta||Pedicellinidae||||L||
 Bathothauma lyromma|Lyre cranch squid|Cranchiidae||||L||
@@ -551,63 +551,63 @@ Benthoctopus berryi||Octopodidae||||L||
 Berghia chaka||Aeolidiidae||||L||
 Beroe mitrata||Beroidae||||L||
 Berthelinia schlumbergeri||Juliidae||||L||
-Berthella plumula|yellow plumed sea slug|Pleurobranchidae||||L||
-Berthella stellata|starry berthella|Pleurobranchidae||||L||
+Berthella plumula|Yellow plumed sea slug|Pleurobranchidae||||L||
+Berthella stellata|Starry berthella|Pleurobranchidae||||L||
 Berthella tupala||Pleurobranchidae||||L||
-Berthellina citrina|orange gumdrop|Pleurobranchidae||||L||
+Berthellina citrina|Orange gumdrop|Pleurobranchidae||||L||
 Bitectipora rostrata||Bitectiporidae||||L||
 Blastomussa merleti||Plerogyridae|LC|2024||S||
 Bolitaena massyae||Bolitaenidae||||L||
-Bolitaena pygmaea|pygmy pelagic octopod|Bolitaenidae||||L||
+Bolitaena pygmaea|Pygmy pelagic octopod|Bolitaenidae||||L||
 Bolocera kerguelensis||Actiniidae||||L||
 Boltenia africana||Pyuridae||||L||
 Bornella adamsi||Bornellidae||||L||
-Bornella anguilla|snakey bornella|Bornellidae||||L||
+Bornella anguilla|Snakey bornella|Bornellidae||||L||
 Botryllus anceps||Styelidae||||L||
 Botryllus anomalus||Styelidae||||L||
-Botryllus closionis|fenced ascidian|Styelidae||||L||
-Botryllus elegans|seaweed ascidian|Styelidae||||L||
+Botryllus closionis|Fenced ascidian|Styelidae||||L||
+Botryllus elegans|Seaweed ascidian|Styelidae||||L||
 Botryllus giganteum||Styelidae||||L||
 Botryllus gregalis||Styelidae||||L||
 Botryllus maeandrius||Styelidae||||L||
-Botryllus magnicoecus|star ascidian|Styelidae||||L||
+Botryllus magnicoecus|Star ascidian|Styelidae||||L||
 Botryllus meandrius||Styelidae||||L||
 Botryllus mortensi||Styelidae||||L||
 Botryllus niger||Styelidae||||L||
-Botryllus schlosseri|golden star tunicate|Styelidae||||L||
+Botryllus schlosseri|Golden star tunicate|Styelidae||||L||
 Bougainvillia macloviana||Bougainvilliidae||||L||
-Brachioteuthis picta|arm squid|Brachioteuthidae||||L||
-Brachioteuthis riisei|common arm squid|Brachioteuthidae||||L||
+Brachioteuthis picta|Arm squid|Brachioteuthidae||||L||
+Brachioteuthis riisei|Common arm squid|Brachioteuthidae||||L||
 Branchiomma nigromaculata||Sabellidae||||L||
 Branchiostoma capense||Branchiostomidae||||L||
 Buchema dichroma||Turridae||||L||
-Bufonaria crumena|purse frog shell|Bursidae||||L||
-Bulbaeolidia alba|white aeolid|Aeolidiidae||||L||
+Bufonaria crumena|Purse frog shell|Bursidae||||L||
+Bulbaeolidia alba|White aeolid|Aeolidiidae||||L||
 Bulla ampulla|Pacific blue snail|Bullidae||||L||
-Bulla vernicosa|jujube bulla|Bullidae||||L||
-Bullia callosa|callused bullia|Nassariidae||||L||
+Bulla vernicosa|Jujube bulla|Bullidae||||L||
+Bullia callosa|Callused bullia|Nassariidae||||L||
 Bullia digitalis|Finger Plough Shell|Nassariidae|LC|2025||S||
 Bullia mozambicensis||Nassariidae|LC|2025||S||
 Bullia natalensis||Nassariidae|LC|2025||S||
 Bullia rhodostoma|Smooth Plough Shell|Nassariidae|LC|2025|e|S||
-Bunodosoma capensis|knobbly anemone|Actiniidae||||L||
+Bunodosoma capensis|Knobbly anemone|Actiniidae||||L||
 Bursa granularis|Cuba frogsnail|Bursidae||||L||
 Bursa rhodostoma|St. Thomas frogsnail|Bursidae||||L||
-Bursatella leachii|ragged seahare|Notarchidae||||L||
+Bursatella leachii|Ragged seahare|Notarchidae||||L||
 Bursina nobilis||Bursidae||||L||
 Cadulus platei||Gadilidae||||L||
 Calcatodrillia chamaeleon||Turridae||||L||
 Calcatodrillia hololeukos||Turridae||||L||
 Calliotropis infundibulum||Trochidae||||L||
-Callistoctopus macropus|white-spotted octopus|Octopodidae||||L||
+Callistoctopus macropus|White-spotted octopus|Octopodidae||||L||
 Callochiton jeareyae||Callochitonidae||||L||
 Calycopsis bigelowi||Bythotiaridae||||L||
 Calycopsis chuni||Bythotiaridae||||L||
 Calycopsis typa||Bythotiaridae||||L||
 Capitella capitata||Capitellidae||||L||
-Cardita variegata|rectangular false cockle|Carditidae||||L||
+Cardita variegata|Rectangular false cockle|Carditidae||||L||
 Carybdea branchi||Carybdeidae||||L||
-Caryophyllia ambrosia|horn stony coral|Caryophylliidae||||L||
+Caryophyllia ambrosia|Horn stony coral|Caryophylliidae||||L||
 Caryophyllia communis||Caryophylliidae||||L||
 Caryophyllia grandis||Caryophylliidae||||L||
 Caryophyllia grayi||Caryophylliidae||||L||
@@ -615,50 +615,50 @@ Caryophyllia rugosa||Caryophylliidae||||L||
 Caryophyllia sarsiae||Caryophylliidae||||L||
 Casmaria ponderosa|Atlantic casmaria|Cassidae||||L||
 Catriona casha||Tergipedidae|||e|L||
-Catriona columbiana|red-tentacle cuthona|Tergipedidae||||L||
+Catriona columbiana|Red-tentacle cuthona|Tergipedidae||||L||
 Cephalodiscus gilchristi||Cephalodiscidae||||L||
-Cephea cephea|crowned jellyfish|Cepheidae||||L||
+Cephea cephea|Crowned jellyfish|Cepheidae||||L||
 Ceratonereis costae||Nereididae||||L||
 Ceratophyllidia africana||Phyllidiidae||||L||
 Cerebratulus fuscus||Lineidae||||L||
-Cerithidea decollata|truncated mangrove snail|Potamididae||||L||
-Cerithium atromarginatum|black lipped cerith|Cerithiidae||||L||
-Cerithium citrinum|yellow cerith|Cerithiidae||||L||
+Cerithidea decollata|Truncated mangrove snail|Potamididae||||L||
+Cerithium atromarginatum|Black lipped cerith|Cerithiidae||||L||
+Cerithium citrinum|Yellow cerith|Cerithiidae||||L||
 Cerithium columna||Cerithiidae||||L||
 Cerithium dialeucum||Cerithiidae||||L||
-Cerithium echinatum|spinose cerith|Cerithiidae||||L||
+Cerithium echinatum|Spinose cerith|Cerithiidae||||L||
 Cerithium nesioticum||Cerithiidae||||L||
 Cerithium punctatum||Cerithiidae||||L||
 Ceritoturris nataliae||Turridae||||L||
 Chaetopleura papilio||Callochitonidae||||L||
 Chaperiopsis cristata||Chaperiidae||||L||
-Chelidonura fulvipunctata|white-speckled chelidonura|Aglajidae||||L||
-Chelidonura hirundinina|swallowtail aglaja|Aglajidae||||L||
-Chicoreus ramosus|ramose murex|Muricidae||||L||
+Chelidonura fulvipunctata|White-speckled chelidonura|Aglajidae||||L||
+Chelidonura hirundinina|Swallowtail aglaja|Aglajidae||||L||
+Chicoreus ramosus|Ramose murex|Muricidae||||L||
 Chiridota rigida||Chiridotidae||||L||
 Chirodropus gorilla||Chirodropidae||||L||
 Chlamys coruscans||Pectinidae||||L||
 Choromytilus meridionalis||Mytilidae||||L||
 Chromodoris africana|African Chromodoris|Chromodorididae||||L||
 Chromodoris alderi||Chromodorididae||||L||
-Chromodoris annulata|polka-dot chromodorid|Chromodorididae||||L||
-Chromodoris geometrica|geometric Chromodoris|Chromodorididae||||L||
+Chromodoris annulata|Polka-dot chromodorid|Chromodorididae||||L||
+Chromodoris geometrica|Geometric Chromodoris|Chromodorididae||||L||
 Chromodoris hamiltoni||Chromodorididae||||L||
 Chromodoris inopinata||Chromodorididae||||L||
 Chromodoris sinensis|Chinese Chromodoris|Chromodorididae||||L||
-Chromodoris vicina|gaudy chromodorid|Chromodorididae||||L||
+Chromodoris vicina|Gaudy chromodorid|Chromodorididae||||L||
 Chrysaora fulgida||Pelagiidae||||L||
 Chtenopteryx sicula|Sicilian comb-finned squid|Chtenopterygidae||||L||
-Ciona intestinalis|sea vase|Cionidae||||L||
+Ciona intestinalis|Sea vase|Cionidae||||L||
 Cirrhipathes rumphii||Antipathidae||||L||
 Cirrophorus branchiatus||Paraonidae||||L||
 Citharomangelia africana||Turridae||||L||
-Cladocora arbuscula|tube coral|Caryophylliidae||||L||
+Cladocora arbuscula|Tube coral|Caryophylliidae||||L||
 Clavatula halistrepta||Turridae||||L||
 Clavatula helena||Turridae||||L||
 Clavatula taxea||Turridae||||L||
 Clavatula tripartita||Turridae||||L||
-Clavelina lepadiformis|light-bulb ascidian|Clavelinidae||||L||
+Clavelina lepadiformis|Light-bulb ascidian|Clavelinidae||||L||
 Clavelina roseola||Clavelinidae||||L||
 Clavelina steenbrasensis||Clavelinidae||||L||
 Clionella bornii||Turridae||||L||
@@ -669,12 +669,12 @@ Clionella liltvedi||Turridae||||L||
 Clionella lobatopsis||Turridae||||L||
 Clionella rosaria||Turridae||||L||
 Clionella semicostata||Turridae||||L||
-Clionella sinuatum|ribbed turrid|Turridae||||L||
+Clionella sinuatum|Ribbed turrid|Turridae||||L||
 Clionella striolata||Turridae||||L||
 Clionella subcontracta||Turridae||||L||
 Clionella subventricosa||Turridae||||L||
 Clionella vilma||Turridae||||L||
-Clypeomorus bifasciata|morus cerith|Cerithiidae||||L||
+Clypeomorus bifasciata|Morus cerith|Cerithiidae||||L||
 Cnemidocarpa asymmetra||Styelidae||||L||
 Cnemidocarpa bythia||Styelidae||||L||
 Cnemidocarpa digonas||Styelidae||||L||
@@ -706,27 +706,27 @@ Conus mozambicus||Conidae||||L||
 Conus natalis||Conidae||||L||
 Conus nielsenae||Conidae||||L||
 Conus pictus||Conidae||||L||
-Conus striatus|striated cone|Conidae||||L||
+Conus striatus|Striated cone|Conidae||||L||
 Conus tinianus||Conidae||||L||
 Conus typhon||Conidae||||L||
 Conus visagenus||Conidae||||L||
 Conus wakayamaensis||Conidae||||L||
-Corella eumyota|sea clog|Corellidae||||L||
+Corella eumyota|Sea clog|Corellidae||||L||
 Coronaster volsellatus||Asteriidae||||L||
 Coscinaraea columna||Siderastreidae||||L||
 Coscinaraea monile||Coscinaraeidae|LC|2024||S||
 Coscinasterias muricata||Asteriidae||||L||
 Cossura dayi||Cossuridae||||L||
-Cranchia scabra|rough cranch squid|Cranchiidae||||L||
-Craspedacusta sowerbii|freshwater jellyfish|Olindiidae|||i|L||
+Cranchia scabra|Rough cranch squid|Cranchiidae||||L||
+Craspedacusta sowerbii|Freshwater jellyfish|Olindiidae|||i|L||
 Crassiclava balteata||Turridae||||L||
 Crassiclava layardi||Turridae||||L||
 Crassiclava omia||Turridae||||L||
-Crassostrea gigas|giant cupped oyster|Ostreidae|||i|L||
-Cratena capensis|white-tipped nudibranch|Facelinidae||||L||
-Cratena simba|simba cratena|Facelinidae||||L||
-Crepidula goreensis|goree slippers shell|Calyptraeidae||||L||
-Creseis acicula|straight needle-pteropod|Cavoliniidae||||L||
+Crassostrea gigas|Giant cupped oyster|Ostreidae|||i|L||
+Cratena capensis|White-tipped nudibranch|Facelinidae||||L||
+Cratena simba|Simba cratena|Facelinidae||||L||
+Crepidula goreensis|Goree slippers shell|Calyptraeidae||||L||
+Creseis acicula|Straight needle-pteropod|Cavoliniidae||||L||
 Cryptopecten bullatus||Pectinidae||||L||
 Cryptopecten nux||Pectinidae||||L||
 Cryptopora boettgeri||Cryptoporidae||||L||
@@ -744,20 +744,20 @@ Cyanea annasethe||Cyaneidae||||L||
 Cycloseris costulata||Fungiidae|LC|2024||S||
 Cycloseris cyclolites||Fungiidae|LC|2024||S||
 Cycloseris distorta|Distorted Mushroom Coral|Fungiidae|LC|2024||S||
-Cyerce nigricans|black and gold sap sucking slug|Caliphyllidae||||L||
+Cyerce nigricans|Black and gold sap sucking slug|Caliphyllidae||||L||
 Cylichna tubulosa||Cylichnidae|||e|L||
-Cymatium pileare|common hairy triton|Ranellidae||||L||
+Cymatium pileare|Common hairy triton|Ranellidae||||L||
 Cymbula compressa||Patellidae||||L||
-Cymbula granatina|granite limpet|Patellidae||||L||
-Cymbula miniata|pink-rayed limpet|Patellidae||||L||
-Cymbula oculus|goat's eye limpet|Patellidae||||L||
+Cymbula granatina|Granite limpet|Patellidae||||L||
+Cymbula miniata|Pink-rayed limpet|Patellidae||||L||
+Cymbula oculus|Goat's eye limpet|Patellidae||||L||
 Cyphastrea chalcidicum||Merulinidae|LC|2024||S||
 Cypraea arabica|Arabian cowrie|Cypraeidae||||L||
-Cypraea caputserpentis|serpent's head cowrie|Cypraeidae||||L||
+Cypraea caputserpentis|Serpent's head cowrie|Cypraeidae||||L||
 Cypraea carneola|Carnelian cowrie|Cypraeidae||||L||
-Cypraea erosa|eroded cowrie|Cypraeidae||||L||
-Cypraea moneta|money cowrie|Cypraeidae||||L||
-Cypraea tigris|tiger cowrie|Cypraeidae||||L||
+Cypraea erosa|Eroded cowrie|Cypraeidae||||L||
+Cypraea moneta|Money cowrie|Cypraeidae||||L||
+Cypraea tigris|Tiger cowrie|Cypraeidae||||L||
 Cypraeovula capensis||Cypraeidae||||L||
 Cypraeovula castanea||Cypraeidae||||L||
 Cypraeovula cohenae||Cypraeidae||||L||
@@ -775,22 +775,22 @@ Cythara amplexa||Turridae||||L||
 Daphnella alfredensis||Turridae||||L||
 Daphnella recifensis||Turridae||||L||
 Deepstaria enigmatica||Ulmaridae||||L||
-Delectopecten vitreus|vitreous scallop|Pectinidae||||L||
+Delectopecten vitreus|Vitreous scallop|Pectinidae||||L||
 Deltocyathus rotulus||Caryophylliidae||||L||
 Dendrodoris caesia||Dendrodorididae||||L||
 Dendrodoris denisoni|Denison's dorid|Dendrodorididae||||L||
-Dendrodoris nigra|black dendrodoris|Dendrodorididae||||L||
+Dendrodoris nigra|Black dendrodoris|Dendrodorididae||||L||
 Dendrophyllia cladonia||Dendrophylliidae||||L||
 Dendrophyllia dilatata||Dendrophylliidae||||L||
-Dentalium regulare|regular tusk shell|Dentaliidae||||L||
+Dentalium regulare|Regular tusk shell|Dentaliidae||||L||
 Dentalium strigatum||Dentaliidae||||L||
 Depastromorpha africana||Depastridae||||L||
-Desmophyllum dianthus|cockscomb cup coral|Caryophylliidae||||L||
-Desmophyllum pertusum|spider hazards|Caryophylliidae||||L||
-Diadema savignyi|savigny's long-spine sea urchin|Diadematidae||||L||
+Desmophyllum dianthus|Cockscomb cup coral|Caryophylliidae||||L||
+Desmophyllum pertusum|Spider hazards|Caryophylliidae||||L||
+Diadema savignyi|Savigny's long-spine sea urchin|Diadematidae||||L||
 Didemnum aures||Didemnidae||||L||
 Didemnum brevioris||Didemnidae||||L||
-Didemnum candidum|white didemnid|Didemnidae||||L||
+Didemnum candidum|White didemnid|Didemnidae||||L||
 Didemnum epikelp||Didemnidae||||L||
 Didemnum globiferum||Didemnidae||||L||
 Didemnum grande||Didemnidae||||L||
@@ -800,16 +800,16 @@ Didemnum magnilarvum||Didemnidae||||L||
 Didemnum membranaceum||Didemnidae||||L||
 Didemnum mesembrinum||Didemnidae||||L||
 Didemnum millari||Didemnidae||||L||
-Didemnum molle|green urn ascidian|Didemnidae||||L||
-Didemnum moseleyi|white colonial tunicate|Didemnidae||||L||
-Didemnum obscurum|orange lattice ascidian|Didemnidae||||L||
+Didemnum molle|Green urn ascidian|Didemnidae||||L||
+Didemnum moseleyi|White colonial tunicate|Didemnidae||||L||
+Didemnum obscurum|Orange lattice ascidian|Didemnidae||||L||
 Didemnum psammatodes||Didemnidae||||L||
 Didemnum rodriguesi||Didemnidae||||L||
 Didemnum stilense||Didemnidae||||L||
 Didemnum velans||Didemnidae||||L||
-Diopatra neapolitana|solitary tube worm|Onuphidae||||L||
-Diplopteraster multipes|pincushion star|Pterasteridae||||L||
-Diplosoma listerianum|gray encrusting compound tunicate|Didemnidae||||L||
+Diopatra neapolitana|Solitary tube worm|Onuphidae||||L||
+Diplopteraster multipes|Pincushion star|Pterasteridae||||L||
+Diplosoma listerianum|Gray encrusting compound tunicate|Didemnidae||||L||
 Diplosoma macdonaldi||Didemnidae||||L||
 Diplosoma modestum||Didemnidae||||L||
 Diplosoma virens||Didemnidae||||L||
@@ -820,23 +820,23 @@ Dipsastraea pallida||Merulinidae|LC|2024||S||
 Dipsastraea rotumana||Merulinidae|LC|2024||S||
 Dipsastraea speciosa||Merulinidae|LC|2024||S||
 Discinisca tenuis||Discinidae||||L||
-Discoteuthis discus|rounded disc-fin squid|Cycloteuthidae||||L||
+Discoteuthis discus|Rounded disc-fin squid|Cycloteuthidae||||L||
 Distaplia capensis||Holozoidae||||L||
 Distaplia domuncula||Holozoidae||||L||
 Distaplia durbanensis||Holozoidae||||L||
 Distaplia skoogi||Holozoidae||||L||
 Distomus antiborealis||Styelidae||||L||
-Distorsio anus|common distorsio|Personidae||||L||
-Distorsio perdistorta|hunchback distorsio|Personidae||||L||
-Dolabella auricularia|shoulderblade sea cat|Aplysiidae||||L||
+Distorsio anus|Common distorsio|Personidae||||L||
+Distorsio perdistorta|Hunchback distorsio|Personidae||||L||
+Dolabella auricularia|Shoulderblade sea cat|Aplysiidae||||L||
 Donax serra|White Mussel|Donacidae|EN|2025||S||
 Donax sordidus||Donacidae||||L||
-Doriopsilla miniata|scribbled nudibranch|Dendrodorididae||||L||
-Doriopsis pecten|blue doriopsis|Dendrodorididae||||L||
-Doriprismatica atromarginata|black-margined nudibranch|Chromodorididae||||L||
-Doris granulosa|glandular dorid|Dorididae||||L||
-Doris verrucosa|sponge slug|Dorididae||||L||
-Doto coronata|crown doto|Dotoidae||||L||
+Doriopsilla miniata|Scribbled nudibranch|Dendrodorididae||||L||
+Doriopsis pecten|Blue doriopsis|Dendrodorididae||||L||
+Doriprismatica atromarginata|Black-margined nudibranch|Chromodorididae||||L||
+Doris granulosa|Glandular dorid|Dorididae||||L||
+Doris verrucosa|Sponge slug|Dorididae||||L||
+Doto coronata|Crown doto|Dotoidae||||L||
 Doto pinnatifida||Dotoidae||||L||
 Doto rosea||Dotoidae||||L||
 Drillia armilla||Drilliidae||||L||
@@ -852,7 +852,7 @@ Drillia macilenta||Drilliidae||||L||
 Drillia spirostachys||Drilliidae||||L||
 Drilonereis monroi||Oenonidae||||L||
 Duncanopsammia peltata||Dendrophylliidae|LC|2024||S||
-Echinocardium cordatum|cardiac sea potato|Loveniidae||||L||
+Echinocardium cordatum|Cardiac sea potato|Loveniidae||||L||
 Echinoderes coulli||Echinoderidae||||L||
 Echinoderes maxwelli||Echinoderidae||||L||
 Echinolittorina natalensis||Littorinidae||||L||
@@ -863,18 +863,18 @@ Ecionemia baculifera||Ancorinidae||||L||
 Ecteinascidia hedwigiae||Perophoridae||||L||
 Ecteinascidia modesta||Perophoridae||||L||
 Ecteinascidia thurstoni||Perophoridae||||L||
-Eledone schultzei|brush-tip octopod|Octopodidae||||L||
+Eledone schultzei|Brush-tip octopod|Octopodidae||||L||
 Eledone thysanophora||Octopodidae||||L||
 Elysia halimedae||Elysiidae||||L||
 Elysia livida||Elysiidae||||L||
 Elysia marginata||Elysiidae||||L||
 Elysia moebii||Elysiidae||||L||
-Elysia ornata|ornate elysia|Elysiidae||||L||
+Elysia ornata|Ornate elysia|Elysiidae||||L||
 Elysia rufescens||Elysiidae||||L||
-Elysia vatae|sap-sucking slug|Elysiidae||||L||
+Elysia vatae|Sap-sucking slug|Elysiidae||||L||
 Elysia virgata||Elysiidae||||L||
-Elysia viridis|green elysia|Elysiidae||||L||
-Embletonia gracilis|graceful aeolid|Tergipedidae||||L||
+Elysia viridis|Green elysia|Elysiidae||||L||
+Embletonia gracilis|Graceful aeolid|Tergipedidae||||L||
 Endopachys grayi||Dendrophylliidae||||L||
 Entalina subterlineata||Entalinidae||||L||
 Enteroctopus magnificus|Southern giant octopus|Octopodidae||||L||
@@ -884,7 +884,7 @@ Erosaria citrina||Cypraeidae||||L||
 Errina capensis||Stylasteridae||||L||
 Erronea barclayi||Cypraeidae||||L||
 Ethalia carneolata||Trochidae||||L||
-Euapta godeffroyi|sticky snake sea cucumber|Synaptidae||||L||
+Euapta godeffroyi|Sticky snake sea cucumber|Synaptidae||||L||
 Eucithara abakcheutos||Turridae||||L||
 Eucithara macteola||Turridae||||L||
 Eucithara marerosa||Turridae||||L||
@@ -909,7 +909,7 @@ Eugyra kerguelenensis||Molgulidae||||L||
 Eugyra macrenteron||Molgulidae||||L||
 Eugyrioides myodes||Molgulidae||||L||
 Euherdmania divida||Euherdmanniidae||||L||
-Eunice aphroditois|bobbit worm|Eunicidae||||L||
+Eunice aphroditois|Bobbit worm|Eunicidae||||L||
 Euphysora annulata||Tubulariidae||||L||
 Euphysora furcata||Tubulariidae||||L||
 Eusynstyela tincta||Styelidae||||L||
@@ -918,9 +918,9 @@ Exogone clavator||Syllidae||||L||
 Facelina olivacea||Facelinidae||||L||
 Falcidens nontargatus||Falcidentidae||||L||
 Famelica bitrudis||Turridae||||L||
-Favia favus|head coral|Faviidae||||L||
+Favia favus|Head coral|Faviidae||||L||
 Favia matthaii||Faviidae||||L||
-Favia speciosa|larger knob coral|Faviidae||||L||
+Favia speciosa|Larger knob coral|Faviidae||||L||
 Favia stelligera||Faviidae||||L||
 Favites abdita||Merulinidae|LC|2024||S||
 Favites chinensis||Merulinidae|LC|2024||S||
@@ -931,10 +931,10 @@ Favites pentagona||Merulinidae|LC|2024||S||
 Favites peresi||Faviidae||||L||
 Favorinus ghanensis||Facelinidae||||L||
 Favorinus japonicus|Japanese favorinus|Facelinidae||||L||
-Ficus subintermedia|underlined fig shell|Ficidae||||L||
+Ficus subintermedia|Underlined fig shell|Ficidae||||L||
 Filellum antarcticum||Lafoeidae||||L||
-Filippovia knipovitchi|smooth hooked squid|Onychoteuthidae||||L||
-Fiona pinnata|fiona|Fionidae||||L||
+Filippovia knipovitchi|Smooth hooked squid|Onychoteuthidae||||L||
+Fiona pinnata|Fiona|Fionidae||||L||
 Fissidentalium candidum||Dentaliidae||||L||
 Fissidentalium eualdes||Dentaliidae||||L||
 Fissidentalium exasperatum||Dentaliidae||||L||
@@ -945,17 +945,17 @@ Flabellina funeka||Flabellinidae||||L||
 Flabellum apertum||Flabellidae||||L||
 Fromia indica|Indian sea star|Goniasteridae||||L||
 Fulvia aperta||Cardiidae||||L||
-Fulvia papyracea|paper cockle|Cardiidae||||L||
+Fulvia papyracea|Paper cockle|Cardiidae||||L||
 Funa asra||Turridae||||L||
 Funa laterculoides||Turridae||||L||
 Fungiacyathus stephanus||Fungiacyathidae||||L||
 Fungulus perlucidus||Molgulidae||||L||
 Fustiaria engischista||Fustiariidae||||L||
 Gadila clavata||Gadilidae||||L||
-Gafrarium divaricatum|forked venus|Veneridae||||L||
-Gafrarium pectinatum|comb venus|Veneridae||||L||
+Gafrarium divaricatum|Forked venus|Veneridae||||L||
+Gafrarium pectinatum|Comb venus|Veneridae||||L||
 Galaxea fascicularis||Euphylliidae|LC|2024||S||
-Gardineroseris planulata|honeycomb coral|Agariciidae|LC|2024||S||
+Gardineroseris planulata|Honeycomb coral|Agariciidae|LC|2024||S||
 Gastropteron alboaurantium||Gastropteridae|||e|L||
 Gastropteron flavobrunneum||Gastropteridae||||L||
 Geitodoris capensis||Discodorididae||||L||
@@ -965,18 +965,18 @@ Gemmula lobata||Turridae||||L||
 Gemmula webberae||Turridae||||L||
 Geodia labyrinthica||Geodiidae||||L||
 Gingicithara maraisi||Turridae||||L||
-Glaucus atlanticus|blue glaucus|Glaucidae||||L||
+Glaucus atlanticus|Blue glaucus|Glaucidae||||L||
 Glorichlamys elegantissima||Pectinidae||||L||
-Godiva quadricolor|four-colour nudibranch|Facelinidae||||L||
-Golfingia capensis|common peanut worm|Golfingiidae||||L||
+Godiva quadricolor|Four-colour nudibranch|Facelinidae||||L||
+Golfingia capensis|Common peanut worm|Golfingiidae||||L||
 Golfingia flagrifera||Golfingiidae||||L||
-Golfingia margaritacea|peanut worm|Golfingiidae||||L||
+Golfingia margaritacea|Peanut worm|Golfingiidae||||L||
 Golfingia muricaudata||Golfingiidae||||L||
 Goniastrea edwardsi|Lesser Star Coral|Merulinidae|LC|2024||S||
 Goniastrea pectinata||Merulinidae|LC|2024||S||
 Goniastrea retiformis||Merulinidae|LC|2024||S||
 Goniastrea stelligera||Merulinidae|LC|2024||S||
-Goniocorella dumosa|bushy hard coral|Caryophylliidae||||L||
+Goniocorella dumosa|Bushy hard coral|Caryophylliidae||||L||
 Goniodoris castanea||Goniodorididae||||L||
 Goniodoris mercurialis||Goniodorididae||||L||
 Goniopora djiboutiensis||Poritidae|LC|2024||S||
@@ -994,8 +994,8 @@ Gymnobela chrysopelex||Conidae||||L||
 Gymnobela dagama||Conidae||||L||
 Gymnobela glaucocreas||Conidae||||L||
 Gymnobela verecunda||Conidae||||L||
-Gymnodoris alba|orange-spotted Gymnodoris|Gymnodorididae||||L||
-Gymnodoris inornata|inornate Gymnodoris|Gymnodorididae||||L||
+Gymnodoris alba|Orange-spotted Gymnodoris|Gymnodorididae||||L||
+Gymnodoris inornata|Inornate Gymnodoris|Gymnodorididae||||L||
 Gymnodoris okinawae|Okinawa Gymnodoris|Gymnodorididae||||L||
 Gynandrocarpa lacerta||Styelidae||||L||
 Gynandrocarpa placenta||Styelidae||||L||
@@ -1006,29 +1006,29 @@ Gyropora africana||Stylasteridae||||L||
 Gyrosmilia interrupta||Euphylliidae|LC|2024||S||
 Haedropleura ima||Turridae||||L||
 Haedropleura summa||Turridae||||L||
-Halgerda formosa|beautiful Halgerda|Dorididae||||L||
+Halgerda formosa|Beautiful Halgerda|Dorididae||||L||
 Halgerda punctata||Dorididae||||L||
 Halgerda wasinensis||Dorididae||||L||
 Haliotis midae|Perlemoen|Haliotidae|EN|2025|e|S||
-Haliotis parva|spiral-ridged siffie|Haliotidae||||L||
+Haliotis parva|Spiral-ridged siffie|Haliotidae||||L||
 Haliotis queketti||Haliotidae||||L||
-Haliotis rufescens|red abalone|Haliotidae|||i|L||
-Haliotis spadicea|venus ear|Haliotidae||||L||
+Haliotis rufescens|Red abalone|Haliotidae|||i|L||
+Haliotis spadicea|Venus ear|Haliotidae||||L||
 Haliotis speciosa||Haliotidae||||L||
-Haliphron atlanticus|gelatinous giant octopod|Alloposidae||||L||
+Haliphron atlanticus|Gelatinous giant octopod|Alloposidae||||L||
 Haliscera conica||Halicreatidae||||L||
 Haliscera racovitzae||Halicreatidae||||L||
 Halocynthia spinosa||Pyuridae||||L||
 Halopteris constricta||Halopterididae||||L||
-Haminoea alfredensis|green bubble shell|Haminoeidae||||L||
+Haminoea alfredensis|Green bubble shell|Haminoeidae||||L||
 Haminoea natalensis||Haminoeidae||||L||
 Harmothoe dictyophora||Polynoidae||||L||
-Harmothoe extenuata|yellow and brown scaleworm|Polynoidae||||L||
+Harmothoe extenuata|Yellow and brown scaleworm|Polynoidae||||L||
 Harmothoe gilchristi||Polynoidae||||L||
-Harpa harpa|true harp|Harpidae||||L||
-Harpa major|major harp|Harpidae||||L||
+Harpa harpa|True harp|Harpidae||||L||
+Harpa major|Major harp|Harpidae||||L||
 Hartmeyeria bouilloni||Pyuridae||||L||
-Helcion concolor|variable limpet|Patellidae||||L||
+Helcion concolor|Variable limpet|Patellidae||||L||
 Helcion dunkeri||Patellidae||||L||
 Helcion pruinosus||Patellidae||||L||
 Heliacus africanus||Architectonicidae||||L||
@@ -1045,20 +1045,20 @@ Hexabranchus sanguineus|Spanish dancer|Hexabranchidae||||L||
 Higginsia massalis||Heteroxyidae||||L||
 Himantozoum sinuosum||Bugulidae||||L||
 Hincksella immersa||Syntheciidae||||L||
-Hipponix conicus|conic cup-and-saucer|Hipponicidae||||L||
+Hipponix conicus|Conic cup-and-saucer|Hipponicidae||||L||
 Histioteuthis corona||Histioteuthidae||||L||
 Histioteuthis miranda||Histioteuthidae||||L||
-Holothuria cinerascens|tufted sea cucumber|Holothuriidae||||L||
+Holothuria cinerascens|Tufted sea cucumber|Holothuriidae||||L||
 Holothuria coronopertusa||Holothuriidae||||L||
 Holothuria duoturriforma||Holothuriidae||||L||
-Holothuria flavomaculata|red snakefish|Holothuriidae||||L||
+Holothuria flavomaculata|Red snakefish|Holothuriidae||||L||
 Holothuria martensii||Holothuriidae||||L||
 Holothuria tuberculata||Holothuriidae||||L||
 Holothuria vemae||Holothuriidae||||L||
 Horastrea indica||Coscinaraeidae|LC|2024||S||
 Hyboscolex longiseta||Scalibregmatidae||||L||
-Hydatina amplustre|pink bubble|Aplustridae||||L||
-Hydatina physis|brown-line paperbubble|Aplustridae||||L||
+Hydatina amplustre|Pink bubble|Aplustridae||||L||
+Hydatina physis|Brown-line paperbubble|Aplustridae||||L||
 Hydnophora exesa||Merulinidae|LC|2024||S||
 Hydnophora microconos||Merulinidae|LC|2024||S||
 Hydroides dipoma||Serpulidae||||L||
@@ -1067,10 +1067,10 @@ Hypodistoma deerratum||Holozoidae||||L||
 Hypodistoma vastum||Holozoidae||||L||
 Hypselodoris capensis|Cape dorid|Chromodorididae||||L||
 Hypselodoris carnea||Chromodorididae||||L||
-Hypselodoris infucata|painted nudibranch|Chromodorididae||||L||
+Hypselodoris infucata|Painted nudibranch|Chromodorididae||||L||
 Hypselodoris kanga|Kanga nudibranch|Chromodorididae||||L||
 Hypselodoris maridadilus||Chromodorididae||||L||
-Hypselodoris obscura|obscure hypselodoris|Chromodorididae||||L||
+Hypselodoris obscura|Obscure hypselodoris|Chromodorididae||||L||
 Idiosepius biserialis||Idiosepiidae||||L||
 Idiosepius macrocheir||Idiosepiidae||||L||
 Ihlea punctata||Salpidae||||L||
@@ -1081,16 +1081,16 @@ Inkinga platystoma||Turridae||||L||
 Inquisitor arctatus||Turridae||||L||
 Inquisitor latiriformis||Turridae||||L||
 Inquisitor nodicostatus||Turridae||||L||
-Ischnochiton textilis|textile chiton|Ischnochitonidae||||L||
+Ischnochiton textilis|Textile chiton|Ischnochitonidae||||L||
 Isognomon nucleus||Isognomonidae||||L||
-Isognomon perna|rayed tree oyster|Isognomonidae||||L||
+Isognomon perna|Rayed tree oyster|Isognomonidae||||L||
 Isopora palifera|Catch Bowl Coral|Acroporidae|EN|2024||S||
 Issena pacifica||Polyceratidae||||L||
-Janolus capensis|silver nudibranch|Janolidae||||L||
+Janolus capensis|Silver nudibranch|Janolidae||||L||
 Janolus longidentatus||Janolidae||||L||
-Japetella diaphana|diaphanous pelagic octopod|Bolitaenidae||||L||
-Jorunna parva|sea bunny|Kentrodorididae||||L||
-Jorunna tomentosa|white jorunna|Kentrodorididae||||L||
+Japetella diaphana|Diaphanous pelagic octopod|Bolitaenidae||||L||
+Jorunna parva|Sea bunny|Kentrodorididae||||L||
+Jorunna tomentosa|White jorunna|Kentrodorididae||||L||
 Jorunna zania||Kentrodorididae||||L||
 Joubiniteuthis portieri|Joubin's squid|Joubiniteuthidae||||L||
 Julia zebra||Juliidae||||L||
@@ -1103,8 +1103,8 @@ Labidodemas quadripartitum||Holothuriidae||||L||
 Labyrinthocyathus delicatus||Caryophylliidae||||L||
 Laetmogone maculata||Laetmogonidae||||L||
 Laetmogone perplexa||Laetmogonidae||||L||
-Laevichlamys squamosa|squamose scallop|Pectinidae||||L||
-Lafoea dumosa|robust tree hydroid|Lafoeidae||||L||
+Laevichlamys squamosa|Squamose scallop|Pectinidae||||L||
+Lafoea dumosa|Robust tree hydroid|Lafoeidae||||L||
 Latona madagascariensis||Donacidae|LC|2025||S||
 Latona sordida|Butterfly wedge-shell|Donacidae|LC|2025|e|S||
 Leachia rynchophorus||Cranchiidae||||L||
@@ -1135,9 +1135,9 @@ Leucosolenia cerebrum||Leucosoleniidae||||L||
 Leucosolenia cordata||Leucosoleniidae||||L||
 Leucosolenia dictyoides||Leucosoleniidae||||L||
 Leucosolenia variabilis||Leucosoleniidae||||L||
-Liguriella podophthalma|bigeye cranch squid|Cranchiidae||||L||
-Lima vulgaris|common file shell|Limidae||||L||
-Limacia clavigera|orange clubbed sea slug|Polyceridae||||L||
+Liguriella podophthalma|Bigeye cranch squid|Cranchiidae||||L||
+Lima vulgaris|Common file shell|Limidae||||L||
+Limacia clavigera|Orange clubbed sea slug|Polyceridae||||L||
 Limacia jellyi||Polyceridae||||L||
 Limacia langavi||Polyceridae||||L||
 Limaria fragilis||Limidae||||L||
@@ -1150,25 +1150,25 @@ Lissoclinum bistratum||Didemnidae||||L||
 Lissoclinum cavum||Didemnidae||||L||
 Littoraria intermedia||Littorinidae||||L||
 Littoraria pallescens||Littorinidae||||L||
-Littoraria subvittata|estuarine periwinkle|Littorinidae||||L||
-Littorina saxatilis|rough periwinkle|Littorinidae|||i|L||
-Littorina scabra|scabra periwinkle|Littorinidae||||L||
+Littoraria subvittata|Estuarine periwinkle|Littorinidae||||L||
+Littorina saxatilis|Rough periwinkle|Littorinidae|||i|L||
+Littorina scabra|Scabra periwinkle|Littorinidae||||L||
 Lizzia blondina||Bougainvilliidae||||L||
 Lobactis scutaria||Fungiidae|LC|2024||S||
 Lobiger souverbii|Souverbie's sapsucker|Oxynoidae||||L||
 Lobophyllia valenciennesii||Lobophylliidae|LC|2024||S||
 Lobophyllia vitiensis||Lobophylliidae|LC|2024||S||
 Loligo vulgaris|European squid|Loliginidae||||L||
-Lotoria lotoria|black-spotted triton|Cymatiidae||||L||
+Lotoria lotoria|Black-spotted triton|Cymatiidae||||L||
 Lovenella chiquitita||Lovenellidae||||L||
 Loxosomella constrictans||Loxosomatidae||||L||
 Luidia maculata||Luidiidae||||L||
 Luidia sagamina||Luidiidae||||L||
 Lumbrineris cavifrons||Lumbrineridae||||L||
 Lumbrineris papillifera||Lumbrineridae||||L||
-Lutraria lutraria|mud-dwelling mactra|Mactridae||||L||
+Lutraria lutraria|Mud-dwelling mactra|Mactridae||||L||
 Macoma litoralis||Tellinidae||||L||
-Malea pomum|grinning tun|Tonnidae||||L||
+Malea pomum|Grinning tun|Tonnidae||||L||
 Mancinella herberti||Muricidae||||L||
 Maorimorpha sulcata||Turridae||||L||
 Maoritomella clupeispina||Turridae||||L||
@@ -1181,27 +1181,27 @@ Maoritomella pleonastica||Turridae||||L||
 Maoritomella tarrhion||Turridae||||L||
 Marioniopsis cyanobranchiata||Tritoniidae||||L||
 Marphysa depressa||Eunicidae||||L||
-Marthasterias glacialis|spiny starfish|Asteriidae||||L||
+Marthasterias glacialis|Spiny starfish|Asteriidae||||L||
 Mastigias papua|Papuan jellyfish|Mastigiidae||||L||
 Mathilda salve||Mathildidae||||L||
 Mauidrillia felina||Turridae||||L||
 Megerlina capensis||Kraussinidae||||L||
 Megerlina pisum||Kraussinidae||||L||
 Megerlina striata||Kraussinidae||||L||
-Melibe rosea|cowled nudibranch|Tethyidae||||L||
+Melibe rosea|Cowled nudibranch|Tethyidae||||L||
 Mesochaetopterus minutus||Chaetopteridae||||L||
 Mesonychoteuthis hamiltoni|Antarctic cranch squid|Cranchiidae||||L||
 Metandrocarpa asymmetra||Styelidae||||L||
 Metandrocarpa fascicularis||Styelidae||||L||
-Mexichromis lemniscata|ribbon Durvilledoris|Chromodorididae||||L||
+Mexichromis lemniscata|Ribbon Durvilledoris|Chromodorididae||||L||
 Microcosmus exasperatus||Pyuridae||||L||
 Microcosmus oligophyllus||Pyuridae|||e|L||
 Microcosmus pedunculatus||Pyuridae||||L||
 Microcosmus psammiferus||Pyuridae||||L||
-Microcosmus squamiger|scaly tunicate|Pyuridae||||L||
+Microcosmus squamiger|Scaly tunicate|Pyuridae||||L||
 Microcosmus trigonimus||Pyuridae||||L||
 Microdrillia dinos||Turridae||||L||
-Micromelo undatus|miniature melo|Aplustridae||||L||
+Micromelo undatus|Miniature melo|Aplustridae||||L||
 Micronereides capensis||Nereididae||||L||
 Micropleurotoma spirotropoides||Turridae||||L||
 Mitrocoma minervae||Mitrocomidae||||L||
@@ -1223,7 +1223,7 @@ Mitromorpha striolata||Conidae||||L||
 Mitromorpha tenuilirata||Conidae||||L||
 Mitromorpha ustulata||Conidae||||L||
 Mitromorpha volva||Conidae||||L||
-Modiolus auriculatus|eared horse mussel|Mytilidae||||L||
+Modiolus auriculatus|Eared horse mussel|Mytilidae||||L||
 Molgula conchata||Molgulidae||||L||
 Molgula contorta||Molgulidae||||L||
 Molgula cryptica||Molgulidae||||L||
@@ -1233,13 +1233,13 @@ Molgula pulchra||Molgulidae||||L||
 Molgula scutata||Molgulidae||||L||
 Molguloides cyclocarpa||Molgulidae||||L||
 Monandrocarpa tritonis||Styelidae||||L||
-Monetaria annulus|gold ring cowrie|Cypraeidae||||L||
+Monetaria annulus|Gold ring cowrie|Cypraeidae||||L||
 Monoplex mundus||Ranellidae||||L||
 Monoplex nicobaricus||Ranellidae||||L||
 Monoplex pilearis||Ranellidae||||L||
-Montastraea annuligera|false knob coral|Faviidae||||L||
-Montipora aequituberculata|encrusting pore coral|Acroporidae|EN|2024||S||
-Montipora danae|poker star montipora|Acroporidae|EN|2024||S||
+Montastraea annuligera|False knob coral|Faviidae||||L||
+Montipora aequituberculata|Encrusting pore coral|Acroporidae|EN|2024||S||
+Montipora danae|Poker star montipora|Acroporidae|EN|2024||S||
 Montipora digitata||Acroporidae||||L||
 Montipora monasteriata||Acroporidae|VU|2024||S||
 Montipora spongodes||Acroporidae|EN|2024||S||
@@ -1247,14 +1247,14 @@ Montipora tuberculosa||Acroporidae|EN|2024||S||
 Montipora turgescens||Acroporidae|EN|2024||S||
 Montipora venosa||Acroporidae|EN|2024||S||
 Montipora verrucosa||Acroporidae|VU|2024||S||
-Moridilla brockii|brock's Moridilla nudibranch|Flabellinidae||||L||
+Moridilla brockii|Brock's Moridilla nudibranch|Flabellinidae||||L||
 Musculus chinensis||Mytilidae||||L||
 Myrianida prolifera||Syllidae||||L||
 Mytilus galloprovincialis|Mediterranean mussel|Mytilidae|||i|L||
 Myzostoma willemoesii||Myzostomidae||||L||
-Nassarius arcularia|cake nassa|Nassariidae||||L||
-Nassarius coronatus|coronate nassa|Nassariidae||||L||
-Naticarius alapapilionis|beaded necklace-shell|Naticidae||||L||
+Nassarius arcularia|Cake nassa|Nassariidae||||L||
+Nassarius coronatus|Coronate nassa|Nassariidae||||L||
+Naticarius alapapilionis|Beaded necklace-shell|Naticidae||||L||
 Naudedrillia angulata||Turridae||||L||
 Naudedrillia cerea||Turridae||||L||
 Naudedrillia filosa||Turridae||||L||
@@ -1266,56 +1266,56 @@ Nausithoe punctata||Nausithoidae||||L||
 Nausithoe rubra||Nausithoidae||||L||
 Neanthes caudata||Nereididae||||L||
 Neanthes willeyi||Nereididae||||L||
-Nembrotha kubaryana|dusky Nembrotha|Polyceridae||||L||
-Nembrotha livingstonei|livingstone's Nembrotha|Polyceridae||||L||
-Nembrotha purpureolineolata|purple lined nembrotha|Polyceridae||||L||
+Nembrotha kubaryana|Dusky Nembrotha|Polyceridae||||L||
+Nembrotha livingstonei|Livingstone's Nembrotha|Polyceridae||||L||
+Nembrotha purpureolineolata|Purple lined nembrotha|Polyceridae||||L||
 Neocrania roseoradiata||Craniidae||||L||
 Neocucumis kilburni||Phyllophoridae||||L||
 Neoechinorhynchus dorsovaginatus||Neoechinorhynchidae||||L||
 Nephasoma rutilofuscum||Golfingiidae||||L||
 Nephtys tulearensis||Nephtyidae||||L||
 Nereis coutieri||Nereididae||||L||
-Nerita albicilla|oxpalate nerite|Neritidae||||L||
-Nerita polita|polished nerite|Neritidae||||L||
-Nerita versicolor|plicate nerite|Neritidae||||L||
-Neverita albumen|eggwhite moon snail|Naticidae||||L||
+Nerita albicilla|Oxpalate nerite|Neritidae||||L||
+Nerita polita|Polished nerite|Neritidae||||L||
+Nerita versicolor|Plicate nerite|Neritidae||||L||
+Neverita albumen|Eggwhite moon snail|Naticidae||||L||
 Notobryon wardi|Ward's nudibranch|Scyllaeidae||||L||
 Notocochlis gualteriana|Gualteri's moon snail|Naticidae||||L||
 Notomastus aberans||Capitellidae||||L||
 Notonykia africanae||Onychoteuthidae||||L||
 Notophyllum splendens||Phyllodocidae||||L||
-Noumea purpurea|purple noumea|Chromodorididae||||L||
+Noumea purpurea|Purple noumea|Chromodorididae||||L||
 Nquma rousi||Turridae||||L||
 Nquma scalpta||Turridae||||L||
 Octopoteuthis indica||Octopoteuthidae||||L||
-Octopoteuthis rugosa|rough-skin octopus squid|Octopoteuthidae||||L||
+Octopoteuthis rugosa|Rough-skin octopus squid|Octopoteuthidae||||L||
 Octopoteuthis sicula|Rüppell’s octopus squid|Octopoteuthidae||||L||
-Octopus cyanea|big blue octopus|Octopodidae||||L||
-Octopus vulgaris|common octopus|Octopodidae||||L||
-Ocythoe tuberculata|football octopod|Ocythoidae||||L||
+Octopus cyanea|Big blue octopus|Octopodidae||||L||
+Octopus vulgaris|Common octopus|Octopodidae||||L||
+Ocythoe tuberculata|Football octopod|Ocythoidae||||L||
 Oestergrenia spatula||Synaptidae||||L||
 Okenia amoenula||Goniodorididae||||L||
 Oligocarpa skoogi||Styelidae||||L||
 Oligotrema lyra||Hexacrobylidae||||L||
 Oligotrema unigonas||Hexacrobylidae||||L||
-Ommastrephes bartramii|neon flying squid|Ommastrephidae||||L||
-Onychoteuthis banksii|hooked squid|Onychoteuthidae||||L||
-Onykia ingens|greater hooked squid|Onychoteuthidae||||L||
-Onykia robsoni|rugose hooked squid|Onychoteuthidae||||L||
+Ommastrephes bartramii|Neon flying squid|Ommastrephidae||||L||
+Onychoteuthis banksii|Hooked squid|Onychoteuthidae||||L||
+Onykia ingens|Greater hooked squid|Onychoteuthidae||||L||
+Onykia robsoni|Rugose hooked squid|Onychoteuthidae||||L||
 Ophiactis abyssicola||Ophiactidae||||L||
 Ophiocoma pica||Ophiocomidae||||L||
-Ophiomyxa vivipara|brooding smooth brittle star|Ophiomyxidae||||L||
-Ophionereis dubia|striped brittlestar|Ophionereididae||||L||
+Ophiomyxa vivipara|Brooding smooth brittle star|Ophiomyxidae||||L||
+Ophionereis dubia|Striped brittlestar|Ophionereididae||||L||
 Ophiura irrorata||Ophiuridae||||L||
-Ornithoteuthis volatilis|shiny bird squid|Ommastrephidae||||L||
+Ornithoteuthis volatilis|Shiny bird squid|Ommastrephidae||||L||
 Orphnurgus asperignis||Deimatidae||||L||
 Orphnurgus insignis||Deimatidae||||L||
 Orphnurgus natalasper||Deimatidae||||L||
 Orrmaesia dorsicosta||Turridae||||L||
 Orrmaesia nucella||Turridae||||L||
-Ostrea atherstonei|red flat oyster|Ostreidae||||L||
+Ostrea atherstonei|Red flat oyster|Ostreidae||||L||
 Oulophyllia crispa|Intermediate Valley Coral|Merulinidae|EN|2024||S||
-Oxynoe viridis|green oxynoe|Oxynoidae||||L||
+Oxynoe viridis|Green oxynoe|Oxynoidae||||L||
 Pachycordyle navis||Bougainvilliidae||||L||
 Pachyseris speciosa||Scleractiniaincertaesedis|LC|2024||S||
 Paleanotus chrysolepis||Chrysopetalidae||||L||
@@ -1334,23 +1334,23 @@ Parasagitta friderici||Sagittidae||||L||
 Pareugyrioides macrentera||Molgulidae||||L||
 Parvamussium cristatellum||Propeamussiidae||||L||
 Parvamussium texturatum||Propeamussiidae||||L||
-Parvulastra exigua|dwarf cushion star|Asterinidae||||L||
+Parvulastra exigua|Dwarf cushion star|Asterinidae||||L||
 Patella pica||Patellidae||||L||
 Patiriella oliveri||Asterinidae||||L||
-Pavona clavus|shoulderblade coral|Agariciidae|LC|2024||S||
+Pavona clavus|Shoulderblade coral|Agariciidae|LC|2024||S||
 Pavona minuta||Agariciidae|VU|2024||S||
-Pectinaria capensis|cone-tube worm|Pectinariidae||||L||
+Pectinaria capensis|Cone-tube worm|Pectinariidae||||L||
 Pelagodiscus atlanticus||Discinidae||||L||
 Penetrantia densa||Penetrantiidae||||L||
 Perinereis vallata||Nereididae||||L||
-Periphylla periphylla|merchant-cap|Periphyllidae||||L||
+Periphylla periphylla|Merchant-cap|Periphyllidae||||L||
 Periphyllopsis braueri||Periphyllidae||||L||
 Perna perna|South American rock mussel|Mytilidae||||L||
 Perna viridis|Asian brown mussel|Mytilidae||||L||
 Peronia peronii||Onchidiidae||||L||
-Phacellophora camtschatica|fried egg jellyfish|Ulmaridae||||L||
-Phalium areola|checkerboard bonnet|Cassidae||||L||
-Phallusia nigra|black sea squirt|Ascidiidae||||L||
+Phacellophora camtschatica|Fried egg jellyfish|Ulmaridae||||L||
+Phalium areola|Checkerboard bonnet|Cassidae||||L||
+Phallusia nigra|Black sea squirt|Ascidiidae||||L||
 Phanerophthalmus smaragdinus||Haminoeidae||||L||
 Phascolion abnorme||Phascoliidae||||L||
 Phascolion hedraeum||Phascoliidae||||L||
@@ -1361,37 +1361,37 @@ Phellia aucklandica||Sagartiidae||||L||
 Pherusa capensis||Flabelligeridae||||L||
 Pherusa laevis||Flabelligeridae||||L||
 Pherusa monroi||Flabelligeridae||||L||
-Phestilla melanobrachia|black Armed aeolid|Tergipedidae||||L||
+Phestilla melanobrachia|Black Armed aeolid|Tergipedidae||||L||
 Philbertia alfredensis||Turridae||||L||
-Philine aperta|lobe shell|Philinidae||||L||
+Philine aperta|Lobe shell|Philinidae||||L||
 Philinopsis capensis||Aglajidae||||L||
-Philinopsis cyanea|blue-lined philinopsis|Aglajidae||||L||
+Philinopsis cyanea|Blue-lined philinopsis|Aglajidae||||L||
 Phoronopsis albomaculata||Phoronidae||||L||
-Phyllidia coelestis|celestial phyllidia|Phyllidiidae||||L||
-Phyllidia varicosa|varicose Phyllidia|Phyllidiidae||||L||
-Phyllidiella zeylanica|ceylon phyllidiella|Phyllidiidae||||L||
+Phyllidia coelestis|Celestial phyllidia|Phyllidiidae||||L||
+Phyllidia varicosa|Varicose Phyllidia|Phyllidiidae||||L||
+Phyllidiella zeylanica|Ceylon phyllidiella|Phyllidiidae||||L||
 Phyllobranchillus orientalis||Caliphyllidae||||L||
 Phyllodesmium hyalinum||Facelinidae||||L||
-Phyllodesmium serratum|made-up phyllodesmium|Facelinidae||||L||
+Phyllodesmium serratum|Made-up phyllodesmium|Facelinidae||||L||
 Pilosabia trigona||Hipponicidae||||L||
-Pinctada capensis|cape pearl-oyster|Pteriidae||||L||
-Pinna bicolor|bicolor pen shell|Pinnidae||||L||
-Pinna muricata|prickly pen shell|Pinnidae||||L||
+Pinctada capensis|Cape pearl-oyster|Pteriidae||||L||
+Pinna bicolor|Bicolor pen shell|Pinnidae||||L||
+Pinna muricata|Prickly pen shell|Pinnidae||||L||
 Pista unibranchia||Terebellidae||||L||
-Placida dendritica|dendritic placida|Limapontiidae||||L||
+Placida dendritica|Dendritic placida|Limapontiidae||||L||
 Placotrochides scaphula||Flabellidae||||L||
 Platidia anomioides||Platidiidae||||L||
-Platydoris cruenta|red-splashed Platydoris|Platydorididae||||L||
+Platydoris cruenta|Red-splashed Platydoris|Platydorididae||||L||
 Platygyra daedalea|Brain Coral|Merulinidae|LC|2024||S||
-Platynereis australis|kelp worm|Nereididae||||L||
-Plesiastrea versipora|small knob coral|Plesiastreidae|LC|2024||S||
-Pleurobranchaea bubala|warty pleurobranch|Pleurobranchidae||||L||
+Platynereis australis|Kelp worm|Nereididae||||L||
+Plesiastrea versipora|Small knob coral|Plesiastreidae|LC|2024||S||
+Pleurobranchaea bubala|Warty pleurobranch|Pleurobranchidae||||L||
 Pleurobranchaea tarda||Pleurobranchidae||||L||
-Pleurobranchus grandis|tiled pleurobranch|Pleurobranchidae||||L||
+Pleurobranchus grandis|Tiled pleurobranch|Pleurobranchidae||||L||
 Pleurobranchus inhacae||Pleurobranchidae||||L||
 Pleurobranchus nigropunctatus||Pleurobranchidae||||L||
 Pleurobranchus peroni|Peron's Pleurobranch|Pleurobranchidae||||L||
-Pleurobranchus peronii|papillate pleurobranch|Pleurobranchidae||||L||
+Pleurobranchus peronii|Papillate pleurobranch|Pleurobranchidae||||L||
 Pleurobranchus xhosa||Pleurobranchidae||||L||
 Pleurotomella elisa||Turridae||||L||
 Pleurotomella helena||Turridae||||L||
@@ -1402,23 +1402,23 @@ Pocillopora damicornis||Pocilloporidae|EN|2024||S||
 Pocillopora grandis||Pocilloporidae|LC|2024||S||
 Pocillopora verrucosa||Pocilloporidae|EN|2024||S||
 Podabacia crustacea||Fungiidae|LC|2024||S||
-Polinices didyma|bladder moon snail|Naticidae||||L||
-Polinices mammilla|pear-shaped moon snail|Naticidae||||L||
-Polinices peselephanti|elephant's-foot moon snail|Naticidae||||L||
+Polinices didyma|Bladder moon snail|Naticidae||||L||
+Polinices mammilla|Pear-shaped moon snail|Naticidae||||L||
+Polinices peselephanti|Elephant's-foot moon snail|Naticidae||||L||
 Polyandrocarpa anguinea||Styelidae||||L||
 Polyandrocarpa durbanensis||Styelidae||||L||
 Polyandrocarpa griffithsi||Styelidae||||L||
 Polyandrocarpa lapidosa||Styelidae||||L||
 Polyandrocarpa placenta||Styelidae||||L||
-Polybranchia orientalis|oriental polybranchia|Caliphyllidae||||L||
+Polybranchia orientalis|Oriental polybranchia|Caliphyllidae||||L||
 Polycarpa anguinea||Styelidae||||L||
 Polycarpa insulsa||Styelidae||||L||
 Polycarpa mytiligera||Styelidae||||L||
 Polycarpa natalensis||Styelidae||||L||
 Polycarpa rubida||Styelidae||||L||
-Polycera capensis|crowned nudibranch|Polyceridae||||L||
+Polycera capensis|Crowned nudibranch|Polyceridae||||L||
 Polycera hedgpethi|Hedgpeth's dorid|Polyceratidae||||L||
-Polycera quadrilineata|fourline nudibranch|Polyceratidae||||L||
+Polycera quadrilineata|Fourline nudibranch|Polyceratidae||||L||
 Polycitor africanus||Polycitoridae||||L||
 Polycitor cuneatus||Polycitoridae||||L||
 Polyclinum arenosum||Polyclinidae||||L||
@@ -1432,14 +1432,14 @@ Polysyncraton aspiculatum||Didemnidae||||L||
 Polysyncraton bilobatum||Didemnidae||||L||
 Polysyncraton millepore||Didemnidae||||L||
 Polysyncraton nigropunctatum||Didemnidae||||L||
-Pomatoleios kraussii|large hydroid worm|Serpulidae||||L||
-Poraniopsis echinaster|reticulated spiny star|Echinasteridae||||L||
+Pomatoleios kraussii|Large hydroid worm|Serpulidae||||L||
+Poraniopsis echinaster|Reticulated spiny star|Echinasteridae||||L||
 Porites cylindrica||Poritidae|LC|2024||S||
 Porites lichen||Poritidae|VU|2024||S||
 Porites lobata||Poritidae|LC|2024||S||
 Porites lutea||Poritidae|LC|2024||S||
 Porites nigrescens||Poritidae|LC|2024||S||
-Porites solida|boulder coral|Poritidae|LC|2024||S||
+Porites solida|Boulder coral|Poritidae|LC|2024||S||
 Pourtalopsammia togata||Dendrophylliidae||||L||
 Priapulopsis australis||Priapulidae||||L||
 Priapulus tuberculatospinosus||Priapulidae||||L||
@@ -1455,14 +1455,14 @@ Protocirrineris chrysoderma||Pholoidae||||L||
 Protodorvillea egena||Dorvilleidae||||L||
 Pruvotfolia pselliotes||Facelinidae||||L||
 Psammocora columna||Psammocoridae|LC|2024||S||
-Psammocora haimeana|encrusting sandpaper coral|Psammocoridae||||L||
+Psammocora haimeana|Encrusting sandpaper coral|Psammocoridae||||L||
 Psammocora haimiana||Psammocoridae|LC|2024||S||
 Psammocora profundacella||Psammocoridae||||L||
 Psammocora superficialis||Psammocoridae||||L||
-Pseudactinia flagellifera|false plum anemone|Actiniidae||||L||
+Pseudactinia flagellifera|False plum anemone|Actiniidae||||L||
 Pseudactinia varia||Actiniidae||||L||
 Pseudexomilus fenestratus||Turridae||||L||
-Pseudodistoma africanum|toadstool ascidian|Pseudodistomidae||||L||
+Pseudodistoma africanum|Toadstool ascidian|Pseudodistomidae||||L||
 Pseudodistoma delicatum||Pseudodistomidae||||L||
 Pseudofabriciola filamentosa||Sabellidae||||L||
 Pseudopolydora kempi||Spionidae||||L||
@@ -1477,63 +1477,63 @@ Pseudostichopus langeae||Synallactidae||||L||
 Psittacodrillia albonodulosa||Turridae||||L||
 Psittacodrillia bairstowi||Turridae||||L||
 Psolidothuria octodactyla||Vaneyellidae||||L||
-Pterygioteuthis giardi|roundear enope squid|Pyroteuthidae||||L||
+Pterygioteuthis giardi|Roundear enope squid|Pyroteuthidae||||L||
 Pulsarella fultoni||Turridae||||L||
 Purpura panama|Rudolph's purpura|Muricidae||||L||
-Pyroteuthis margaritifera|jewel Enope squid|Pyroteuthidae||||L||
+Pyroteuthis margaritifera|Jewel Enope squid|Pyroteuthidae||||L||
 Pyura capensis||Pyuridae||||L||
 Pyura herdmanni||Pyuridae||||L||
 Pyura sansibarica||Pyuridae||||L||
-Pyura stolonifera|red bait|Pyuridae||||L||
+Pyura stolonifera|Red bait|Pyuridae||||L||
 Ranella gemmifera||Ranellidae||||L||
-Ranella olearius|little frog triton|Buccinidae||||L||
+Ranella olearius|Little frog triton|Buccinidae||||L||
 Retusa truncatula||Retusidae||||L||
 Rhadinorhynchus capensis||Rhadinorhynchidae||||L||
-Rhinoclavis sinensis|obelisk vertagus|Cerithiidae||||L||
+Rhinoclavis sinensis|Obelisk vertagus|Cerithiidae||||L||
 Rhizopsammia annae||Dendrophylliidae||||L||
 Rhizopsammia compacta||Dendrophylliidae||||L||
 Rhizosmilia robusta||Caryophylliidae||||L||
 Rhomboidella capensis||Mytilidae||||L||
 Rictaxis albus||Acteonidae|||e|L||
-Risbecia pulchella|beautiful Hypselodoris|Chromodorididae||||L||
+Risbecia pulchella|Beautiful Hypselodoris|Chromodorididae||||L||
 Ritterella solida||Polyclinidae||||L||
-Roboastra gracilis|slender roboastra|Polyceridae||||L||
+Roboastra gracilis|Slender roboastra|Polyceridae||||L||
 Roboastra luteolineolata||Polyceridae||||L||
-Rostanga muscula|ruby Rostanga|Rostangidae||||L||
+Rostanga muscula|Ruby Rostanga|Rostangidae||||L||
 Saccoglossus inhacensis||Harrimaniidae||||L||
-Saccostrea cucullata|hooded oyster|Ostreidae||||L||
+Saccostrea cucullata|Hooded oyster|Ostreidae||||L||
 Sagartia ornata||Sagartiidae||||L||
-Sandalops melancholicus|melancholy cranch squid|Cranchiidae||||L||
+Sandalops melancholicus|Melancholy cranch squid|Cranchiidae||||L||
 Schizodentalium plurifissuratum||Dentaliidae||||L||
 Scissurella maraisorum||Scissurellidae||||L||
 Sclerodoris apiculata||Asteronotidae||||L||
 Sclerodoris coriacea||Asteronotidae||||L||
 Sclerodromus corrugatus||Bifaxariidae||||L||
-Scutellastra cochlear|pear limpet|Patellidae||||L||
-Scutellastra granularis|granular limpet|Patellidae||||L||
-Scutellastra longicosta|duck's foot|Patellidae||||L||
+Scutellastra cochlear|Pear limpet|Patellidae||||L||
+Scutellastra granularis|Granular limpet|Patellidae||||L||
+Scutellastra longicosta|Duck's foot|Patellidae||||L||
 Scutopus ventrolineatus||Limifossoridae||||L||
 Scypha lunulata||Sycettidae||||L||
 Scypha ramosa||Sycettidae||||L||
 Sepia acuminata||Sepiidae||||L||
 Sepia adami||Sepiidae||||L||
 Sepia angulata||Sepiidae||||L||
-Sepia australis|southern cuttlefish|Sepiidae||||L||
+Sepia australis|Southern cuttlefish|Sepiidae||||L||
 Sepia burnupi||Sepiidae||||L||
 Sepia confusa||Sepiidae||||L||
 Sepia dubia||Sepiidae||||L||
 Sepia faurei||Sepiidae||||L||
-Sepia hieronis|bullet cuttlefish|Sepiidae||||L||
+Sepia hieronis|Bullet cuttlefish|Sepiidae||||L||
 Sepia incerta||Sepiidae||||L||
 Sepia insignis||Sepiidae||||L||
 Sepia joubini||Sepiidae||||L||
-Sepia papillata|wrinkled cuttlefish|Sepiidae||||L||
+Sepia papillata|Wrinkled cuttlefish|Sepiidae||||L||
 Sepia pulchra||Sepiidae||||L||
 Sepia robsoni||Sepiidae||||L||
 Sepia simoniana||Sepiidae||||L||
-Sepia tuberculata|tuberculate cuttlefish|Sepiidae||||L||
+Sepia tuberculata|Tuberculate cuttlefish|Sepiidae||||L||
 Sepia typica||Sepiidae||||L||
-Sepia vermiculata|patchwork cuttlefish|Sepiidae||||L||
+Sepia vermiculata|Patchwork cuttlefish|Sepiidae||||L||
 Sepia zanzibarica|Zanzibar cuttlefish|Sepiidae||||L||
 Sepiella cyanea||Sepiidae||||L||
 Seriatopora caliendrum|Birdsnest Coral|Pocilloporidae|VU|2024||S||
@@ -1541,8 +1541,8 @@ Sigillina digitata||Holozoidae||||L||
 Sigillina moebiusi||Holozoidae||||L||
 Sigillina vasta||Holozoidae||||L||
 Sinularia heterospiculata||Alcyoniidae||||L||
-Sinularia leptoclados|finger-lobed soft coral|Alcyoniidae||||L||
-Siphonaria compressa|eelgrass false-limpet|Siphonariidae||||L||
+Sinularia leptoclados|Finger-lobed soft coral|Alcyoniidae||||L||
+Siphonaria compressa|Eelgrass false-limpet|Siphonariidae||||L||
 Siphonodentalium booceras||Gadilidae||||L||
 Siphonodentalium promontorii||Gadilidae||||L||
 Siphonosoma dayi||Sipunculidae||||L||
@@ -1551,16 +1551,16 @@ Sipunculus indicus||Sipunculidae||||L||
 Solarium alfredensis||Architectonicidae||||L||
 Solarium kowiensis||Architectonicidae||||L||
 Solarium striatum||Architectonicidae||||L||
-Solenosmilia variabilis|deepwater branching coral|Caryophylliidae||||L||
+Solenosmilia variabilis|Deepwater branching coral|Caryophylliidae||||L||
 Solmaris corona||Solmarisidae||||L||
 Solmissus bleekei||Cuninidae||||L||
-Solmissus marshalli|dinner plate medusa|Cuninidae||||L||
+Solmissus marshalli|Dinner plate medusa|Cuninidae||||L||
 Sphaerosyllis capensis||Syllidae||||L||
 Sphenotrochus aurantiacus||Turbinoliidae||||L||
 Sphenotrochus evexicostatus||Turbinoliidae||||L||
 Sphenotrochus gilchristi||Turbinoliidae||||L||
 Sphenotrochus imbricaticostatus||Turbinoliidae||||L||
-Spirula spirula|ram's horn squid|Spirulidae||||L||
+Spirula spirula|Ram's horn squid|Spirulidae||||L||
 Splendrillia alabastrum||Drilliidae||||L||
 Splendrillia daviesi||Drilliidae||||L||
 Splendrillia eva||Drilliidae||||L||
@@ -1578,11 +1578,11 @@ Staurotheca dichotoma||Sertulariidae||||L||
 Stelletta grubii||Ancorinidae||||L||
 Stelletta herdmani||Ancorinidae||||L||
 Stephanocyathus spiniger||Caryophylliidae||||L||
-Sthenoteuthis oualaniensis|purpleback flying squid|Ommastrephidae||||L||
-Sthenoteuthis pteropus|orangeback squid|Ommastrephidae||||L||
-Stichopus chloronotus|greenfish|Stichopodidae||||L||
+Sthenoteuthis oualaniensis|Purpleback flying squid|Ommastrephidae||||L||
+Sthenoteuthis pteropus|Orangeback squid|Ommastrephidae||||L||
+Stichopus chloronotus|Greenfish|Stichopodidae||||L||
 Stichopus pseudohorrens||Stichopodidae||||L||
-Stigmatoteuthis hoylei|flowervase jewel squid|Histioteuthidae||||L||
+Stigmatoteuthis hoylei|Flowervase jewel squid|Histioteuthidae||||L||
 Stolonica multitestis||Styelidae||||L||
 Stolus kilberti||Phyllophoridae||||L||
 Stomopneustes variolaris||Stomopneustidae||||L||
@@ -1593,17 +1593,17 @@ Striatoguraleus himaeformis||Turridae||||L||
 Striatoguraleus laticulmen||Turridae||||L||
 Striatoguraleus thetis||Turridae||||L||
 Striatoguraleus vellicatus||Turridae||||L||
-Striostrea margaritacea|sand oyster|Ostreidae||||L||
-Striostrea prismatica|stone oyster|Ostreidae||||L||
-Strombus gibberulus|gibbose conch|Strombidae||||L||
+Striostrea margaritacea|Sand oyster|Ostreidae||||L||
+Striostrea prismatica|Stone oyster|Ostreidae||||L||
+Strombus gibberulus|Gibbose conch|Strombidae||||L||
 Styela aequatorialis||Styelidae||||L||
 Styela angularis||Styelidae||||L||
-Styela canopus|rough sea tunicate|Styelidae||||L||
+Styela canopus|Rough sea tunicate|Styelidae||||L||
 Styela costata||Styelidae||||L||
 Styela marquesana||Styelidae||||L||
 Styela materna||Styelidae||||L||
 Styela milleri||Styelidae||||L||
-Styela plicata|pleated sea squirt|Styelidae||||L||
+Styela plicata|Pleated sea squirt|Styelidae||||L||
 Styela pupa||Styelidae||||L||
 Styela radicata||Styelidae||||L||
 Styela schmitti||Styelidae||||L||
@@ -1612,7 +1612,7 @@ Stylaster amphiheloides||Stylasteridae||||L||
 Stylaster bithalamus||Stylasteridae||||L||
 Stylaster nobilis||Stylasteridae||||L||
 Stylaster subviolaceus||Stylasteridae||||L||
-Stylocheilus longicauda|longtail seacat|Notarchidae||||L||
+Stylocheilus longicauda|Longtail seacat|Notarchidae||||L||
 Stylocoeniella guentheri||Astrocoeniidae||||L||
 Stylophora pistillata||Pocilloporidae|NT|2024||S||
 Sycettusa glomerosa||Heteropiidae||||L||
@@ -1631,12 +1631,12 @@ Synoicum capense||Polyclinidae||||L||
 Synoicum daucum||Polyclinidae||||L||
 Tambja capensis||Polyceridae||||L||
 Taningia danae|Dana octopus squid|Octopoteuthidae||||L||
-Tapes literatus|lettered venus|Veneridae||||L||
+Tapes literatus|Lettered venus|Veneridae||||L||
 Taranis columbella||Conidae||||L||
 Taranis inkasa||Conidae||||L||
 Taranis miranda||Conidae||||L||
 Terebella pterochaeta||Terebellidae||||L||
-Terebralia palustris|mud creeper|Potamididae||||L||
+Terebralia palustris|Mud creeper|Potamididae||||L||
 Terebratella rubiginosa||Terebratellidae||||L||
 Terebratulina abyssicola||Cancellothyrididae||||L||
 Terebratulina meridionalis||Cancellothyrididae||||L||
@@ -1649,11 +1649,11 @@ Tetrazona glareosa||Polycitoridae||||L||
 Tetrazona porrecta||Polycitoridae||||L||
 Tetrorchis erythrogaster||Rhopalonematidae||||L||
 Teuthowenia pellucida||Cranchiidae||||L||
-Thais alouina|alou rock shell|Muricidae||||L||
-Thais bufo|toad purpura|Muricidae||||L||
-Thalia democratica|salp|Salpidae||||L||
+Thais alouina|Alou rock shell|Muricidae||||L||
+Thais bufo|Toad purpura|Muricidae||||L||
+Thalia democratica|Salp|Salpidae||||L||
 Thecacera pacifica|Pacific thecacera|Polyceridae||||L||
-Thecacera pennigera|rudman's thecacera|Polyceridae||||L||
+Thecacera pennigera|Rudman's thecacera|Polyceridae||||L||
 Thelecytharella metuloides||Turridae||||L||
 Thelecytharella oneili||Turridae||||L||
 Thelepus plagiostoma||Terebellidae||||L||
@@ -1663,10 +1663,10 @@ Thesbia algoensis||Turridae||||L||
 Thordisa punctulifera||Discodorididae||||L||
 Thuridilla indopacifica||Elysiidae||||L||
 Thyone herberti||Cucumariidae||||L||
-Thysanoteuthis rhombus|rhomboid squid|Thysanoteuthidae||||L||
+Thysanoteuthis rhombus|Rhomboid squid|Thysanoteuthidae||||L||
 Todarodes angolensis|Angolan flying squid|Ommastrephidae||||L||
 Todarodes filippovae|Antarctic flying squid|Ommastrephidae||||L||
-Todaropsis eblanae|lesser flying squid|Ommastrephidae||||L||
+Todaropsis eblanae|Lesser flying squid|Ommastrephidae||||L||
 Tomichia tristis||Pomatiopsidae||||L||
 Tomopleura oscitans||Turridae||||L||
 Tonna perdix|Pacific partridge tun|Tonnidae||||L||
@@ -1674,16 +1674,16 @@ Toxiclionella elstoni||Turridae||||L||
 Toxiclionella haliplex||Turridae||||L||
 Toxiclionella tumida||Turridae||||L||
 Trachasina crucifera||Cucumariidae||||L||
-Trachycardium angulatum|angulate cockle|Cardiidae||||L||
+Trachycardium angulatum|Angulate cockle|Cardiidae||||L||
 Trachycardium rugosum|Pacific yellow cockle|Cardiidae||||L||
 Trachycucumis plettenbergi||Cucumariidae||||L||
-Tremoctopus violaceus|violet blanket octopods|Tremoctopodidae||||L||
-Tridacna maxima|elongate giant clam|Cardiidae||||L||
-Tridacna squamosa|fluted giant clam|Cardiidae||||L||
+Tremoctopus violaceus|Violet blanket octopods|Tremoctopodidae||||L||
+Tridacna maxima|Elongate giant clam|Cardiidae||||L||
+Tridacna squamosa|Fluted giant clam|Cardiidae||||L||
 Trididemnum cerebriforme||Didemnidae||||L||
 Trinchesia ornata||Tergipedidae||||L||
-Tripneustes gratilla|striped sea urchin|Toxopneustidae||||L||
-Tritonia nilsodhneri|nilsodhner's tritonia|Tritoniidae||||L||
+Tripneustes gratilla|Striped sea urchin|Toxopneustidae||||L||
+Tritonia nilsodhneri|Nilsodhner's tritonia|Tritoniidae||||L||
 Tritonoturris capensis||Turridae||||L||
 Tritonoturris obesa||Turridae||||L||
 Tritonoturris phaula||Turridae||||L||
@@ -1702,10 +1702,10 @@ Tuba fuscocincta||Mathildidae||||L||
 Tubulanus punctatus||Tubulanidae||||L||
 Turbinaria mesenterina||Dendrophylliidae|LC|2024||S||
 Turbinaria stellulata||Dendrophylliidae|LC|2024||S||
-Turbo argyrostomus|silvermouth turban|Turbinidae||||L||
-Turbo coronatus|coronate moon turban|Turbinidae||||L||
-Turbo petholatus|tapestry turban|Turbinidae||||L||
-Turbo sarmaticus|giant periwrinkle|Turbinidae|||e|L||
+Turbo argyrostomus|Silvermouth turban|Turbinidae||||L||
+Turbo coronatus|Coronate moon turban|Turbinidae||||L||
+Turbo petholatus|Tapestry turban|Turbinidae||||L||
+Turbo sarmaticus|Giant periwrinkle|Turbinidae|||e|L||
 Turricula amplisulcus||Turridae||||L||
 Turricula faurei||Turridae||||L||
 Turricula scalaria||Turridae||||L||
@@ -1715,7 +1715,7 @@ Turris ambages||Turridae||||L||
 Turris faleiroi||Turridae||||L||
 Turris orthopleura||Turridae||||L||
 Turris ruthae||Turridae||||L||
-Turritriton labiosus|lip triton|Ranellidae||||L||
+Turritriton labiosus|Lip triton|Ranellidae||||L||
 Tylotiella burnupi||Drilliidae||||L||
 Tylotiella falcicosta||Drilliidae||||L||
 Tylotiella herberti||Drilliidae||||L||
@@ -1727,16 +1727,16 @@ Tylotiella sulekile||Drilliidae||||L||
 Typhlomangelia polythele||Conidae||||L||
 Umbraculum sinicum||Umbraculidae||||L||
 Umbraculum umbraculum|Atlantic umbrella slug|Umbraculidae||||L||
-Vampyroteuthis infernalis|vampire squid|Vampyroteuthidae||||L||
-Velodona togata|angel octopus|Octopodidae||||L||
-Venerupis corrugata|corrugated venus|Veneridae||||L||
-Venus verrucosa|warty venus|Veneridae||||L||
-Verconia varians|variable noumea|Chromodorididae||||L||
-Vexilla vexillum|vexillate jopas|Muricidae||||L||
-Vitreledonella richardi|glass octopod|Vitreledonellidae||||L||
-Volvarina zonata|zoned marginella|Marginellidae||||L||
+Vampyroteuthis infernalis|Vampire squid|Vampyroteuthidae||||L||
+Velodona togata|Angel octopus|Octopodidae||||L||
+Venerupis corrugata|Corrugated venus|Veneridae||||L||
+Venus verrucosa|Warty venus|Veneridae||||L||
+Verconia varians|Variable noumea|Chromodorididae||||L||
+Vexilla vexillum|Vexillate jopas|Muricidae||||L||
+Vitreledonella richardi|Glass octopod|Vitreledonellidae||||L||
+Volvarina zonata|Zoned marginella|Marginellidae||||L||
 Volvatella laguncula||Volvatellidae||||L||
-Walvisteuthis virilis|whale squid|Walvisteuthidae||||L||
+Walvisteuthis virilis|Whale squid|Walvisteuthidae||||L||
 Websterinereis punctata||Nereididae||||L||
 Xanthodaphne pyrropelex||Turridae||||L||
 Xanthodaphne subrosea||Turridae||||L||

@@ -1,4 +1,4 @@
-Metazoa|Animals without a backbone|kingdom
+Metazoa|Animals (those with a backbone have their own pages)|kingdom
  Porifera|Sponges|phylum
   Calcarea|Calcareous sponges|class
   Demospongiae|Common sponges|class
