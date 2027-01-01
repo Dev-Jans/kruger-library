@@ -328,7 +328,7 @@ def lineage(sp):
     if sp['_unsure']: h += '<br><span class="small">Its place on the tree still has to be confirmed.</span>'
     return h + '</div>'
 
-SUBSRC = {'S': 'SANBI, National Biodiversity Assessment 2025 species list', 'V': 'AviList 2025 (the range is for the whole subspecies)', 'A': 'African Snakebite Institute checklist, 2025', 'E': 'Endangered Wildlife Trust, Mammal Red List 2025', 'Y': 'the form named on the Sabi Sand list'}
+SUBSRC = {'K': 'Klopper et al. (2020), a review of the aloes of KwaZulu-Natal, PhytoKeys 142', 'S': 'SANBI, National Biodiversity Assessment 2025 species list', 'V': 'AviList 2025 (the range is for the whole subspecies)', 'A': 'African Snakebite Institute checklist, 2025', 'E': 'Endangered Wildlife Trust, Mammal Red List 2025', 'Y': 'the form named on the Sabi Sand list'}
 def subs_html(sp):
     """The subspecies known from South Africa, on the page of a species."""
     b = next((t['b'] for t in tips(FULL[sp['_cat']['id']] or TREES[sp['_cat']['id']]) if t['s'] == sp['slug'] and t.get('b')), None)
@@ -493,7 +493,7 @@ for c in TAX:
         if bare: x += f' <strong>Common names:</strong> {bare:,} species have none that could be found, so they carry the name of their group in grey, with the scientific name below.'.replace(f'{bare:,}', f'{bare:,}'.replace(',', '&nbsp;'))
         extra = [y for k, y in (('B', 'SANBI Biodiversity Series 16 (butterflies)'), ('N', L_INAT + ', where names are entered by its community'), ('G', L_ATS)) if k in by_ and c['id'] not in ('reptiles', 'amphibians')]
         if extra: x += ' Some common names come from ' + '; '.join(extra) + '.'
-        if ns: x += f' <strong>Subspecies:</strong> {ns} are shown under their species, from {"; ".join(E(SUBSRC[k]) for k in "SVAE" if k in sc_)}. Others certainly exist, because a subspecies was added only where a source places it in South Africa.'
+        if ns: x += f' <strong>Subspecies:</strong> {ns} are shown under their species, from {"; ".join(E(SUBSRC[k]) for k in "SVAEK" if k in sc_)}. Others certainly exist, because a subspecies was added only where a source places it in South Africa.'
         b += f'<p class="small cover">{COVER[c["id"]]}{x}</p>'
     b += '<p class="small">For a full article, open a page from the tree or the groups and press <b>Research this ' + ('topic' if dis else 'species') + '</b>. For a specific question, press <b>Ask a question</b>.</p>'
     if c['id'] == 'plants': b += '<nav class="jump" aria-label="Groups on this page"><span>Go to:</span> ' + ' '.join(f'<a href="#{s["id"]}">{E(s["name"].split(" (")[0])} <i>{len(s["species"])}</i></a>' for s in c['subcats']) + '</nav>'

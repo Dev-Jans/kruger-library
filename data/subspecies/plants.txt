@@ -1,5 +1,7 @@
 # Subspecies and varieties shown on the plant tree: Species|full name|common name|status|where it lives, or a note|source
-# Y the form named on the Sabi Sand list; S SANBI National Biodiversity Assessment 2025 list
+# Y the form named on the Sabi Sand list; S SANBI National Biodiversity Assessment 2025 list; K Klopper et al. 2020, PhytoKeys 142 (aloes)
+Aloe marlothii|Aloe marlothii subsp. marlothii||LC|tall, single-stemmed inland form|K
+Aloe marlothii|Aloe marlothii subsp. orientalis||LC|short form of coastal sandy grassland in northern KwaZulu-Natal|K
 Combretum collinum|Combretum collinum subsp. suluense||||Y
 Cyperus obtusiflorus|Cyperus obtusiflorus var. sphaerocephalus||||Y
 Euclea natalensis|Euclea natalensis subsp. angustifolia||||Y
