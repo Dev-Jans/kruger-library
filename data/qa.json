@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "id": "how-can-a-hippo-digest-meat",
+  "kind": "correction",
+  "outcome": "confirmed",
+  "question": "How is a hippo’s stomach able to digest meat if it’s built for only grass?",
+  "date": "2027-01-01",
+  "ref": {
+   "cat": "mammals",
+   "slug": "hippopotamus",
+   "section": "meat"
+  },
+  "species": [
+   "hippopotamus"
+  ],
+  "cats": [],
+  "answer_html": "<p><strong>Its stomach is built mainly for grass, but not only for grass.</strong> Meat is easier to break down than grass. The hard part for a plant-eater is usually getting hold of it.</p>\n<p><strong>How it would work.</strong> A hippo has large front chambers where microbes ferment its food, and a true stomach behind them. The microbes are washed along with the food and digested too. Microbes are largely protein, so a hippo already digests protein every day. Meat would be partly broken down in the front chambers, and the rest in the true stomach and the small intestine by acid and enzymes, as in other mammals. This last step is general mammal biology: no study was found that measured it in a hippo.</p>\n<p><strong>What supports it.</strong> A 2016 review points out that domestic ruminants, which also ferment food before the true stomach, grew better on feed with added meat-and-bone or blood meal. It adds that whales, the hippo’s closest living relatives, have a fermenting front stomach and eat only animals.</p>\n<p><strong>Why not every day, then?</strong> The authors suggest that most plant-eaters lack the mouth and weapons to open a carcass, and that disease is a cost. A hippo has the size, the gape and the temper to do it, but it chews badly. It can also catch anthrax from a carcass.</p>\n<p><strong>What was wrong.</strong> The article said that the gut is “poorly suited to meat” and that meat-eating is rare. The review does not support either as a firm statement, so both have been changed. Nobody has yet fed meat to hippos and measured how well they digest it, or worked out how much of it wild hippos eat.</p>",
+  "sources": [
+   {
+    "title": "Dudley, J.P. et al. (2016). Carnivory in the common hippopotamus. Mammal Review 46(3):191–203 (full text)",
+    "url": "https://www.subaluskylab.com/uploads/1/2/7/6/127650927/dudley_et_al-2015-mammal_review.pdf"
+   }
+  ],
+  "issue": 2
+ },
+ {
+  "id": "plains-zebra-or-burchells-zebra",
+  "kind": "question",
+  "question": "Is it not a plains zebra now, rather than a Burchell’s?",
+  "date": "2027-01-01",
+  "species": [
+   "burchells-zebra"
+  ],
+  "cats": [],
+  "answer_html": "<p><strong>Yes: plains zebra is the name of the species. Burchell’s zebra is still in use, but strictly it means one form of it.</strong> The 2025 Red List of South African mammals lists the species as Plains Zebra, <em>Equus quagga</em>, and gives Burchell’s zebra as another common name.</p>\n<p><strong>Why did the scientific name change?</strong> The extinct quagga was named <em>Equus quagga</em> in 1785. The plains zebra was named <em>Equus burchellii</em> later, in 1824. Work on skulls, coats and DNA showed that the quagga was a southern form of the same species. When two names turn out to cover one species, the older one is kept.</p>\n<p><strong>Which form lives in the Sabi Sand?</strong> On paper, this is close to a border. The Red List describes Chapman’s zebra (<em>E. q. chapmani</em>) as starting at about 24° south, 31° east and running north. Burchell’s zebra (<em>E. q. burchellii</em>) is the southern form. The Sabi Sand lies a little south of that line, which points to Burchell’s, while northern Kruger would be Chapman’s.</p>\n<p><strong>Do those forms hold up?</strong> Not well. Two genetic studies, in 2018 and 2021, found that the six traditional forms do not match the real genetic groups. In the later one, zebras from Kruger and Hluhluwe formed a single South African group. So “plains zebra” is always correct here, and “Burchell’s zebra” is an accepted older name that says more than the DNA supports.</p>",
+  "sources": [
+   {
+    "title": "Endangered Wildlife Trust. Plains Zebra, 2025 Mammal Red List (taxonomic note read in full; source for Groves & Bell 2004 and Larison et al. 2021)",
+    "url": "https://www.ewt.org/red-list/plains-zebra/"
+   },
+   {
+    "title": "Pedersen, C.-E.T. et al. (2018). A southern African origin and cryptic structure in the highly mobile plains zebra. Nature Ecology & Evolution 2:491–498 (full text)",
+    "url": "https://quaggaproject.org/_downloads/Pedersen-et-al-2018-A-southern-African-origin-and-cryptic-structure-in-the-highly-mobile-plains-zebra-Online-Early.pdf"
+   },
+   {
+    "title": "Leonard, J.A. et al. (2005). A rapid loss of stripes: the evolutionary history of the extinct quagga. Biology Letters 1:291–295 (abstract only)",
+    "url": "https://royalsocietypublishing.org/rsbl/article-abstract/1/3/291/63424/A-rapid-loss-of-stripes-the-evolutionary-history?redirectedFrom=fulltext"
+   }
+  ],
+  "issue": 3
+ }
+]
