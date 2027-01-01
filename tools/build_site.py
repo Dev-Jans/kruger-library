@@ -276,7 +276,9 @@ write('search/index.html', shell(f'Search | {SITE["title"]}', 1, b, 'Search resu
 
 # ------------------------------------------------------------------ 404
 b = '<h1>Page not found</h1><p>That page does not exist (yet). Try the search box above, or go back <a href="./index.html">home</a>.</p>'
-write('404.html', shell(f'Not found | {SITE["title"]}', 0, b))
+# GitHub Pages serves 404.html at whatever address was asked for, so relative paths need a base
+base_js = '<script>(function(){if(location.protocol==="file:")return;var s=location.pathname.split("/");var g=/\\.github\\.io$/.test(location.hostname)&&s.length>2;document.write("<base href=\\""+(g?"/"+encodeURIComponent(decodeURIComponent(s[1]))+"/":"/")+"\\">")})()</script>'
+write('404.html', shell(f'Not found | {SITE["title"]}', 0, b).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + base_js, 1))
 
 # ------------------------------------------------------------------ home
 cards = ''

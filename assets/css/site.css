@@ -3,19 +3,19 @@
   --bg:#f7f5ee; --panel:#ffffff; --ink:#1d2620; --muted:#5b665e; --line:#dcdccd;
   --brand:#1f4d3a; --brand-2:#2f6f55; --accent:#b8892b; --clay:#a4492c; --soft:#e9efe6; --soft-2:#f1ece0;
   --link:#1d5b8f; --warn-bg:#fbf1dd; --warn-line:#e0c684; --shadow:0 1px 2px rgba(20,40,30,.08),0 6px 18px rgba(20,40,30,.06);
-  --head-h:56px; --side-w:310px; --radius:10px;
+  --bar:#1f4d3a; --head-h:56px; --side-w:310px; --radius:10px;
   --ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --read:Charter,"Bitstream Charter","Iowan Old Style",Georgia,"Times New Roman",serif;
 }
 :root[data-theme="dark"]{
   --bg:#121a15; --panel:#18231c; --ink:#e7ece6; --muted:#9fb0a4; --line:#2a3a30;
-  --brand:#7fc3a0; --brand-2:#97d2b3; --accent:#dcb25a; --clay:#e58a6b; --soft:#1e2d24; --soft-2:#222a20;
+  --bar:#17382b; --brand:#7fc3a0; --brand-2:#97d2b3; --accent:#dcb25a; --clay:#e58a6b; --soft:#1e2d24; --soft-2:#222a20;
   --link:#8cc1ee; --warn-bg:#2b2615; --warn-line:#6b5a22; --shadow:0 1px 2px rgba(0,0,0,.4);
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#121a15; --panel:#18231c; --ink:#e7ece6; --muted:#9fb0a4; --line:#2a3a30;
-    --brand:#7fc3a0; --brand-2:#97d2b3; --accent:#dcb25a; --clay:#e58a6b; --soft:#1e2d24; --soft-2:#222a20;
+    --bar:#17382b; --brand:#7fc3a0; --brand-2:#97d2b3; --accent:#dcb25a; --clay:#e58a6b; --soft:#1e2d24; --soft-2:#222a20;
     --link:#8cc1ee; --warn-bg:#2b2615; --warn-line:#6b5a22; --shadow:0 1px 2px rgba(0,0,0,.4);
   }
 }
@@ -29,8 +29,7 @@ img,svg{max-width:100%;height:auto}
 .skip:focus{left:8px}
 
 /* ---------- header ---------- */
-.site-header{position:sticky;top:0;z-index:50;height:var(--head-h);display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--brand);color:#fff;box-shadow:var(--shadow)}
-:root[data-theme="dark"] .site-header,:root:not([data-theme="light"]) .site-header{}
+.site-header{position:sticky;top:0;z-index:50;height:var(--head-h);display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--bar);color:#fff;box-shadow:var(--shadow)}
 .site-header a{color:#fff;text-decoration:none}
 .menu-btn{display:none;background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:8px;width:40px;height:38px;font-size:20px;cursor:pointer}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.2px;white-space:nowrap}
@@ -100,7 +99,7 @@ h3{font-size:1.15rem;margin:1.6em 0 .4em}
 .bar{height:6px;border-radius:999px;background:var(--soft);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--brand-2)}
 .small{font-size:13px;color:var(--muted)}
-.hero{background:linear-gradient(135deg,var(--brand) 0%,#2b6b50 60%,#3e7d5b 100%);color:#fff;border-radius:16px;padding:clamp(22px,5vw,44px);margin-bottom:22px;position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,var(--bar) 0%,#2b6b50 60%,#3e7d5b 100%);color:#fff;border-radius:16px;padding:clamp(22px,5vw,44px);margin-bottom:22px;position:relative;overflow:hidden}
 .hero h1{color:#fff;margin:0 0 .3em}
 .hero p{max-width:60ch;margin:.2em 0 1em;opacity:.95;font-size:1.05rem}
 .hero .actions{display:flex;flex-wrap:wrap;gap:10px}
