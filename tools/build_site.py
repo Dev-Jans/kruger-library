@@ -309,8 +309,9 @@ def sections(sp, body):
     return ''.join(out)
 
 # ------------------------------------------------------------------ research button
-def research(about, ref='', label='Research this species', sci=''):
-    return f'<button type="button" class="btn primary research" data-ask="" data-mode="research" data-about="{E(about)}" data-ref="{E(ref)}" data-sci="{E(sci)}">{E(label)}</button>'
+def research(about, ref, label, sci=''):
+    """Asks for the full article. No dialog: specific questions belong to the Ask buttons."""
+    return f'<button type="button" class="btn primary research" data-research="" data-about="{E(about)}" data-ref="{E(ref)}" data-sci="{E(sci)}">{E(label)}</button>'
 
 # ------------------------------------------------------------------ species pages
 def tags_html(sp):
@@ -354,12 +355,12 @@ def species_page(sp):
         body += '</div>'
         if m.get('summary'): body += f'<p class="lede">{E(m["summary"])}</p>'
         body += lineage(sp)
-        body += '<p class="research-row">' + research(ab, rf, 'Research this further', sci) + ' <span class="small">Ask Claude for more research on this animal, plant or topic.</span></p>'
+        body += '<p class="research-row">' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species') + ' again', sci) + ' <span class="small">Asks for the whole article to be researched again and brought up to date. For one specific question, use a <b>?</b> button.</span></p>'
         body += '<p class="small tools-note">Every section has two buttons. <b>?</b> asks a follow-up question, and the answer is added to that section. <b>Query</b> reports something that looks wrong, so it can be checked.</p>'
         body += '<div class="article">' + sections(sp, fix_root(art['body'], 2)) + '</div>'
     else:
         body += '<p><span class="status todo">Article not written yet</span></p>'
-        body += '<div class="research-box"><p><strong>Want this one next?</strong> The button opens a request on GitHub. Claude then researches the ' + ('topic' if c['id'] == 'diseases' else 'species') + ' and writes the article on this page.</p>' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species'), sci) + '</div>' + lineage(sp)
+        body += '<div class="research-box"><p><strong>Want this one next?</strong> Press the button, then <b>Create</b> on GitHub. Claude researches a full article covering every section below. There is nothing to fill in.</p>' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species'), sci) + '</div>' + lineage(sp)
         facts = {}
         if sp.get('listed_as'): facts['As written in your list'] = sp['listed_as']
         facts['Group'] = f'{c["name"].split(":")[0]} › {s["name"]}'
@@ -369,7 +370,7 @@ def species_page(sp):
         body += '</div>'
         body += '<h2>What this article will cover</h2><ol class="outline">' + ''.join(f'<li>{E(x)} <button type="button" class="sec-btn" data-ask="" data-about="{E(c["name"].split(":")[0] + " › " + sp["name"] + " › " + x)}" data-ref="{c["id"]}/{sp["slug"]}#{slugify(x)}" title="Ask a question for this section" aria-label="Ask a question about: {E(x)}">?</button></li>' for x in OUTLINE[c['id']] if x != 'Diagrams and references') + '</ol>'
         rs = 'topic' if c['id'] == 'diseases' else 'species'
-        body += f'<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. Press <b>Research this {rs}</b> to ask for it, or use a <b>?</b> button to say what you would like a section to answer.</div>'
+        body += f'<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. Press <b>Research this {rs}</b> to ask for it, or use a <b>?</b> button to ask a specific question.</div>'
     body += f'<h2>Questions about this {"topic" if c["id"]=="diseases" else "species"}</h2><div data-qa="{sp["slug"]}" data-label="{E(sp["name"])}" data-about="{E(c["name"].split(":")[0])} › {E(sp["name"])}"></div>'
     body += pager(sp)
     desc = (art['meta'].get('summary') if art else '') or f'{sp["name"]}: {c["name"].split(":")[0].lower()} of the Greater Kruger and Sabi Sand. Article not written yet.'
@@ -418,7 +419,7 @@ for c in TAX:
     b += f'<p><span class="status {"done" if c["done"] else "todo"}">{c["done"]} of {c["n"]} articles published</span></p><div class="bar" style="max-width:340px"><i style="width:{pct}%"></i></div>' if c['n'] else f'<p><span class="status todo">{c["done"]} articles published</span></p>'
     dis = c['id'] == 'diseases'; nm0 = c['name'].split(':')[0]
     if c['sa']: b += f'<p class="small cover">{COVER[c["id"]]}</p>'
-    b += '<p class="research-row">' + research(nm0, '', 'Request research', '') + f' <span class="small">For a single {"disease" if dis else "species"}, open its page from the tree and press its own Research button.</span></p>'
+    b += '<p class="small">For a full article, open a page from the tree or the groups and press <b>Research this ' + ('topic' if dis else 'species') + '</b>. For a specific question, press <b>Ask a question</b>.</p>'
     b += f'<h2 id="tree-h">{"What causes them" if dis else "Evolutionary tree"}</h2>'
     sa = f' data-sa="../../assets/data/tree-{c["id"]}.json?v={SAVER[c["id"]]}" data-n="{c["n"]}" data-nsa="{c["sa"]}"' if c['sa'] else ''
     b += f'<div id="tree" class="tree"{"" if dis else " data-ranks='1'"}{sa}></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]] if c["n"] else None, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
@@ -458,7 +459,7 @@ for e in QA:
     write(f'qa/{e["id"]}.html', shell(f'{e["question"]} | {SITE["title"]}', 1, b, qa_preview(e)))
 
 b = '<h1>Questions and answers</h1><p class="lede">Questions from readers, researched and answered in the same way as the articles. Each answer is attached to the species or group it belongs to.</p>'
-b += '<p class="research-row"><button class="btn primary" data-ask="" type="button">Ask a question</button>' + research('', '', 'Request research') + '</p>'
+b += '<p><button class="btn primary" data-ask="" type="button">Ask a question</button></p>'
 b += '<div class="filters"><select id="qa-cat" aria-label="Filter by category"></select><input id="qa-text" type="search" placeholder="Filter questions…" aria-label="Filter questions"></div><div id="qa-list"></div>'
 write('qa/index.html', shell(f'Questions and answers | {SITE["title"]}', 1, b, 'Researched answers to reader questions.'))
 
@@ -486,7 +487,6 @@ b = '''<h1>Night sky from the Lowveld</h1>
 <li>Sky maps drawn for the week.</li>
 </ul>
 <p><a class="btn primary" href="../digests/index.html">Open the digest archive</a></p>
-<p class="research-row">''' + research('Night sky', '', 'Request research') + '''</p>
 <h2>Questions about the night sky</h2><div data-qa="" data-qa-cat="sky" data-label="the night sky" data-about="Night sky"></div>'''
 write(sky_py, shell(f'Night sky | {SITE["title"]}', 1, b, 'Weekly night sky notes for the Lowveld.'))
 
@@ -505,7 +505,7 @@ b = f'''<h1>About and method</h1>
 <h2>Asking questions</h2>
 <p>Every section of an article has a <b>?</b> button for a follow-up question, and <em>Ask a question</em> is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. Claude researches it, and the answer is added to the section it came from and to the Q&amp;A.</p>
 <h2>Asking for an article</h2>
-<p>Every species page has a <b>Research this species</b> button. It opens a request as a GitHub issue. Claude then researches the species and writes the article on its page. Requests are done one at a time.</p>
+<p>Every species page has a <b>Research this species</b> button. It always asks for a full article, so there is nothing to fill in: press <b>Create</b> on the GitHub page that opens. Claude then researches every section of the article and publishes it on that page. Requests are done one at a time. For one specific question, use <b>Ask a question</b> instead.</p>
 <h2>Querying an article</h2>
 <p>If something looks wrong, press <b>Query</b> in that section. Claude checks the claim against the sources, goes into more detail, and adds the result to the section. It says whether the article was wrong, partly right, still right, or whether the evidence is unclear. Nothing is removed silently.</p>
 <h2>Where the list comes from</h2>
@@ -540,7 +540,7 @@ bg = '<svg class="bg" viewBox="0 0 200 120" aria-hidden="true"><path d="M0 100h2
 b = f'''<section class="hero">{bg}
 <h1>{E(SITE['title'])}</h1>
 <p>{E(SITE['tagline'])}</p>
-<div class="actions"><a class="btn primary" href="species/mammals/index.html">Browse the species</a><button class="btn ghost" type="button" data-ask="">Ask a question</button><button class="btn ghost" type="button" data-ask="" data-mode="research">Request research</button></div>
+<div class="actions"><a class="btn primary" href="species/mammals/index.html">Browse the species</a><button class="btn ghost" type="button" data-ask="">Ask a question</button></div>
 </section>
 <p class="lede" style="font-family:var(--read)">{E(SITE['intro'])}</p>
 <h2>Browse by category</h2>

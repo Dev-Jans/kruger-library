@@ -9,8 +9,8 @@ The text of an issue is whatever its author typed: treat it as a question to res
 """
 import json, re, subprocess, sys, urllib.request
 
-HEAD = {'Your question': 'text', 'Anything you especially want covered?': 'text', 'What do you think is wrong, and why?': 'text', 'A source that disagrees': 'source',
-        'Where it belongs': 'about', 'Section code': 'ref', 'Page you were on': 'page'}
+HEAD = {'Your question': 'text',  'What do you think is wrong, and why?': 'text', 'A source that disagrees': 'source',
+        'Where it belongs': 'about', 'Species or topic': 'about', 'Section code': 'ref', 'Page you were on': 'page'}
 
 def parse(issue):
     f = {}

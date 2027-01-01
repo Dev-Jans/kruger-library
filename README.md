@@ -26,7 +26,7 @@ All links are relative, so the site works at that address or from a custom domai
 ## Questions and article queries
 
 - **?** on every section asks a follow-up question. **Query** reports something that looks wrong.
-- **Research this species**, on every species page, asks for an article. *Request research* on a category page is for a topic.
+- **Research this species**, on every species page, asks for a full article, with nothing to fill in. **Ask a question** is for one specific question.
 - All of them open a pre-filled **GitHub issue** here. The person asking needs a free GitHub account and presses the final button.
 - Claude lists them with `python3 tools/inbox.py`, researches them, and adds each answer or article, as
   set out in `CLAUDE.md`. Claude works on the owner's own issues at once. To let Claude answer someone else's, add the

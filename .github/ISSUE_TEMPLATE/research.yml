@@ -1,21 +1,20 @@
-name: Research request
-description: Ask for an article on a species, or for more research on a topic
+name: Research a species
+description: Ask for a full, researched article on a species or disease
 title: "Research: "
 labels: ["research"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        This asks for a **full article**, covering every section. There is nothing to fill in: press **Create** below.
+        For one specific question, use *Ask a question* on the site instead.
   - type: input
     id: about
     attributes:
-      label: Where it belongs
-      description: The species, group or topic. Filled in for you when you press a Research button.
+      label: Species or topic
       placeholder: Birds › Bateleur
     validations:
       required: true
-  - type: textarea
-    id: focus
-    attributes:
-      label: Anything you especially want covered?
-      description: Optional for a species. For a topic, say what should be researched.
   - type: input
     id: ref
     attributes:

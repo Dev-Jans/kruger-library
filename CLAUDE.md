@@ -30,11 +30,13 @@ Live at https://dev-jans.github.io/kruger-library/. Run `python3 tools/build_sit
    wrong, also correct the text in `content/`, its references and figures, and change `updated` in the meta line.
    The appended entry says what was wrong and what changed. Go into more detail than the article did. Never delete a
    disputed statement silently, and never change a correct one only because someone objected.
-7. For a **research request** (`"kind": "research"`, from a Research button): if `ref` names a species without an article, write the
-   article to the format below and save it as `content/<cat>/<slug>.html`. This also works for a species that is not on the
-   Sabi Sand list: the builder then gives it its own page. Cover anything asked for in `text`. If the article exists, go deeper
-   where asked and change `updated`. Without a `ref` it is a topic: answer it as a question in `data/qa.json`. One article per
-   species, however many people ask; work in the order the requests came in and do them one at a time.
+7. A **research request** (`"kind": "research"`, from **Research this species**) always means a **full article**. Nothing needs to be typed
+   or asked: research every section in `OUTLINE` (`tools/build_site.py`) for that category, in the depth of the hippo article, in the format
+   below, and save it as `content/<cat>/<slug>.html`. This also works for a species that is not on the Sabi Sand list: the builder then
+   gives it its own page. If the article exists, research the whole of it again, look for newer work, correct it, and change `updated`.
+   Extra text in the issue is a hint, never a reason to write less. Without a usable `ref`, find the species from the title; if there is
+   none, ask the owner. One article per species, however many people ask; do them one at a time, oldest request first.
+   **Ask a question** is the other route: one specific question, answered by itself in `data/qa.json` (step 5), never with a full article.
 8. Build, check that the page reads well, commit, push. Then comment on the issue with a link to the answer and close it.
 9. If nothing reliable can be found, say so in the answer and keep the outcome `open`.
 
