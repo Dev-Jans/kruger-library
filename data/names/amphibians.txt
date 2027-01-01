@@ -1,0 +1,117 @@
+# Common names for South African species whose national list gives only a scientific name.
+# One per line: Scientific name|Common name|source
+# A African Snakebite Institute checklists (Marais; reptiles 30 June 2025, frogs 26 May 2025)
+# B SANBI Biodiversity Series 16, butterflies (2010)
+# N iNaturalist (names entered by its community, read 2027-01-01)
+# G GBIF and UniProt names, by way of the npm package all-the-species (CC BY 4.0)
+Afrixalus delicatus|Delicate Leaf-folding Frog|A
+Afrixalus fornasini|Greater Leaf-folding Frog|A
+Afrixalus knysnae|Knysna Leaf-folding Frog|A
+Afrixalus spinifrons|Natal Leaf-folding Frog|A
+Amietia delalandii|Delalande's River Frog|A
+Amietia fuscigula|Cape River Frog|A
+Amietia hymenopus|Phofung River Frog|A
+Amietia poyntoni|Poynton's River Frog|A
+Amietia vandijki|Van Dijk's River Frog|A
+Amietia vertebralis|Maluti River Frog|A
+Anhydrophryne hewitti|Natal Chirping Frog|A
+Anhydrophryne ngongoniensis|Mistbelt Chirping Frog|A
+Anhydrophryne rattrayi|Hogsback Frog|A
+Arthroleptella atermina|Riviersonderend Moss Frog|A
+Arthroleptella bicolor|Bainskloof Moss Frog|A
+Arthroleptella draconella|Drakenstein Moss Frog|A
+Arthroleptella drewesii|Drewes's Moss Frog|A
+Arthroleptella kogelbergensis|Kogelberg Moss Frog|A
+Arthroleptella landdrosia|Landdroskop Moss Frog|A
+Arthroleptella lightfooti|Cape Peninsula Moss Frog|A
+Arthroleptella rugosa|Rough Moss Frog|A
+Arthroleptella subvoce|Northern Moss Frog|A
+Arthroleptella villiersi|De Villiers's Moss Frog|A
+Arthroleptis stenodactylus|Shovel-footed Squeaker|A
+Arthroleptis wageri|Wager's Bush Squeaker|A
+Arthroleptis wahlbergii|Wahlberg's Bush Squeaker|A
+Breviceps acutirostris|Strawberry Rain Frog|A
+Breviceps bagginsi|Bilbo's Rain Frog|A
+Breviceps batrachophiliorum|Boston Rain Frog|A
+Breviceps branchi|Branch's Rain Frog|A
+Breviceps carruthersi|Carruthers' Rain Frog|A
+Breviceps fuscus|Plain Rain Frog|A
+Breviceps gibbosus|Cape Rain Frog|A
+Breviceps macrops|Desert Rain Frog|A
+Breviceps montanus|Cape Mountain Rain Frog|A
+Breviceps mossambicus|Mozambique Rain Frog|A
+Breviceps namaquensis|Namaqua Rain Frog|A
+Breviceps passmorei|Passmore's Rain Frog|A
+Breviceps pentheri|Eastern Cape Rain Frog|A
+Breviceps rosei|Sand Rain Frog|A
+Breviceps sopranus|Whistling Rain Frog|A
+Breviceps sylvestris|Northern Forest Rain Frog|A
+Breviceps verrucosus|Plaintive Rain Frog|A
+Cacosternum aggestum|Klipheuwel Caco|A
+Cacosternum australis|Southern Caco|A
+Cacosternum capense|Cape Caco|A
+Cacosternum cederbergense|Cederberg Caco|A
+Cacosternum karooicum|Karoo Caco|A
+Cacosternum namaquense|Namaqua Caco|A
+Cacosternum nanogularum|Small-throated Caco|A
+Cacosternum nanum|Bronze Caco|A
+Cacosternum parvum|Mountain Caco|A
+Cacosternum platys|Flat Caco|A
+Cacosternum rhythmum|Rhythmic Caco|A
+Cacosternum striatum|Striped Caco|A
+Cacosternum thorini|Hogsback Caco|A
+Capensibufo deceptus|Deception Peak Mountain Toadlet|A
+Capensibufo magistratus|Landdroskop Mountain Toadlet|A
+Capensibufo rosei|Rose's Mountain Toadlet|A
+Capensibufo selenophos|Moonlight Mountain Toadlet|A
+Capensibufo tradouwi|Tradouw Mountain Toadlet|A
+Chiromantis xerampelina|Southern Foam Nest Frog|A
+Hadromophryne natalensis|Natal Cascade Frog|A
+Heleophryne depressa|Cedarberg Ghost Frog|A
+Heleophryne hewitti|Hewitt's Ghost Frog|A
+Heleophryne orientalis|Eastern Ghost Frog|A
+Heleophryne purcelli|Cape Ghost Frog|A
+Heleophryne regis|Southern Ghost Frog|A
+Heleophryne rosei|Table Mountain Ghost Frog|A
+Hemisus guineensis|Guinea Shovel-nosed Frog|A
+Hemisus guttatus|Spotted Shovel-nosed Frog|A
+Hildebrandtia ornata|Ornate Frog|A
+Hylambates maculatus|Red-legged Wot-wot|N
+Hyperolius argus|Argus Reed Frog|A
+Hyperolius horstockii|Arum Lily Frog|A
+Hyperolius pickersgilli|Pickersgill's Reed Frog|A
+Hyperolius poweri|Power's Long Reed Frog|A
+Hyperolius semidiscus|Yellow-striped Reed Frog|A
+Hyperolius tuberilinguis|Tinker Reed Frog|A
+Leptopelis natalensis|Natal Tree Frog|A
+Leptopelis xenodactylus|Long-toed Tree Frog|A
+Microbatrachella capensis|Micro Frog|A
+Natalobatrachus bonebergi|Kloof Frog|A
+Phrynobatrachus acridoides|East African Puddle Frog|A
+Phrynomantis annectens|Marbled Rubber Frog|A
+Poyntonia paludicola|Montane Marsh Frog|A
+Poyntonophrynus vertebralis|Southern Pygmy Toad|A
+Ptychadena porosissima|Striped Grass Frog|A
+Ptychadena taenioscelis|Dwarf Grass Frog|A
+Ptychadena uzungwensis|Udzungwa Grass Frog|A
+Pyxicephalus adspersus|Giant Bullfrog|A
+Sclerophrys pantherina|Western Leopard Toad|A
+Sclerophrys pardalis|Eastern Leopard Toad|A
+Sclerophrys poweri|Power's Toad|N
+Semnodactylus wealii|Rattling Frog|A
+Strongylopus bonaespei|Banded Stream Frog|A
+Strongylopus fasciatus|Striped Stream Frog|A
+Strongylopus grayii|Clicking Stream Frog|A
+Strongylopus wageri|Plain Stream Frog|A
+Tomopterna adiastola|Tremolo Sand Frog|A
+Tomopterna branchi|Namaqua Sand Frog|A
+Tomopterna delalandii|Cape Sand Frog|A
+Tomopterna krugerensis|Knocking Sand Frog|A
+Tomopterna tandyi|Tandy's Sand Frog|A
+Vandijkophrynus amatolicus|Amatola Toad|A
+Vandijkophrynus angusticeps|Cape Sand Toad|A
+Vandijkophrynus gariepensis|Karoo Toad|A
+Vandijkophrynus nubicola|Escarpment Karoo Toad|A
+Vandijkophrynus robinsoni|Paradise Toad|A
+Xenopus gilli|Cape Platanna|A
+Xenopus laevis|Common Platanna|A

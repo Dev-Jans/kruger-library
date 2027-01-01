@@ -1,0 +1,855 @@
+# Common names for South African species whose national list gives only a scientific name.
+# One per line: Scientific name|Common name|source
+# A African Snakebite Institute checklists (Marais; reptiles 30 June 2025, frogs 26 May 2025)
+# B SANBI Biodiversity Series 16, butterflies (2010)
+# N iNaturalist (names entered by its community, read 2027-01-01)
+# G GBIF and UniProt names, by way of the npm package all-the-species (CC BY 4.0)
+Abantis bicolor|Bicoloured Paradise Skipper|N
+Abantis paradisea|Paradise Skipper|N
+Abantis tettensis|Spotted Paradise Skipper|N
+Abantis venosa|Veined Paradise Skipper|N
+Acada biseriata|Axehead Skipper|N
+Acanthephyra pelagica|Spiny pelagic deep-sea shrimp|G
+Acleros mackenii|Macken's Dart|B
+Acraea acara|Acara Acraea|B
+Acraea acrita|Fiery Acraea|N
+Acraea aganice|Common Wanderer|B
+Acraea aglaonice|Clear-spotted Acraea|B
+Acraea anemosa|Broad-bordered Acraea|N
+Acraea axina|Little Acraea|N
+Acraea barberi|Barber's Acraea|N
+Acraea caldarena|Black-tipped Acraea|B
+Acraea lygus|Nomad Acraea|N
+Acraea neobule|Wandering Donkey Acraea|B
+Acraea nohara|Light Red Acraea|N
+Acraea oncaea|Window Acraea|B
+Acraea petraea|Blood-red Acraea|B
+Acraea rabbaiae|Clear-wing Acraea|N
+Acraea stenobea|Suffused Acraea|N
+Acraea trimeni|Trimen's Acraea|N
+Acraea violarum|Speckled Red Acraea|N
+Actizera lucida|Rayed Blue|B
+Actizera stellata|Red-clover Blue|N
+Aeropetes tulbaghia|Table Mountain Beauty|B
+Afrarchaea cornuta|Horned Pelican Spider|N
+Afromarengo coriacea|Pom-pom Jumping Spider|N
+Agelena gaerdesi|Gaerdes's Agelena Grass Funnel-web Spider|N
+Alaena amazoula|Yellow Zulu|B
+Alaena margaritacea|Wolkberg Zulu|N
+Alenia namaqua|Namaqua Dancer|N
+Alenia sandaster|Karoo Dancer|N
+Aloeides almeida|Plain Russet|N
+Aloeides apicalis|Pointed Russet|N
+Aloeides aranda|Aranda Copper|B
+Aloeides bamptoni|Bampton's Copper|N
+Aloeides barklyi|Barkly's Copper|N
+Aloeides damarensis|Damara Copper|B
+Aloeides dentatis|Roodepoort Copper|N
+Aloeides depicta|Depicta Copper|B
+Aloeides dicksoni|Dickson's Copper|N
+Aloeides dryas|Transvaal Copper|N
+Aloeides gowani|Karoo Russet|N
+Aloeides henningi|Henning's Copper|B
+Aloeides juana|Juana Copper|N
+Aloeides lutescens|Breede River Russet|N
+Aloeides macmasteri|McMaster's Copper|N
+Aloeides maluti|Maluti Copper|N
+Aloeides margaretae|Margaret's Copper|N
+Aloeides oreas|Oreas Copper|N
+Aloeides pallida|Giant Copper|N
+Aloeides penningtoni|Natal Russet|N
+Aloeides pierus|Dull Copper|B
+Aloeides quickelbergei|Quickelberge's Copper|N
+Aloeides rileyi|Riley's Copper|N
+Aloeides rossouwi|Rossouw's Copper|N
+Aloeides susanae|Susan's Copper|N
+Aloeides swanepoeli|Swanepoel's Copper|N
+Aloeides taikosama|Dusky Copper|B
+Aloeides thyra|Red Copper|N
+Aloeides titei|Tite's Copper|N
+Aloeides vansoni|Van Son's Copper|N
+Amauris albimaculata|Layman|B
+Amauris echeria|Chief|B
+Amauris niavius|Friar|N
+Amauris ochlea|Novice|B
+Amaurobioides africana|Chevron Shore Spider|N
+Andronymus caesar|White Dart|N
+Andronymus neander|Nomad Dart|N
+Antanartia schaeneia|Long-tailed Admiral|B
+Anthene amarah|Black-striped Hairtail|B
+Anthene crawshayi|Crawshay's Hairtail|N
+Anthene definita|Common Hairtail|B
+Anthene larydas|Forest Hairtail|N
+Anthene lemnos|Large Hairtail|N
+Anthene livida|Pale Hairtail|B
+Anthene millari|Millar's Hairtail|N
+Anthene princeps|Cupreous Hairtail|N
+Anthene talboti|Talbot's Hairtail|N
+Apallaga mokeezi|Christmas Forester|B
+Aphnaeus hutchinsonii|Hutchinson's Silver Spot|N
+Apochinomma formicaeforme|Spiny Ant-mimic Spider|N
+Appias epaphia|Diverse Albatross|N
+Appias sabina|Sabine Albatross|N
+Arachnura scorpionoides|Scorpion-tail Spider|N
+Araneus apricus|Green-pea Spider|N
+Araneus coccinella|Coccinella Spider|N
+Araneus nigroquadratus|Black-spotted Hairy Field Spider|N
+Archaeodictyna condocta|Grass Mesh-web Spider|N
+Argiope aurocincta|Shield Garden Orb-weaver|N
+Argiope australis|Common Garden Orb-web Spider|N
+Argiope lobata|Lobed Argiope|N
+Argiope trifasciata|Banded Garden Spider|N
+Argyraspodes argyraspis|Large Silver-spotted Copper|N
+Argyrodes argyrodes|Common Dewdrop Spider|N
+Argyrodes convivans|Kosi Bay Dewdrop Spider|N
+Argyrodes zonatus|Silver Argyrodes Dewdrop Spider|N
+Artema atlanta|Giant Cellar Spider|N
+Artitropa erinnys|Bush Night-fighter|B
+Asemesthes albovittatus|White-banded Asemesthes Ground Spider|N
+Astictopterus inornatus|Modest Sylph|N
+Augacephalus breyeri|Lowveld Golden-brown Baboon Spider|N
+Augacephalus junodi|Golden Baboon Spider|N
+Austrophaea zebra|Zebra Dark Sac Spider|N
+Axiocerses amanga|Bush Scarlet|N
+Axiocerses coalescens|Black-tipped Scarlet|N
+Axiocerses croesus|Dark-banded Scarlet|N
+Axiocerses tjoane|Common Scarlet|B
+Azanus jesous|Topaz Babul Blue|B
+Azanus mirza|Pale Babul Blue|N
+Azanus moriqua|Black-bordered Babul Blue|B
+Azanus natalensis|Natal Babul Blue|B
+Azanus ubaldus|Velvet-spotted Babul Blue|B
+Badumna longinqua|Grey House Spider|N
+Baliochila aslanga|Common Buff|N
+Belenois creona|African Common White|B
+Belenois gidica|African Veined White|B
+Belenois thysa|False Dotted Border|N
+Belenois zochalia|Forest White|B
+Benoitia ocellata|Benoitia Funnel-web Spider|N
+Bicyclus anynana|Squinting Bush Brown|B
+Bicyclus ena|Grizzled Bush Brown|N
+Borbo borbonica|Olive-haired Swift|N
+Borbo detecta|Rusty Swift|N
+Borbo fallax|False Swift|N
+Borbo fatuellus|Long-horned Swift|B
+Borbo ferruginea|Ferrous Swift|N
+Borbo gemella|Twin Swift|N
+Borbo lugens|Lesser-horned Swift|N
+Borbo micans|Marsh Swift|N
+Brachionopus robustus|Robust Lesser Baboon Spider|N
+Brakefieldia perspicua|Eyed Bush Brown|B
+Brephidium metophis|Tinktinkie Blue|B
+Byblia anvatara|Common Joker|B
+Cacyreus dicksoni|Dickson's Geranium Bronze|B
+Cacyreus fracta|Water Geranium Bronze|N
+Cacyreus lingeus|Bush Bronze|B
+Cacyreus marshalli|Geranium Bronze|B
+Cacyreus virilis|Mocker Bronze|B
+Caerostris corticosa|Bare-legged Bark Spider|N
+Caerostris sexcuspidata|Common Bark Spider|N
+Camaricus nigrotesselatus|Ladybird Crab Spider|N
+Caprona pillaana|Ragged Skipper|N
+Capys alpheus|Orange-banded Protea|B
+Capys disjunctus|Russet Protea|B
+Cassionympha camdeboo|Camdeboo Brown|N
+Cassionympha cassius|Rainforest Brown|B
+Cassionympha detecta|Cape Brown|B
+Catacroptera cloanthe|Pirate|B
+Catopsilia florella|African Migrant|B
+Ceratogyrus brachycephalus|Great Horned Baboon Spider|N
+Ceratogyrus darlingi|Rear-horned Baboon Spider|N
+Charaxes achaemenes|Bushveld Charaxes|B
+Charaxes bohemani|Large Blue Charaxes|N
+Charaxes candiope|Green-veined Charaxes|B
+Charaxes castor|Giant Charaxes|N
+Charaxes cithaeron|Blue-spotted Charaxes|B
+Charaxes druceanus|Silver-barred Charaxes|B
+Charaxes ethalion|Satyr Charaxes|B
+Charaxes guderiana|Blue Spangled Prince|N
+Charaxes karkloof|Karkloof Charaxes|B
+Charaxes pelias|Protea Emperor|N
+Charaxes phaeus|Dusky Black Prince|N
+Charaxes protoclea|Flame-bordered Emperor|N
+Charaxes saturnus|Foxy Charaxes|B
+Charaxes vansoni|Weeping Wattle Black Prince|N
+Charaxes varanes|Pearl Charaxes|B
+Charaxes wakefieldi|Forest Queen|N
+Charaxes xiphares|Forest-king Charaxes|N
+Charaxes zoolina|Club-tailed Squire|N
+Cheiracanthium africanum|African Long-legged Sac Spider|N
+Cheiracanthium furculatum|Common House Sac Spider|N
+Cheiracanthium vansoni|Van Son's Long-legged Sac Spider|N
+Cheiramiona florisbadensis|Florisbad Long-legged Sac Spider|N
+Cheiramiona krugerensis|Lowveld Long-legged Sac Spider|N
+Chilades trochylus|Grass Jewel|B
+Chloroselas pseudozeritis|Brilliant Gem|N
+Chorizopella tragardhi|Chorizopella Comb-foot Spider|N
+Chresiona invalida|Chresiona Mesh-web Spider|N
+Chrysoritis aethon|Lydenburg Opal|N
+Chrysoritis aureus|Heidelberg Golden Opal|N
+Chrysoritis beaufortia|Beaufort Opal|N
+Chrysoritis beulah|Beulah's Opal|N
+Chrysoritis braueri|Brauer's Opal|N
+Chrysoritis brooksi|Brook's Opal|N
+Chrysoritis chrysantas|Karoo Daisy Copper|N
+Chrysoritis chrysaor|Burnished Opal|N
+Chrysoritis dicksoni|Dickson's Strandveld Copper|N
+Chrysoritis endymion|Endymion Opal|N
+Chrysoritis felthami|Feltham's Opal|N
+Chrysoritis nigricans|Dark Opal|N
+Chrysoritis oreas|Drakensberg Daisy Copper|N
+Chrysoritis palmus|Water Opal|N
+Chrysoritis pan|Pan Opal|N
+Chrysoritis pelion|Machacha Opal|N
+Chrysoritis perseus|Perseus Opal|N
+Chrysoritis phosphor|Scarce Scarlet|N
+Chrysoritis plutus|Pluto Opal|N
+Chrysoritis pyramus|Pyramus Opal|N
+Chrysoritis pyroeis|Sand-dune Opal|N
+Chrysoritis rileyi|Riley's Opal|N
+Chrysoritis swanepoeli|Swanepoel's Opal|N
+Chrysoritis thysbe|Common Opal|N
+Chrysoritis turneri|Turner's Opal|N
+Chrysoritis uranus|Uranus Opal|N
+Chrysoritis zeuxo|Jitterbug Daisy Copper|B
+Chrysoritis zonarius|Donkey Daisy Copper|N
+Cicynethus subtropicalis|Subtropical Grass-stitching Zodariid|N
+Cigaritis ella|Ella's Bar|B
+Cigaritis mozambica|Mozambique Bar|B
+Cigaritis namaquus|Namaqua Bar|N
+Cigaritis natalensis|Natal Bar|B
+Cigaritis phanes|Silvery Bar|N
+Cladomelea akermani|Akerman's Bolas Spider|N
+Cladomelea debeeri|De Beer's Bolas Spider|N
+Cladomelea longipes|Long-leg Bolas Spider|N
+Clitaetra irenae|Irene's Tree Nephila|N
+Cnodontes penningtoni|Pennington's Buff|N
+Coeliades forestan|Striped Policeman|B
+Coeliades keithloa|Red-tab Policeman|N
+Coeliades libeon|Spotless Policeman|N
+Coeliades lorenzo|Eastern Red-tab Policeman|N
+Coeliades pisistratus|Two-pip Policeman|B
+Coenyra aurantiaca|Pondo Shadefly|N
+Coenyra hebe|Zulu Shadefly|N
+Coenyra rufiplaga|Sekhukhune Shadefly|N
+Coenyropsis natalii|Orange-lined Shadefly|N
+Colias electo|African Clouded Yellow|B
+Colotis antevippe|Red Tip|B
+Colotis calais|Topaz Arab Tip|N
+Colotis celimene|Lilac Tip|N
+Colotis doubledayi|Doubleday's Tip|N
+Colotis erone|Coast Purple Tip|N
+Colotis euippe|Smoky Orange Tip|B
+Colotis evagore|Small Orange Tip|B
+Colotis ione|Bushveld Purple Tip|B
+Colotis lais|Kalahari Orange Tip|N
+Colotis pallene|Bushveld Orange Tip|N
+Colotis regina|Queen Purple Tip|N
+Colotis vesta|Veined Tip|N
+Copa flavoplumosa|Copa Dark Sac Spider|N
+Corinnomma lawrencei|Lawrence's Corinnomma Ant-like Sac Spider|N
+Corinnomma semiglabrum|Common Corinnomma Ant-like Sac Spider|N
+Crossopriza lyoni|Tailed Cellar Spider|N
+Crudaria capensis|Cape Grey|N
+Crudaria leroma|Silver-spotted Grey|B
+Crudaria wykehami|Wykeham's Grey|N
+Ctenus transvaalensis|Transvaal Tropical Wandering Spider|N
+Cupidopsis cissus|Common Meadow Blue|B
+Cupidopsis jobates|Tailed Meadow Blue|B
+Cyclosa insulana|Common Garbage-line Web Spider|N
+Cyclosa oculata|Oculate Garbage-line Web Spider|N
+Cymothoe alcimeda|Battling Glider|B
+Cymothoe coranus|Blonde Glider|N
+Cyphalonotus larvatus|Larvatus Twig Spider|N
+Cyrba nigrimana|Orange Cyrba Jumping Spider|N
+Cyrestis camillus|African Map Butterfly|N
+Cyrtarachne ixoides|White-banded Bird-dropping Spider|N
+Cyrtophora citricola|Tropical Tent-web Spider|N
+Desis formidabilis|Formidable Shore Spider|N
+Deudorix antalus|Brown Playboy|B
+Deudorix dariaves|Black-and-orange Playboy|N
+Deudorix dinomenes|Orange Playboy|N
+Deudorix diocles|Orange-barred Playboy|N
+Deudorix vansoni|Van Son's Playboy|N
+Diaea puncta|Speckled Flower Spider|N
+Diaea rohani|Grass Flower Spider|N
+Diaea viridipes|Green-footed Flower Spider|N
+Diaphorocellus biplagiatus|Two-spotted Palpimanid Spider|N
+Dingana alticola|Red-banded Widow|N
+Dingana angusta|Narrow-banded Widow|N
+Dingana clara|Wolkberg Widow|N
+Dingana fraterna|Stoffberg Widow|N
+Dira clytus|Cape Autumn Widow|B
+Dira jansei|Janse's Widow|N
+Dira oxylus|Pondoland Widow|N
+Dira swanepoeli|Swanepoel's Widow|N
+Dixeia charina|African Small White|N
+Dixeia doxo|Black-veined White|N
+Dixeia leucophanes|Spotless Black-veined Ant-heap White|N
+Dixeia pigea|Small Ant-heap White|N
+Dixeia spilleri|Sulphur Ant-heap White|N
+Dresserus collinus|Collinus Ground Velvet Spider|N
+Dresserus colsoni|Colson's Ground Velvet Spider|N
+Durbania amakosa|Amakosa Rocksitter|N
+Durbania limbata|Natal Rocksitter|N
+Durbaniella clarki|Clark's Rocksitter|N
+Durbaniopsis saga|Boland Rocksitter|N
+Dysdera crocata|Woodlouse Spider|N
+Eagris nottoana|Rufous-winged Flat|N
+Eicochrysops hippocrates|White-tipped Blue|B
+Eicochrysops messapus|Cupreous Blue|B
+Enoplognatha molesta|Long-jawed Comb-foot Spider|N
+Eretis djaelaelae|Marbled Elf|N
+Eretis umbra|Small Marbled Elf|B
+Eriovixia excelsa|Hump-back Araneid Spider|N
+Eronia cleodora|Vine-leaf Vagrant|N
+Euchrysops barkeri|Pale Smoky Blue|N
+Euchrysops dolorosa|Sabie Smoky Blue|B
+Euchrysops malathana|Grey Smoky Blue|N
+Euchrysops osiris|Tailed Smoky Blue|N
+Euchrysops subpallida|Ashen Smoky Blue|N
+Euphaedra neophron|Gold-banded Forester|N
+Euprosthenops australis|Golden Funnel-webber|N
+Euprosthenops bayaonianus|Silver Funnel-webber|N
+Euprosthenopsis pulchella|Dark Sheet-webber|N
+Euprosthenopsis vuattouxi|Pale Sheet-webber|N
+Eurema brigitta|Broad-bordered Grass Yellow|B
+Eurema desjardinsii|Angled Grass Yellow|B
+Eurema hecabe|Lowveld Yellow|B
+Euryphura achlys|Mottled-green Nymph|N
+Eurytela dryope|Golden Piper|B
+Eurytela hiarbas|Pied Piper|B
+Evarcha flagellaris|Bluelip Evarcha Jumping Spider|N
+Evarcha ignea|Vampire Spider|N
+Evarcha prosimilis|Common Evarcha Jumping Spider|N
+Festucula haddadi|Haddad's Grass Jumping Spider|N
+Festucula leroyae|Leroy's Grass Jumping Spider|N
+Fresna nyassae|Variegated Acraea Skipper|N
+Funchalia villosa|Hairy prawn|G
+Gandanameno fumosa|Pale Tree Velvet Spider|N
+Gandanameno purcelli|Furry Tree Velvet Spider|N
+Gandanameno spenceri|Mottled Tree Velvet Spider|N
+Gasteracantha falcicornis|Scimitar-horn Kite Spider|N
+Gasteracantha milvoides|Medium-wing Kite Spider|N
+Gasteracantha sanguinolenta|Short-horn Kite Spider|N
+Gasteracantha versicolor|Common Kite Spider|N
+Gea infuscata|Doily Orb-web Spider|N
+Gegenes hottentota|Marsh Hottentot Skipper|N
+Gegenes letterstedti|Common Dodger|N
+Gegenes pumilio|Dark Hottentot|B
+Gephyrota glauca|Spotted White Running Spider|N
+Gnophodes betsimena|Yellow-banded Evening Brown|N
+Gomalia elma|Green-marbled Sandman|N
+Graphium angolanus|Angola White-lady Swordtail|B
+Graphium antheus|Large Striped Swordtail|B
+Graphium colonna|Mamba Swordtail|B
+Graphium leonidas|Veined Swordtail|B
+Graphium morania|White Lady|B
+Graphium policenes|Small Striped Swordtail|B
+Graphium porthaon|Coastal Swordtail|N
+Graptartia granulosa|Graptartia Dark Sac Spider|N
+Hahnia tabulicola|Common Comb-tailed Spider|N
+Hamanumida daedalus|Guineafowl|B
+Hamataliwa kulczynskii|Kulczynski's Crowned Lynx Spider|N
+Hamataliwa rostrifrons|Tuft-head Lynx Spider|N
+Hamataliwa rufocaligata|Camel Crowned Lynx Spider|N
+Harpactira atra|Common Black Baboon Spider|N
+Harpactira baviana|Purcell's Baboon Spider|N
+Harpactira cafreriana|Amber Baboon Spider|N
+Harpactira chrysogaster|Red-rump Baboon Spider|N
+Harpactira curator|Malvern Baboon Spider|N
+Harpactira dictator|Dictator Baboon Spider|N
+Harpactira gigas|Common Baboon Spider|N
+Harpactira hamiltoni|Highveld Baboon Spider|N
+Harpactira marksi|Elizabethfontein Baboon Spider|N
+Harpactira namaquensis|Bronze Baboon Spider|N
+Harpactira pulchripes|Golden Blue-leg Baboon Spider|N
+Harpactira tigrina|Golden Baboon Spider|N
+Harpactirella lightfooti|Lightfoot's Lesser Baboon Spider|N
+Harpactirella magna|Dunbrody Golden Lesser Baboon Spider|N
+Harpactirella overdijki|Overdijk's Lesser Baboon Spider|N
+Harpactirella treleaveni|Table Mountain Golden Baboon Spider|N
+Harpendyreus noquasa|Marsh Mountain Blue|N
+Harpendyreus notoba|Salvia Blue|N
+Harpendyreus tsomo|Tsomo Blue|N
+Hasarius adansoni|Adanson's House Jumper|N
+Heliophanus debilis|Common Heliophanus Jumping Spider|N
+Heliophanus orchesta|Black Heliophanus Jumping Spider|N
+Heliophanus pygmaeus|Pygmy Sun Jumping Spider|N
+Heliophanus termitophagus|Termite-eating Sun Jumping Spider|N
+Heliophanus transvaalicus|Transvaal Sun Jumping Spider|N
+Hemiolaus caeculus|Azure Hairstreak|N
+Heriaeus copricola|Ground Hairy Crab Spider|N
+Hersilia arborea|Long-spinnered Tree Spider|N
+Hersilia sagitta|Kenya Long-spinnered Tree Spider|N
+Hersilia sericea|Common Long-spinnered Spider|N
+Hersilia setifrons|Namibian Long-spinnered Tree Spider|N
+Hexophthalma hahni|Six-eyed Sand Spider|N
+Hippasa australis|Southern Funnel-web Wolf Spider|N
+Hirriusa variegata|Banded-leg Ground Running Spider|N
+Hogna spenceri|Spencer's Burrow-living Wolf Spider|N
+Hogna transvaalica|Transvaal Burrow-living Wolf Spider|N
+Hogna zuluana|Zululand Burrow-living Wolf Spider|N
+Holcolaetis zuluensis|Zululand Holcolaetis Jumping Spider|N
+Holopelus albibarbis|White-tarsus Crab Spider|N
+Homalattus punctatus|Durban Homalattus Jumping Spider|N
+Hygropoda tangana|Southern Green Funnel-web Pisaurid|N
+Hyllus brevitarsis|Brown Hyllus Jumping Spider|N
+Hyllus treleaveni|Treleaven's Hyllus Jumping Spider|N
+Hypolimnas anthedon|Variable Diadem|B
+Hypolimnas deceptor|Deceptive Diadem|N
+Hypolimnas misippus|Common Diadem|B
+Hypolycaena buxtoni|Buxton's Hairstreak|N
+Hypolycaena lochmophila|Coastal Hairstreak|N
+Hypolycaena philippus|Purple-brown Hairstreak|B
+Hypsosinga pygmaea|Small Orb-weaver|N
+Hyptiotes akermani|African Triangle-web Spider|N
+Icius nigricaudus|Black-tailed Icius Jumping Spider|N
+Idiothele nigrofulva|Common Trapdoor Baboon Spider|N
+Iolaus alienus|Brownline Sapphire|N
+Iolaus diametra|Natal Yellow-banded Sapphire|N
+Iolaus mimosae|Mimosa Sapphire|N
+Iolaus pallene|Saffron Sapphire|N
+Iolaus sidus|Red-line Sapphire|B
+Iolaus silarus|Straight-line Sapphire|B
+Iolaus silas|Southern Gossamer|N
+Iolaus trimeni|Trimen's Sapphire|B
+Isoxya cicatricosa|Inkblot Boxkite Spider|N
+Isoxya mossamedensis|Marble Boxkite Spider|N
+Isoxya stuhlmanni|Shield Boxkite Spider|N
+Isoxya tabulata|Biscuit Boxkite Spider|N
+Isoxya yatesi|Winegum Boxkite Spider|N
+Izithunzi capense|Peninsula False-violin Spider|N
+Jocquestus schenkeli|Schenkel's Ground Sac Spider|N
+Junonia natalica|Brown Commodore|B
+Junonia orithya|Eyed Pansy|B
+Junonia terea|Soldier Pansy|B
+Kedestes barberae|Freckled Ranger|N
+Kedestes callicles|Pale Ranger|N
+Kedestes chaca|Shaka's Ranger|N
+Kedestes lenis|Unique Ranger|N
+Kedestes lepenula|Chequered Ranger|N
+Kedestes macomo|Speckled Ranger|N
+Kedestes mohozutza|Fulvous Ranger|B
+Kedestes nerva|Scarce Ranger|B
+Kedestes niveostriga|Dark Ranger|N
+Kedestes wallengrenii|Wallengren's Ranger|B
+Kilima decens|Kilima Grass Orb-web Spider|N
+Kobelana kobela|Mrs Raven's Flat|N
+Kobelana krooni|Kroon's Flat|N
+Lachnocnema bibulus|Common Woolly Legs|N
+Lachnocnema durbani|D'Urban's Woolly Legs|B
+Lachnocnema laches|Southern Pied Woolly Legs|N
+Lachnoptera ayresii|Eastern Blotched Leopard|N
+Lampides boeticus|Pea Blue|B
+Larinia natalensis|Natal Grass Orb-web Spider|N
+Larsenia holtzi|Variable Swift|N
+Latrodectus cinctus|East Coast Button Spider|N
+Latrodectus geometricus|Brown Button Spider|N
+Latrodectus indistinctus|West Coast Button Spider|N
+Latrodectus karrooensis|Karoo Button Spider|N
+Latrodectus renivulvatus|Inland Black Button Spider|N
+Latrodectus rhodesiensis|Zimbabwe Button Spider|N
+Latrodectus umbukwane|Phinda Button Spider|N
+Lepidochrysops asteris|Star Blue|N
+Lepidochrysops australis|Southern Blue|N
+Lepidochrysops bacchus|Wineland Blue|N
+Lepidochrysops badhami|Springbok Giant Cupid|N
+Lepidochrysops balli|Ball's Blue|N
+Lepidochrysops braueri|Brauer's Blue|N
+Lepidochrysops dukei|Duke's Blue|N
+Lepidochrysops glauca|African Silvery Blue|N
+Lepidochrysops grahami|Graham's Blue|N
+Lepidochrysops ignota|Zulu Blue|B
+Lepidochrysops irvingi|Irving's Blue|N
+Lepidochrysops ketsi|Ketsi Blue|N
+Lepidochrysops letsea|Free State Giant Cupid|N
+Lepidochrysops littoralis|Coastal Blue|N
+Lepidochrysops lotana|Lotana Giant Cupid|N
+Lepidochrysops mcgregori|McGregor's Blue|B
+Lepidochrysops methymna|Monkey Blue|N
+Lepidochrysops oreas|Oreas Blue|N
+Lepidochrysops ortygia|Koppie Blue|N
+Lepidochrysops patricia|Patricia Blue|B
+Lepidochrysops penningtoni|Golden Giant Cupid|N
+Lepidochrysops plebeia|Twin-spot Blue|B
+Lepidochrysops poseidon|Baviaanskloof Blue|N
+Lepidochrysops praeterita|Highveld Giant Cupid|N
+Lepidochrysops procera|Potchefstroom Blue|N
+Lepidochrysops puncticilia|Mouse Blue|N
+Lepidochrysops robertsoni|Robertson Blue|N
+Lepidochrysops southeyae|Southey's Giant Cupid|N
+Lepidochrysops swanepoeli|Barberton Giant Cupid|N
+Lepidochrysops swartbergensis|Swartberg Blue|N
+Lepidochrysops tantalus|King Blue|N
+Lepidochrysops trimeni|Trimen's Blue|N
+Lepidochrysops variabilis|Variable Blue|N
+Leptomyrina gorgias|Common Black-eye|B
+Leptomyrina henningi|Henning's Black-eye|B
+Leptomyrina hirundo|Tailed Black-eye|B
+Leptomyrina lara|Cape Black-eye|B
+Leptopholcus gracilis|Slender Cellar Spider|N
+Leptosia alcesta|African Wood White|B
+Leptotes babaulti|Babault's Blue|B
+Leptotes brevidentatus|Short-toothed Blue|B
+Leptotes pirithous|Common Zebra Blue|B
+Leptotes pulchra|Beautiful Zebra Blue|N
+Leucauge decorata|Decorative Vlei Spider|N
+Leucauge festiva|Masked Vlei Spider|N
+Leucauge levanderi|Lavender Vlei Spider|N
+Leucauge medjensis|Blackspot Vlei Spider|N
+Leucochitonea levubu|White-cloaked Skipper|N
+Libythea laius|African Snout|B
+Loxosceles haddadi|Haddad's Violin Spider|N
+Loxosceles parramae|Parram's Violin Spider|N
+Loxosceles rufescens|Mediterranean Recluse|N
+Loxosceles simillima|Northern Violin Spider|N
+Lucifer typus|Standard lucifer prawn|G
+Lycaena clarki|Eastern Sorrel Copper|B
+Malaika longipes|Peninsula Hackle-mesh Weaver|N
+Mallinus nitidiventris|Matjiesfontein Mallinus|N
+Massagris natalensis|Natal Massagris Jumping Spider|N
+May bruno|Witsand White Lady|N
+Megamyrmaekion transvaalense|Transvaal Curly-legged Ground Spider|N
+Megaraneus gabonensis|Large Spiky Orb-web Spider|N
+Melampias huebneri|Boland Brown|B
+Menemerus bifurcus|Zambia Menemerus Jumping Spider|N
+Menemerus bivittatus|Grey Wall Jumping Spider|N
+Menneus camelus|Camel-back Spider|N
+Menneus capensis|Cape Camel-back Spider|N
+Merenius alberti|Albert's Ant-like Sac Spider|N
+Metisella aegipan|Mountain Sylph|N
+Metisella malgacha|Grassveld Sylph|B
+Metisella meninx|Marsh Sylph|N
+Metisella metis|Gold-spotted Sylph|B
+Metisella willemi|Netted Sylph|B
+Mexcala quadrimaculata|Four-spot Ant-mimic Jumping Spider|N
+Mexcala rufa|Desert Ant-mimicking Jumping Spider|N
+Miagrammopes brevicaudus|Short-tail Single-line-web Spider|N
+Microlinyphia sterilis|Black and White Garden Sheet-web Spider|N
+Minicosa neptuna|Large-eyed Mini Wolf Spider|N
+Misumenops rubrodecoratus|Rosy-banded Crab Spider|N
+Moltena fiara|Banana-tree Night-fighter|N
+Monaeses paradoxus|Spotted Monaeses Crab Spider|N
+Mylothris rueppellii|Twin Dotted Border|B
+Mylothris trimenia|Sulphur Dotted Border|N
+Myrina silenus|Common Fig-tree Blue|B
+Myrmarachne ichneumon|Slender Ant-mimicking Jumping Spider|N
+Myrmarachne marshalli|Sugar Ant-mimic Spider|N
+Myrmarachne solitaria|Cocktail Ant-mimic Spider|N
+Myrmarachne uvira|Balbyter Ant-mimic Spider|N
+Neita durbani|D'Urban's Brown|N
+Neita extensa|Savanna Brown|N
+Neita neita|Neita Brown|N
+Nematocarcinus lanceopes|Antarctic deep-sea shrimp|G
+Nemoscolus cotti|Banded Stone-nest Spider|N
+Nemoscolus tubicola|Tube Stone-nest Spider|N
+Nemoscolus vigintipunctatus|Spotted Stone-nest Spider|N
+Neoscona alberti|Albert's Hairy Field Spider|N
+Neoscona angulatula|Angular Spotted Orb-weaver|N
+Neoscona blondeli|Blondel's Hairy Field Spider|N
+Neoscona chiarinii|Chevron Spotted Orb-weaver|N
+Neoscona hirta|Hirta Hairy Field Spider|N
+Neoscona kivuensis|Kivu Spotted Orb-weaver|N
+Neoscona moreli|Grass Neoscona Spider|N
+Neoscona novella|Novel Spotted Orb-weaver|N
+Neoscona penicillipes|Brush-legged Spotted Orb-weaver|N
+Neoscona quadrigibbosa|Four-humped Spotted Orb-weaver|N
+Neoscona quincasea|Quincasea Spotted Orb-weaver|N
+Neoscona rapta|Rapid Spotted Orb-weaver|N
+Neoscona rufipalpis|Green Hairy Field Spider|N
+Neoscona subfusca|Common Hairy Field Spider|N
+Neoscona theisi|Common Web-spider|N
+Neoscona triangula|Red-spot Hairy Field Spider|N
+Neoscona vigilans|Vigilant Spotted Orb-weaver|N
+Nepheronia argia|Large Vagrant|N
+Nepheronia buquetii|Plain Vagrant|N
+Nepheronia thalassina|Cambridge Vagrant|N
+Nephilingis cruentata|African Hermit Spider|N
+Neptis goochii|Streaked Sailer|N
+Neptis jordani|Jordan's Sailer|N
+Neptis laeta|Common Sailer|B
+Neptis saclava|Spotted Sailer|B
+Neptis serena|Serene Sailer|N
+Netrobalane canopus|Buff-tipped Skipper|N
+Nilus curtus|Bandy-leg Fish-eating Spider|N
+Nilus margaritatus|Dark Fish-eating Spider|N
+Nilus massajae|Massaja Fish-eating Spider|N
+Nilus radiatolineatus|Banded Fish-eating Spider|N
+Nilus rossi|Silver Fish-eating Spider|N
+Oecobius navus|Wall Spider|N
+Oecobius putus|Putus Dwarf Round-headed Spider|N
+Orachrysops montanus|Golden Gate Cupid|N
+Orachrysops niobe|Brenton Blue|N
+Orachrysops subravus|Grizzled Blue|N
+Oraidium barberae|Dwarf Blue|N
+Ornipholidotos peucetia|Large Glasswing|N
+Ostearius melanopygius|Black-tailed Ostearius|N
+Oxyopes affinis|Tanzania Lynx Spider|N
+Oxyopes bothai|Botha's Lynx Spider|N
+Oxyopes flavipalpis|Velvet Lynx Spider|N
+Oxyopes hoggi|Scaly-head Lynx Spider|N
+Oxyopes jacksoni|Jackson's Long-bodied Lynx Spider|N
+Oxyopes pallidecoloratus|Dark-banded Lynx Spider|N
+Palpimanus capensis|Cape Palp-footed Spider|N
+Palpimanus crudeni|Eastern Cape Palp-footed Spider|N
+Palpimanus globulifer|Grahamstown Palp-footed Spider|N
+Palpimanus paroculus|Kamaggas Palp-footed Spider|N
+Palpimanus potteri|Potter's Palp-footed Spider|N
+Palpimanus transvaalicus|Transvaal Palp-footed Spider|N
+Palystes castaneus|Cape Rain Spider|N
+Palystes karooensis|Karoo Rain Spider|N
+Palystes leppanae|East Cape Rain Spider|N
+Palystes leroyorum|Leroy's Rain Spider|N
+Palystes martinfilmeri|Cederberg Rain Spider|N
+Palystes superciliosus|Common Rain Spider|N
+Panaretella immaculata|Spotted Panaretella Huntsman Spider|N
+Panaretella scutata|Brakkloof Panaretella Huntsman Spider|N
+Papilio constantinus|Constantine's Swallowtail|B
+Papilio dardanus|Mocker Swallowtail|B
+Papilio echerioides|White-banded Swallowtail|B
+Papilio euphranor|Forest Swallowtail|B
+Papilio ophidicephalus|Emperor Swallowtail|B
+Paradonea parva|Decorated Velvet Spider|N
+Paralethe dendrophilus|Forest Beauty|B
+Parapalystes cultrifer|Grahamstown Arid Rain Spider|N
+Paraplectana thorntoni|Pink Ladybeetle Spider|N
+Paraplectana walleri|Orange Ladybeetle Spider|N
+Pararaneus cyrtoscapus|Spiky Field Spider|N
+Pararaneus spectator|White-spotted Spiky Field Spider|N
+Parasmodix quadrituberculata|Crowned Crab Spider|N
+Parasteatoda tepidariorum|Common House Spider|N
+Pardopsis punctatissima|Polka Dot|B
+Pardosa clavipalpis|Cape Town Wolf Spider|N
+Parnara monasi|Water Watchman|N
+Paroecobius nicolaii|Nicola's Large-eyed Ant-eater|N
+Parosmodes morantii|Morant's Skipper|N
+Paternympha loxophthalma|Strydpoort Spotted-eye Brown|N
+Paternympha narycia|Spotted-eye Brown|B
+Pelopidas mathias|Black-banded Swift|B
+Pelopidas thrax|White-banded Swift|B
+Pentila tropicalis|Spotted Buff|B
+Peucetia crucifera|Namibia Green Lynx Spider|N
+Peucetia striata|Decorated Green Lynx Spider|N
+Peucetia transvaalica|Transvaal Green Lynx Spider|N
+Peucetia viridis|African Green Lynx Spider|N
+Phalanta eurytis|Forest Leopard|B
+Phasis braueri|Brauer's Arrowhead|N
+Phasis clavum|Namaqua Arrowhead|B
+Phasis thero|Silver Arrowhead|N
+Pherecydes zebra|Zebra Pherecydes Crab Spider|N
+Phrynarachne melloleitaoi|Bird-dropping Crab Spider|N
+Phrynarachne rugosa|Wrinkled Bird-dung Crab Spider|N
+Phycosoma martinae|Biscuit Comb-footed Spider|N
+Physcaeneura panda|Dark Webbed Ringlet|N
+Pinacopteryx eriphia|Zebra White|B
+Pirata africana|African Water Wolf Spider|N
+Platylesches ayresii|Peppered Hopper|B
+Platylesches galesa|White-tail Hopper|N
+Platylesches moritili|Honey Hopper|N
+Platylesches neba|Flower-girl Hopper|N
+Platylesches picanini|Banded Hopper|N
+Platylesches robustus|Robust Hopper|B
+Platylesches tina|Small Hopper|N
+Platyoides leppanae|Brown Scorpion Spider|N
+Platyoides pirie|Dark Scorpion Spider|N
+Platyoides walteri|Common Scorpion Spider|N
+Poltys furcifer|Tailed Orb-web Spider|N
+Portia schultzi|Longleg Dandy|N
+Prasonica seriata|Black-spot Cucumber Spider|N
+Precis antilope|Darker Commodore|N
+Precis archesia|Garden Commodore|B
+Precis ceryne|Marsh Commodore|N
+Precis octavia|Gaudy Commodore|B
+Precis tugela|African Leaf Commodore|B
+Protogoniomorpha anacardii|Clouded Mother-of-Pearl|N
+Protogoniomorpha parhassus|Mother-of-Pearl|B
+Psammorygma aculeatum|Decorated Burrowing Spider|N
+Pseudacraea boisduvalii|Boisduval's False Acraea|N
+Pseudacraea eurytus|False Wanderer|B
+Pseudacraea lucretia|False Chief|N
+Pseudomicrommata longipes|Grass Huntsman Spider|N
+Pseudonacaduba sichela|Dusky Line Blue|B
+Pseudonympha gaika|Gaika Brown|N
+Pseudonympha hippia|Table Mountain Brown|N
+Pseudonympha machacha|Machacha Brown|N
+Pseudonympha magoides|False Silver-bottom Brown|N
+Pseudonympha magus|Silver-bottom Brown|N
+Pseudonympha paludis|Paludis Brown|N
+Pseudonympha penningtoni|Pennington's Brown|N
+Pseudonympha poetula|Drakensberg Brown|N
+Pseudonympha southeyi|Southey's Brown|N
+Pseudonympha trimenii|Netted Brown|N
+Pseudonympha varii|Vári's Brown|N
+Pterinochilus lapalala|Waterberg Baboon Spider|N
+Pterinochilus lugardi|Fort Hall Baboon Spider|N
+Pycnacantha tribulus|Hedgehog Spider|N
+Pyrrhiades anchises|One-pip Policeman|N
+Rhene konradi|Konrad's Broad-headed Jumping Spider|N
+Rhomphaea affinis|Mozambique Tailed Comb-foot Spider|N
+Rhomphaea nasica|Tailed Comb-foot Spider|N
+Rothus aethiopicus|African Crown Pisaurid|N
+Runcinia depressa|Flat Runcinia Grass Crab Spider|N
+Runcinia erythrina|Round-head Grass Crab Spider|N
+Sarangesa motozi|Elfin Skipper|B
+Sarangesa phidyle|Orange Elfin|N
+Sarangesa ruona|Bridged Elfin|N
+Sarangesa seineri|Dark Elfin|B
+Scytodes elizabethae|Port Elizabeth Spitting Spider|N
+Scytodes fusca|Brown Spitting Spider|N
+Scytodes maritima|Seaside Spitting Spider|N
+Scytodes thoracica|Common Spitting Spider|N
+Segregara transvaalensis|Transvaal Segregara Trapdoor Spider|N
+Seothyra fasciata|Common Buckspoor Spider|N
+Serradinga bowkeri|Bowker's Widow|N
+Serradinga clarki|Clark's Widow|N
+Sevenia boisduvali|Boisduval's Tree Nymph|B
+Sevenia morantii|Obscure Tree Nymph|N
+Sevenia natalensis|Natal Tree Nymph|N
+Singafrotypa mandela|Mandela's Orb-web Spider|N
+Smeringopus natalensis|Natal Cellar Spider|N
+Spialia agylla|Grassveld Sandman|N
+Spialia asterodia|Star Sandman|B
+Spialia colotes|Bushveld Sandman|N
+Spialia confusa|Confusing Sandman|N
+Spialia delagoae|Delagoa Sandman|N
+Spialia depauperata|Wandering Sandman|N
+Spialia dromus|Forest Sandman|B
+Spialia ferax|Common Sandman|B
+Spialia mafa|Speckled Sandman|N
+Spialia nanus|Dwarf Sandman|B
+Spialia paula|Mite Sandman|N
+Spialia sataspes|Boland Sandman|N
+Spialia spio|Mountain Sandman|B
+Steatoda capensis|Black Cobweb Spider|N
+Steatoda grossa|False Black Widow|N
+Steatoda triangulosa|Triangulate Comb-foot Spider|N
+Stegodyphus africanus|African Stegodyphus Velvet Spider|N
+Stegodyphus bicolor|Two-tone Stegodyphus Velvet Spider|N
+Stegodyphus dumicola|African Social Spider|N
+Stegodyphus mimosarum|African Social Velvet Spider|N
+Stegodyphus tentoriicola|Pale Stegodyphus Velvet Spider|N
+Stenaelurillus termitophagus|Termite-mimic Spider|N
+Stugeta bowkeri|Bowker's Sapphire|B
+Stugeta subinfuscata|Dusky Marbled Sapphire|N
+Stygionympha curlei|Curle's Hillside Brown|N
+Stygionympha geraldi|Gerald's Hillside Brown|N
+Stygionympha irrorata|Karoo Hillside Brown|N
+Stygionympha robertsoni|Robertson's Hillside Brown|N
+Stygionympha scotina|Eastern Hillside Brown|N
+Stygionympha vansoni|Van Son's Hillside Brown|N
+Stygionympha vigilans|Western Hillside Brown|B
+Stygionympha wichgrafi|Wichgraf's Hillside Brown|B
+Stylopandalus richardi|Richard's shrimp|G
+Suemus punctatus|Orange Running Spider|N
+Sylligma ndumi|Ndumo Ant-eating Crab Spider|N
+Synema decens|Spotted African Mask Crab Spider|N
+Synema diana|Banded Synema Crab Spider|N
+Synema imitatrix|African Mask Spider|N
+Synema langheldi|Langheld's African Mask Spider|N
+Synema mandibulare|Orange African Mask Spider|N
+Synema marlothi|Marloth's Crab Spider|N
+Synema nigrotibiale|Dark-legged Synema Crab Spider|N
+Synema riflense|Simonstown Synema Crab Spider|N
+Synema vallotoni|Valloton's Synema Crab Spider|N
+Systellaspis debilis|Feeble spiny-tailed shrimp|G
+Tagiades flesus|Clouded Forester|B
+Tarsocera cassina|Sand-dune Widow|N
+Tarsocera cassus|Spring Widow|B
+Tarsocera dicksoni|Dickson's Widow|N
+Tarsocera fulvina|Karoo Widow|N
+Tarsocera namaquensis|Namaqua Widow|N
+Tarsocera southeyae|Southey's Widow|N
+Tarucus bowkeri|Bowker's Blue|N
+Tarucus sybaris|Dotted Blue|B
+Tarucus thespis|Fynbos Blue|B
+Tegenaria domestica|Barn Funnel Weaver|N
+Tegenaria parietina|Cardinal Spider|N
+Telchinia alalonga|Long-winged Amber|N
+Telchinia anacreon|Orange Acraea|B
+Telchinia burni|Pale-yellow Amber|N
+Telchinia cabira|Yellow-banded Acraea|B
+Telchinia cerasa|Tree-top Acraea|N
+Telchinia encedon|White-barred Acraea|B
+Telchinia igola|Dusky-veined Amber|N
+Telchinia induna|Induna Amber|N
+Telchinia rahira|Marsh Acraea|B
+Teniorhinus harona|Orange Small Fox|N
+Teracolus agoye|Speckled Sulphur Tip|N
+Teracolus eris|Banded Gold Tip|N
+Teracolus subfasciatus|Lemon Traveller|B
+Thanatus vulgaris|Cricket Thief Spider|N
+Theridion delicatum|Strawberry Comb-foot Spider|N
+Theridion pictum|Painted Cobweb Weaver|N
+Theridion purcelli|Purcell's Comb-foot Spider|N
+Thestor basutus|Basuto Skolly|N
+Thestor brachycerus|Knysna Skolly|N
+Thestor braunsi|Brauns's Skolly|B
+Thestor holmesi|Holmes's Skolly|N
+Thestor kaplani|Kaplan's Skolly|N
+Thestor murrayi|Murray's Skolly|N
+Thestor overbergensis|Overberg Skolly|N
+Thestor penningtoni|Pennington's Skolly|N
+Thestor protumnus|Boland Skolly|N
+Thestor rileyi|Riley's Skolly|N
+Thestor rooibergensis|Rooiberg Skolly|N
+Thestor rossouwi|Rossouw's Skolly|N
+Thestor vansoni|Van Son's Skolly|N
+Thestor yildizae|Peninsula Skolly|N
+Thomisus daradioides|Two-spotted Flower Crab Spider|N
+Thomisus scrupeus|Brown Flower Crab Spider|N
+Thyene bucculenta|Kenyan Thyene Jumping Spider|N
+Thyene coccineovittata|Spotted Thyene Jumping Spider|N
+Thyene imperialis|Imperial Jumping Spider|N
+Thyene natalii|Goldband Thyene Jumping Spider|N
+Thyene thyenioides|Longbody Thyene Jumping Spider|N
+Tibellus minor|Common Grass Running Spider|N
+Tirumala petiverana|African Blue Tiger|N
+Tmarus africanus|Long-bodied Tmarus Crab Spider|N
+Tmarus cameliformis|Humped Tree Crab Spider|N
+Tmarus cancellatus|Cameroon Tmarus Crab Spider|N
+Tmarus comellinii|Comellini's Tmarus Crab Spider|N
+Tmarus foliatus|Short-bum Tmarus Crab Spider|N
+Tmarus guineensis|Guinea Tmarus Crab Spider|N
+Tmarus natalensis|Natal Tmarus Crab Spider|N
+Torynesis hawequas|Hawequas Veined Widow|N
+Torynesis magna|Large Widow|N
+Torynesis mintha|Mintha Widow|N
+Trephopoda kannemeyeri|Kannemeyer's Ground Spider|N
+Trichonephila fenestrata|Hairy Golden Orb-weaving Spider|N
+Trichonephila inaurata|Red-legged Golden Orb-weaver|N
+Trichonephila komaci|Giant Orb-weaver|N
+Trimenia argyroplaga|Large Silver-spotted Copper|N
+Trimenia macmasteri|McMaster's Silver-spotted Copper|N
+Trimenia malagrida|Scarce Mountain Copper|N
+Tsitana dicksoni|Dickson's Sylph|N
+Tsitana tsita|Dismal Sylph|B
+Tsitana tulbagha|Tulbagh Sylph|N
+Tsitana uitenhaga|Uitenhage Sylph|N
+Tuxentius calice|White Pie|N
+Tuxentius hesperis|Western Pie|N
+Tuxentius melaena|Black Pie|B
+Tylopaedia sardonyx|King Copper|N
+Tyrotama australis|Hanover Long-spinnered Ground Spider|N
+Tyrotama soutpansbergensis|Soutpansberg Long-spinnered Ground Spider|N
+Uloborus plumipes|Feather-legged Lace Weaver|N
+Uloborus walckenaerius|Walckenaer's Feather-legged Spider|N
+Uranothauma nubifer|Black Heart|B
+Uroctea quinquenotata|Five-spot Round-headed Spider|N
+Uroecobius ecribellatus|Spotted Star-web Spider|N
+Vanessa cardui|Painted Lady|B
+Vanessa dimorphica|Northern Short-tailed Admiral|N
+Vanessa hippomene|Southern Short-tailed Admiral|N
+Vendaphaea lajuma|Lajuma Vendaphaea Dark Sac Spider|N
+Vidole sothoana|Lesotho Hackled-mesh Web Weaver|N
+Ypthima antennata|Clubbed Ringlet|N
+Ypthima asterope|African Ringlet|B
+Ypthima granulosa|Granular Ringlet|N
+Ypthima impura|Bushveld Ringlet|B
+Zenonia zeno|Common Bellboy|N
+Zenonina albocaudata|White Stump-backed Wolf Spider|N
+Zintha hintza|Hintza Blue|B
+Zizeeria knysna|African Grass Blue|B
+Zizina otis|Lesser Grass Blue|N
+Zizula hylax|Tiny Grass Blue|B
+Zophopetes dysmephila|Palm-tree Night-fighter|B

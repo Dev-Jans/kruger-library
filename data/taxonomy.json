@@ -3645,325 +3645,12 @@
   },
   {
    "id": "plants",
-   "name": "Plants: grasses, trees and shrubs",
-   "blurb": "Reeds, sedges, grasses, trees and shrubs recorded at Sabi Sand.",
+   "name": "Plants: trees, wildflowers, grasses and succulents",
+   "blurb": "Trees, shrubs, aloes, euphorbias, wildflowers, lilies, climbers, grasses and sedges recorded at Sabi Sand.",
    "subcats": [
     {
-     "id": "reeds-and-cereals",
-     "name": "Reeds and cereals",
-     "species": [
-      {
-       "slug": "common-reed",
-       "name": "Common Reed",
-       "sci": "Phragmites mauritianus",
-       "listed_as": "Phragmites mauritianus"
-      },
-      {
-       "slug": "common-wild-sorghum",
-       "name": "Common Wild Sorghum",
-       "sci": "Sorghum bicolor",
-       "listed_as": "Sorghum bicolor"
-      },
-      {
-       "slug": "bulrush",
-       "name": "Bulrush",
-       "sci": "Typha capensis",
-       "listed_as": "Typha capensis"
-      }
-     ]
-    },
-    {
-     "id": "sedges",
-     "name": "Sedges",
-     "species": [
-      {
-       "slug": "giant-sedge",
-       "name": "Giant Sedge",
-       "sci": "Cyperus dives",
-       "listed_as": "Cyperus dives"
-      },
-      {
-       "slug": "yellow-sedge",
-       "name": "Yellow Sedge",
-       "sci": "Cyperus obtusiflorus sphaerocephalus",
-       "listed_as": "Cyperus obtusiflorus sphaerocephalus"
-      },
-      {
-       "slug": "thornicroft-sedge",
-       "name": "Thornicroft Sedge",
-       "sci": "Cyprus thornicrofti",
-       "listed_as": "Cyprus thornicrofti"
-      },
-      {
-       "slug": "white-button-sedge",
-       "name": "White Button Sedge",
-       "sci": "Kyllinga alba",
-       "listed_as": "Kyllinga alba"
-      }
-     ]
-    },
-    {
-     "id": "grasses",
-     "name": "Grasses",
-     "species": [
-      {
-       "slug": "spreading-three-awn",
-       "name": "Spreading Three-awn",
-       "sci": "Aristida congesta barbicollis",
-       "listed_as": "Aristida congesta barbicollis"
-      },
-      {
-       "slug": "tassel-three-awn",
-       "name": "Tassel Three-awn",
-       "sci": "Aristida congesta congesta",
-       "listed_as": "Aristida congesta congesta"
-      },
-      {
-       "slug": "giant-three-awn",
-       "name": "Giant Three-awn",
-       "sci": "Aristida meridionalis",
-       "listed_as": "Aristida meridionalis"
-      },
-      {
-       "slug": "purple-plume-grass",
-       "name": "Purple Plume Grass",
-       "sci": "Bothriochloa bladdhii",
-       "listed_as": "Bothriochloa bladdhii"
-      },
-      {
-       "slug": "pinhole-grass",
-       "name": "Pinhole Grass",
-       "sci": "Bothriochloa insculpta",
-       "listed_as": "Bothriochloa insculpta"
-      },
-      {
-       "slug": "false-panicum",
-       "name": "False Panicum",
-       "sci": "Brachiaria deflexa",
-       "listed_as": "Brachiaria deflexa"
-      },
-      {
-       "slug": "black-footed-grass",
-       "name": "Black-footed Grass",
-       "sci": "Brachiaria nigropedata",
-       "listed_as": "Brachiaria nigropedata"
-      },
-      {
-       "slug": "blue-buffalo-grass",
-       "name": "Blue Buffalo Grass",
-       "sci": "Cenchrus ciliaris",
-       "listed_as": "Cenchrus ciliaris"
-      },
-      {
-       "slug": "feather-top-chloris",
-       "name": "Feather-top Chloris",
-       "sci": "Chloris virgate",
-       "listed_as": "Chloris virgate"
-      },
-      {
-       "slug": "broad-leaved-turpentine",
-       "name": "Broad-leaved Turpentine",
-       "sci": "Cymbopogon caesius",
-       "listed_as": "Cymbopogon caesius"
-      },
-      {
-       "slug": "narrow-leaved-turpentine",
-       "name": "Narrow-leaved Turpentine",
-       "sci": "Cymbopogon pospischilii",
-       "listed_as": "Cymbopogon pospischilii"
-      },
-      {
-       "slug": "couch-grass",
-       "name": "Couch Grass",
-       "sci": "Cynodon dactylon",
-       "listed_as": "Cynodon dactylon"
-      },
-      {
-       "slug": "dactyloctenium-austral-common-name-not-given-in-list",
-       "name": "Dactyloctenium austral (common name not given in list)",
-       "sci": "Dactyloctenium austral",
-       "note": "The common name is missing in the uploaded list.",
-       "listed_as": "Dactyloctenium austral"
-      },
-      {
-       "slug": "giant-crowfoot",
-       "name": "Giant Crowfoot",
-       "sci": "Dactyloctenium giganteum",
-       "listed_as": "Dactyloctenium giganteum"
-      },
-      {
-       "slug": "finger-grass",
-       "name": "Finger Grass",
-       "sci": "Digitaria eriantha",
-       "listed_as": "Digitaria eriantha"
-      },
-      {
-       "slug": "goose-grass",
-       "name": "Goose Grass",
-       "sci": "Eleusine coracana",
-       "listed_as": "Eleusine coracana"
-      },
-      {
-       "slug": "wire-grass",
-       "name": "Wire Grass",
-       "sci": "Elionurus muticus",
-       "listed_as": "Elionurus muticus"
-      },
-      {
-       "slug": "sticky-love-grass",
-       "name": "Sticky Love-grass",
-       "sci": "Eragrostis gummiflua",
-       "listed_as": "Eragrostis gummiflua"
-      },
-      {
-       "slug": "lehmanns-love-grass",
-       "name": "Lehmann’s Love-grass",
-       "sci": "Eragrostis lehmanniana",
-       "listed_as": "Eragrostis lehmanniana"
-      },
-      {
-       "slug": "curly-leaf-love-grass",
-       "name": "Curly leaf Love-grass",
-       "sci": "Eragrostis rigidior",
-       "listed_as": "Eragrostis rigidior"
-      },
-      {
-       "slug": "saw-tooth-love-grass",
-       "name": "Saw-tooth Love-grass",
-       "sci": "Eragrostis superba",
-       "listed_as": "Eragrostis superba"
-      },
-      {
-       "slug": "spear-grass",
-       "name": "Spear Grass",
-       "sci": "Heteropogon contortus",
-       "listed_as": "Heteropogon contortus"
-      },
-      {
-       "slug": "yellow-thatching-grass",
-       "name": "Yellow Thatching Grass",
-       "sci": "Hyperthelia dissolute",
-       "listed_as": "Hyperthelia dissolute"
-      },
-      {
-       "slug": "cottonwool-grass",
-       "name": "Cottonwool Grass",
-       "sci": "Imperata cylindrica",
-       "listed_as": "Imperata cylindrica"
-      },
-      {
-       "slug": "natal-red-top",
-       "name": "Natal Red-Top",
-       "sci": "Melinis repens",
-       "listed_as": "Melinis repens"
-      },
-      {
-       "slug": "broad-leaved-grass",
-       "name": "Broad-leaved Grass",
-       "sci": "Panicum deustum",
-       "listed_as": "Panicum deustum"
-      },
-      {
-       "slug": "guinea-grass",
-       "name": "Guinea Grass",
-       "sci": "Panicum maxima",
-       "listed_as": "Panicum maxima"
-      },
-      {
-       "slug": "cats-tail",
-       "name": "Cat’s Tail",
-       "sci": "Perotis patens",
-       "listed_as": "Perotis patens"
-      },
-      {
-       "slug": "herringbone-grass",
-       "name": "Herringbone Grass",
-       "sci": "Pognarthria squarrosa",
-       "listed_as": "Pognarthria squarrosa"
-      },
-      {
-       "slug": "sand-quick",
-       "name": "Sand Quick",
-       "sci": "Schmidtia pappophoroides",
-       "listed_as": "Schmidtia pappophoroides"
-      },
-      {
-       "slug": "vlei-bristle-grass",
-       "name": "Vlei Bristle Grass",
-       "sci": "Setaria incrassate",
-       "listed_as": "Setaria incrassate"
-      },
-      {
-       "slug": "black-seed-bristle-grass",
-       "name": "Black Seed Bristle Grass",
-       "sci": "Setaria nigrirostris",
-       "listed_as": "Setaria nigrirostris"
-      },
-      {
-       "slug": "common-bristle-grass",
-       "name": "Common Bristle Grass",
-       "sci": "Setaria sphacelate",
-       "listed_as": "Setaria sphacelate"
-      },
-      {
-       "slug": "rats-tail-dropseed",
-       "name": "Rat’s-Tail Dropseed",
-       "sci": "Sporobolus africanus",
-       "listed_as": "Sporobolus africanus"
-      },
-      {
-       "slug": "pan-dropseed",
-       "name": "Pan Dropseed",
-       "sci": "Sporobolus ioclados",
-       "listed_as": "Sporobolus ioclados"
-      },
-      {
-       "slug": "curly-dropseed",
-       "name": "Curly Dropseed",
-       "sci": "Sporobolus nitens",
-       "listed_as": "Sporobolus nitens"
-      },
-      {
-       "slug": "cats-tail-dropseed",
-       "name": "Cat’s-Tail Dropseed",
-       "sci": "Sporobolus pyramidalis",
-       "listed_as": "Sporobolus pyramidalis"
-      },
-      {
-       "slug": "red-grass",
-       "name": "Red Grass",
-       "sci": "Themeda triandra",
-       "listed_as": "Themeda triandra"
-      },
-      {
-       "slug": "carrot-seed",
-       "name": "Carrot-seed",
-       "sci": "Tragus berteronianus",
-       "listed_as": "Tragus berteronianus"
-      },
-      {
-       "slug": "blue-seed-grass",
-       "name": "Blue-seed Grass",
-       "sci": "Tricholaena monachne",
-       "listed_as": "Tricholaena monachne"
-      },
-      {
-       "slug": "bushveld-signal-grass",
-       "name": "Bushveld Signal Grass",
-       "sci": "Urochloa mosambicensis",
-       "listed_as": "Urochloa mosambicensis"
-      },
-      {
-       "slug": "perennial-signal",
-       "name": "Perennial Signal",
-       "sci": "Urochloa oligotricha",
-       "listed_as": "Urochloa oligotricha"
-      }
-     ]
-    },
-    {
-     "id": "trees",
-     "name": "Trees",
+     "id": "thorn-trees",
+     "name": "Thorn trees (acacias)",
      "species": [
       {
        "slug": "black-monkey-thorn",
@@ -3973,20 +3660,6 @@
        "listed_as": "Acacia = Senegalia burkei"
       },
       {
-       "slug": "common-hook-thorn",
-       "name": "Common hook thorn",
-       "sci": "Senegalia caffra",
-       "note": "Listed as \"Acacia = Senegalia caffra\"; now placed in a different genus.",
-       "listed_as": "Acacia = Senegalia caffra"
-      },
-      {
-       "slug": "knob-thorn",
-       "name": "Knob thorn",
-       "sci": "Senegalia nigrescens",
-       "note": "Listed as \"Acacia = Senegalia nigrescens\"; now placed in a different genus.",
-       "listed_as": "Acacia = Senegalia nigrescens"
-      },
-      {
        "slug": "bushy-three-hooked-thorn",
        "name": "Bushy three-hooked thorn",
        "sci": "Senegalia senegal rostrata",
@@ -3994,46 +3667,11 @@
        "listed_as": "Acacia = Senegalia senegal rostrata"
       },
       {
-       "slug": "flaky-barked-thorn",
-       "name": "Flaky-barked thorn",
-       "sci": "Vachellia exuvialis",
-       "note": "Listed as \"Acacia = Vachellia exuvialis\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia exuvialis"
-      },
-      {
-       "slug": "red-thorn",
-       "name": "Red thorn",
-       "sci": "Vachellia gerrardii",
-       "note": "Listed as \"Acacia = Vachellia gerrardii\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia gerrardii"
-      },
-      {
-       "slug": "horned-thorn",
-       "name": "Horned thorn",
-       "sci": "Vachellia grandicornuta",
-       "note": "Listed as \"Acacia = Vachellia grandicornuta\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia grandicornuta"
-      },
-      {
-       "slug": "sweet-thorn",
-       "name": "Sweet thorn",
-       "sci": "Vachellia karroo",
-       "note": "Listed as \"Acacia = Vachellia karroo\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia karroo"
-      },
-      {
-       "slug": "scented-pod-acacia",
-       "name": "Scented-pod Acacia",
-       "sci": "Vachellia nilotica",
-       "note": "Listed as \"Acacia = Vachellia nilotica\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia nilotica"
-      },
-      {
-       "slug": "umbrella-thorn",
-       "name": "Umbrella thorn",
-       "sci": "Vachellia tortilis",
-       "note": "Listed as \"Acacia = Vachellia tortilis\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachellia tortilis"
+       "slug": "common-hook-thorn",
+       "name": "Common hook thorn",
+       "sci": "Senegalia caffra",
+       "note": "Listed as \"Acacia = Senegalia caffra\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia caffra"
       },
       {
        "slug": "fever-tree",
@@ -4043,11 +3681,32 @@
        "listed_as": "Acacia = Vachellia xanthophloea"
       },
       {
-       "slug": "sticky-thorn",
-       "name": "Sticky thorn",
-       "sci": "Vachillia borleae",
-       "note": "Listed as \"Acacia = Vachillia borleae\"; now placed in a different genus.",
-       "listed_as": "Acacia = Vachillia borleae"
+       "slug": "flaky-barked-thorn",
+       "name": "Flaky-barked thorn",
+       "sci": "Vachellia exuvialis",
+       "note": "Listed as \"Acacia = Vachellia exuvialis\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia exuvialis"
+      },
+      {
+       "slug": "horned-thorn",
+       "name": "Horned thorn",
+       "sci": "Vachellia grandicornuta",
+       "note": "Listed as \"Acacia = Vachellia grandicornuta\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia grandicornuta"
+      },
+      {
+       "slug": "knob-thorn",
+       "name": "Knob thorn",
+       "sci": "Senegalia nigrescens",
+       "note": "Listed as \"Acacia = Senegalia nigrescens\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia nigrescens"
+      },
+      {
+       "slug": "red-thorn",
+       "name": "Red thorn",
+       "sci": "Vachellia gerrardii",
+       "note": "Listed as \"Acacia = Vachellia gerrardii\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia gerrardii"
       },
       {
        "slug": "river-thorn",
@@ -4057,155 +3716,80 @@
        "listed_as": "Acacia = Vachillia robusta clavigera"
       },
       {
-       "slug": "worm-bark-false-thorn",
-       "name": "Worm-bark false thorn",
-       "sci": "Albizia anthelmintica",
-       "listed_as": "Albizia anthelmintica"
+       "slug": "scented-pod-acacia",
+       "name": "Scented-pod Acacia",
+       "sci": "Vachellia nilotica",
+       "note": "Listed as \"Acacia = Vachellia nilotica\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia nilotica"
       },
       {
-       "slug": "bushveld-albizia",
-       "name": "Bushveld Albizia",
-       "sci": "Albizia harveyi",
-       "listed_as": "Albizia harveyi"
+       "slug": "sticky-thorn",
+       "name": "Sticky thorn",
+       "sci": "Vachillia borleae",
+       "note": "Listed as \"Acacia = Vachillia borleae\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachillia borleae"
       },
       {
-       "slug": "mountain-aloe",
-       "name": "Mountain Aloe",
-       "sci": "Aloe marlothi",
-       "listed_as": "Aloe marlothi"
+       "slug": "sweet-thorn",
+       "name": "Sweet thorn",
+       "sci": "Vachellia karroo",
+       "note": "Listed as \"Acacia = Vachellia karroo\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia karroo"
       },
       {
-       "slug": "tasselberry",
-       "name": "Tasselberry",
-       "sci": "Antidesma venosum",
-       "listed_as": "Antidesma venosum"
+       "slug": "umbrella-thorn",
+       "name": "Umbrella thorn",
+       "sci": "Vachellia tortilis",
+       "note": "Listed as \"Acacia = Vachellia tortilis\"; now placed in a different genus.",
+       "listed_as": "Acacia = Vachellia tortilis"
+      }
+     ]
+    },
+    {
+     "id": "bushwillows",
+     "name": "Bushwillows, leadwood and cluster-leaves",
+     "species": [
+      {
+       "slug": "flamecreeper-bushwillow",
+       "name": "Flamecreeper Bushwillow",
+       "sci": "Combretum microphyllum",
+       "listed_as": "Combretum microphyllum"
       },
       {
-       "slug": "greenthorn-torchwood",
-       "name": "Greenthorn/Torchwood",
-       "sci": "Balanites maughamii",
-       "listed_as": "Balanites maughamii"
+       "slug": "knobbly-creeper-bushwillow",
+       "name": "Knobbly-creeper Bushwillow",
+       "sci": "Combretum mossambicense",
+       "listed_as": "Combretum mossambicense"
       },
       {
-       "slug": "pride-of-de-kaap",
-       "name": "Pride-of-De Kaap",
-       "sci": "Bauhinia galpinii",
-       "listed_as": "Bauhinia galpinii"
+       "slug": "large-fruited-bushwillow",
+       "name": "Large-fruited Bushwillow",
+       "sci": "Combretum zeyheri",
+       "listed_as": "Combretum zeyheri"
       },
       {
-       "slug": "yellow-bauhinia",
-       "name": "Yellow Bauhinia",
-       "sci": "Bauhinia tomentosa",
-       "listed_as": "Bauhinia tomentosa"
+       "slug": "leadwood",
+       "name": "Leadwood",
+       "sci": "Combretum imberbe",
+       "listed_as": "Combretum imberbe"
       },
       {
-       "slug": "brown-ivory",
-       "name": "Brown Ivory",
-       "sci": "Berchemia discolor",
-       "listed_as": "Berchemia discolor"
+       "slug": "lebombo-cluster-leaf",
+       "name": "Lebombo Cluster-leaf",
+       "sci": "Terminalia phanerophlebia",
+       "listed_as": "Terminalia phanerophlebia"
       },
       {
-       "slug": "red-ivory",
-       "name": "Red Ivory",
-       "sci": "Berchemia zeyheri",
-       "listed_as": "Berchemia zeyheri"
-      },
-      {
-       "slug": "tree-wisteria",
-       "name": "Tree Wisteria",
-       "sci": "Bolusanthus speciosus",
-       "listed_as": "Bolusanthus speciosus"
-      },
-      {
-       "slug": "shepherds-tree",
-       "name": "Shepherd’s tree",
-       "sci": "Boscia albitrunca",
-       "listed_as": "Boscia albitrunca"
-      },
-      {
-       "slug": "matumi",
-       "name": "Matumi",
-       "sci": "Breonadia salicina",
-       "listed_as": "Breonadia salicina"
-      },
-      {
-       "slug": "mitzeeri",
-       "name": "Mitzeeri",
-       "sci": "Bridelia micrantha",
-       "listed_as": "Bridelia micrantha"
-      },
-      {
-       "slug": "grey-leaved-wormbush",
-       "name": "Grey-leaved Wormbush",
-       "sci": "Cadaba termitaria",
-       "listed_as": "Cadaba termitaria"
-      },
-      {
-       "slug": "false-turkeyberry",
-       "name": "False Turkeyberry",
-       "sci": "Canthium armatum",
-       "listed_as": "Canthium armatum"
-      },
-      {
-       "slug": "woolly-capper-bush",
-       "name": "Woolly Capper-bush",
-       "sci": "Capparis tomentosa",
-       "listed_as": "Capparis tomentosa"
-      },
-      {
-       "slug": "lowveld-num-num",
-       "name": "Lowveld Num-num",
-       "sci": "Carissa bispinosa",
-       "listed_as": "Carissa bispinosa"
-      },
-      {
-       "slug": "climbing-num-num",
-       "name": "Climbing Num-num",
-       "sci": "Carissa edulis",
-       "listed_as": "Carissa edulis"
-      },
-      {
-       "slug": "long-tailed-cassia",
-       "name": "Long tailed Cassia",
-       "sci": "Cassia abbreviate",
-       "listed_as": "Cassia abbreviate"
-      },
-      {
-       "slug": "river-climbing-thorn",
-       "name": "River climbing thorn",
-       "sci": "Senegalia schweinfurthii",
-       "note": "Listed as \"Acacia = Senegalia schweinfurthii\"; now placed in a different genus.",
-       "listed_as": "Acacia = Senegalia schweinfurthii"
-      },
-      {
-       "slug": "thorny-bone-apple",
-       "name": "Thorny Bone-apple",
-       "sci": "Catunaregam spinosa",
-       "listed_as": "Catunaregam spinosa"
-      },
-      {
-       "slug": "white-stinkwood",
-       "name": "White Stinkwood",
-       "sci": "Celtis africana",
-       "listed_as": "Celtis africana"
-      },
-      {
-       "slug": "ivy-grape",
-       "name": "Ivy-grape",
-       "sci": "Cissus cornifolia",
-       "listed_as": "Cissus cornifolia"
+       "slug": "purplepod-cluster-leaf",
+       "name": "Purplepod Cluster-leaf",
+       "sci": "Terminalia prunioides",
+       "listed_as": "Terminalia prunioides"
       },
       {
        "slug": "red-bushwillow",
        "name": "Red Bushwillow",
        "sci": "Combretum apiculatum",
        "listed_as": "Combretum apiculatum"
-      },
-      {
-       "slug": "weeping-bushwillow",
-       "name": "Weeping Bushwillow",
-       "sci": "Combretum collinum suluense",
-       "listed_as": "Combretum collinum suluense"
       },
       {
        "slug": "river-bushwillow",
@@ -4220,16 +3804,10 @@
        "listed_as": "Combretum hereroense"
       },
       {
-       "slug": "leadwood",
-       "name": "Leadwood",
-       "sci": "Combretum imberbe",
-       "listed_as": "Combretum imberbe"
-      },
-      {
-       "slug": "flamecreeper-bushwillow",
-       "name": "Flamecreeper Bushwillow",
-       "sci": "Combretum microphyllum",
-       "listed_as": "Combretum microphyllum"
+       "slug": "silver-cluster-leaf",
+       "name": "Silver Cluster-leaf",
+       "sci": "Terminalia sericea",
+       "listed_as": "Terminalia sericea"
       },
       {
        "slug": "velvet-bushwillow",
@@ -4238,16 +3816,64 @@
        "listed_as": "Combretum mole"
       },
       {
-       "slug": "knobbly-creeper-bushwillow",
-       "name": "Knobbly-creeper Bushwillow",
-       "sci": "Combretum mossambicense",
-       "listed_as": "Combretum mossambicense"
+       "slug": "weeping-bushwillow",
+       "name": "Weeping Bushwillow",
+       "sci": "Combretum collinum suluense",
+       "listed_as": "Combretum collinum suluense"
+      }
+     ]
+    },
+    {
+     "id": "figs",
+     "name": "Figs",
+     "species": [
+      {
+       "slug": "common-wild-fig",
+       "name": "Common Wild Fig",
+       "sci": "Ficus burkei",
+       "listed_as": "Ficus burkei"
       },
       {
-       "slug": "large-fruited-bushwillow",
-       "name": "Large-fruited Bushwillow",
-       "sci": "Combretum zeyheri",
-       "listed_as": "Combretum zeyheri"
+       "slug": "large-leaved-rock-fig",
+       "name": "Large-leaved rock Fig",
+       "sci": "Ficus abutilifolia",
+       "listed_as": "Ficus abutilifolia"
+      },
+      {
+       "slug": "lowveld-fig",
+       "name": "Lowveld Fig",
+       "sci": "Ficus stuhlmanni",
+       "listed_as": "Ficus stuhlmanni"
+      },
+      {
+       "slug": "red-leaved-fig",
+       "name": "Red-leaved Fig",
+       "sci": "Ficus ingens",
+       "listed_as": "Ficus ingens"
+      },
+      {
+       "slug": "sycomore-fig",
+       "name": "Sycomore Fig",
+       "sci": "Ficus sycomorus",
+       "listed_as": "Ficus sycomorus"
+      }
+     ]
+    },
+    {
+     "id": "corkwoods",
+     "name": "Corkwoods",
+     "species": [
+      {
+       "slug": "common-corkwood",
+       "name": "Common Corkwood",
+       "sci": "Commiphora pyracanthoides",
+       "listed_as": "Commiphora pyracanthoides"
+      },
+      {
+       "slug": "glossy-leaved-corkwood",
+       "name": "Glossy-leaved Corkwood",
+       "sci": "Commiphora schimperi",
+       "listed_as": "Commiphora schimperi"
       },
       {
        "slug": "poison-grub-corkwood",
@@ -4266,72 +3892,66 @@
        "name": "Velvet Corkwood",
        "sci": "Commiphora mollis",
        "listed_as": "Commiphora mollis"
+      }
+     ]
+    },
+    {
+     "id": "trees",
+     "name": "Other trees",
+     "species": [
+      {
+       "slug": "african-weeping-wattle",
+       "name": "African Weeping-wattle",
+       "sci": "Peltophorum africanum",
+       "listed_as": "Peltophorum africanum"
       },
       {
-       "slug": "common-corkwood",
-       "name": "Common Corkwood",
-       "sci": "Commiphora pyracanthoides",
-       "listed_as": "Commiphora pyracanthoides"
+       "slug": "apple-leaf",
+       "name": "Apple-leaf",
+       "sci": "Philenoptera violacea",
+       "listed_as": "Philenoptera violacea"
       },
       {
-       "slug": "glossy-leaved-corkwood",
-       "name": "Glossy-leaved Corkwood",
-       "sci": "Commiphora schimperi",
-       "listed_as": "Commiphora schimperi"
+       "slug": "beadbean",
+       "name": "Beadbean",
+       "sci": "Maerua angloensis",
+       "listed_as": "Maerua angloensis"
       },
       {
-       "slug": "feverberry-croton",
-       "name": "Feverberry Croton",
-       "sci": "Croton megalobotrys",
-       "listed_as": "Croton megalobotrys"
+       "slug": "black-monkey-orange",
+       "name": "Black Monkey-orange",
+       "sci": "Strychnos madagascariensis",
+       "listed_as": "Strychnos madagascariensis"
       },
       {
-       "slug": "thorny-rope",
-       "name": "Thorny-rope",
-       "sci": "Dalbergia armata",
-       "listed_as": "Dalbergia armata"
+       "slug": "brown-ivory",
+       "name": "Brown Ivory",
+       "sci": "Berchemia discolor",
+       "listed_as": "Berchemia discolor"
       },
       {
-       "slug": "zebrawood",
-       "name": "Zebrawood",
-       "sci": "Dalbergia melanoxylon",
-       "listed_as": "Dalbergia melanoxylon"
+       "slug": "buffalo-thorn",
+       "name": "Buffalo-thorn",
+       "sci": "Ziziphus mucronate",
+       "listed_as": "Ziziphus mucronate"
       },
       {
-       "slug": "sicklebush",
-       "name": "Sicklebush",
-       "sci": "Dichrostachys cinerea",
-       "listed_as": "Dichrostachys cinerea"
+       "slug": "bushveld-albizia",
+       "name": "Bushveld Albizia",
+       "sci": "Albizia harveyi",
+       "listed_as": "Albizia harveyi"
       },
       {
-       "slug": "bushveld-bluebush",
-       "name": "Bushveld Bluebush",
-       "sci": "Diospyros lyciodes",
-       "listed_as": "Diospyros lyciodes"
+       "slug": "bushveld-natal-mahogany",
+       "name": "Bushveld Natal-mahogany",
+       "sci": "Trichilia emetic",
+       "listed_as": "Trichilia emetic"
       },
       {
-       "slug": "jackalberry",
-       "name": "Jackalberry",
-       "sci": "Diospyros mespiliformis",
-       "listed_as": "Diospyros mespiliformis"
-      },
-      {
-       "slug": "wild-pear",
-       "name": "Wild Pear",
-       "sci": "Dombeya rotundifolia",
-       "listed_as": "Dombeya rotundifolia"
-      },
-      {
-       "slug": "sandpaper-bush",
-       "name": "Sandpaper bush",
-       "sci": "Ehretia amoena",
-       "listed_as": "Ehretia amoena"
-      },
-      {
-       "slug": "puzzlebush",
-       "name": "Puzzlebush",
-       "sci": "Ehretia rigida",
-       "listed_as": "Ehretia rigida"
+       "slug": "bushveld-resintree",
+       "name": "Bushveld Resintree",
+       "sci": "Ozoroa paniculosa",
+       "listed_as": "Ozoroa paniculosa"
       },
       {
        "slug": "bushveld-saffron",
@@ -4340,16 +3960,46 @@
        "listed_as": "Elaeodendron transvaalense"
       },
       {
-       "slug": "dwarf-coraltree",
-       "name": "Dwarf Coraltree",
-       "sci": "Erythrina humeana",
-       "listed_as": "Erythrina humeana"
+       "slug": "corkbush",
+       "name": "Corkbush",
+       "sci": "Mundulea sericea",
+       "listed_as": "Mundulea sericea"
       },
       {
-       "slug": "sacred-coraltree",
-       "name": "Sacred Coraltree",
-       "sci": "Erythrina lysistemon",
-       "listed_as": "Erythrina lysistemon"
+       "slug": "currant-resintree",
+       "name": "Currant Resintree",
+       "sci": "Ozoroa sphaerocarpa",
+       "listed_as": "Ozoroa sphaerocarpa"
+      },
+      {
+       "slug": "false-marula",
+       "name": "False-marula",
+       "sci": "Lannea schweinfurthii stuhlmannii",
+       "listed_as": "Lannea schweinfurthii stuhlmannii"
+      },
+      {
+       "slug": "feverberry-croton",
+       "name": "Feverberry Croton",
+       "sci": "Croton megalobotrys",
+       "listed_as": "Croton megalobotrys"
+      },
+      {
+       "slug": "greenthorn-torchwood",
+       "name": "Greenthorn/Torchwood",
+       "sci": "Balanites maughamii",
+       "listed_as": "Balanites maughamii"
+      },
+      {
+       "slug": "jackalberry",
+       "name": "Jackalberry",
+       "sci": "Diospyros mespiliformis",
+       "listed_as": "Diospyros mespiliformis"
+      },
+      {
+       "slug": "jacketplum",
+       "name": "Jacketplum",
+       "sci": "Pappea capensis",
+       "listed_as": "Pappea capensis"
       },
       {
        "slug": "khat",
@@ -4358,10 +4008,256 @@
        "listed_as": "Catha edulis"
       },
       {
-       "slug": "natal-hairy-guarri",
-       "name": "Natal / Hairy Guarri",
-       "sci": "Euclea natalensis angustifolia",
-       "listed_as": "Euclea natalensis angustifolia"
+       "slug": "kiaat-bloodwood",
+       "name": "Kiaat Bloodwood",
+       "sci": "Pterocarpus angolensis",
+       "listed_as": "Pterocarpus angolensis"
+      },
+      {
+       "slug": "lavendertree",
+       "name": "Lavendertree",
+       "sci": "Heteropyxis natalensis",
+       "listed_as": "Heteropyxis natalensis"
+      },
+      {
+       "slug": "long-tailed-cassia",
+       "name": "Long tailed Cassia",
+       "sci": "Cassia abbreviate",
+       "listed_as": "Cassia abbreviate"
+      },
+      {
+       "slug": "lowveld-milkberry",
+       "name": "Lowveld Milkberry",
+       "sci": "Manilkara mochisia",
+       "listed_as": "Manilkara mochisia"
+      },
+      {
+       "slug": "marula",
+       "name": "Marula",
+       "sci": "Sclerocarya birrea",
+       "listed_as": "Sclerocarya birrea"
+      },
+      {
+       "slug": "matumi",
+       "name": "Matumi",
+       "sci": "Breonadia salicina",
+       "listed_as": "Breonadia salicina"
+      },
+      {
+       "slug": "mitzeeri",
+       "name": "Mitzeeri",
+       "sci": "Bridelia micrantha",
+       "listed_as": "Bridelia micrantha"
+      },
+      {
+       "slug": "moepel",
+       "name": "Moepel",
+       "sci": "Mimusops zeyheri",
+       "listed_as": "Mimusops zeyheri"
+      },
+      {
+       "slug": "mountain-karee",
+       "name": "Mountain Karee",
+       "sci": "Sersia leptodictya",
+       "listed_as": "Sersia leptodictya"
+      },
+      {
+       "slug": "northern-white-milkwood",
+       "name": "Northern White Milkwood",
+       "sci": "Sideroxylon inerme",
+       "listed_as": "Sideroxylon inerme"
+      },
+      {
+       "slug": "pepperbark-tree",
+       "name": "Pepperbark-tree",
+       "sci": "Warburgia salutaris",
+       "listed_as": "Warburgia salutaris"
+      },
+      {
+       "slug": "pigeonwood",
+       "name": "Pigeonwood",
+       "sci": "Trema orientalis",
+       "listed_as": "Trema orientalis"
+      },
+      {
+       "slug": "red-ivory",
+       "name": "Red Ivory",
+       "sci": "Berchemia zeyheri",
+       "listed_as": "Berchemia zeyheri"
+      },
+      {
+       "slug": "round-leaved-teak",
+       "name": "Round-leaved Teak",
+       "sci": "Pterocarpus rotundifolius",
+       "listed_as": "Pterocarpus rotundifolius"
+      },
+      {
+       "slug": "sacred-coraltree",
+       "name": "Sacred Coraltree",
+       "sci": "Erythrina lysistemon",
+       "listed_as": "Erythrina lysistemon"
+      },
+      {
+       "slug": "sausage-tree",
+       "name": "Sausage tree",
+       "sci": "Kigelia africana",
+       "listed_as": "Kigelia africana"
+      },
+      {
+       "slug": "shepherds-tree",
+       "name": "Shepherd’s tree",
+       "sci": "Boscia albitrunca",
+       "listed_as": "Boscia albitrunca"
+      },
+      {
+       "slug": "small-knobwood",
+       "name": "Small Knobwood",
+       "sci": "Zanthoxylum capense",
+       "listed_as": "Zanthoxylum capense"
+      },
+      {
+       "slug": "sneezewood",
+       "name": "Sneezewood",
+       "sci": "Ptaeroxylon obliquum",
+       "listed_as": "Ptaeroxylon obliquum"
+      },
+      {
+       "slug": "sourplum",
+       "name": "Sourplum",
+       "sci": "Ximenia caffra",
+       "listed_as": "Ximenia caffra"
+      },
+      {
+       "slug": "star-chestnut",
+       "name": "Star-chestnut",
+       "sci": "Sterculia rogersii",
+       "listed_as": "Sterculia rogersii"
+      },
+      {
+       "slug": "tamboti",
+       "name": "Tamboti",
+       "sci": "Spirostachys Africana",
+       "listed_as": "Spirostachys Africana"
+      },
+      {
+       "slug": "tree-wisteria",
+       "name": "Tree Wisteria",
+       "sci": "Bolusanthus speciosus",
+       "listed_as": "Bolusanthus speciosus"
+      },
+      {
+       "slug": "water-elder",
+       "name": "Water-elder",
+       "sci": "Nuxia oppositifolia",
+       "listed_as": "Nuxia oppositifolia"
+      },
+      {
+       "slug": "waterberry",
+       "name": "Waterberry",
+       "sci": "Syzygium cordatum",
+       "listed_as": "Syzygium cordatum"
+      },
+      {
+       "slug": "waterpear",
+       "name": "Waterpear",
+       "sci": "Syzygium guineense",
+       "listed_as": "Syzygium guineense"
+      },
+      {
+       "slug": "weeping-boerbean",
+       "name": "Weeping Boerbean",
+       "sci": "Schotia brachypetala",
+       "listed_as": "Schotia brachypetala"
+      },
+      {
+       "slug": "white-stinkwood",
+       "name": "White Stinkwood",
+       "sci": "Celtis africana",
+       "listed_as": "Celtis africana"
+      },
+      {
+       "slug": "wild-date-palm",
+       "name": "Wild Date-palm",
+       "sci": "Phoenix reclinata",
+       "listed_as": "Phoenix reclinata"
+      },
+      {
+       "slug": "wild-medlar",
+       "name": "Wild Medlar",
+       "sci": "Vangueria infausta",
+       "listed_as": "Vangueria infausta"
+      },
+      {
+       "slug": "wild-pear",
+       "name": "Wild Pear",
+       "sci": "Dombeya rotundifolia",
+       "listed_as": "Dombeya rotundifolia"
+      },
+      {
+       "slug": "winged-cherry-orange",
+       "name": "Winged Cherry-orange",
+       "sci": "Teclea pilosa",
+       "listed_as": "Teclea pilosa"
+      },
+      {
+       "slug": "worm-bark-false-thorn",
+       "name": "Worm-bark false thorn",
+       "sci": "Albizia anthelmintica",
+       "listed_as": "Albizia anthelmintica"
+      },
+      {
+       "slug": "zebrawood",
+       "name": "Zebrawood",
+       "sci": "Dalbergia melanoxylon",
+       "listed_as": "Dalbergia melanoxylon"
+      }
+     ]
+    },
+    {
+     "id": "shrubs",
+     "name": "Shrubs and bushes",
+     "species": [
+      {
+       "slug": "birds-brandy",
+       "name": "Bird’s Brandy",
+       "sci": "Lantana rugosa",
+       "listed_as": "Lantana rugosa"
+      },
+      {
+       "slug": "boat-fruited-plane",
+       "name": "Boat-fruited Plane",
+       "sci": "Ochna inermis",
+       "listed_as": "Ochna inermis"
+      },
+      {
+       "slug": "bride-poison-bush",
+       "name": "Bride poison bush",
+       "sci": "Pavetta lanceolata",
+       "listed_as": "Pavetta lanceolata"
+      },
+      {
+       "slug": "bushveld-bluebush",
+       "name": "Bushveld Bluebush",
+       "sci": "Diospyros lyciodes",
+       "listed_as": "Diospyros lyciodes"
+      },
+      {
+       "slug": "bushveld-gardenia",
+       "name": "Bushveld Gardenia",
+       "sci": "Gardenia volkensii volkensii",
+       "listed_as": "Gardenia volkensii volkensii"
+      },
+      {
+       "slug": "cape-honeysuckle",
+       "name": "Cape Honeysuckle",
+       "sci": "Tecoma capensis",
+       "listed_as": "Tecoma capensis"
+      },
+      {
+       "slug": "climbing-raisin",
+       "name": "Climbing Raisin",
+       "sci": "Grewia caffra",
+       "listed_as": "Grewia caffra"
       },
       {
        "slug": "common-guarri",
@@ -4369,6 +4265,288 @@
        "sci": "Euclea undulata",
        "listed_as": "Euclea undulata"
       },
+      {
+       "slug": "common-spikethorn",
+       "name": "Common Spikethorn",
+       "sci": "Gymnosporia buxifolia",
+       "listed_as": "Gymnosporia buxifolia"
+      },
+      {
+       "slug": "crossberry-raisin",
+       "name": "Crossberry Raisin",
+       "sci": "Grewia occidentalis",
+       "listed_as": "Grewia occidentalis"
+      },
+      {
+       "slug": "dwarf-boerbean",
+       "name": "Dwarf Boerbean",
+       "sci": "Schotia capitata",
+       "listed_as": "Schotia capitata"
+      },
+      {
+       "slug": "dwarf-bush-cherry",
+       "name": "Dwarf Bush-cherry",
+       "sci": "Maerua parvifolia",
+       "listed_as": "Maerua parvifolia"
+      },
+      {
+       "slug": "dwarf-coraltree",
+       "name": "Dwarf Coraltree",
+       "sci": "Erythrina humeana",
+       "listed_as": "Erythrina humeana"
+      },
+      {
+       "slug": "dwarf-sage-bush",
+       "name": "Dwarf Sage-bush",
+       "sci": "Hemizygia pretoriae",
+       "listed_as": "Hemizygia pretoriae"
+      },
+      {
+       "slug": "eared-senna",
+       "name": "Eared Senna",
+       "sci": "Senna petersiana",
+       "listed_as": "Senna petersiana"
+      },
+      {
+       "slug": "false-turkeyberry",
+       "name": "False Turkeyberry",
+       "sci": "Canthium armatum",
+       "listed_as": "Canthium armatum"
+      },
+      {
+       "slug": "firethorn-crowberry",
+       "name": "Firethorn Crowberry",
+       "sci": "Sersia pyroides",
+       "listed_as": "Sersia pyroides"
+      },
+      {
+       "slug": "giant-raisin",
+       "name": "Giant Raisin",
+       "sci": "Grewia Hexamita",
+       "listed_as": "Grewia Hexamita"
+      },
+      {
+       "slug": "governors-plum",
+       "name": "Governor’s Plum",
+       "sci": "Flacourtia indica",
+       "listed_as": "Flacourtia indica"
+      },
+      {
+       "slug": "grey-raisin",
+       "name": "Grey Raisin",
+       "sci": "Grewia monticola",
+       "listed_as": "Grewia monticola"
+      },
+      {
+       "slug": "grey-leaved-wormbush",
+       "name": "Grey-leaved Wormbush",
+       "sci": "Cadaba termitaria",
+       "listed_as": "Cadaba termitaria"
+      },
+      {
+       "slug": "gumbush",
+       "name": "Gumbush",
+       "sci": "Hermannia boraginiflora",
+       "listed_as": "Hermannia boraginiflora"
+      },
+      {
+       "slug": "hairy-caterpillar-pod",
+       "name": "Hairy Caterpillar-pod",
+       "sci": "Ormocarpum trichocarpum",
+       "listed_as": "Ormocarpum trichocarpum"
+      },
+      {
+       "slug": "hedge-spikethorn",
+       "name": "Hedge Spikethorn",
+       "sci": "Gymnosporia polyacanthus",
+       "listed_as": "Gymnosporia polyacanthus"
+      },
+      {
+       "slug": "large-fruited-koobooberry",
+       "name": "Large-fruited Koobooberry",
+       "sci": "Mystoxylon aethiopicum",
+       "listed_as": "Mystoxylon aethiopicum"
+      },
+      {
+       "slug": "lowveld-honeysuckle",
+       "name": "Lowveld Honeysuckle",
+       "sci": "Turraea nilotica",
+       "listed_as": "Turraea nilotica"
+      },
+      {
+       "slug": "lowveld-num-num",
+       "name": "Lowveld Num-num",
+       "sci": "Carissa bispinosa",
+       "listed_as": "Carissa bispinosa"
+      },
+      {
+       "slug": "magic-guarri",
+       "name": "Magic Guarri",
+       "sci": "Euclea divinorum",
+       "listed_as": "Euclea divinorum"
+      },
+      {
+       "slug": "mallow-raisin",
+       "name": "Mallow Raisin",
+       "sci": "Grewia villosa",
+       "listed_as": "Grewia villosa"
+      },
+      {
+       "slug": "mopane-pomegranate",
+       "name": "Mopane Pomegranate",
+       "sci": "Rhigozum zambesiacum",
+       "listed_as": "Rhigozum zambesiacum"
+      },
+      {
+       "slug": "natal-hairy-guarri",
+       "name": "Natal / Hairy Guarri",
+       "sci": "Euclea natalensis angustifolia",
+       "listed_as": "Euclea natalensis angustifolia"
+      },
+      {
+       "slug": "porcupine-bush",
+       "name": "Porcupine-bush",
+       "sci": "Pyrostria hystrix",
+       "listed_as": "Pyrostria hystrix"
+      },
+      {
+       "slug": "potato-bush",
+       "name": "Potato-bush",
+       "sci": "Phyllanthus reticulatus",
+       "listed_as": "Phyllanthus reticulatus"
+      },
+      {
+       "slug": "pride-of-de-kaap",
+       "name": "Pride-of-De Kaap",
+       "sci": "Bauhinia galpinii",
+       "listed_as": "Bauhinia galpinii"
+      },
+      {
+       "slug": "puzzlebush",
+       "name": "Puzzlebush",
+       "sci": "Ehretia rigida",
+       "listed_as": "Ehretia rigida"
+      },
+      {
+       "slug": "red-spikethorn",
+       "name": "Red Spikethorn",
+       "sci": "Gymnosporia senegalensis",
+       "listed_as": "Gymnosporia senegalensis"
+      },
+      {
+       "slug": "sandpaper-bush",
+       "name": "Sandpaper bush",
+       "sci": "Ehretia amoena",
+       "listed_as": "Ehretia amoena"
+      },
+      {
+       "slug": "sandpaper-raisin",
+       "name": "Sandpaper Raisin",
+       "sci": "Grewia flavescens",
+       "listed_as": "Grewia flavescens"
+      },
+      {
+       "slug": "showy-plane",
+       "name": "Showy Plane",
+       "sci": "Ochna natalitia",
+       "listed_as": "Ochna natalitia"
+      },
+      {
+       "slug": "sicklebush",
+       "name": "Sicklebush",
+       "sci": "Dichrostachys cinerea",
+       "listed_as": "Dichrostachys cinerea"
+      },
+      {
+       "slug": "soap-nettle",
+       "name": "Soap-nettle",
+       "sci": "Pouzolzia mixta",
+       "listed_as": "Pouzolzia mixta"
+      },
+      {
+       "slug": "spikethorn-crowberry",
+       "name": "Spikethorn Crowberry",
+       "sci": "Sersia gueinzii",
+       "listed_as": "Sersia gueinzii"
+      },
+      {
+       "slug": "tasselberry",
+       "name": "Tasselberry",
+       "sci": "Antidesma venosum",
+       "listed_as": "Antidesma venosum"
+      },
+      {
+       "slug": "thorny-bone-apple",
+       "name": "Thorny Bone-apple",
+       "sci": "Catunaregam spinosa",
+       "listed_as": "Catunaregam spinosa"
+      },
+      {
+       "slug": "tick-bush",
+       "name": "Tick-bush",
+       "sci": "Fadogia tetraquetra",
+       "listed_as": "Fadogia tetraquetra"
+      },
+      {
+       "slug": "velvet-raisin",
+       "name": "Velvet Raisin",
+       "sci": "Grewia flava",
+       "listed_as": "Grewia flava"
+      },
+      {
+       "slug": "white-raisin",
+       "name": "White Raisin",
+       "sci": "Grewia bicolor",
+       "listed_as": "Grewia bicolor"
+      },
+      {
+       "slug": "whiteberry-bush",
+       "name": "Whiteberry-bush",
+       "sci": "Flueggea virosa",
+       "listed_as": "Flueggea virosa"
+      },
+      {
+       "slug": "wild-cotton",
+       "name": "Wild Cotton",
+       "sci": "Gossypium herbaceum",
+       "listed_as": "Gossypium herbaceum"
+      },
+      {
+       "slug": "wild-fever-tea",
+       "name": "Wild Fever tea",
+       "sci": "Lippia javanica",
+       "listed_as": "Lippia javanica"
+      },
+      {
+       "slug": "woolly-capper-bush",
+       "name": "Woolly Capper-bush",
+       "sci": "Capparis tomentosa",
+       "listed_as": "Capparis tomentosa"
+      },
+      {
+       "slug": "yellow-bauhinia",
+       "name": "Yellow Bauhinia",
+       "sci": "Bauhinia tomentosa",
+       "listed_as": "Bauhinia tomentosa"
+      }
+     ]
+    },
+    {
+     "id": "aloes",
+     "name": "Aloes",
+     "species": [
+      {
+       "slug": "mountain-aloe",
+       "name": "Mountain Aloe",
+       "sci": "Aloe marlothi",
+       "listed_as": "Aloe marlothi"
+      }
+     ]
+    },
+    {
+     "id": "euphorbias",
+     "name": "Euphorbias",
+     "species": [
       {
        "slug": "bushveld-candelabra",
        "name": "Bushveld Candelabra",
@@ -4386,456 +4564,18 @@
        "name": "Rubber Hedge-euphorbia",
        "sci": "Euphorbia tirucalli",
        "listed_as": "Euphorbia tirucalli"
-      },
-      {
-       "slug": "large-leaved-rock-fig",
-       "name": "Large-leaved rock Fig",
-       "sci": "Ficus abutilifolia",
-       "listed_as": "Ficus abutilifolia"
-      },
-      {
-       "slug": "common-wild-fig",
-       "name": "Common Wild Fig",
-       "sci": "Ficus burkei",
-       "listed_as": "Ficus burkei"
-      },
-      {
-       "slug": "red-leaved-fig",
-       "name": "Red-leaved Fig",
-       "sci": "Ficus ingens",
-       "listed_as": "Ficus ingens"
-      },
-      {
-       "slug": "lowveld-fig",
-       "name": "Lowveld Fig",
-       "sci": "Ficus stuhlmanni",
-       "listed_as": "Ficus stuhlmanni"
-      },
-      {
-       "slug": "sycomore-fig",
-       "name": "Sycomore Fig",
-       "sci": "Ficus sycomorus",
-       "listed_as": "Ficus sycomorus"
-      },
-      {
-       "slug": "governors-plum",
-       "name": "Governor’s Plum",
-       "sci": "Flacourtia indica",
-       "listed_as": "Flacourtia indica"
-      },
-      {
-       "slug": "whiteberry-bush",
-       "name": "Whiteberry-bush",
-       "sci": "Flueggea virosa",
-       "listed_as": "Flueggea virosa"
-      },
-      {
-       "slug": "bushveld-gardenia",
-       "name": "Bushveld Gardenia",
-       "sci": "Gardenia volkensii volkensii",
-       "listed_as": "Gardenia volkensii volkensii"
-      },
-      {
-       "slug": "white-raisin",
-       "name": "White Raisin",
-       "sci": "Grewia bicolor",
-       "listed_as": "Grewia bicolor"
-      },
-      {
-       "slug": "climbing-raisin",
-       "name": "Climbing Raisin",
-       "sci": "Grewia caffra",
-       "listed_as": "Grewia caffra"
-      },
-      {
-       "slug": "velvet-raisin",
-       "name": "Velvet Raisin",
-       "sci": "Grewia flava",
-       "listed_as": "Grewia flava"
-      },
-      {
-       "slug": "sandpaper-raisin",
-       "name": "Sandpaper Raisin",
-       "sci": "Grewia flavescens",
-       "listed_as": "Grewia flavescens"
-      },
-      {
-       "slug": "giant-raisin",
-       "name": "Giant Raisin",
-       "sci": "Grewia Hexamita",
-       "listed_as": "Grewia Hexamita"
-      },
-      {
-       "slug": "grey-raisin",
-       "name": "Grey Raisin",
-       "sci": "Grewia monticola",
-       "listed_as": "Grewia monticola"
-      },
-      {
-       "slug": "crossberry-raisin",
-       "name": "Crossberry Raisin",
-       "sci": "Grewia occidentalis",
-       "listed_as": "Grewia occidentalis"
-      },
-      {
-       "slug": "mallow-raisin",
-       "name": "Mallow Raisin",
-       "sci": "Grewia villosa",
-       "listed_as": "Grewia villosa"
-      },
-      {
-       "slug": "common-spikethorn",
-       "name": "Common Spikethorn",
-       "sci": "Gymnosporia buxifolia",
-       "listed_as": "Gymnosporia buxifolia"
-      },
-      {
-       "slug": "hedge-spikethorn",
-       "name": "Hedge Spikethorn",
-       "sci": "Gymnosporia polyacanthus",
-       "listed_as": "Gymnosporia polyacanthus"
-      },
-      {
-       "slug": "red-spikethorn",
-       "name": "Red Spikethorn",
-       "sci": "Gymnosporia senegalensis",
-       "listed_as": "Gymnosporia senegalensis"
-      },
-      {
-       "slug": "lavendertree",
-       "name": "Lavendertree",
-       "sci": "Heteropyxis natalensis",
-       "listed_as": "Heteropyxis natalensis"
-      },
-      {
-       "slug": "sausage-tree",
-       "name": "Sausage tree",
-       "sci": "Kigelia africana",
-       "listed_as": "Kigelia africana"
-      },
-      {
-       "slug": "false-marula",
-       "name": "False-marula",
-       "sci": "Lannea schweinfurthii stuhlmannii",
-       "listed_as": "Lannea schweinfurthii stuhlmannii"
-      },
-      {
-       "slug": "large-fruited-koobooberry",
-       "name": "Large-fruited Koobooberry",
-       "sci": "Mystoxylon aethiopicum",
-       "listed_as": "Mystoxylon aethiopicum"
-      },
-      {
-       "slug": "beadbean",
-       "name": "Beadbean",
-       "sci": "Maerua angloensis",
-       "listed_as": "Maerua angloensis"
-      },
-      {
-       "slug": "magic-guarri",
-       "name": "Magic Guarri",
-       "sci": "Euclea divinorum",
-       "listed_as": "Euclea divinorum"
-      },
-      {
-       "slug": "lowveld-milkberry",
-       "name": "Lowveld Milkberry",
-       "sci": "Manilkara mochisia",
-       "listed_as": "Manilkara mochisia"
-      },
-      {
-       "slug": "moepel",
-       "name": "Moepel",
-       "sci": "Mimusops zeyheri",
-       "listed_as": "Mimusops zeyheri"
-      },
-      {
-       "slug": "corkbush",
-       "name": "Corkbush",
-       "sci": "Mundulea sericea",
-       "listed_as": "Mundulea sericea"
-      },
-      {
-       "slug": "water-elder",
-       "name": "Water-elder",
-       "sci": "Nuxia oppositifolia",
-       "listed_as": "Nuxia oppositifolia"
-      },
-      {
-       "slug": "boat-fruited-plane",
-       "name": "Boat-fruited Plane",
-       "sci": "Ochna inermis",
-       "listed_as": "Ochna inermis"
-      },
-      {
-       "slug": "showy-plane",
-       "name": "Showy Plane",
-       "sci": "Ochna natalitia",
-       "listed_as": "Ochna natalitia"
-      },
-      {
-       "slug": "hairy-caterpillar-pod",
-       "name": "Hairy Caterpillar-pod",
-       "sci": "Ormocarpum trichocarpum",
-       "listed_as": "Ormocarpum trichocarpum"
-      },
-      {
-       "slug": "bushveld-resintree",
-       "name": "Bushveld Resintree",
-       "sci": "Ozoroa paniculosa",
-       "listed_as": "Ozoroa paniculosa"
-      },
-      {
-       "slug": "currant-resintree",
-       "name": "Currant Resintree",
-       "sci": "Ozoroa sphaerocarpa",
-       "listed_as": "Ozoroa sphaerocarpa"
-      },
-      {
-       "slug": "jacketplum",
-       "name": "Jacketplum",
-       "sci": "Pappea capensis",
-       "listed_as": "Pappea capensis"
-      },
-      {
-       "slug": "african-weeping-wattle",
-       "name": "African Weeping-wattle",
-       "sci": "Peltophorum africanum",
-       "listed_as": "Peltophorum africanum"
-      },
-      {
-       "slug": "apple-leaf",
-       "name": "Apple-leaf",
-       "sci": "Philenoptera violacea",
-       "listed_as": "Philenoptera violacea"
-      },
-      {
-       "slug": "wild-date-palm",
-       "name": "Wild Date-palm",
-       "sci": "Phoenix reclinata",
-       "listed_as": "Phoenix reclinata"
-      },
-      {
-       "slug": "potato-bush",
-       "name": "Potato-bush",
-       "sci": "Phyllanthus reticulatus",
-       "listed_as": "Phyllanthus reticulatus"
-      },
-      {
-       "slug": "soap-nettle",
-       "name": "Soap-nettle",
-       "sci": "Pouzolzia mixta",
-       "listed_as": "Pouzolzia mixta"
-      },
-      {
-       "slug": "sneezewood",
-       "name": "Sneezewood",
-       "sci": "Ptaeroxylon obliquum",
-       "listed_as": "Ptaeroxylon obliquum"
-      },
-      {
-       "slug": "kiaat-bloodwood",
-       "name": "Kiaat Bloodwood",
-       "sci": "Pterocarpus angolensis",
-       "listed_as": "Pterocarpus angolensis"
-      },
-      {
-       "slug": "round-leaved-teak",
-       "name": "Round-leaved Teak",
-       "sci": "Pterocarpus rotundifolius",
-       "listed_as": "Pterocarpus rotundifolius"
-      },
-      {
-       "slug": "porcupine-bush",
-       "name": "Porcupine-bush",
-       "sci": "Pyrostria hystrix",
-       "listed_as": "Pyrostria hystrix"
-      },
-      {
-       "slug": "mopane-pomegranate",
-       "name": "Mopane Pomegranate",
-       "sci": "Rhigozum zambesiacum",
-       "listed_as": "Rhigozum zambesiacum"
-      },
-      {
-       "slug": "northern-bushmans-grape",
-       "name": "Northern Bushman’s Grape",
-       "sci": "Rhoicissus tridentata",
-       "listed_as": "Rhoicissus tridentata"
-      },
-      {
-       "slug": "weeping-boerbean",
-       "name": "Weeping Boerbean",
-       "sci": "Schotia brachypetala",
-       "listed_as": "Schotia brachypetala"
-      },
-      {
-       "slug": "dwarf-boerbean",
-       "name": "Dwarf Boerbean",
-       "sci": "Schotia capitata",
-       "listed_as": "Schotia capitata"
-      },
-      {
-       "slug": "marula",
-       "name": "Marula",
-       "sci": "Sclerocarya birrea",
-       "listed_as": "Sclerocarya birrea"
-      },
-      {
-       "slug": "eared-senna",
-       "name": "Eared Senna",
-       "sci": "Senna petersiana",
-       "listed_as": "Senna petersiana"
-      },
-      {
-       "slug": "spikethorn-crowberry",
-       "name": "Spikethorn Crowberry",
-       "sci": "Sersia gueinzii",
-       "listed_as": "Sersia gueinzii"
-      },
-      {
-       "slug": "mountain-karee",
-       "name": "Mountain Karee",
-       "sci": "Sersia leptodictya",
-       "listed_as": "Sersia leptodictya"
-      },
-      {
-       "slug": "firethorn-crowberry",
-       "name": "Firethorn Crowberry",
-       "sci": "Sersia pyroides",
-       "listed_as": "Sersia pyroides"
-      },
-      {
-       "slug": "northern-white-milkwood",
-       "name": "Northern White Milkwood",
-       "sci": "Sideroxylon inerme",
-       "listed_as": "Sideroxylon inerme"
-      },
-      {
-       "slug": "dwarf-bush-cherry",
-       "name": "Dwarf Bush-cherry",
-       "sci": "Maerua parvifolia",
-       "listed_as": "Maerua parvifolia"
-      },
-      {
-       "slug": "star-chestnut",
-       "name": "Star-chestnut",
-       "sci": "Sterculia rogersii",
-       "listed_as": "Sterculia rogersii"
-      },
-      {
-       "slug": "black-monkey-orange",
-       "name": "Black Monkey-orange",
-       "sci": "Strychnos madagascariensis",
-       "listed_as": "Strychnos madagascariensis"
-      },
-      {
-       "slug": "waterberry",
-       "name": "Waterberry",
-       "sci": "Syzygium cordatum",
-       "listed_as": "Syzygium cordatum"
-      },
-      {
-       "slug": "waterpear",
-       "name": "Waterpear",
-       "sci": "Syzygium guineense",
-       "listed_as": "Syzygium guineense"
-      },
-      {
-       "slug": "winged-cherry-orange",
-       "name": "Winged Cherry-orange",
-       "sci": "Teclea pilosa",
-       "listed_as": "Teclea pilosa"
-      },
-      {
-       "slug": "cape-honeysuckle",
-       "name": "Cape Honeysuckle",
-       "sci": "Tecoma capensis",
-       "listed_as": "Tecoma capensis"
-      },
-      {
-       "slug": "lebombo-cluster-leaf",
-       "name": "Lebombo Cluster-leaf",
-       "sci": "Terminalia phanerophlebia",
-       "listed_as": "Terminalia phanerophlebia"
-      },
-      {
-       "slug": "purplepod-cluster-leaf",
-       "name": "Purplepod Cluster-leaf",
-       "sci": "Terminalia prunioides",
-       "listed_as": "Terminalia prunioides"
-      },
-      {
-       "slug": "silver-cluster-leaf",
-       "name": "Silver Cluster-leaf",
-       "sci": "Terminalia sericea",
-       "listed_as": "Terminalia sericea"
-      },
-      {
-       "slug": "tamboti",
-       "name": "Tamboti",
-       "sci": "Spirostachys Africana",
-       "listed_as": "Spirostachys Africana"
-      },
-      {
-       "slug": "pigeonwood",
-       "name": "Pigeonwood",
-       "sci": "Trema orientalis",
-       "listed_as": "Trema orientalis"
-      },
-      {
-       "slug": "bushveld-natal-mahogany",
-       "name": "Bushveld Natal-mahogany",
-       "sci": "Trichilia emetic",
-       "listed_as": "Trichilia emetic"
-      },
-      {
-       "slug": "lowveld-honeysuckle",
-       "name": "Lowveld Honeysuckle",
-       "sci": "Turraea nilotica",
-       "listed_as": "Turraea nilotica"
-      },
-      {
-       "slug": "wild-medlar",
-       "name": "Wild Medlar",
-       "sci": "Vangueria infausta",
-       "listed_as": "Vangueria infausta"
-      },
-      {
-       "slug": "pepperbark-tree",
-       "name": "Pepperbark-tree",
-       "sci": "Warburgia salutaris",
-       "listed_as": "Warburgia salutaris"
-      },
-      {
-       "slug": "sourplum",
-       "name": "Sourplum",
-       "sci": "Ximenia caffra",
-       "listed_as": "Ximenia caffra"
-      },
-      {
-       "slug": "small-knobwood",
-       "name": "Small Knobwood",
-       "sci": "Zanthoxylum capense",
-       "listed_as": "Zanthoxylum capense"
-      },
-      {
-       "slug": "buffalo-thorn",
-       "name": "Buffalo-thorn",
-       "sci": "Ziziphus mucronate",
-       "listed_as": "Ziziphus mucronate"
       }
      ]
     },
     {
-     "id": "shrubs-and-non-woody-plants",
-     "name": "Shrubs and non-woody plants",
+     "id": "succulents",
+     "name": "Other succulents",
      "species": [
       {
-       "slug": "lucky-bean-creeper-witches-eye",
-       "name": "Lucky bean creeper/witches eye",
-       "sci": "Abrus precatorius",
-       "listed_as": "Abrus precatorius"
+       "slug": "common-kalanchoe",
+       "name": "Common Kalanchoe",
+       "sci": "Kalanchoe rotundifolia",
+       "listed_as": "Kalanchoe rotundifolia"
       },
       {
        "slug": "impala-lily",
@@ -4844,22 +4584,58 @@
        "listed_as": "Adenium multiflorum"
       },
       {
+       "slug": "kudu-lily",
+       "name": "Kudu Lily",
+       "sci": "Pachypodium saundersii",
+       "listed_as": "Pachypodium saundersii"
+      },
+      {
+       "slug": "pigs-ears",
+       "name": "Pig’s ears",
+       "sci": "Cotyledon orbiculate",
+       "listed_as": "Cotyledon orbiculate"
+      },
+      {
+       "slug": "white-crassula",
+       "name": "White Crassula",
+       "sci": "Crassula alba",
+       "listed_as": "Crassula alba"
+      }
+     ]
+    },
+    {
+     "id": "wildflowers",
+     "name": "Wildflowers",
+     "species": [
+      {
+       "slug": "bachelors-button",
+       "name": "Bachelor’s Button",
+       "sci": "Gomphrena celosioides",
+       "listed_as": "Gomphrena celosioides"
+      },
+      {
+       "slug": "barberton-daisy",
+       "name": "Barberton Daisy",
+       "sci": "Gerbera jamesonii",
+       "listed_as": "Gerbera jamesonii"
+      },
+      {
+       "slug": "benghal-commelina",
+       "name": "Benghal Commelina",
+       "sci": "Commelina benghalensis",
+       "listed_as": "Commelina benghalensis"
+      },
+      {
+       "slug": "blue-haze",
+       "name": "Blue Haze",
+       "sci": "Evolvulus alsinoides",
+       "listed_as": "Evolvulus alsinoides"
+      },
+      {
        "slug": "blue-weed",
        "name": "Blue weed",
        "sci": "Ageratum houstonianum",
        "listed_as": "Ageratum houstonianum"
-      },
-      {
-       "slug": "leopard-orchid",
-       "name": "Leopard Orchid",
-       "sci": "Ansellia gigantea",
-       "listed_as": "Ansellia gigantea"
-      },
-      {
-       "slug": "transvaal-anthericum",
-       "name": "Transvaal Anthericum",
-       "sci": "Anthericum transvaalense",
-       "listed_as": "Anthericum transvaalense"
       },
       {
        "slug": "carpet-flower-wild-violet",
@@ -4868,76 +4644,40 @@
        "listed_as": "Aptosimum lineare"
       },
       {
-       "slug": "milkweed",
-       "name": "Milkweed",
-       "sci": "Asclepias decipiens",
-       "listed_as": "Asclepias decipiens"
-      },
-      {
-       "slug": "cape-smilax",
-       "name": "Cape Smilax",
-       "sci": "Asparagus asparagoides",
-       "listed_as": "Asparagus asparagoides"
-      },
-      {
-       "slug": "violet-bush",
-       "name": "Violet bush",
-       "sci": "Barleria obtuse",
-       "listed_as": "Barleria obtuse"
-      },
-      {
-       "slug": "saxatillis",
-       "name": "Saxatillis",
-       "sci": "Barleria saxatilis",
-       "listed_as": "Barleria saxatilis"
-      },
-      {
-       "slug": "poison-bulb",
-       "name": "Poison Bulb",
-       "sci": "Boophane disticha",
-       "listed_as": "Boophane disticha"
-      },
-      {
-       "slug": "natal-candelabra",
-       "name": "Natal Candelabra",
-       "sci": "Brunsvigia natalensis",
-       "listed_as": "Brunsvigia natalensis"
-      },
-      {
-       "slug": "wild-foxglove",
-       "name": "Wild Foxglove",
-       "sci": "Ceratotheca triloba",
-       "listed_as": "Ceratotheca triloba"
-      },
-      {
-       "slug": "trailing-dwarf-cassia",
-       "name": "Trailing Dwarf Cassia",
-       "sci": "Chamaecrista comosa",
-       "listed_as": "Chamaecrista comosa"
-      },
-      {
        "slug": "chironia",
        "name": "Chironia",
        "sci": "Chironia purpurascens",
        "listed_as": "Chironia purpurascens"
       },
       {
-       "slug": "yellow-cleome",
-       "name": "Yellow Cleome",
-       "sci": "Cleome augustifolia",
-       "listed_as": "Cleome augustifolia"
+       "slug": "devils-thorn",
+       "name": "Devil’s thorn",
+       "sci": "Dicerocaryum senecioides",
+       "listed_as": "Dicerocaryum senecioides"
       },
       {
-       "slug": "yellow-commelina",
-       "name": "Yellow Commelina",
-       "sci": "Commelina Africana",
-       "listed_as": "Commelina Africana"
+       "slug": "dwarf-hibiscus",
+       "name": "Dwarf Hibiscus",
+       "sci": "Hibiscus pusillus",
+       "listed_as": "Hibiscus pusillus"
       },
       {
-       "slug": "benghal-commelina",
-       "name": "Benghal Commelina",
-       "sci": "Commelina benghalensis",
-       "listed_as": "Commelina benghalensis"
+       "slug": "elands-pea",
+       "name": "Eland’s Pea",
+       "sci": "Senna italica arachoides",
+       "listed_as": "Senna italica arachoides"
+      },
+      {
+       "slug": "flannel-weed",
+       "name": "Flannel Weed",
+       "sci": "Sida cordifolia",
+       "listed_as": "Sida cordifolia"
+      },
+      {
+       "slug": "grappel-thorn-devils-claw",
+       "name": "Grappel-thorn/Devil’s Claw",
+       "sci": "Harpagophytum procumbens",
+       "listed_as": "Harpagophytum procumbens"
       },
       {
        "slug": "igusha",
@@ -4952,94 +4692,10 @@
        "listed_as": "Hibiscus cannabinus"
       },
       {
-       "slug": "dwarf-hibiscus",
-       "name": "Dwarf Hibiscus",
-       "sci": "Hibiscus pusillus",
-       "listed_as": "Hibiscus pusillus"
-      },
-      {
-       "slug": "star-flower-wild-potato",
-       "name": "Star flower/Wild potato",
-       "sci": "Hypoxis hemerocallidea",
-       "listed_as": "Hypoxis hemerocallidea"
-      },
-      {
-       "slug": "narrow-leaved-morning-glory",
-       "name": "Narrow-leaved Morning Glory",
-       "sci": "Ipomoea bolusiana",
-       "listed_as": "Ipomoea bolusiana"
-      },
-      {
-       "slug": "wild-petunia",
-       "name": "Wild Petunia",
-       "sci": "Ipomoea obscura",
-       "listed_as": "Ipomoea obscura"
-      },
-      {
-       "slug": "purple-ipomoea",
-       "name": "Purple Ipomoea",
-       "sci": "Ipomoea purpurea",
-       "listed_as": "Ipomoea purpurea"
-      },
-      {
-       "slug": "wild-morning-glory",
-       "name": "Wild Morning Glory",
-       "sci": "Ipomoea rugosa",
-       "listed_as": "Ipomoea rugosa"
-      },
-      {
-       "slug": "common-wild-jasmine",
-       "name": "Common Wild Jasmine",
-       "sci": "Jasminum multipartitum",
-       "listed_as": "Jasminum multipartitum"
-      },
-      {
-       "slug": "verfbol",
-       "name": "Verfbol",
-       "sci": "Jatropha zeyheri",
-       "listed_as": "Jatropha zeyheri"
-      },
-      {
-       "slug": "yellow-justicia",
-       "name": "Yellow Justicia",
-       "sci": "Justicia flava",
-       "listed_as": "Justicia flava"
-      },
-      {
-       "slug": "common-kalanchoe",
-       "name": "Common Kalanchoe",
-       "sci": "Kalanchoe rotundifolia",
-       "listed_as": "Kalanchoe rotundifolia"
-      },
-      {
-       "slug": "wild-melon",
-       "name": "Wild Melon",
-       "sci": "Lagenaria sphaerica",
-       "listed_as": "Lagenaria sphaerica"
-      },
-      {
-       "slug": "birds-brandy",
-       "name": "Bird’s Brandy",
-       "sci": "Lantana rugosa",
-       "listed_as": "Lantana rugosa"
-      },
-      {
-       "slug": "wild-dagga",
-       "name": "Wild Dagga",
-       "sci": "Leonotis dysophylla",
-       "listed_as": "Leonotis dysophylla"
-      },
-      {
-       "slug": "wild-fever-tea",
-       "name": "Wild Fever tea",
-       "sci": "Lippia javanica",
-       "listed_as": "Lippia javanica"
-      },
-      {
-       "slug": "prickly-malvastrum",
-       "name": "Prickly Malvastrum",
-       "sci": "Malvastrum coromandelianum",
-       "listed_as": "Malvastrum coromandelianum"
+       "slug": "lions-eye",
+       "name": "Lion’s Eye",
+       "sci": "Tricliceras longipedunculatum",
+       "listed_as": "Tricliceras longipedunculatum"
       },
       {
        "slug": "lobelia-butterfly",
@@ -5048,208 +4704,16 @@
        "listed_as": "Monopsis decipiens"
       },
       {
-       "slug": "blue-waterlily",
-       "name": "Blue Waterlily",
-       "sci": "Nymphaea noucha",
-       "listed_as": "Nymphaea noucha"
+       "slug": "meidebossie",
+       "name": "Meidebossie",
+       "sci": "Waltheria indica",
+       "listed_as": "Waltheria indica"
       },
       {
-       "slug": "wild-basil",
-       "name": "Wild Basil",
-       "sci": "Ocimum americanum Americanum",
-       "listed_as": "Ocimum americanum Americanum"
-      },
-      {
-       "slug": "pigs-ears",
-       "name": "Pig’s ears",
-       "sci": "Cotyledon orbiculate",
-       "listed_as": "Cotyledon orbiculate"
-      },
-      {
-       "slug": "white-crassula",
-       "name": "White Crassula",
-       "sci": "Crassula alba",
-       "listed_as": "Crassula alba"
-      },
-      {
-       "slug": "grass-lily",
-       "name": "Grass Lily",
-       "sci": "Crinum gramicola",
-       "listed_as": "Crinum gramicola"
-      },
-      {
-       "slug": "moores-crinum",
-       "name": "Moore’s Crinum",
-       "sci": "Crinum moorei",
-       "listed_as": "Crinum moorei"
-      },
-      {
-       "slug": "horned-cucumber",
-       "name": "Horned Cucumber",
-       "sci": "Cucumis metuliferus",
-       "listed_as": "Cucumis metuliferus"
-      },
-      {
-       "slug": "wild-cucumber",
-       "name": "Wild Cucumber",
-       "sci": "Cucumis zeyheri",
-       "listed_as": "Cucumis zeyheri"
-      },
-      {
-       "slug": "ink-plant",
-       "name": "Ink Plant",
-       "sci": "Cycnium adonense",
-       "listed_as": "Cycnium adonense"
-      },
-      {
-       "slug": "wild-hop",
-       "name": "Wild Hop",
-       "sci": "Dalechampia capensis",
-       "listed_as": "Dalechampia capensis"
-      },
-      {
-       "slug": "devils-thorn",
-       "name": "Devil’s thorn",
-       "sci": "Dicerocaryum senecioides",
-       "listed_as": "Dicerocaryum senecioides"
-      },
-      {
-       "slug": "protea-dolls",
-       "name": "Protea Doll’s",
-       "sci": "Dicoma zeyheri",
-       "listed_as": "Dicoma zeyheri"
-      },
-      {
-       "slug": "blue-haze",
-       "name": "Blue Haze",
-       "sci": "Evolvulus alsinoides",
-       "listed_as": "Evolvulus alsinoides"
-      },
-      {
-       "slug": "tick-bush",
-       "name": "Tick-bush",
-       "sci": "Fadogia tetraquetra",
-       "listed_as": "Fadogia tetraquetra"
-      },
-      {
-       "slug": "white-carpet",
-       "name": "White Carpet",
-       "sci": "Falckia oblonga",
-       "listed_as": "Falckia oblonga"
-      },
-      {
-       "slug": "vermeersiektebossie",
-       "name": "Vermeersiektebossie",
-       "sci": "Geigeria burkei",
-       "listed_as": "Geigeria burkei"
-      },
-      {
-       "slug": "barberton-daisy",
-       "name": "Barberton Daisy",
-       "sci": "Gerbera jamesonii",
-       "listed_as": "Gerbera jamesonii"
-      },
-      {
-       "slug": "flame-lily",
-       "name": "Flame Lily",
-       "sci": "Gloriosa superba",
-       "listed_as": "Gloriosa superba"
-      },
-      {
-       "slug": "bachelors-button",
-       "name": "Bachelor’s Button",
-       "sci": "Gomphrena celosioides",
-       "listed_as": "Gomphrena celosioides"
-      },
-      {
-       "slug": "wild-cotton",
-       "name": "Wild Cotton",
-       "sci": "Gossypium herbaceum",
-       "listed_as": "Gossypium herbaceum"
-      },
-      {
-       "slug": "grappel-thorn-devils-claw",
-       "name": "Grappel-thorn/Devil’s Claw",
-       "sci": "Harpagophytum procumbens",
-       "listed_as": "Harpagophytum procumbens"
-      },
-      {
-       "slug": "string-of-stars",
-       "name": "String of Stars",
-       "sci": "Helitropium steudneri",
-       "listed_as": "Helitropium steudneri"
-      },
-      {
-       "slug": "dwarf-sage-bush",
-       "name": "Dwarf Sage-bush",
-       "sci": "Hemizygia pretoriae",
-       "listed_as": "Hemizygia pretoriae"
-      },
-      {
-       "slug": "gumbush",
-       "name": "Gumbush",
-       "sci": "Hermannia boraginiflora",
-       "listed_as": "Hermannia boraginiflora"
-      },
-      {
-       "slug": "kudu-lily",
-       "name": "Kudu Lily",
-       "sci": "Pachypodium saundersii",
-       "listed_as": "Pachypodium saundersii"
-      },
-      {
-       "slug": "bride-poison-bush",
-       "name": "Bride poison bush",
-       "sci": "Pavetta lanceolata",
-       "listed_as": "Pavetta lanceolata"
-      },
-      {
-       "slug": "veld-violet",
-       "name": "Veld Violet",
-       "sci": "Ruellia cordata",
-       "listed_as": "Ruellia cordata"
-      },
-      {
-       "slug": "fireball-lily",
-       "name": "Fireball Lily",
-       "sci": "Scadoxus multiflorus",
-       "listed_as": "Scadoxus multiflorus"
-      },
-      {
-       "slug": "blood-lily",
-       "name": "Blood Lily",
-       "sci": "Scadoxus puniceus",
-       "listed_as": "Scadoxus puniceus"
-      },
-      {
-       "slug": "white-scilla",
-       "name": "White Scilla",
-       "sci": "Scilla nervosa",
-       "listed_as": "Scilla nervosa"
-      },
-      {
-       "slug": "elands-pea",
-       "name": "Eland’s Pea",
-       "sci": "Senna italica arachoides",
-       "listed_as": "Senna italica arachoides"
-      },
-      {
-       "slug": "wingseeded-sesame",
-       "name": "Wingseeded Sesame",
-       "sci": "Sesamum alatum",
-       "listed_as": "Sesamum alatum"
-      },
-      {
-       "slug": "sesbania",
-       "name": "Sesbania",
-       "sci": "Sesbania bispinosa",
-       "listed_as": "Sesbania bispinosa"
-      },
-      {
-       "slug": "flannel-weed",
-       "name": "Flannel Weed",
-       "sci": "Sida cordifolia",
-       "listed_as": "Sida cordifolia"
+       "slug": "milkweed",
+       "name": "Milkweed",
+       "sci": "Asclepias decipiens",
+       "listed_as": "Asclepias decipiens"
       },
       {
        "slug": "poison-apple",
@@ -5258,40 +4722,28 @@
        "listed_as": "Solanum panduriforme"
       },
       {
-       "slug": "matches",
-       "name": "Matches",
-       "sci": "Tapinanthus kraussianus",
-       "listed_as": "Tapinanthus kraussianus"
+       "slug": "prickly-malvastrum",
+       "name": "Prickly Malvastrum",
+       "sci": "Malvastrum coromandelianum",
+       "listed_as": "Malvastrum coromandelianum"
       },
       {
-       "slug": "black-eyed-susan",
-       "name": "Black-eyed Susan",
-       "sci": "Thunbergia alata",
-       "listed_as": "Thunbergia alata"
+       "slug": "protea-dolls",
+       "name": "Protea Doll’s",
+       "sci": "Dicoma zeyheri",
+       "listed_as": "Dicoma zeyheri"
       },
       {
-       "slug": "haarbossie",
-       "name": "Haarbossie",
-       "sci": "Thunbergia dregeana",
-       "listed_as": "Thunbergia dregeana"
+       "slug": "saxatillis",
+       "name": "Saxatillis",
+       "sci": "Barleria saxatilis",
+       "listed_as": "Barleria saxatilis"
       },
       {
-       "slug": "lions-eye",
-       "name": "Lion’s Eye",
-       "sci": "Tricliceras longipedunculatum",
-       "listed_as": "Tricliceras longipedunculatum"
-      },
-      {
-       "slug": "gemsbok-bean",
-       "name": "Gemsbok Bean",
-       "sci": "Tylosema fassoglense",
-       "listed_as": "Tylosema fassoglense"
-      },
-      {
-       "slug": "tall-white-squill",
-       "name": "Tall White Squill",
-       "sci": "Urginea altissima",
-       "listed_as": "Urginea altissima"
+       "slug": "sesbania",
+       "name": "Sesbania",
+       "sci": "Sesbania bispinosa",
+       "listed_as": "Sesbania bispinosa"
       },
       {
        "slug": "silver-vernonia",
@@ -5300,28 +4752,636 @@
        "listed_as": "Vernonia natalensis"
       },
       {
+       "slug": "string-of-stars",
+       "name": "String of Stars",
+       "sci": "Helitropium steudneri",
+       "listed_as": "Helitropium steudneri"
+      },
+      {
+       "slug": "trailing-dwarf-cassia",
+       "name": "Trailing Dwarf Cassia",
+       "sci": "Chamaecrista comosa",
+       "listed_as": "Chamaecrista comosa"
+      },
+      {
+       "slug": "veld-violet",
+       "name": "Veld Violet",
+       "sci": "Ruellia cordata",
+       "listed_as": "Ruellia cordata"
+      },
+      {
+       "slug": "verfbol",
+       "name": "Verfbol",
+       "sci": "Jatropha zeyheri",
+       "listed_as": "Jatropha zeyheri"
+      },
+      {
+       "slug": "vermeersiektebossie",
+       "name": "Vermeersiektebossie",
+       "sci": "Geigeria burkei",
+       "listed_as": "Geigeria burkei"
+      },
+      {
+       "slug": "violet-bush",
+       "name": "Violet bush",
+       "sci": "Barleria obtuse",
+       "listed_as": "Barleria obtuse"
+      },
+      {
+       "slug": "white-carpet",
+       "name": "White Carpet",
+       "sci": "Falckia oblonga",
+       "listed_as": "Falckia oblonga"
+      },
+      {
+       "slug": "wild-basil",
+       "name": "Wild Basil",
+       "sci": "Ocimum americanum Americanum",
+       "listed_as": "Ocimum americanum Americanum"
+      },
+      {
+       "slug": "wild-dagga",
+       "name": "Wild Dagga",
+       "sci": "Leonotis dysophylla",
+       "listed_as": "Leonotis dysophylla"
+      },
+      {
+       "slug": "wild-foxglove",
+       "name": "Wild Foxglove",
+       "sci": "Ceratotheca triloba",
+       "listed_as": "Ceratotheca triloba"
+      },
+      {
+       "slug": "wingseeded-sesame",
+       "name": "Wingseeded Sesame",
+       "sci": "Sesamum alatum",
+       "listed_as": "Sesamum alatum"
+      },
+      {
+       "slug": "yellow-cleome",
+       "name": "Yellow Cleome",
+       "sci": "Cleome augustifolia",
+       "listed_as": "Cleome augustifolia"
+      },
+      {
+       "slug": "yellow-commelina",
+       "name": "Yellow Commelina",
+       "sci": "Commelina Africana",
+       "listed_as": "Commelina Africana"
+      },
+      {
+       "slug": "yellow-justicia",
+       "name": "Yellow Justicia",
+       "sci": "Justicia flava",
+       "listed_as": "Justicia flava"
+      }
+     ]
+    },
+    {
+     "id": "lilies-and-orchids",
+     "name": "Lilies, bulbs and orchids",
+     "species": [
+      {
+       "slug": "black-stick-lily",
+       "name": "Black-stick Lily",
+       "sci": "Xerophyta retinervis",
+       "listed_as": "Xerophyta retinervis"
+      },
+      {
+       "slug": "blood-lily",
+       "name": "Blood Lily",
+       "sci": "Scadoxus puniceus",
+       "listed_as": "Scadoxus puniceus"
+      },
+      {
+       "slug": "fireball-lily",
+       "name": "Fireball Lily",
+       "sci": "Scadoxus multiflorus",
+       "listed_as": "Scadoxus multiflorus"
+      },
+      {
+       "slug": "flame-lily",
+       "name": "Flame Lily",
+       "sci": "Gloriosa superba",
+       "listed_as": "Gloriosa superba"
+      },
+      {
+       "slug": "grass-lily",
+       "name": "Grass Lily",
+       "sci": "Crinum gramicola",
+       "listed_as": "Crinum gramicola"
+      },
+      {
+       "slug": "leopard-orchid",
+       "name": "Leopard Orchid",
+       "sci": "Ansellia gigantea",
+       "listed_as": "Ansellia gigantea"
+      },
+      {
+       "slug": "moores-crinum",
+       "name": "Moore’s Crinum",
+       "sci": "Crinum moorei",
+       "listed_as": "Crinum moorei"
+      },
+      {
+       "slug": "natal-candelabra",
+       "name": "Natal Candelabra",
+       "sci": "Brunsvigia natalensis",
+       "listed_as": "Brunsvigia natalensis"
+      },
+      {
+       "slug": "poison-bulb",
+       "name": "Poison Bulb",
+       "sci": "Boophane disticha",
+       "listed_as": "Boophane disticha"
+      },
+      {
+       "slug": "star-flower-wild-potato",
+       "name": "Star flower/Wild potato",
+       "sci": "Hypoxis hemerocallidea",
+       "listed_as": "Hypoxis hemerocallidea"
+      },
+      {
+       "slug": "tall-white-squill",
+       "name": "Tall White Squill",
+       "sci": "Urginea altissima",
+       "listed_as": "Urginea altissima"
+      },
+      {
+       "slug": "transvaal-anthericum",
+       "name": "Transvaal Anthericum",
+       "sci": "Anthericum transvaalense",
+       "listed_as": "Anthericum transvaalense"
+      },
+      {
+       "slug": "white-scilla",
+       "name": "White Scilla",
+       "sci": "Scilla nervosa",
+       "listed_as": "Scilla nervosa"
+      }
+     ]
+    },
+    {
+     "id": "climbers",
+     "name": "Climbers and creepers",
+     "species": [
+      {
+       "slug": "black-eyed-susan",
+       "name": "Black-eyed Susan",
+       "sci": "Thunbergia alata",
+       "listed_as": "Thunbergia alata"
+      },
+      {
+       "slug": "cape-smilax",
+       "name": "Cape Smilax",
+       "sci": "Asparagus asparagoides",
+       "listed_as": "Asparagus asparagoides"
+      },
+      {
+       "slug": "climbing-num-num",
+       "name": "Climbing Num-num",
+       "sci": "Carissa edulis",
+       "listed_as": "Carissa edulis"
+      },
+      {
+       "slug": "common-wild-jasmine",
+       "name": "Common Wild Jasmine",
+       "sci": "Jasminum multipartitum",
+       "listed_as": "Jasminum multipartitum"
+      },
+      {
+       "slug": "gemsbok-bean",
+       "name": "Gemsbok Bean",
+       "sci": "Tylosema fassoglense",
+       "listed_as": "Tylosema fassoglense"
+      },
+      {
+       "slug": "haarbossie",
+       "name": "Haarbossie",
+       "sci": "Thunbergia dregeana",
+       "listed_as": "Thunbergia dregeana"
+      },
+      {
+       "slug": "horned-cucumber",
+       "name": "Horned Cucumber",
+       "sci": "Cucumis metuliferus",
+       "listed_as": "Cucumis metuliferus"
+      },
+      {
+       "slug": "ivy-grape",
+       "name": "Ivy-grape",
+       "sci": "Cissus cornifolia",
+       "listed_as": "Cissus cornifolia"
+      },
+      {
+       "slug": "lucky-bean-creeper-witches-eye",
+       "name": "Lucky bean creeper/witches eye",
+       "sci": "Abrus precatorius",
+       "listed_as": "Abrus precatorius"
+      },
+      {
+       "slug": "narrow-leaved-morning-glory",
+       "name": "Narrow-leaved Morning Glory",
+       "sci": "Ipomoea bolusiana",
+       "listed_as": "Ipomoea bolusiana"
+      },
+      {
+       "slug": "northern-bushmans-grape",
+       "name": "Northern Bushman’s Grape",
+       "sci": "Rhoicissus tridentata",
+       "listed_as": "Rhoicissus tridentata"
+      },
+      {
+       "slug": "purple-ipomoea",
+       "name": "Purple Ipomoea",
+       "sci": "Ipomoea purpurea",
+       "listed_as": "Ipomoea purpurea"
+      },
+      {
+       "slug": "river-climbing-thorn",
+       "name": "River climbing thorn",
+       "sci": "Senegalia schweinfurthii",
+       "note": "Listed as \"Acacia = Senegalia schweinfurthii\"; now placed in a different genus.",
+       "listed_as": "Acacia = Senegalia schweinfurthii"
+      },
+      {
+       "slug": "thorny-rope",
+       "name": "Thorny-rope",
+       "sci": "Dalbergia armata",
+       "listed_as": "Dalbergia armata"
+      },
+      {
        "slug": "wild-cow-pea",
        "name": "Wild Cow Pea",
        "sci": "Vigna unguiculata",
        "listed_as": "Vigna unguiculata"
       },
       {
+       "slug": "wild-cucumber",
+       "name": "Wild Cucumber",
+       "sci": "Cucumis zeyheri",
+       "listed_as": "Cucumis zeyheri"
+      },
+      {
+       "slug": "wild-hop",
+       "name": "Wild Hop",
+       "sci": "Dalechampia capensis",
+       "listed_as": "Dalechampia capensis"
+      },
+      {
+       "slug": "wild-melon",
+       "name": "Wild Melon",
+       "sci": "Lagenaria sphaerica",
+       "listed_as": "Lagenaria sphaerica"
+      },
+      {
+       "slug": "wild-morning-glory",
+       "name": "Wild Morning Glory",
+       "sci": "Ipomoea rugosa",
+       "listed_as": "Ipomoea rugosa"
+      },
+      {
+       "slug": "wild-petunia",
+       "name": "Wild Petunia",
+       "sci": "Ipomoea obscura",
+       "listed_as": "Ipomoea obscura"
+      }
+     ]
+    },
+    {
+     "id": "grasses",
+     "name": "Grasses",
+     "species": [
+      {
+       "slug": "black-seed-bristle-grass",
+       "name": "Black Seed Bristle Grass",
+       "sci": "Setaria nigrirostris",
+       "listed_as": "Setaria nigrirostris"
+      },
+      {
+       "slug": "black-footed-grass",
+       "name": "Black-footed Grass",
+       "sci": "Brachiaria nigropedata",
+       "listed_as": "Brachiaria nigropedata"
+      },
+      {
+       "slug": "blue-buffalo-grass",
+       "name": "Blue Buffalo Grass",
+       "sci": "Cenchrus ciliaris",
+       "listed_as": "Cenchrus ciliaris"
+      },
+      {
+       "slug": "blue-seed-grass",
+       "name": "Blue-seed Grass",
+       "sci": "Tricholaena monachne",
+       "listed_as": "Tricholaena monachne"
+      },
+      {
+       "slug": "broad-leaved-grass",
+       "name": "Broad-leaved Grass",
+       "sci": "Panicum deustum",
+       "listed_as": "Panicum deustum"
+      },
+      {
+       "slug": "broad-leaved-turpentine",
+       "name": "Broad-leaved Turpentine",
+       "sci": "Cymbopogon caesius",
+       "listed_as": "Cymbopogon caesius"
+      },
+      {
+       "slug": "bushveld-signal-grass",
+       "name": "Bushveld Signal Grass",
+       "sci": "Urochloa mosambicensis",
+       "listed_as": "Urochloa mosambicensis"
+      },
+      {
+       "slug": "carrot-seed",
+       "name": "Carrot-seed",
+       "sci": "Tragus berteronianus",
+       "listed_as": "Tragus berteronianus"
+      },
+      {
+       "slug": "cats-tail",
+       "name": "Cat’s Tail",
+       "sci": "Perotis patens",
+       "listed_as": "Perotis patens"
+      },
+      {
+       "slug": "cats-tail-dropseed",
+       "name": "Cat’s-Tail Dropseed",
+       "sci": "Sporobolus pyramidalis",
+       "listed_as": "Sporobolus pyramidalis"
+      },
+      {
+       "slug": "common-bristle-grass",
+       "name": "Common Bristle Grass",
+       "sci": "Setaria sphacelate",
+       "listed_as": "Setaria sphacelate"
+      },
+      {
+       "slug": "common-wild-sorghum",
+       "name": "Common Wild Sorghum",
+       "sci": "Sorghum bicolor",
+       "listed_as": "Sorghum bicolor"
+      },
+      {
+       "slug": "cottonwool-grass",
+       "name": "Cottonwool Grass",
+       "sci": "Imperata cylindrica",
+       "listed_as": "Imperata cylindrica"
+      },
+      {
+       "slug": "couch-grass",
+       "name": "Couch Grass",
+       "sci": "Cynodon dactylon",
+       "listed_as": "Cynodon dactylon"
+      },
+      {
+       "slug": "curly-dropseed",
+       "name": "Curly Dropseed",
+       "sci": "Sporobolus nitens",
+       "listed_as": "Sporobolus nitens"
+      },
+      {
+       "slug": "curly-leaf-love-grass",
+       "name": "Curly leaf Love-grass",
+       "sci": "Eragrostis rigidior",
+       "listed_as": "Eragrostis rigidior"
+      },
+      {
+       "slug": "dactyloctenium-austral-common-name-not-given-in-list",
+       "name": "Durban Grass",
+       "sci": "Dactyloctenium austral",
+       "note": "The common name is missing in the uploaded list.",
+       "listed_as": "Dactyloctenium austral"
+      },
+      {
+       "slug": "false-panicum",
+       "name": "False Panicum",
+       "sci": "Brachiaria deflexa",
+       "listed_as": "Brachiaria deflexa"
+      },
+      {
+       "slug": "feather-top-chloris",
+       "name": "Feather-top Chloris",
+       "sci": "Chloris virgate",
+       "listed_as": "Chloris virgate"
+      },
+      {
+       "slug": "finger-grass",
+       "name": "Finger Grass",
+       "sci": "Digitaria eriantha",
+       "listed_as": "Digitaria eriantha"
+      },
+      {
+       "slug": "giant-crowfoot",
+       "name": "Giant Crowfoot",
+       "sci": "Dactyloctenium giganteum",
+       "listed_as": "Dactyloctenium giganteum"
+      },
+      {
+       "slug": "giant-three-awn",
+       "name": "Giant Three-awn",
+       "sci": "Aristida meridionalis",
+       "listed_as": "Aristida meridionalis"
+      },
+      {
+       "slug": "goose-grass",
+       "name": "Goose Grass",
+       "sci": "Eleusine coracana",
+       "listed_as": "Eleusine coracana"
+      },
+      {
+       "slug": "guinea-grass",
+       "name": "Guinea Grass",
+       "sci": "Panicum maxima",
+       "listed_as": "Panicum maxima"
+      },
+      {
+       "slug": "herringbone-grass",
+       "name": "Herringbone Grass",
+       "sci": "Pognarthria squarrosa",
+       "listed_as": "Pognarthria squarrosa"
+      },
+      {
+       "slug": "lehmanns-love-grass",
+       "name": "Lehmann’s Love-grass",
+       "sci": "Eragrostis lehmanniana",
+       "listed_as": "Eragrostis lehmanniana"
+      },
+      {
+       "slug": "narrow-leaved-turpentine",
+       "name": "Narrow-leaved Turpentine",
+       "sci": "Cymbopogon pospischilii",
+       "listed_as": "Cymbopogon pospischilii"
+      },
+      {
+       "slug": "natal-red-top",
+       "name": "Natal Red-Top",
+       "sci": "Melinis repens",
+       "listed_as": "Melinis repens"
+      },
+      {
+       "slug": "pan-dropseed",
+       "name": "Pan Dropseed",
+       "sci": "Sporobolus ioclados",
+       "listed_as": "Sporobolus ioclados"
+      },
+      {
+       "slug": "perennial-signal",
+       "name": "Perennial Signal",
+       "sci": "Urochloa oligotricha",
+       "listed_as": "Urochloa oligotricha"
+      },
+      {
+       "slug": "pinhole-grass",
+       "name": "Pinhole Grass",
+       "sci": "Bothriochloa insculpta",
+       "listed_as": "Bothriochloa insculpta"
+      },
+      {
+       "slug": "purple-plume-grass",
+       "name": "Purple Plume Grass",
+       "sci": "Bothriochloa bladdhii",
+       "listed_as": "Bothriochloa bladdhii"
+      },
+      {
+       "slug": "rats-tail-dropseed",
+       "name": "Rat’s-Tail Dropseed",
+       "sci": "Sporobolus africanus",
+       "listed_as": "Sporobolus africanus"
+      },
+      {
+       "slug": "red-grass",
+       "name": "Red Grass",
+       "sci": "Themeda triandra",
+       "listed_as": "Themeda triandra"
+      },
+      {
+       "slug": "sand-quick",
+       "name": "Sand Quick",
+       "sci": "Schmidtia pappophoroides",
+       "listed_as": "Schmidtia pappophoroides"
+      },
+      {
+       "slug": "saw-tooth-love-grass",
+       "name": "Saw-tooth Love-grass",
+       "sci": "Eragrostis superba",
+       "listed_as": "Eragrostis superba"
+      },
+      {
+       "slug": "spear-grass",
+       "name": "Spear Grass",
+       "sci": "Heteropogon contortus",
+       "listed_as": "Heteropogon contortus"
+      },
+      {
+       "slug": "spreading-three-awn",
+       "name": "Spreading Three-awn",
+       "sci": "Aristida congesta barbicollis",
+       "listed_as": "Aristida congesta barbicollis"
+      },
+      {
+       "slug": "sticky-love-grass",
+       "name": "Sticky Love-grass",
+       "sci": "Eragrostis gummiflua",
+       "listed_as": "Eragrostis gummiflua"
+      },
+      {
+       "slug": "tassel-three-awn",
+       "name": "Tassel Three-awn",
+       "sci": "Aristida congesta congesta",
+       "listed_as": "Aristida congesta congesta"
+      },
+      {
+       "slug": "vlei-bristle-grass",
+       "name": "Vlei Bristle Grass",
+       "sci": "Setaria incrassate",
+       "listed_as": "Setaria incrassate"
+      },
+      {
+       "slug": "wire-grass",
+       "name": "Wire Grass",
+       "sci": "Elionurus muticus",
+       "listed_as": "Elionurus muticus"
+      },
+      {
+       "slug": "yellow-thatching-grass",
+       "name": "Yellow Thatching Grass",
+       "sci": "Hyperthelia dissolute",
+       "listed_as": "Hyperthelia dissolute"
+      }
+     ]
+    },
+    {
+     "id": "reeds-and-sedges",
+     "name": "Reeds, bulrushes, sedges and waterlilies",
+     "species": [
+      {
+       "slug": "blue-waterlily",
+       "name": "Blue Waterlily",
+       "sci": "Nymphaea noucha",
+       "listed_as": "Nymphaea noucha"
+      },
+      {
+       "slug": "bulrush",
+       "name": "Bulrush",
+       "sci": "Typha capensis",
+       "listed_as": "Typha capensis"
+      },
+      {
+       "slug": "common-reed",
+       "name": "Common Reed",
+       "sci": "Phragmites mauritianus",
+       "listed_as": "Phragmites mauritianus"
+      },
+      {
+       "slug": "giant-sedge",
+       "name": "Giant Sedge",
+       "sci": "Cyperus dives",
+       "listed_as": "Cyperus dives"
+      },
+      {
+       "slug": "thornicroft-sedge",
+       "name": "Thornicroft Sedge",
+       "sci": "Cyprus thornicrofti",
+       "listed_as": "Cyprus thornicrofti"
+      },
+      {
+       "slug": "white-button-sedge",
+       "name": "White Button Sedge",
+       "sci": "Kyllinga alba",
+       "listed_as": "Kyllinga alba"
+      },
+      {
+       "slug": "yellow-sedge",
+       "name": "Yellow Sedge",
+       "sci": "Cyperus obtusiflorus sphaerocephalus",
+       "listed_as": "Cyperus obtusiflorus sphaerocephalus"
+      }
+     ]
+    },
+    {
+     "id": "parasitic-plants",
+     "name": "Parasitic plants",
+     "species": [
+      {
+       "slug": "ink-plant",
+       "name": "Ink Plant",
+       "sci": "Cycnium adonense",
+       "listed_as": "Cycnium adonense"
+      },
+      {
+       "slug": "matches",
+       "name": "Matches",
+       "sci": "Tapinanthus kraussianus",
+       "listed_as": "Tapinanthus kraussianus"
+      },
+      {
        "slug": "mistletoe",
        "name": "Mistletoe",
        "sci": "Viscum rotundifolium",
        "listed_as": "Viscum rotundifolium"
-      },
-      {
-       "slug": "meidebossie",
-       "name": "Meidebossie",
-       "sci": "Waltheria indica",
-       "listed_as": "Waltheria indica"
-      },
-      {
-       "slug": "black-stick-lily",
-       "name": "Black-stick Lily",
-       "sci": "Xerophyta retinervis",
-       "listed_as": "Xerophyta retinervis"
       }
      ]
     }

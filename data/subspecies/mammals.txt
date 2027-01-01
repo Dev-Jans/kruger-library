@@ -1,0 +1,41 @@
+# Subspecies shown on the trees: Species|full name|common name|status|where it lives, or a note|source
+# S SANBI National Biodiversity Assessment 2025 list; V AviList 2025 (range as given there, for the whole subspecies)
+# A African Snakebite Institute checklists 2025; E Endangered Wildlife Trust, Mammal Red List 2025
+# Coverage is not complete. A subspecies is added only when a source places it in South Africa.
+Aethalodelphis obscurus|Aethalodelphis obscurus obscurus|Dusky Dolphin|LC||S
+Alcelaphus buselaphus|Alcelaphus buselaphus caama|Red Hartebeest|LC||S
+Arctocephalus pusillus|Arctocephalus pusillus pusillus|Cape Fur Seal|LC||S
+Balaenoptera musculus|Balaenoptera musculus brevicauda|Pygmy Blue Whale|DD||S
+Balaenoptera musculus|Balaenoptera musculus intermedia|Antarctic Blue Whale|CR||S
+Ceratotherium simum|Ceratotherium simum simum|White Rhinoceros|NT||S
+Cercopithecus albogularis|Cercopithecus albogularis erythrarchus|Stairs's White-collared Monkey|NT||S
+Cercopithecus albogularis|Cercopithecus albogularis labiatus|Samango Monkey|VU||S
+Cercopithecus albogularis|Cercopithecus albogularis schwarzi|Schwarz's White-collared Monkey|EN||S
+Connochaetes taurinus|Connochaetes taurinus taurinus|Blue Wildebeest|LC||S
+Cryptomys hottentotus|Cryptomys hottentotus hottentotus|Common Mole-rat|LC||S
+Cryptomys hottentotus|Cryptomys hottentotus mahali|Mahali Mole-rat|LC||S
+Cryptomys hottentotus|Cryptomys hottentotus natalensis|Natal Mole-rat|LC||S
+Cryptomys hottentotus|Cryptomys hottentotus nimrodi|Matabeleland Mole-rat|DD||S
+Cryptomys hottentotus|Cryptomys hottentotus pretoriae|Highveld Mole-rat|LC||S
+Damaliscus lunatus|Damaliscus lunatus lunatus|Tsessebe|VU||S
+Damaliscus pygargus|Damaliscus pygargus phillipsi|Blesbok|LC||S
+Damaliscus pygargus|Damaliscus pygargus pygargus|Bontebok|VU||S
+Dendrohyrax arboreus|Dendrohyrax arboreus arboreus|Tree Hyrax|EN||S
+Diceros bicornis|Diceros bicornis bicornis|Arid-zone Black Rhinoceros|EN||S
+Diceros bicornis|Diceros bicornis michaeli|Eastern Black Rhinoceros|CR||S
+Diceros bicornis|Diceros bicornis minor|South-central Black Rhinoceros|EN||S
+Equus quagga|Equus quagga burchellii|Burchell's Zebra||The southern form|E
+Equus quagga|Equus quagga chapmani|Chapman's Zebra||From about 24° S, 31° E northwards|E
+Equus zebra|Equus zebra hartmannae|Hartmann's Mountain Zebra|NT||S
+Equus zebra|Equus zebra zebra|Cape Mountain Zebra|LC||S
+Giraffa giraffa|Giraffa giraffa giraffa|Giraffe|LC||S
+Globicephala melas|Globicephala melas edwardii|Long-finned Pilot Whale|LC||S
+Hippotragus niger|Hippotragus niger niger|Sable Antelope|VU||S
+Kobus ellipsiprymnus|Kobus ellipsiprymnus ellipsiprymnus|Waterbuck|LC||S
+Myosorex longicaudatus|Myosorex longicaudatus boosmani|Boosman's Long-tailed Forest Shrew|CR||S
+Nesotragus moschatus|Nesotragus moschatus zuluensis|Suni|EN||S
+Panthera leo|Panthera leo melanochaita|Southern and East African Lion||Southern and East Africa|E
+Panthera pardus|Panthera pardus pardus|African Leopard||Africa|E
+Paraxerus palliatus|Paraxerus palliatus ornatus|Ngoye Red Squirrel|VU||S
+Potamochoerus larvatus|Potamochoerus larvatus koiropotamus|Bushpig|LC||S
+Syncerus caffer|Syncerus caffer caffer|Southern Savannah Buffalo|LC||S

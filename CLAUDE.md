@@ -73,3 +73,9 @@ list (CC BY-NC-SA 4.0), FishBase and SeaLifeBase (CC BY-NC, 2021 releases), with
 the Mammal Diversity Database. Keep the credits on the category pages and the About page. A species moves to the list only if the
 owner adds it to `data/taxonomy.json`; then delete its line there and put it in `data/tree/`. These species have no page of their own until an
 article exists: `species/record.html?id=<category>/<slug>` shows them.
+
+Common names come first on the trees. `data/names/<category>.txt` holds `Scientific name|Common name|source` for species whose national list
+has no common name, and `data/names/groups.txt` the wording for branches and for species that have none at all (shown in grey under the name of
+their group). Never make up a common name: add one only from a source, with its letter. `data/subspecies/<category>.txt` holds
+`Species|full name|common name|status|range or note|source`; add a subspecies only when a source places it in South Africa.
+The letters are explained at the top of each file. When an article is written, check both files for that species.

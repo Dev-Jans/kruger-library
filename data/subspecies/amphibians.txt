@@ -1,0 +1,7 @@
+# Subspecies shown on the trees: Species|full name|common name|status|where it lives, or a note|source
+# S SANBI National Biodiversity Assessment 2025 list; V AviList 2025 (range as given there, for the whole subspecies)
+# A African Snakebite Institute checklists 2025; E Endangered Wildlife Trust, Mammal Red List 2025
+# Coverage is not complete. A subspecies is added only when a source places it in South Africa.
+Afrixalus spinifrons|Afrixalus spinifrons intermedius|Western Natal Leaf-folding Frog|||A
+Afrixalus spinifrons|Afrixalus spinifrons spinifrons|Natal Leaf-folding Frog|||A
+Vandijkophrynus gariepensis|Vandijkophrynus gariepensis gariepensis|Karoo Toad|||A

@@ -1,0 +1,144 @@
+# Wording for groups on the trees: Scientific name|plain name for the branch (empty: keep)|one of them (used for species without a common name of their own)
+Mygalomorphae||Mygalomorph spider
+Araneomorphae||Spider
+Synspermiata||Spider
+Araneoidea||Web-building spider
+RTA clade||Hunting spider
+Pholcidae||Daddy long-legs spider
+Idiopidae||Front-eyed trapdoor spider
+Linyphiidae||Hammock-web spider
+Selenopidae||Flattie spider
+Pisauridae||Nursery-web spider
+Agelenidae||Grass funnel-web spider
+Sparassidae||Huntsman spider
+Zodariidae||Ant-eating spider
+Dictynidae||Mesh-web spider
+Filistatidae||Crevice-weaver spider
+Tetragnathidae||Long-jawed orb-weaver spider
+Uloboridae||Hackled orb-weaver spider
+Symphytognathidae||Dwarf orb-weaver spider
+Isopoda||Isopod
+Xanthidae||Stone crab
+Ocypodidae||Fiddler or ghost crab
+Galatheidae||Squat lobster
+Axiidea||Ghost shrimp
+Anomura||Squat lobster or hermit crab relative
+Lithodidae||Stone crab
+Amphipoda||Amphipod
+Squillidae||Mantis shrimp
+Gomphidae||Clubtail dragonfly
+Tenebrionidae||Darkling beetle
+Lycaenidae||Gossamer-winged butterfly
+Nymphalidae||Brush-footed butterfly
+Hesperiidae||Skipper butterfly
+Streptocephalidae||Fork-horned fairy shrimp
+Argulidae||Fish louse
+Euphausiacea||Krill
+Calanoida||Copepod
+Mysida||Opossum shrimp
+Cyprinidae||Cyprinid fish
+Scorpaenidae||Scorpionfish
+Peristediidae||Armoured gurnard
+Serranidae||Seabass
+Leiognathidae||Ponyfish
+Sparidae||Seabream
+Syngnathidae||Pipefish
+Anabantidae||Labyrinth fish
+Macrouridae||Grenadier
+Melamphaidae||Bigscale fish
+Argentinidae||Herring smelt
+Opisthoproctidae||Barreleye
+Mormyridae||Elephantfish
+Ariidae||Sea catfish
+Oneirodidae||Dreamer anglerfish
+Gigantactinidae||Whipnose anglerfish
+Thaumatichthyidae||Wolftrap anglerfish
+Linophrynidae||Leftvent anglerfish
+Psychrolutidae||Fathead sculpin
+Hemerocoetidae||Duckbill
+Acroporidae||Staghorn coral
+Anthoathecata||Hydroid
+Hydrozoa||Hydroid
+Leptothecata||Sheathed hydroid
+Coronatae||Crown jellyfish
+Histioteuthidae||Jewel squid
+Donacidae||Wedge clam
+Pectinida||Scallop
+Nassariidae||Dog whelk
+Muricidae||Murex shell
+Neogastropoda||Whelk relative
+Turridae||Turrid shell
+Trochidae||Top shell
+Cerithiidae||Cerith shell
+Littorinidae||Periwinkle
+Gastropoda||Sea snail
+Nudibranchia||Sea slug
+Cephalaspidea||Bubble shell
+Patellidae||Limpet
+Haliotidae||Abalone
+Cypraeidae||Cowrie
+Bryozoa||Moss animal
+Platyhelminthes||Flatworm
+Ophiuroidea||Brittle star
+Hemichordata||Acorn worm
+Stolidobranchia||Sea squirt
+Aplousobranchia||Colonial sea squirt
+Phlebobranchia||Sea squirt
+Narcomedusae|Narcomedusan hydroid jellies|Narcomedusan jelly
+Trachymedusae|Trachymedusan hydroid jellies|Trachymedusan jelly
+Brachyura||Crab
+Dendrobranchiata||Prawn
+Conus||Cone shell
+Scleractiniaincertaesedis|Stony corals of uncertain family|Stony coral
+Limnomedusae|Limnomedusan hydroid jellies|Limnomedusan jelly
+Octopus|Typical octopuses|Octopus
+Anas|Mallards, teals and pintails|
+Spatula|Shovelers and related teals|
+Columba|Typical pigeons|
+Porphyrio|Swamphens and gallinules|
+Calidris|Sandpipers, stints and knots|
+Numenius|Curlews and whimbrels|
+Tringa|Shanks and their relatives|
+Stercorarius|Skuas and jaegers|
+Ardea|Large herons and egrets|
+Egretta|Smaller egrets and herons|
+Tachyspiza|Small sparrowhawks and goshawks|
+Falco|Falcons, kestrels and hobbies|
+Batis|Batises|
+Laniarius|Boubous and the crimson-breasted shrike|
+Telophorus|Bush-shrikes and the bokmakierie|
+Corvus|Crows and ravens|
+Apalis|Apalises|
+Calamonastes|Wren-warblers|
+Cisticola|Cisticolas|
+Phyllastrephus|Greenbuls and brownbuls|
+Curruca|Whitethroats and tit-babblers|
+Sylvia|Blackcaps and the garden warbler|
+Myrmecocichla|Anteating chats and their relatives|
+Oenanthe|Wheatears and the familiar chat|
+Saxicola|Stonechats and the whinchat|
+Euplectes|Bishops and widowbirds|
+Vidua|Whydahs and indigobirds|
+Crithagra|African canaries and seedeaters|
+Laephotis|Long-eared and serotine bats|
+Neoromicia|Serotine and pipistrelle bats|
+Pipistrellus|Pipistrelles|
+Felis|Wildcat and black-footed cat|
+Balaenoptera|Rorquals|
+Mesoplodon|Beaked whales|
+Stenella|Spotted, striped and spinner dolphins|
+Raphicerus|Steenbok and grysboks|
+Damaliscus|Tsessebe, blesbok and bontebok|
+Hippotragus|Roan, sable and blue antelope|
+Psammophis|Sand and grass snakes|
+Philothamnus|Green snakes|
+Aspidelaps|Coral and shield-nose snakes|
+Lycodonomorphus|Water snakes|
+Pachydactylus|Thick-toed geckos|
+Trachylepis|Typical skinks|
+Goggia|Pygmy geckos|
+Chamaesaura|Snake and grass lizards|
+Meroles|Desert lizards|
+Hyperolius|Reed frogs|
+Sclerophrys|Typical toads|
+Anhydrophryne|Chirping frogs|

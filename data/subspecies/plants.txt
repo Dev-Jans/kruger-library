@@ -1,0 +1,14 @@
+# Subspecies and varieties shown on the plant tree: Species|full name|common name|status|where it lives, or a note|source
+# Y the form named on the Sabi Sand list; S SANBI National Biodiversity Assessment 2025 list
+Combretum collinum|Combretum collinum subsp. suluense||||Y
+Cyperus obtusiflorus|Cyperus obtusiflorus var. sphaerocephalus||||Y
+Euclea natalensis|Euclea natalensis subsp. angustifolia||||Y
+Gardenia volkensii|Gardenia volkensii subsp. volkensii||||Y
+Lannea schweinfurthii|Lannea schweinfurthii var. stuhlmannii||||Y
+Ocimum americanum|Ocimum americanum var. americanum||||Y
+Senegalia senegal|Senegalia senegal var. rostrata||||Y
+Senna italica|Senna italica subsp. arachoides||||Y
+Vachellia nilotica|Vachellia nilotica subsp. kraussiana||LC||S
+Vachellia robusta|Vachellia robusta subsp. clavigera||||Y
+Vachellia robusta|Vachellia robusta subsp. robusta||LC||S
+Vigna unguiculata|Vigna unguiculata subsp. dekindtiana||LC||S

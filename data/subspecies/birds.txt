@@ -1,0 +1,682 @@
+# Subspecies shown on the trees: Species|full name|common name|status|where it lives, or a note|source
+# S SANBI National Biodiversity Assessment 2025 list; V AviList 2025 (range as given there, for the whole subspecies)
+# A African Snakebite Institute checklists 2025; E Endangered Wildlife Trust, Mammal Red List 2025
+# Coverage is not complete. A subspecies is added only when a source places it in South Africa.
+Accipiter rufiventris|Accipiter rufiventris rufiventris|||montane forest of Kenya and eastern Democratic Republic of the Congo to South Africa|V
+Acridotheres tristis|Acridotheres tristis tristis|||southeastern Iran to India and southeastern Asia; introduced widely worldwide|V
+Acrocephalus arundinaceus|Acrocephalus arundinaceus arundinaceus|||breeds Europe to western Siberia, Türkiye, northern Iran, and northwestern Africa; winters Africa|V
+Acrocephalus gracilirostris|Acrocephalus gracilirostris gracilirostris|||southern Namibia, South Africa, southeastern Zimbabwe, and southern Mozambique|V
+Acrocephalus gracilirostris|Acrocephalus gracilirostris leptorhynchus|||eastern Ethiopia to eastern South Africa|V
+Aerospiza tachiro|Aerospiza tachiro tachiro|||southern Angola to Mozambique and South Africa|V
+Afrotis afraoides|Afrotis afraoides afraoides|||southeastern Botswana to northeastern South Africa and Lesotho|V
+Agapornis roseicollis|Agapornis roseicollis roseicollis|||subdesert of Namibia to northern Cape Province|V
+Agricola infuscatus|Agricola infuscatus infuscatus|||southwestern Namibia and western South Africa (southward to Western Cape)|V
+Agricola infuscatus|Agricola infuscatus placidus|||Botswana (except far west and southwest) and north-central South Africa|V
+Agricola infuscatus|Agricola infuscatus seimundi|||west-central South Africa (Northern Cape to southwestern Free State)|V
+Agricola pallidus|Agricola pallidus divisus|||southeastern Zambia, southern Malawi, and Mozambique to northeastern South Africa (Limpopo and Mpumalanga), and Eswatini|V
+Agricola pallidus|Agricola pallidus sibilans|||southern Mozambique (south of Sul do Save) and northeastern South Africa (KwaZulu-Natal)|V
+Amadina fasciata|Amadina fasciata contigua|||southern Zimbabwe, southern Mozambique, South Africa, and Eswatini|V
+Amadina fasciata|Amadina fasciata meridionalis|||Malawi to Mozambique, Angola, northeastern Namibia, and northern South Africa|V
+Amandava subflava|Amandava subflava clarkei|||Gabon and western Angola to Kenya, Tanzania, and South Africa|V
+Amblyospiza albifrons|Amblyospiza albifrons albifrons|||eastern South Africa|V
+Amblyospiza albifrons|Amblyospiza albifrons woltersi|||Mozambique (south of Zambezi) and adjacent eastern Zimbabwe to KwaZulu-Natal|V
+Amirafra rufocinnamomea|Amirafra rufocinnamomea pintoi|||Eswatini, southern Mozambique, and adjacent South Africa (southward to northeastern KwaZulu-Natal)|V
+Amirafra rufocinnamomea|Amirafra rufocinnamomea smithersi|||Zambia to Zimbabwe, northeastern Botswana, and northeastern South Africa|V
+Anaplectes rubriceps|Anaplectes rubriceps rubriceps|||southern Angola to northeastern Namibia, southern Zambia, Mozambique, and northeastern southern Africa|V
+Anarhynchus leschenaultii|Anarhynchus leschenaultii scythicus|||breeds Turkmenistan through southern Kazakhstan and Afghanistan (race?); winters to southeastern Africa|V
+Anarhynchus marginatus|Anarhynchus marginatus arenaceus|||inland and coastal southern Mozambique to southern Cape Province|V
+Anarhynchus marginatus|Anarhynchus marginatus marginatus|||coastal southern Angola to southwestern Cape Province|V
+Anarhynchus marginatus|Anarhynchus marginatus mechowi|||coastal and inland sub-Saharan Africa from Senegal and southern Mali southward to northern Angola and eastward to Mozambique|V
+Anarhynchus pallidus|Anarhynchus pallidus pallidus|||patchily coasts and inland southwestern Angola and Namibia to Mozambique and north-central South Africa|V
+Anas sparsa|Anas sparsa sparsa|||mostly rivers and streams of southern Africa (south of Zimbabwe)|V
+Anas undulata|Anas undulata undulata|||local from Kenya and Uganda to Angola and South Africa; also local in eastern Nigeria and central Cameroon (but subspecies of this disjunct population not certain)|V
+Anastomus lamelligerus|Anastomus lamelligerus lamelligerus|||sub-Saharan Africa|V
+Andropadus importunus|Andropadus importunus importunus|||eastern and southern South Africa (southward along coast to southwestern Western Cape) and western Eswatini|V
+Andropadus importunus|Andropadus importunus oleaginus|||southern Zimbabwe, southern Mozambique, northeastern South Africa (southward to northern KwaZulu-Natal), and eastern Eswatini|V
+Anhinga rufa|Anhinga rufa rufa|||sub-Saharan Africa|V
+Anthoscopus caroli|Anthoscopus caroli hellmayri|||eastern and southern Zimbabwe (Chipinga uplands but not other eastern highlands), southern Mozambique (south of Inhambane district), and northeastern South Africa (northern and eastern Transvaal and northern KwaZulu-Natal)|V
+Anthoscopus minutus|Anthoscopus minutus damarensis|||Angola, northern Namibia, Botswana (except southwest), Zimbabwe, and northeastern South Africa|V
+Anthoscopus minutus|Anthoscopus minutus gigi|||south-central South Africa (Little Karoo and southern Great Karoo)|V
+Anthoscopus minutus|Anthoscopus minutus minutus|||western Namibia to western Cape Province, Botswana, and western Orange Free State|V
+Anthreptes reichenowi|Anthreptes reichenowi reichenowi|||locally in eastern Zimbabwe, southern Mozambique, and northeastern South Africa|V
+Anthus brachyurus|Anthus brachyurus brachyurus|||grassland of southern Mozambique and eastern South Africa|V
+Anthus brachyurus|Anthus brachyurus leggei|||southeastern Gabon to Angola, Democratic Republic of the Congo, western Uganda, and Zambia to eastern South Africa|V
+Anthus caffer|Anthus caffer caffer|||southeastern Botswana, southwestern Zimbabwe, northeastern South Africa, and western Eswatini|V
+Anthus caffer|Anthus caffer traylori|||northeastern South Africa (eastern Limpopo and northeastern KwaZulu-Natal), eastern Eswatini, and far southern Mozambique|V
+Anthus cinnamomeus|Anthus cinnamomeus bocagii|||Angola to Botswana, Zimbabwe, southern Mozambique, and northern Cape Province|V
+Anthus cinnamomeus|Anthus cinnamomeus rufuloides|||South Africa (except northwestern), Eswatini, and Lesotho lowlands|V
+Anthus leucophrys|Anthus leucophrys leucophrys|||Mozambique to Eswatini, Lesotho, and South Africa|V
+Anthus nicholsoni|Anthus nicholsoni leucocraspedon|||western and southern Namibia and southwestern South Africa|V
+Anthus nicholsoni|Anthus nicholsoni nicholsoni|||southeastern Botswana and northeastern South Africa|V
+Anthus nicholsoni|Anthus nicholsoni petricolus|||Lesotho and eastern South Africa|V
+Anthus nicholsoni|Anthus nicholsoni primarius|||southern South Africa (southern Western Cape to northern Eastern Cape)|V
+Anthus trivialis|Anthus trivialis trivialis|||breeds from Europe eastward to northern Iran, Siberia, and northwestern China; winters in sub-Saharan Africa and on the Indian subcontinent|V
+Anthus vaalensis|Anthus vaalensis vaalensis|||southern Botswana to southern Mozambique, South Africa, and western Lesotho|V
+Apalis flavida|Apalis flavida florisuga|||central KwaZulu-Natal to South Africa|V
+Apalis flavida|Apalis flavida neglecta|||eastern Angola to southeastern Kenya, Tanzania, Mozambique, and northern KwaZulu-Natal|V
+Apalis ruddi|Apalis ruddi fumosa|||Mozambique (Maputo District) to coastal KwaZulu-Natal|V
+Apalis thoracica|Apalis thoracica capensis|||southwestern South Africa (southern coastal plain of Western Cape)|V
+Apalis thoracica|Apalis thoracica claudei|||southwestern South Africa (Western Cape eastward to western Eastern Cape)|V
+Apalis thoracica|Apalis thoracica drakensbergensis|||South Africa (Drakensberg Mountains to western Eswatini)|V
+Apalis thoracica|Apalis thoracica flaviventris|||southeastern Botswana and adjacent South Africa|V
+Apalis thoracica|Apalis thoracica griseopyga|||southwestern South Africa (western coastal plain of Western Cape)|V
+Apalis thoracica|Apalis thoracica lebomboensis|||Lebombo Mountains (border of Eswatini, southern Mozambique, and northeastern South Africa in KwaZulu-Natal)|V
+Apalis thoracica|Apalis thoracica spelonkensis|||northeastern South Africa (Limpopo and northern Mpumalanga)|V
+Apalis thoracica|Apalis thoracica thoracica|||southeastern South Africa (Eastern Cape from the Great Kei River and to Gamtoos River)|V
+Apalis thoracica|Apalis thoracica venusta|||KwaZulu-Natal to eastern Griqualand and Great Kei River|V
+Apaloderma narina|Apaloderma narina littorale|||coastal lowlands from Somalia to KwaZulu-Natal; Zanzibar|V
+Apaloderma narina|Apaloderma narina narina|||highlands of Ethiopia to Angola and South Africa|V
+Aplopelia larvata|Aplopelia larvata larvata|||southern Sudan and central and eastern Uganda to South Africa|V
+Apus affinis|Apus affinis aerobates|||southwestern Mauritania to Ethiopia, Somalia, central Angola, and South Africa|V
+Apus affinis|Apus affinis galilejensis|||northern and sub-Saharan Africa and eastward to Pakistan|V
+Apus affinis|Apus affinis theresae|||western and southern Angola to southern Zambia and South Africa|V
+Apus apus|Apus apus apus|||breeds Western Palearctic eastward to Lake Baikal and Iran; winters to southern Africa|V
+Apus apus|Apus apus pekinensis|||breeds Iran to Himalayas, Mongolia, and northern China; winters to southern Africa|V
+Apus barbatus|Apus barbatus barbatus|||South Africa|V
+Apus bradfieldi|Apus bradfieldi deserticola|||South Africa (northern Cape Province)|V
+Aquila nipalensis|Aquila nipalensis orientalis|||breeds central Eurasia; winters to Middle East and southern Africa|V
+Aquila rapax|Aquila rapax rapax|||southern Kenya and Democratic Republic of the Congo to Angola, Namibia, and South Africa|V
+Ardea alba|Ardea alba melanorhynchos|||sub-Saharan Africa and Madagascar|V
+Ardea cinerea|Ardea cinerea cinerea|||Eurasia to Manchuria, India, Africa, and Comoros|V
+Ardea purpurea|Ardea purpurea purpurea|||southwestern Palearctic eastward to Iran, and sub-Saharan Africa|V
+Ardeotis kori|Ardeotis kori kori|||southern Angola to Namibia, Botswana, southern Zimbabwe, Mozambique, and South Africa|V
+Asio capensis|Asio capensis capensis|||patchily distributed Senegambia to Ethiopia and South Africa|V
+Astur melanoleucus|Astur melanoleucus melanoleucus|||eastern Sudan and northwestern Ethiopia; Kenya to Angola and South Africa|V
+Aviceda cuculoides|Aviceda cuculoides verreauxii|||Kenya to Namibia and South Africa|V
+Balearica regulorum|Balearica regulorum regulorum|||southern Angola and northern Namibia to Zimbabwe and eastern South Africa|V
+Batis capensis|Batis capensis capensis|||southern South Africa, eastward to Free State and southern KwaZulu-Natal|V
+Batis capensis|Batis capensis hollidayi|||northeastern South Africa, Eswatini, and Mozambique (Lebombo Range)|V
+Batis molitor|Batis molitor molitor|||southern Mozambique to eastern Cape Province|V
+Batis molitor|Batis molitor palliditergum|||southern Democratic Republic of the Congo to Namibia, Botswana, Malawi, and northern Cape Province|V
+Batis pririt|Batis pririt affinis|||southwestern Angola to Namibia, western Botswana, and northwestern South Africa (northwestern Northern Cape)|V
+Batis pririt|Batis pririt pririt|||central Botswana and central South Africa (east to Free State and western Eastern Cape)|V
+Bostrychia hagedash|Bostrychia hagedash hagedash|||southern Africa (south of the Zambezi Valley)|V
+Botaurus minutus|Botaurus minutus payesii|||sub-Saharan Africa|V
+Botaurus stellaris|Botaurus stellaris capensis|||southern Africa|V
+Bradornis mariquensis|Bradornis mariquensis acaciae|||southern Angola and Namibia to southwestern Botswana and northwestern South Africa (Northern Cape)|V
+Bradornis mariquensis|Bradornis mariquensis mariquensis|||southwestern Zambia, Botswana (except southwest), western Zimbabwe, and north-central South Africa|V
+Bradypterus baboecala|Bradypterus baboecala baboecala|||southern South Africa (Western Cape and Eastern Cape, eastward to Great Kei River)|V
+Bradypterus baboecala|Bradypterus baboecala tongensis|||southeastern Kenya to Tanzania, Zambia, Malawi, Mozambique, and KwaZulu-Natal|V
+Bradypterus baboecala|Bradypterus baboecala transvaalensis|||central Zimbabwe, northern and eastern South Africa, western Eswatini, and Lesotho|V
+Bradypterus barratti|Bradypterus barratti barratti|||northeastern South Africa, Eswatini, and southwestern Mozambique|V
+Bradypterus barratti|Bradypterus barratti cathkinensis|||east-central South Africa (highlands from Eastern Cape through interior KwaZulu-Natal to Mpumalanga) and Lesotho|V
+Bradypterus barratti|Bradypterus barratti godfreyi|||eastern South Africa (lowland KwaZulu-Natal and coastal Eastern Cape)|V
+Bradypterus sylvaticus|Bradypterus sylvaticus pondoensis|||coastal scrub of eastern Cape Province and KwaZulu-Natal coast|V
+Bradypterus sylvaticus|Bradypterus sylvaticus sylvaticus|||South Africa (Cape Peninsula to Port Elizabeth)|V
+Brunhilda erythronotos|Brunhilda erythronotos erythronotos|||Angola, southwestern Zambia, western Zimbabwe, Namibia, Botswana, and northern South Africa|V
+Bubalornis niger|Bubalornis niger niger|||Angola and Zambia to South Africa|V
+Bubo capensis|Bubo capensis capensis|||far southern Namibia and South Africa|V
+Buphagus africanus|Buphagus africanus africanus|||savanna of sub-Saharan Africa|V
+Burhinus capensis|Burhinus capensis capensis|||southern Kenya and northwestern Angola to South Africa|V
+Burhinus capensis|Burhinus capensis damarensis|||southwestern Angola to northwestern South Africa|V
+Burhinus vermiculatus|Burhinus vermiculatus vermiculatus|||northern East Africa to southern South Africa, from Angola and eastern Democratic Republic of the Congo eastward to southern Somalia, southward to southernmost South Africa|V
+Calamonastes fasciolatus|Calamonastes fasciolatus europhilus|||southeastern Botswana, southern Zimbabwe, and northeastern South Africa (Free State to Limpopo)|V
+Calamonastes fasciolatus|Calamonastes fasciolatus fasciolatus|||central Namibia to Botswana, Zimbabwe, and northern Cape Province|V
+Calamonastes stierlingi|Calamonastes stierlingi pintoi|||northeastern South Africa, Eswatini, and far southern Mozambique|V
+Calandrella cinerea|Calandrella cinerea cinerea|||southern and central Namibia, southern Botswana, Zimbabwe, and southern Africa|V
+Calendulauda africanoides|Calendulauda africanoides africanoides|||southern Namibia, southern and eastern Botswana, western Zimbabwe, and northern South Africa|V
+Calendulauda albescens|Calendulauda albescens albescens|||southwestern Cape Province (Cape Town to Berg River)|V
+Calendulauda albescens|Calendulauda albescens codea|||coastal South Africa (Saldanha Bay to Port Nolloth)|V
+Calendulauda albescens|Calendulauda albescens guttata|||Cape Province (Clanwilliam to Little Namaqualand)|V
+Calendulauda albescens|Calendulauda albescens karruensis|||Cape Province (Calvinia and Williston to Oudtshoorn)|V
+Calendulauda erythrochlamys|Calendulauda erythrochlamys cavei|||inland coastal plain of southwestern Namibia to northwestern South Africa (River Holgat)|V
+Calendulauda erythrochlamys|Calendulauda erythrochlamys patae|||coastal southwestern Namibia (Lüderitz) to far northwestern South Africa|V
+Calendulauda sabota|Calendulauda sabota bradfieldi|||semi-arid karoo regions in central South Africa|V
+Calendulauda sabota|Calendulauda sabota herero|||southern and eastern Namibia to northwestern Cape Province|V
+Calendulauda sabota|Calendulauda sabota sabota|||eastern Botswana, Zimbabwe, and eastern South Africa|V
+Calendulauda sabota|Calendulauda sabota sabotoides|||central and southern Botswana, western Zimbabwe, and north-central South Africa (North West)|V
+Calendulauda sabota|Calendulauda sabota suffusca|||southeastern Zimbabwe, southern Mozambique, northeastern South Africa, and Eswatini|V
+Calidris canutus|Calidris canutus canutus|||breeds Taymyr Peninsula (north-central Siberia); winters to western and southern Africa|V
+Camaroptera brachyura|Camaroptera brachyura beirensis|||Mozambique (north of Save River) to eastern Zimbabwe and northeastern KwaZulu-Natal|V
+Camaroptera brachyura|Camaroptera brachyura brachyura|||coastal eastern and southern South Africa (central KwaZulu-Natal to eastern Western Cape)|V
+Camaroptera brachyura|Camaroptera brachyura constans|||southeastern Zimbabwe, southern Mozambique, Eswatini, and northeastern South Africa|V
+Camaroptera brachyura|Camaroptera brachyura sharpei|||southern Angola to Namibia, northern and eastern Botswana, southern Zambia, Malawi, and northern South Africa (North West)|V
+Campethera abingoni|Campethera abingoni abingoni|||southwestern and eastern Democratic Republic of the Congo and Angola to eastward to western Tanzania, and southward to northeastern Namibia, Botswana, northwestern Zambia, Zimbabwe, and northeastern South Africa|V
+Campethera abingoni|Campethera abingoni anderssoni|||southwestern Angola to Namibia, southwestern Botswana, and northern South Africa (east to North West and Free State)|V
+Campethera abingoni|Campethera abingoni constricta|||southern Eswatini, far southern Mozambique, and eastern South Africa (KwaZulu-Natal)|V
+Campethera abingoni|Campethera abingoni suahelica|||northern Tanzania to eastern Zimbabwe, Mozambique, and northern Eswatini|V
+Campethera bennettii|Campethera bennettii bennettii|||Angola to southeastern Democratic Republic of the Congo, Tanzania, Malawi, and northeastern South Africa|V
+Campocolinus coqui|Campocolinus coqui coqui|||Democratic Republic of the Congo to central and northwestern Tanzania, and southward to northern Namibia, Botswana, and eastern South Africa (southward to KwaZulu-Natal)|V
+Caprimulgus europaeus|Caprimulgus europaeus europaeus|||breeds northern and central Europe to northern Asia and Lake Baikal area; winters to Africa|V
+Caprimulgus fossii|Caprimulgus fossii griseoplurus|||Kalahari Desert and far northern South Africa|V
+Caprimulgus fossii|Caprimulgus fossii welwitschii|||southern Democratic Republic of the Congo to Angola and eastern South Africa (KwaZulu-Natal); Zanzibar and Pemba islands|V
+Caprimulgus natalensis|Caprimulgus natalensis natalensis|||eastern Gambia to Sudan, southwestern Ethiopia, eastern Tanzania, and northern South Africa|V
+Caprimulgus pectoralis|Caprimulgus pectoralis crepusculans|||southeastern Zimbabwe to Mozambique, Eswatini, and eastern South Africa|V
+Caprimulgus pectoralis|Caprimulgus pectoralis fervidus|||southern Angola to northern Namibia, Botswana, Zimbabwe, and northeastern southern Africa|V
+Caprimulgus pectoralis|Caprimulgus pectoralis pectoralis|||southern South Africa (from western Northern Cape to KwaZulu-Natal and Mpumalanga)|V
+Caprimulgus rufigena|Caprimulgus rufigena damarensis|||coastal western Angola to Namibia, Botswana, and northwestern South Africa|V
+Caprimulgus rufigena|Caprimulgus rufigena rufigena|||Zimbabwe and southern Zambia to South Africa|V
+Caprimulgus tristigma|Caprimulgus tristigma granosus|||southeastern Democratic Republic of the Congo to southern Tanzania, southward to Zambia and eastern South Africa|V
+Caprimulgus tristigma|Caprimulgus tristigma lentiginosus|||western Angola to Namibia and western Cape Province|V
+Catriscus brevirostris|Catriscus brevirostris brevirostris|||Malawi to South Africa|V
+Ceblepyris caesius|Ceblepyris caesius caesius|||Zimbabwe and Mozambique to eastern South Africa|V
+Cecropis abyssinica|Cecropis abyssinica unitatis|||Gabon eastward to southern South Sudan, Kenya, and southern Somalia, southward to central Angola, eastern Zambia, Zimbabwe, eastern Botswana, Mozambique, and eastern South Africa|V
+Cecropis semirufa|Cecropis semirufa semirufa|||Botswana to Malawi, Mozambique, and eastern Cape Province|V
+Centropus burchellii|Centropus burchellii burchellii|||southern Malawi, southern Zambia, southern Zimbabwe, eastern Botswana, and South Africa|V
+Cercotrichas leucophrys|Cercotrichas leucophrys leucophrys|||southern Zimbabwe and eastern South Africa, southward along the coast to Eastern Cape|V
+Cercotrichas paena|Cercotrichas paena oriens|||southwestern Zimbabwe and northeastern South Africa|V
+Cercotrichas paena|Cercotrichas paena paena|||Namibia, Botswana, and north-central South Africa|V
+Certhilauda curvirostris|Certhilauda curvirostris brevirostris|||southwestern South Africa (Algulhas Plain and Breede Valley, south-central Western Cape)|V
+Certhilauda curvirostris|Certhilauda curvirostris curvirostris|||southwestern South Africa (western Western Cape south of the Olifants River)|V
+Certhilauda curvirostris|Certhilauda curvirostris falcirostris|||coastal Namibia (far southwest) and western South Africa (southward to Olifants River, Western Cape)|V
+Certhilauda semitorquata|Certhilauda semitorquata algida|||south-central South Africa (southern part of Eastern Cape)|V
+Certhilauda semitorquata|Certhilauda semitorquata semitorquata|||South Africa (eastern Karoo grassland)|V
+Certhilauda semitorquata|Certhilauda semitorquata transvaalensis|||eastern South Africa|V
+Certhilauda subcoronata|Certhilauda subcoronata bradshawi|||southern Namibia and northwestern South Africa (western Northern Cape)|V
+Certhilauda subcoronata|Certhilauda subcoronata gilli|||south-central South Africa (southern Karoo)|V
+Certhilauda subcoronata|Certhilauda subcoronata subcoronata|||west-central South Africa, southward to central Karoo|V
+Ceryle rudis|Ceryle rudis rudis|||Egypt and Africa south of the Sahara|V
+Chalcomitra amethystina|Chalcomitra amethystina amethystina|||southern Mozambique and Botswana to Cape Province|V
+Chalcomitra senegalensis|Chalcomitra senegalensis gutturalis|||southern Somalia southward to eastern Zimbabwe, Mozambique, and northeastern South Africa|V
+Chersomanes albofasciata|Chersomanes albofasciata albofasciata|||southeastern Botswana and central South Africa|V
+Chersomanes albofasciata|Chersomanes albofasciata alticola|||northeastern South Africa|V
+Chersomanes albofasciata|Chersomanes albofasciata arenaria|||southern Namibia and northwestern South Africa (Northern Cape)|V
+Chersomanes albofasciata|Chersomanes albofasciata garrula|||western South Africa (Western Cape)|V
+Chersomanes albofasciata|Chersomanes albofasciata kalahariae|||western and southern Botswana and north-central South Africa (North West)|V
+Chersomanes albofasciata|Chersomanes albofasciata macdonaldi|||southern South Africa (southern and eastern Karoo)|V
+Chionis minor|Chionis minor marionensis|||Marion and Prince Edward islands|V
+Chlidonias hybrida|Chlidonias hybrida delalandii|||eastern and southern Africa and Madagascar|V
+Chlorocichla flaviventris|Chlorocichla flaviventris flaviventris|||southern Mozambique, Eswatini, and eastern South Africa (southward to KwaZulu-Natal and far northern Eastern Cape)|V
+Chlorocichla flaviventris|Chlorocichla flaviventris occidentalis|||Angola to Democratic Republic of the Congo and western Tanzania southward to Botswana, Mozambique, and northeastern South Africa (southward to Mpumulanga)|V
+Chlorophoneus nigrifrons|Chlorophoneus nigrifrons sandgroundi|||southeastern Malawi to Zimbabwe, Mozambique, and northeastern South Africa (Limpopo)|V
+Chlorophoneus olivaceus|Chlorophoneus olivaceus makawa|||central and southern Malawi (west of the Shire Valley), eastern Zimbabwe, and far northeastern South Africa (northern Limpopo)|V
+Chlorophoneus olivaceus|Chlorophoneus olivaceus olivaceus|||southern and eastern South Africa (southern Western Cape to northeastern Limpopo) and far southern Mozambique|V
+Chlorophoneus sulfureopectus|Chlorophoneus sulfureopectus similis|||southern Sudan, South Sudan, Ethiopia, southern Somalia, and eastern Democratic Republic of the Congo southward to Angola, northern Namibia, and South Africa|V
+Chloropicus namaquus|Chloropicus namaquus coalescens|||central and southern Mozambique to eastern South Africa|V
+Chloropicus namaquus|Chloropicus namaquus namaquus|||western Central African Republic to southern Sudan, eastern Democratic Republic of the Congo, Uganda, and western Kenya, and from Angola southward to Namibia and eastward to Tanzania, to Botswana, central Mozambique, and northern South Africa|V
+Chroicocephalus cirrocephalus|Chroicocephalus cirrocephalus poiocephalus|||coasts and rivers of sub-Saharan Africa and Madagascar|V
+Ciconia ciconia|Ciconia ciconia ciconia|||Western Palearctic and western Asia; winters to tropical and South Africa|V
+Cinnyricinclus leucogaster|Cinnyricinclus leucogaster verreauxi|||lower Congo to southern Democratic Republic of the Congo, Uganda, Kenya, Namibia, and South Africa|V
+Cinnyris bifasciatus|Cinnyris bifasciatus microrhynchus|||eastern Democratic Republic of the Congo to Uganda, Kenya, Tanzania, Zambia, and eastern South Africa|V
+Cinnyris chalybeus|Cinnyris chalybeus chalybeus|||southern Namibia and western South Africa|V
+Cinnyris chalybeus|Cinnyris chalybeus subalaris|||eastern South Africa (Eastern Cape to Limpopo) and Eswatini|V
+Cinnyris fuscus|Cinnyris fuscus fuscus|||Namibia and Botswana to South Africa|V
+Cinnyris mariquensis|Cinnyris mariquensis mariquensis|||southern Angola to northern Namibia, southwestern Zambia, Zimbabwe, and northern South Africa|V
+Circus aeruginosus|Circus aeruginosus aeruginosus|||breeds western and central Palearctic; winters in sub-Saharan Africa (south to northern South Africa) and southern Asia|V
+Cisticola aberrans|Cisticola aberrans aberrans|||southeastern Botswana and northeastern South Africa|V
+Cisticola aberrans|Cisticola aberrans minor|||lowlands of southern Mozambique, eastern Eswatini, and eastern and southeastern South Africa|V
+Cisticola aridulus|Cisticola aridulus caliginus|||eastern South Africa (south to KwaZulu-Natal), Eswatini, and southern Mozambique|V
+Cisticola aridulus|Cisticola aridulus kalahari|||central Namibia to southern Botswana and South Africa|V
+Cisticola ayresii|Cisticola ayresii ayresii|||southern Tanzania to southeastern Democratic Republic of the Congo, eastern Zambia, Mozambique, and South Africa|V
+Cisticola chiniana|Cisticola chiniana campestris|||coastal southern Mozambique, Eswatini, and eastern South Africa (southward to KwaZulu-Natal)|V
+Cisticola chiniana|Cisticola chiniana chiniana|||southeastern Botswana, Zimbabwe, western Mozambique, and northeastern South Africa|V
+Cisticola cinnamomeus|Cisticola cinnamomeus egregius|||southern Mozambique to South Africa|V
+Cisticola erythrops|Cisticola erythrops nyasa|||far southeastern Democratic Republic of the Congo to southern Tanzania, northern Botswana, and KwaZulu-Natal|V
+Cisticola fulvicapilla|Cisticola fulvicapilla dexter|||central Zimbabwe, southeastern Botswana, and savanna areas of northeastern South Africa|V
+Cisticola fulvicapilla|Cisticola fulvicapilla dumicola|||east-central South Africa (Eastern Cape to KwaZulu-Natal)|V
+Cisticola fulvicapilla|Cisticola fulvicapilla fulvicapilla|||eastern South Africa (eastern Eastern Cape to Drakensberg escarpment) and western Lesotho|V
+Cisticola fulvicapilla|Cisticola fulvicapilla lebombo|||southern Mozambique to Eswatini, and northeastern South Africa|V
+Cisticola fulvicapilla|Cisticola fulvicapilla ruficapilla|||central South Africa|V
+Cisticola fulvicapilla|Cisticola fulvicapilla silberbauer|||southwestern South Africa (southern Western Cape)|V
+Cisticola galactotes|Cisticola galactotes galactotes|||southern Mozambique and the eastern coast of South Africa|V
+Cisticola juncidis|Cisticola juncidis terrestris|||Equatorial Guinea (Río Muni), central Democratic Republic of the Congo, Burundi, and southern Tanzania southward to southern South Africa|V
+Cisticola lais|Cisticola lais lais|||eastern South Africa and Lesotho|V
+Cisticola lais|Cisticola lais maculatus|||southwestern South Africa (eastward to Port Elizabeth)|V
+Cisticola lais|Cisticola lais mashona|||Zimbabwe to southern Mozambique, northeastern South Africa, and Eswatini|V
+Cisticola lais|Cisticola lais monticola|||north-central South Africa|V
+Cisticola natalensis|Cisticola natalensis natalensis|||interior Tanzania to southeastern Zambia, Mozambique, and South Africa|V
+Cisticola rufilatus|Cisticola rufilatus rufilatus|||southern Angola and northern Namibia to Botswana, Zimbabwe, and northern Cape Province|V
+Cisticola subruficapilla|Cisticola subruficapilla jamesi|||east-central South Africa (southern Free State and Eastern Cape)|V
+Cisticola subruficapilla|Cisticola subruficapilla karasensis|||southern Namibia (Great Namaqualand) and northern Northern Cape (South Africa)|V
+Cisticola subruficapilla|Cisticola subruficapilla namaqua|||western South Africa: Orange River southward to Oliphants River, eastward to the western Karoo|V
+Cisticola subruficapilla|Cisticola subruficapilla subruficapilla|||southwestern South Africa (south of the Oliphants River, eastward to Knysna)|V
+Cisticola textrix|Cisticola textrix major|||eastern South Africa|V
+Cisticola textrix|Cisticola textrix marleyi|||southern Mozambique to northeastern and coastal KwaZulu-Natal|V
+Cisticola textrix|Cisticola textrix textrix|||southwestern South Africa (Western Cape and southwestern Eastern Cape)|V
+Cisticola tinniens|Cisticola tinniens elegans|||southwestern South Africa|V
+Cisticola tinniens|Cisticola tinniens tinniens|||Zimbabwe to south-central and southeastern South Africa|V
+Clamator jacobinus|Clamator jacobinus serratus|||breeds southern Zambia and South Africa; winters northward to Uganda and Ethiopia|V
+Colius colius|Colius colius colius|||South Africa, from Western Cape Province eastward to Eastern Cape and Free State and north to Gauteng|V
+Colius colius|Colius colius damarensis|||Namibia and southern Botswana southward to northern South Africa (northwestern Northern Cape Province)|V
+Colius striatus|Colius striatus integralis|||southeastern Zimbabwe, northeastern South Africa, and southern Mozambique (south to Delagoa Bay)|V
+Colius striatus|Colius striatus minor|||eastern South Africa (southward to KwaZulu-Natal), Eswatini, and far southern Mozambique|V
+Colius striatus|Colius striatus striatus|||southern Cape Province eastward to Great Kei River (South Africa)|V
+Columba delegorguei|Columba delegorguei delegorguei|||Malawi to eastern Zimbabwe, Mozambique, and South Africa|V
+Columba guinea|Columba guinea phaeonota|||southwestern Angola to Zimbabwe and Cape Province|V
+Coracias caudatus|Coracias caudatus caudatus|||southern and eastern Africa north to Uganda and Kenya|V
+Coracias garrulus|Coracias garrulus garrulus|||breeds northern Africa, Europe to Iran and southwestern Siberia; winters to southern Africa|V
+Coracias garrulus|Coracias garrulus semenowi|||breeds Iraq to western Xinjiang and southern Kazakhstan; winters to southern Africa|V
+Coracias naevius|Coracias naevius mosambicus|||Angola and Namibia to Zambia and northern South Africa|V
+Corvus capensis|Corvus capensis capensis|||Angola eastward to eastern Zimbabwe and southward through southernmost South Africa|V
+Corypha africana|Corypha africana africana|||southern KwaZulu-Natal to eastern Cape Province|V
+Corypha africana|Corypha africana transvaalensis|||southeastern Botswana to Zimbabwe, Tanzania, Malawi, and South Africa|V
+Corypha apiata|Corypha apiata apiata|||southwestern Namibia and western coastal plain and interior South Africa|V
+Corypha apiata|Corypha apiata marjoriae|||South Africa (coastal plain of Western Cape)|V
+Corypha fasciolata|Corypha fasciolata fasciolata|||central and eastern South Africa|V
+Corythornis cristatus|Corythornis cristatus cristatus|||Nigeria eastward to western Sudan and Kenya, and southward to southern Angola, Zimbabwe, and South Africa|V
+Cossypha dichroa|Cossypha dichroa dichroa|||forest of eastern and southern South Africa and western Eswatini|V
+Cossypha dichroa|Cossypha dichroa mimica|||northeastern South Africa (eastern Limpopo)|V
+Cossypha heuglini|Cossypha heuglini heuglini|||southern Chad, western Sudan, and Central African Republic eastward to Ethiopia, and southward to Angola, northern Botswana, Zimbabwe, and northern South Africa|V
+Cossypha heuglini|Cossypha heuglini intermedia|||coastal Somalia southward coastally to northeastern South Africa (KwaZulu-Natal)|V
+Cossypha natalensis|Cossypha natalensis intensa|||southeastern Central African Republic, South Sudan, southwestern Ethiopia, and southern Somalia southward to eastern Angola, northeastern South Africa, and Mozambique|V
+Cossypha natalensis|Cossypha natalensis natalensis|||eastern South Africa (Eastern Cape to KwaZulu-Natal)|V
+Coturnix coturnix|Coturnix coturnix africana|||breeds southern Africa, Comoros, and Madagascar; introduced to Mascarenes|V
+Coturnix delegorguei|Coturnix delegorguei delegorguei|||grassland of sub-Saharan Africa and Madagascar|V
+Crinifer concolor|Crinifer concolor bechuanae|||southern and southeastern Angola to northeastern Namibia, Botswana, southwestern Zambia, Zimbabwe, and northeastern South Africa|V
+Crinifer concolor|Crinifer concolor concolor|||southern Malawi and northern Mozambique to Eswatini and eastern South Africa (southward to KwaZulu-Natal)|V
+Crithagra albogularis|Crithagra albogularis albogularis|||western and southwestern Cape Province to eastern Cape and Griqualand|V
+Crithagra albogularis|Crithagra albogularis orangensis|||northern South Africa (southern North West and western Free State)|V
+Crithagra albogularis|Crithagra albogularis sordahlae|||northeastern and northern Cape Province and southern Namibia|V
+Crithagra atrogularis|Crithagra atrogularis atrogularis|||Zimbabwe (except southwest), southeastern Botswana, and northern South Africa (southwestern Limpopo)|V
+Crithagra atrogularis|Crithagra atrogularis deserti|||southern Angola, Namibia, and Cape Province|V
+Crithagra atrogularis|Crithagra atrogularis impigra|||central South Africa (southeastern North West and Mpumalanga to Free State, northern Eastern Cape, and western KwaZulu-Natal) and Lesotho|V
+Crithagra flaviventris|Crithagra flaviventris damarensis|||Angola, Namibia, Botswana, and northern Cape Province|V
+Crithagra flaviventris|Crithagra flaviventris flaviventris|||western, central, and southern Cape Province to far southern Namibia|V
+Crithagra flaviventris|Crithagra flaviventris guillarmodi|||highlands of Lesotho|V
+Crithagra flaviventris|Crithagra flaviventris marshalli|||southeastern Botswana, northern and central South Africa (Northern Cape to Limpopo, Free State and northern Eastern Cape), and Lesotho|V
+Crithagra gularis|Crithagra gularis endemion|||eastern South Africa (Mpumalanga to central Free State and KwaZulu-Natal), Lesotho, Eswatini, and southern Mozambique|V
+Crithagra gularis|Crithagra gularis gularis|||southeastern Botswana and northern South Africa|V
+Crithagra gularis|Crithagra gularis humilis|||southern South Africa (Western Cape and Eastern Cape)|V
+Crithagra mozambica|Crithagra mozambica granti|||eastern South Africa (Mpumalanga and KwaZulu-Natal southward to Eastern Cape), eastern Eswatini, and southern Mozambique|V
+Crithagra mozambica|Crithagra mozambica mozambica|||coastal Kenya and Mafia Island (Tanzania) southward to Zimbabwe, Mozambique, eastern and southeastern Botswana, and northeastern South Africa (North West and Limpopo to Free State)|V
+Crithagra scotops|Crithagra scotops kirbyi|||northeastern South Africa (Limpopo)|V
+Crithagra scotops|Crithagra scotops scotops|||eastern South Africa (coastal southern KwaZulu-Natal and coastal Eastern Cape), eastern Lesotho, and northern Eswatini|V
+Crithagra scotops|Crithagra scotops umbrosa|||eastern and southern South Africa (from Mpumalanga and western KwaZulu-Natal southward to southern Western Cape)|V
+Crithagra sulphurata|Crithagra sulphurata sulphurata|||southern South Africa (southern Western Cape and western Eastern Cape)|V
+Crithagra sulphurata|Crithagra sulphurata wilsoni|||eastern South Africa (eastern Limpopo southward to KwaZulu-Natal and Eastern Cape), Eswatini, and southern Mozambique|V
+Cryptolybia olivacea|Cryptolybia olivacea woodwardi|||southeastern Tanzania (Rondo Plateau) and KwaZulu-Natal (Ngoye Forest)|V
+Cuculus canorus|Cuculus canorus canorus|||breeds Europe, Siberia to Kamchatka and Japan; winters to southern Africa|V
+Cuculus clamosus|Cuculus clamosus clamosus|||highlands of Ethiopia and Somalia to eastern South Africa|V
+Curruca communis|Curruca communis rubicola|||breeds northwestern China and western Mongolia to Kazakhstan; winters to southern Africa|V
+Curruca layardi|Curruca layardi aridicola|||Namibia and western and central South Africa|V
+Curruca layardi|Curruca layardi barnesi|||Lesotho|V
+Curruca layardi|Curruca layardi layardi|||southwestern South Africa (southern Western Cape)|V
+Curruca layardi|Curruca layardi subsolana|||south-central South Africa (Great Karoo and Little Karoo)|V
+Curruca subcoerulea|Curruca subcoerulea orpheana|||Zimbabwe, eastern South Africa (to eastern Free State and KwaZulu-Natal), and Lesotho|V
+Curruca subcoerulea|Curruca subcoerulea subcoerulea|||western South Africa, from Northern Cape south of the Orange River, eastward to southwestern Free State|V
+Cursorius temminckii|Cursorius temminckii ruvanensis|||southern and eastern Gabon eastward to Tanzania, southward to Angola, Mozambique, and northeastern South Africa|V
+Cyanomitra olivacea|Cyanomitra olivacea olivacea|||eastern South Africa (southern KwaZulu-Natal to Eastern Cape), and Eswatini|V
+Cyanomitra olivacea|Cyanomitra olivacea olivacina|||northeastern South Africa (northeastern KwaZulu-Natal) and southern Mozambique|V
+Cyanomitra veroxii|Cyanomitra veroxii fischeri|||southern Somalia to eastern Kenya, Tanzania, Mozambique, and northern KwaZulu-Natal|V
+Cyanomitra veroxii|Cyanomitra veroxii veroxii|||eastern KwaZulu-Natal to eastern Cape Province|V
+Cypsiurus parvus|Cypsiurus parvus celer|||Mozambique to KwaZulu-Natal|V
+Cypsiurus parvus|Cypsiurus parvus myochrous|||southern South Sudan southward to northeastern South Africa|V
+Delichon urbicum|Delichon urbicum urbicum|||breeds Europe to central Asia, western, and southeastern Africa|V
+Dendropicos fuscescens|Dendropicos fuscescens fuscescens|||north-central Namibia to north-central South Africa (to western KwaZulu-Natal)|V
+Dendropicos fuscescens|Dendropicos fuscescens intermedius|||eastern South Africa to central and southern Mozambique (south of the lower Zambezi River)|V
+Dendropicos griseocephalus|Dendropicos griseocephalus griseocephalus|||far southern Mozambique and eastern and southern South Africa (eastern Limpopo to southern Western Cape)|V
+Dessonornis caffer|Dessonornis caffer caffer|||southwestern to eastern South Africa, Eswatini, and Zimbabwe|V
+Dessonornis caffer|Dessonornis caffer namaquensis|||southwestern Namibia and north-central and central South Africa|V
+Dicrurus adsimilis|Dicrurus adsimilis adsimilis|||eastern and southern South Africa (southwestern Western Cape northward to southern Mpumalanga and KwaZulu-Natal), Lesotho, and western Eswatini|V
+Dicrurus adsimilis|Dicrurus adsimilis apivorus|||southeastern Gabon and adjacent Republic of the Congo, southern Democratic Republic of the Congo, Angola, northern and western Zambia, Namibia, Botswana, and northern South Africa (northern Northern Cape to Limpopo)|V
+Dicrurus adsimilis|Dicrurus adsimilis fugax|||southern Uganda and Kenya to northern KwaZulu-Natal and Zimbabwe|V
+Dicrurus ludwigii|Dicrurus ludwigii ludwigii|||Eswatini and southern Mozambique to Eastern Cape Province|V
+Dryoscopus cubla|Dryoscopus cubla cubla|||KwaZulu-Natal to Cape Province|V
+Dryoscopus cubla|Dryoscopus cubla hamatus|||southern Kenya to Mozambique, northern Angola, and northeastern South Africa|V
+Dryoscopus cubla|Dryoscopus cubla okavangensis|||northwestern Cape Province to Namibia, southern Angola, Botswana, and Zambia|V
+Egretta garzetta|Egretta garzetta garzetta|||widespread Eurasia, eastern and southern Africa|V
+Elanus caeruleus|Elanus caeruleus caeruleus|||southwestern France, Iberian Peninsula, Africa (except Sahara), and southwestern Arabia|V
+Emarginata schlegelii|Emarginata schlegelii namaquensis|||southern Namibia and northwestern South Africa|V
+Emarginata schlegelii|Emarginata schlegelii pollux|||southwestern and central South Africa (eastward to western Free State)|V
+Emarginata sinuata|Emarginata sinuata ensifera|||southern Namibia and north-central South Africa|V
+Emarginata sinuata|Emarginata sinuata hypernephela|||Lesotho; to adjacent South Africa (KwaZulu-Natal) in winter|V
+Emarginata sinuata|Emarginata sinuata sinuata|||southwestern South Africa|V
+Emarginata tractrac|Emarginata tractrac albicans|||coastal northern Namibia (western Damaraland and northern Great Namaqualand)|V
+Emarginata tractrac|Emarginata tractrac barlowi|||Namibia (central and southern Great Namaqualand)|V
+Emarginata tractrac|Emarginata tractrac nebulosa|||coastal sand dunes of southwestern Namibia and western South Africa|V
+Emarginata tractrac|Emarginata tractrac tractrac|||South Africa (Karoo to Aliwal)|V
+Emberiza capensis|Emberiza capensis basutoensis|||highlands of Lesotho to eastern Griqualand and KwaZulu-Natal|V
+Emberiza capensis|Emberiza capensis capensis|||Namibia to southwestern and western Cape Province|V
+Emberiza capensis|Emberiza capensis cinnamomea|||central South Africa (southern Northern Cape and Eastern Cape to western Free State)|V
+Emberiza capensis|Emberiza capensis limpopoensis|||southeastern Botswana and adjacent South Africa (North West and Limpopo)|V
+Emberiza capensis|Emberiza capensis reidi|||northeastern South Africa (eastern Free State to central KwaZulu-Natal), northern Lesotho, and western Eswatini|V
+Emberiza capensis|Emberiza capensis vinacea|||northern Cape Province (Kaap Plateau and northern Asbestos Mountains)|V
+Emberiza flaviventris|Emberiza flaviventris flaviventris|||southern and eastern Cape Province to KwaZulu-Natal|V
+Emberiza flaviventris|Emberiza flaviventris kalaharica|||southern South Sudan and central and southeastern Angola southward to northeastern Namibia, Botswana, Mozambique, and northern South Africa|V
+Emberiza impetuani|Emberiza impetuani impetuani|||coastal central Angola eastward to Zimbabwe and southward to western South Africa|V
+Emberiza impetuani|Emberiza impetuani sloggetti|||western South Africa|V
+Emberiza tahapisi|Emberiza tahapisi tahapisi|||central, southern Ethiopia to southeastern South Africa, also southern Gabon, Angola, southern Democratic Republic of the Congo and Socotra Island|V
+Eremomela gregalis|Eremomela gregalis albigularis|||southwestern and southern South Africa|V
+Eremomela gregalis|Eremomela gregalis gregalis|||western and southern Namibia and western South Africa|V
+Eremomela icteropygialis|Eremomela icteropygialis icteropygialis|||central and southern Namibia, southwestern Botswana, and northwestern South Africa|V
+Eremomela icteropygialis|Eremomela icteropygialis polioxantha|||southern Democratic Republic of the Congo to Tanzania, southward to southwestern Zimbabwe, northeastern South Africa, and Mozambique|V
+Eremomela icteropygialis|Eremomela icteropygialis saturatior|||central and southern South Africa|V
+Eremomela scotops|Eremomela scotops scotops|||eastern Kenya to Tanzania, Malawi, Zimbabwe, eastern Botswana, Mozambique, northeastern South Africa (Limpopo southward to northern KwaZulu-Natal), and northern Eswatini|V
+Eremomela usticollis|Eremomela usticollis usticollis|||southern Angola to Namibia, Zimbabwe, Mozambique, and South Africa|V
+Eremopterix leucotis|Eremopterix leucotis smithi|||Zambia to southern Malawi, Zimbabwe, eastern Botswana, and South Africa|V
+Eremopterix verticalis|Eremopterix verticalis damarensis|||coastal Angola to Namibia, Zambia, western Botswana, and northwestern South Africa|V
+Eremopterix verticalis|Eremopterix verticalis verticalis|||western and central South Africa (except for northwest), southeastern Botswana, southwestern Zimbabwe, and Zambia|V
+Erythrocercus livingstonei|Erythrocercus livingstonei francisi|||southern Malawi and Mozambique (southward to Limpopo River)|V
+Estrilda astrild|Estrilda astrild astrild|||western South Africa and southeastern Botswana; introduced Trinidad and Brazil|V
+Estrilda astrild|Estrilda astrild damarensis|||Namibia and northwestern Cape Province|V
+Estrilda astrild|Estrilda astrild tenebridorsa|||eastern South Africa, Lesotho, and Eswatini|V
+Euplectes afer|Euplectes afer taha|||southwestern Angola, Zambia, and southwestern Tanzania to South Africa|V
+Euplectes albonotatus|Euplectes albonotatus albonotatus|||southern Tanzania to northeastern Botswana and South Africa|V
+Euplectes axillaris|Euplectes axillaris axillaris|||Malawi and Mozambique southward to eastern South Africa|V
+Euplectes capensis|Euplectes capensis approximans|||eastern South Africa (Knysna to Gauteng Province)|V
+Euplectes capensis|Euplectes capensis capensis|||western South Africa to Knysna|V
+Euplectes capensis|Euplectes capensis crassirostris|||South Sudan, Uganda, eastern and southeastern Democratic Republic of the Congo, Rwanda, Burundi, central Kenya and southern Tanzania southward to Zambia, Malawi, central Zimbabwe, northeastern South Africa, and central and southern Mozambique|V
+Euplectes progne|Euplectes progne progne|||Botswana to Zimbabwe, Mozambique, and eastern Cape Province|V
+Eupodotis senegalensis|Eupodotis senegalensis barrowii|||central and southeastern Botswana to eastern South Africa and Eswatini|V
+Eurocephalus anguitimens|Eurocephalus anguitimens niveus|||Zimbabwe, southern Mozambique, northeastern South Africa (Limpopo and northern KwaZulu-Natal), and northeastern Eswatini|V
+Eurystomus glaucurus|Eurystomus glaucurus suahelicus|||central Democratic Republic of the Congo to southern Somalia, Angola, northeastern Zambia, and eastern South Africa (to KwaZulu-Natal)|V
+Falco biarmicus|Falco biarmicus biarmicus|||Angola to southern Democratic Republic of the Congo, Kenya, and South Africa|V
+Falco chicquera|Falco chicquera horsbrughi|||Zimbabwe and southern Mozambique to Angola and northern South Africa|V
+Falco peregrinus|Falco peregrinus minor|||Morocco, Mauritania, and sub-Saharan Africa|V
+Falco rupicoloides|Falco rupicoloides rupicoloides|||acacia steppes of southern Africa|V
+Falco subbuteo|Falco subbuteo subbuteo|||breeds Palearctic; winters to southern Africa, southern Eurasia, and Greater Sundas|V
+Fraseria caerulescens|Fraseria caerulescens caerulescens|||southern Mozambique, southern Eswatini, and eastern South Africa (northern KwaZulu-Natal to central Eastern Cape)|V
+Fraseria caerulescens|Fraseria caerulescens vulturna|||southern Malawi to southeastern Zimbabwe, northeastern South Africa (Limpopo and Mpumalanga), and northern Eswatini|V
+Fraseria plumbea|Fraseria plumbea catoleuca|||Angola plateau to Namibia, southern Democratic Republic of the Congo, Botswana, Malawi, and KwaZulu-Natal|V
+Fraseria plumbea|Fraseria plumbea orientalis|||lowlands of eastern Kenya to eastern Tanzania, Mozambique, and KwaZulu-Natal|V
+Fregetta tropica|Fregetta tropica tropica|||breeds circumpolar subantarctic islands from South Georgia, Antarctic Peninsula, Bouvetoya, Prince Edward, Crozet, Kerguelen (Indian), Bounty, Antipodes, and Auckland islands (New Zealand); ranges southern oceans mostly south of Equator southward to Antarctic Convergence|V
+Galerida magnirostris|Galerida magnirostris harei|||western grassland of South Africa and Lesotho|V
+Galerida magnirostris|Galerida magnirostris magnirostris|||southwestern South Africa|V
+Galerida magnirostris|Galerida magnirostris sedentaria|||far southwestern Namibia and western South Africa (eastward to Griqualand West)|V
+Gallinago nigripennis|Gallinago nigripennis nigripennis|||southern Mozambique and South Africa|V
+Gallinula chloropus|Gallinula chloropus meridionalis|||sub-Saharan Africa and St. Helena Island|V
+Gallirex porphyreolophus|Gallirex porphyreolophus porphyreolophus|||Zimbabwe and central Mozambique (south of the Zambezi River) to northeastern South Africa (southward to KwaZulu-Natal)|V
+Geokichla gurneyi|Geokichla gurneyi disruptans|||central Malawi to Mozambique, eastern Zimbabwe, northeastern South Africa (Limpopo), and northern Eswatini|V
+Geokichla gurneyi|Geokichla gurneyi gurneyi|||eastern South Africa (KwaZulu-Natal and Eastern Cape)|V
+Geokichla guttata|Geokichla guttata guttata|||southern Malawi to KwaZulu-Natal and Cape Province|V
+Glareola pratincola|Glareola pratincola fuelleborni|||open ground near water in sub-Saharan Africa from Senegal to southern Somalia southward to eastern South Africa|V
+Glaucestrilda perreini|Glaucestrilda perreini incana|||southern Malawi, southeastern Zimbabwe, Mozambique, and South Africa|V
+Glaucidium capense|Glaucidium capense capense|||southern Mozambique to KwaZulu-Natal and eastern Cape Province|V
+Glaucidium perlatum|Glaucidium perlatum licua|||eastern Sudan and Ethiopia southward to Angola and southern Africa|V
+Guttera edouardi|Guttera edouardi edouardi|||eastern Zambia to Mozambique and northeastern South Africa|V
+Gymnoris superciliaris|Gymnoris superciliaris bororensis|||eastern Tanzania, southern Malawi, and northern Mozambique to northeastern KwaZulu-Natal and eastern Eswatini|V
+Gymnoris superciliaris|Gymnoris superciliaris superciliaris|||South Africa (eastern Cape Province to KwaZulu-Natal)|V
+Gypaetus barbatus|Gypaetus barbatus meridionalis|||locally in eastern and southern Africa and southwestern Arabia|V
+Halcyon albiventris|Halcyon albiventris albiventris|||southern South Africa; some wintering north to southeastern Zimbabwe; intergrades with vociferans in KwaZulu-Natal|V
+Halcyon albiventris|Halcyon albiventris vociferans|||eastern Botswana to southern Mozambique, southward to central and eastern South Africa|V
+Halcyon chelicuti|Halcyon chelicuti chelicuti|||southern Mauritania and Senegambia to Ethiopia and South Africa|V
+Halcyon leucocephala|Halcyon leucocephala pallidiventris|||Congo, Democratic Republic of the Congo, Rwanda, and northwestern Tanzania to northern South Africa|V
+Halcyon senegalensis|Halcyon senegalensis cyanoleuca|||northwestern Tanzania to Angola, Botswana, and KwaZulu-Natal|V
+Hedydipna collaris|Hedydipna collaris collaris|||southern KwaZulu-Natal, western Eswatini, and eastern Cape Province|V
+Hedydipna collaris|Hedydipna collaris zambesiana|||Angola to Tanzania, Namibia, Zimbabwe, and northeastern South Africa|V
+Hedydipna collaris|Hedydipna collaris zuluensis|||northeastern KwaZulu-Natal to southern Mozambique and Zimbabwe|V
+Heterotetrax vigorsii|Heterotetrax vigorsii namaqua|||southern Namibia and northwestern South Africa|V
+Heterotetrax vigorsii|Heterotetrax vigorsii vigorsii|||southwestern South Africa|V
+Hirundo dimidiata|Hirundo dimidiata dimidiata|||Namibia, Botswana, South Africa, and Eswatini|V
+Hirundo rustica|Hirundo rustica rustica|||breeds Europe, western Asia, and northern Africa; winters to sub-Saharan Africa and southern Asia|V
+Hirundo smithii|Hirundo smithii smithii|||widespread in sub-Saharan Africa|V
+Hydrobates pelagicus|Hydrobates pelagicus pelagicus|||breeds northeastern Atlantic islets from southern Iceland and Faroe Islands northward to central Norway and southward to northern Spain and Canary Islands; ranges to waters off western and southern Africa|V
+Iduna natalensis|Iduna natalensis natalensis|||southern Zambia and southern Tanzania to eastern South Africa|V
+Indicator minor|Indicator minor minor|||southern Namibia, southeastern Botswana and southern Mozambique to South Africa|V
+Ispidina picta|Ispidina picta natalensis|||Angola to southern Mozambique and South Africa|V
+Jynx ruficollis|Jynx ruficollis ruficollis|||southeastern Gabon eastward to Uganda, western Kenya, and northwestern Tanzania, south locally to northern and eastern Angola, northwestern Zambia and adjacent southern Democratic Republic of the Congo, northern Mozambique, and eastern South Africa|V
+Kaupifalco monogrammicus|Kaupifalco monogrammicus meridionalis|||southern Kenya to Angola, northern Namibia, and northern South Africa|V
+Lagonosticta rhodopareia|Lagonosticta rhodopareia jamesoni|||Kenya to South Africa|V
+Lagonosticta rubricata|Lagonosticta rubricata rubricata|||South Africa, Eswatini, and Mozambique south of Save River|V
+Lagonosticta senegala|Lagonosticta senegala rendalli|||southern Angola to southern Tanzania, KwaZulu-Natal, and north-central Cape Province|V
+Lamprotornis chalybaeus|Lamprotornis chalybaeus nordmanni|||southern Angola to Zimbabwe, southern Zambia, Botswana, and South Africa|V
+Lamprotornis mevesii|Lamprotornis mevesii mevesii|||Angola and northern Namibia to Botswana, southern Malawi, and northeastern South Africa|V
+Laniarius ferrugineus|Laniarius ferrugineus ferrugineus|||southwestern South Africa (southern Western Cape)|V
+Laniarius ferrugineus|Laniarius ferrugineus natalensis|||eastern and southern South Africa (western and southern KwaZulu-Natal southward to southwestern Eastern Cape)|V
+Laniarius ferrugineus|Laniarius ferrugineus pondoensis|||southeastern South Africa (eastern Eastern Cape)|V
+Laniarius ferrugineus|Laniarius ferrugineus tongensis|||eastern South Africa (coastal KwaZulu-Natal) and southeastern Mozambique|V
+Laniarius ferrugineus|Laniarius ferrugineus transvaalensis|||southeastern Botswana, lowlands of northern South Africa (North West and Limpopo, except for the Limpopo River Valley, to eastern Mpumalanga and northern KwaZulu-Natal) and eastern Eswatini|V
+Laniarius major|Laniarius major limpopoensis|||southeastern Zimbabwe (Limpopo River Valley) and northeastern South Africa (northern Limpopo)|V
+Lanius collaris|Lanius collaris collaris|||southern Namibia, South Africa (except north and northeast), Lesotho, Eswatini, and far southern Mozambique|V
+Lanius collaris|Lanius collaris pyrrhostictus|||northeastern Botswana, Zimbabwe, northeastern South Africa, and southwestern Mozambique|V
+Lanius collaris|Lanius collaris subcoronatus|||southeastern Angola, Namibia (except coastal northwestern and far southern), Botswana, southwestern Zimbabwe, and northern South Africa (south to northwestern Northern Cape and central Free State)|V
+Larus dominicanus|Larus dominicanus vetula|||coastal western and southern Africa|V
+Limosa lapponica|Limosa lapponica lapponica|||breeds from northern Scandinavia eastward to northwestern Russia; winters from the North Sea, western Iberia, and northwestern Africa southward to western South Africa|V
+Limosa lapponica|Limosa lapponica yamalensis|||breeds on the northern West-Siberian Plain, including the Yamal Peninsula and the lower Ob River Valley; winter range incompletely known, but extends from Oman eastward to western India, and probably the eastern coast of Africa, perhaps southward to South Africa|V
+Limosa limosa|Limosa limosa limosa|||breeds Western Palearctic; winters Mediterranean to sub-Saharan Africa and India|V
+Lissotis melanogaster|Lissotis melanogaster notophila|||southeastern Africa south of the Zambezi to western Zimbabwe and South Africa|V
+Lophoceros nasutus|Lophoceros nasutus epirhinus|||southern Uganda and southeastern Kenya to northern South Africa|V
+Lybius torquatus|Lybius torquatus torquatus|||southeastern Botswana, eastern South Africa, and Eswatini|V
+Macheiramphus alcinus|Macheiramphus alcinus anderssoni|||sub-Saharan Africa and Madagascar|V
+Macronyx ameliae|Macronyx ameliae ameliae|||coastal southern Mozambique and northeastern South Africa|V
+Macronyx capensis|Macronyx capensis capensis|||coastal belt of southwestern and southern South Africa|V
+Macronyx capensis|Macronyx capensis colletti|||southeastern Botswana and Zimbabwe to Mozambique and eastern South Africa|V
+Macronyx croceus|Macronyx croceus vulturnus|||central Tanzania southward through southeastern South Africa|V
+Malaconotus blanchoti|Malaconotus blanchoti extremus|||southeastern Cape Province|V
+Malaconotus blanchoti|Malaconotus blanchoti hypopyrrhus|||Rwanda to Tanzania, Malawi, Mozambique, and northeastern South Africa|V
+Malcorus pectoralis|Malcorus pectoralis ocularius|||Namibia to Botswana and northwestern and north-central South Africa|V
+Malcorus pectoralis|Malcorus pectoralis pectoralis|||southwestern and central South Africa, eastward to southwestern Free State|V
+Mandingoa nitidula|Mandingoa nitidula nitidula|||Democratic Republic of the Congo, northwestern Zambia, southern Malawi, and central Mozambique to South Africa|V
+Megaceryle maxima|Megaceryle maxima maxima|||Senegambia to Ethiopia and South Africa|V
+Melaenornis pammelaina|Melaenornis pammelaina pammelaina|||western and southern Democratic Republic of the Congo eastward to Kenya and southward to central Angola and southeastern South Africa.|V
+Melaniparus afer|Melaniparus afer afer|||southern Namibia and southwestern South Africa|V
+Melaniparus afer|Melaniparus afer arens|||south-central South Africa and Lesotho|V
+Melaniparus cinerascens|Melaniparus cinerascens cinerascens|||Namibia to Botswana, Zimbabwe, and South Africa|V
+Melaniparus niger|Melaniparus niger niger|||southern Mozambique to KwaZulu-Natal, Eswatini, and eastern Cape Province|V
+Melierax canorus|Melierax canorus argentior|||southern Angola to Zimbabwe and northeastern South Africa|V
+Melierax canorus|Melierax canorus canorus|||southern South Africa|V
+Melierax metabates|Melierax metabates mechowi|||southeastern Gabon to Angola, southern Tanzania southward to northern Namibia and northeastern South Africa|V
+Merops hirundineus|Merops hirundineus hirundineus|||Angola and Namibia to Zimbabwe and northern South Africa|V
+Merops persicus|Merops persicus persicus|||breeds Egypt to Lake Balkhash and Hindu Kush; winters to southern Africa|V
+Merops pusillus|Merops pusillus meridionalis|||Congo basin to eastern Democratic Republic of the Congo, Uganda, and western Kenya southward to eastern South Africa (KwaZulu-Natal)|V
+Microcarbo africanus|Microcarbo africanus africanus|||inland and coastal sub-Saharan Africa|V
+Micronisus gabar|Micronisus gabar gabar|||southern Angola to Zambia, Mozambique, and South Africa|V
+Milvus migrans|Milvus migrans migrans|||breeds northwestern Africa and Europe to south-central Asia; winters to southern Africa|V
+Milvus migrans|Milvus migrans parasitus|||sub-Saharan Africa, Madagascar, and Cape Verde and Comoro islands|V
+Monticola brevipes|Monticola brevipes brevipes|||western Angola, Namibia, Botswana, and western South Africa (western Northern Cape and northwestern Western Cape)|V
+Monticola brevipes|Monticola brevipes pretoriae|||southeastern Botswana, central South Africa (eastward from Northern Cape) and Eswatini|V
+Monticola explorator|Monticola explorator explorator|||eastern and southern South Africa (southward to southwestern Western Cape)|V
+Monticola explorator|Monticola explorator tenebriformis|||Eswatini (Lebombo Mountains); winters northward to southern Mozambique|V
+Motacilla aguimp|Motacilla aguimp aguimp|||South Africa (North West and Free State westward along the Orange River to southernmost Namibia) and Lesotho|V
+Motacilla aguimp|Motacilla aguimp vidua|||southeastern Senegal and eastern Gambia eastward to southern Mali, southern Chad, eastern Sudan, Ethiopia, and southern Somalia, southward to Angola, northern and eastern Botswana, and eastern South Africa (southward to Eastern Cape); Nile Valley of southern Egypt and northern Sudan|V
+Motacilla capensis|Motacilla capensis capensis|||western and southern Namibia, South Africa, Zimbabwe, and western and southern Mozambique|V
+Motacilla clara|Motacilla clara torrentium|||eastern Uganda to Kenya, Rwanda, Angola, and South Africa|V
+Motacilla flava|Motacilla flava flava|||breeds southern Scandinavia to central Europe and Ural Mountains; winters to sub-Saharan Africa|V
+Motacilla flava|Motacilla flava thunbergi|||breeds Scandinavia to northwestern Siberia; winters to sub-Saharan Africa, and southern and southeastern Asia|V
+Muscicapa adusta|Muscicapa adusta adusta|||southern and eastern South Africa (southern Western Cape northward and eastward, inland from the range of fuscula, to Mpumalanga and eastern Limpopo) and western Eswatini; partially migratory, some nonbreeders to southern Mozambique|V
+Muscicapa adusta|Muscicapa adusta fuscula|||South Africa (coastal Eastern Cape and KwaZulu-Natal) and eastern Eswatini; partially migratory, some nonbreeders to southern Mozambique|V
+Muscicapa striata|Muscicapa striata striata|||Europe to northern Africa, Türkiye, and Siberia; winters to southern Africa|V
+Myrmecocichla arnotti|Myrmecocichla arnotti arnotti|||eastern Angola and southeastern Tanzania (east of the Eastern Arc Mountains) southward to northern and northeastern Botswana, northern and western Mozambique, and northeastern South Africa|V
+Myrmecocichla monticola|Myrmecocichla monticola monticola|||southern Namibia, South Africa (eastward to Limpopo and western KwaZulu-Natal), Lesotho, and western Eswatini|V
+Neafrapus boehmi|Neafrapus boehmi sheppardi|||southeastern Kenya to southern Tanzania, Mozambique, and northeastern South Africa|V
+Nectarinia famosa|Nectarinia famosa famosa|||mountains of eastern Zimbabwe, Lesotho, western Eswatini, and South Africa|V
+Neophedina cincta|Neophedina cincta cincta|||Zimbabwe and KwaZulu-Natal to Cape Province|V
+Neophedina cincta|Neophedina cincta xerica|||Kalahari of northern Botswana and Namibia to Angola and western Zambia|V
+Neotis denhami|Neotis denhami stanleyi|||Eswatini and South Africa|V
+Netta erythrophthalma|Netta erythrophthalma brunnea|||patchily distributed Sudan and Ethiopia southward to South Africa|V
+Nilaus afer|Nilaus afer brubru|||southern Angola to northern Cape Province|V
+Nilaus afer|Nilaus afer miombensis|||coastal KwaZulu-Natal and Mozambique (Sol do Save region)|V
+Nilaus afer|Nilaus afer solivagus|||local in KwaZulu-Natal, Eswatini, Zimbabwe, and far southern Mozambique|V
+Notopholia corusca|Notopholia corusca corusca|||coastal bush of southern Somalia to eastern Eswatini and Cape Province|V
+Numenius arquata|Numenius arquata orientalis|||breeds from central Siberia eastward to northeastern China (central Heilongjiang); winters along coasts of eastern and southern Africa, Madagascar, and eastward through southern Asia to eastern China and southern Japan, southward to Philippines and Greater Sundas|V
+Numenius arquata|Numenius arquata suschkini|||breeds in western Russia (lower Volga Valley and Urals eastward to southwestern Siberia) and northern Kazakhstan; winters along coasts of sub-Saharan Africa and southwestern Asia|V
+Numida meleagris|Numida meleagris coronatus|||eastern South Africa|V
+Nycticorax nycticorax|Nycticorax nycticorax nycticorax|||Eurasia southward to Indonesia, Africa and Madagascar|V
+Oena capensis|Oena capensis capensis|||sub-Saharan Africa, Socotra, and Arabia|V
+Oenanthe familiaris|Oenanthe familiaris actuosa|||Lesotho and southeastern South Africa (Eastern Cape to western KwaZulu-Natal)|V
+Oenanthe familiaris|Oenanthe familiaris familiaris|||southwestern South Africa|V
+Oenanthe familiaris|Oenanthe familiaris galtoni|||eastern Namibia to western Botswana and northwestern South Africa|V
+Oenanthe familiaris|Oenanthe familiaris hellmayri|||southeastern Botswana, Zimbabwe, and east-central South Africa (south to Free State)|V
+Oenanthe pileata|Oenanthe pileata pileata|||southern Namibia and South Africa|V
+Onychognathus morio|Onychognathus morio morio|||savanna of sub-Saharan Africa|V
+Oriolus auratus|Oriolus auratus notatus|||Angola to Tanzania, Mozambique, and northeastern South Africa|V
+Oriolus larvatus|Oriolus larvatus larvatus|||eastern South Africa, Mozambique, and southern Zimbabwe|V
+Ortygornis sephaena|Ortygornis sephaena sephaena|||eastern Zimbabwe to southeastern Botswana and northeastern South Africa|V
+Ortygospiza atricollis|Ortygospiza atricollis digressa|||eastern Zimbabwe, southern Mozambique, South Africa, Lesotho, and Eswatini|V
+Ortygospiza atricollis|Ortygospiza atricollis muelleri|||southern Kenya, Tanzania, Malawi, Zambia, and Angola, to Zambia, western Zimbabwe, and north-central South Africa|V
+Otus senegalensis|Otus senegalensis senegalensis|||widespread sub-Saharan Africa|V
+Pachycoccyx audeberti|Pachycoccyx audeberti validus|||eastern Democratic Republic of the Congo to southeastern Kenya, Tanzania, Mozambique, and northeastern South Africa|V
+Pandion haliaetus|Pandion haliaetus haliaetus|||breeds Palearctic; winters to South Africa, India, and Philippines|V
+Passer diffusus|Passer diffusus diffusus|||Angola to Namibia, southwestern Zambia, western Zimbabwe, and western South Africa|V
+Passer diffusus|Passer diffusus stygiceps|||southeastern Zambia, southwestern Malawi, and southern Mozambique to eastern South Africa|V
+Passer domesticus|Passer domesticus domesticus|||Europe eastward to Mongolia, south-central Siberia (mouth of the Amur River), and northeastern China, also locally also eastward in Sakhalin and Kamchatka; the species, probably mostly this subspecies, also is widely introduced around the world, including in sub-Saharan Africa, Australia, New Zealand, North America, South America, and elsewhere, primarily in populated areas|V
+Passer domesticus|Passer domesticus indicus|||southern Israel and most of the Arabian Peninsula eastward to southern Iran, India, Sri Lanka, and southeastern Asia eastward to Laos; also introduced in South Africa|V
+Passer melanurus|Passer melanurus damarensis|||southwestern Angola to Namibia, eastward to Zimbabwe and northern South Africa (Northern Cape, North West, and northern Limpopo)|V
+Passer melanurus|Passer melanurus melanurus|||southwestern South Africa (southern Northern Cape and Western Cape eastward to Free State)|V
+Passer melanurus|Passer melanurus vicinus|||eastern South Africa (southern Limpopo to eastern Free State, KwaZulu-Natal, and Eastern Cape) and Lesotho|V
+Passer motitensis|Passer motitensis motitensis|||Botswana and north-central South Africa (northern Northern Cape and North West)|V
+Passer motitensis|Passer motitensis subsolanus|||southern Zimbabwe, northwestern Eswatini, and northeastern South Africa (southward to northern Free State)|V
+Pelecanoides georgicus|Pelecanoides georgicus georgicus|||breeds in subantarctic circumpolar regions: South Georgia Island (Atlantic); Prince Edward, Marion, Crozet, Kerguelen, and Heard islands (Indian Ocean); and on Macquarie Island (Australia); ranges at sea in waters near breeding sites|V
+Phoeniculus purpureus|Phoeniculus purpureus marwitzi|||eastern Uganda and Kenya to central and eastern KwaZulu-Natal; 2 records Somalia|V
+Phoeniculus purpureus|Phoeniculus purpureus purpureus|||South Africa (eastern Western Cape to southern and central KwaZulu-Natal)|V
+Phragmacia substriata|Phragmacia substriata confinis|||southern Namibia and northwestern South Africa, along the lower Orange River in Northern Cape|V
+Phragmacia substriata|Phragmacia substriata substriata|||western and central South Africa (eastward to Free State and Eastern Cape)|V
+Phyllastrephus flavostriatus|Phyllastrephus flavostriatus flavostriatus|||eastern Zimbabwe and Mozambique (south of Zambezi River) to KwaZulu-Natal|V
+Phyllastrephus terrestris|Phyllastrephus terrestris intermedius|||southern Zimbabwe, southern Mozambique, and adjacent eastern South Africa|V
+Phyllastrephus terrestris|Phyllastrephus terrestris terrestris|||Eswatini and eastern and southern South Africa (from western KwaZulu-Natal southward along the coast to southwestern Western Cape)|V
+Phylloscopus ruficapilla|Phylloscopus ruficapilla ruficapilla|||eastern South Africa (eastern Limpopo southward to KwaZulu-Natal), western Eswatini, and eastern Lesotho|V
+Phylloscopus ruficapilla|Phylloscopus ruficapilla voelckeri|||southern South Africa (southern Western Cape eastward coastally to eastern Eastern Cape)|V
+Phylloscopus trochilus|Phylloscopus trochilus yakutensis|||breeds eastern Siberia (Taymyr Peninsula to Anadyr River); winters to southern Africa|V
+Pitta angolensis|Pitta angolensis longipennis|||intratropical migrant (southeastern Democratic Republic of the Congo to eastern South Africa)|V
+Platysteira peltata|Platysteira peltata peltata|||Zambia to Malawi, Mozambique, eastern Zimbabwe, and eastern South Africa|V
+Plectropterus gambensis|Plectropterus gambensis niger|||Namibia and Zimbabwe to Cape Province|V
+Plocepasser mahali|Plocepasser mahali mahali|||southern Namibia, southern Botswana, southern Zimbabwe, and South Africa|V
+Ploceus bicolor|Ploceus bicolor bicolor|||eastern Cape Province to KwaZulu-Natal|V
+Ploceus bicolor|Ploceus bicolor stictifrons|||southeastern Tanzania, southern Malawi, eastern Zimbabwe, Mozambique, and northeastern South Africa|V
+Ploceus cucullatus|Ploceus cucullatus spilonotus|||southeastern Botswana to southern Mozambique, South Africa, and Lesotho|V
+Ploceus intermedius|Ploceus intermedius cabanisii|||coastal Tanzania to KwaZulu-Natal, northern Namibia, and interior southern Angola|V
+Ploceus ocularis|Ploceus ocularis ocularis|||eastern South Africa, Eswatini, and Mozambique south of the Limpopo River|V
+Ploceus subaureus|Ploceus subaureus subaureus|||southern Mozambique to KwaZulu-Natal, and eastern Cape Province|V
+Ploceus xanthopterus|Ploceus xanthopterus marleyi|||far southern coastal Mozambique to KwaZulu-Natal|V
+Podica senegalensis|Podica senegalensis petersii|||Angola to southeastern Democratic Republic of the Congo, Zambia, Mozambique, and eastern South Africa|V
+Podiceps cristatus|Podiceps cristatus infuscatus|||montane lakes of Eritrea, Ethiopia and East Africa; also southern Africa|V
+Podiceps nigricollis|Podiceps nigricollis gurneyi|||patchy resident, Ethiopia to Tanzania and southern Africa|V
+Pogoniulus bilineatus|Pogoniulus bilineatus bilineatus|||eastern Zambia and southern Tanzania to Mozambique and eastern South Africa|V
+Pogoniulus chrysoconus|Pogoniulus chrysoconus extoni|||Angola to southern Democratic Republic of the Congo, Tanzania, Namibia, Botswana, and southern Mozambique|V
+Pogonocichla stellata|Pogonocichla stellata stellata|||southern and eastern South Africa (from southern Western Cape to Free State and KwaZulu-Natal)|V
+Pogonocichla stellata|Pogonocichla stellata transvaalensis|||eastern Zimbabwe, northeastern South Africa (Limpopo) and southern Mozambique|V
+Poicephalus cryptoxanthus|Poicephalus cryptoxanthus cryptoxanthus|||southeastern Zimbabwe and Mozambique (south of Save River) to northeastern South Africa|V
+Poicephalus fuscicollis|Poicephalus fuscicollis suahelicus|||central Angola; southeastern Democratic Republic of the Congo, Rwanda, and Tanzania southward to Zimbabwe, northern Mozambique, and far northeastern South Africa; populations along the lower Congo River may be intermediate between Brown-necked Parrot (Brown-necked) Poicephalus robustus fuscicollis and Brown-necked Parrot (Gray-headed) Poicephalus robustus suahelicus|V
+Poicephalus meyeri|Poicephalus meyeri transvaalensis|||southern Zambia to northern Mozambique, eastern Botswana, and northern South Africa|V
+Polihierax semitorquatus|Polihierax semitorquatus semitorquatus|||savanna of southern Angola to western South Africa|V
+Polyboroides typus|Polyboroides typus typus|||eastern Sudan to Eritrea, Angola, and South Africa|V
+Prinia flavicans|Prinia flavicans flavicans|||southern Namibia to central Botswana and north-central South Africa|V
+Prinia flavicans|Prinia flavicans nubilosa|||eastern and northeastern Botswana to southwestern Zambia, southwestern Zimbabwe, and northeastern South Africa|V
+Prinia maculosa|Prinia maculosa exultans|||eastern South Africa (Eastern Cape and western KwaZulu-Natal) and Lesotho|V
+Prinia maculosa|Prinia maculosa maculosa|||southern Namibia and western South Africa (eastward to southern Free State and Eastern Cape)|V
+Prinia maculosa|Prinia maculosa psammophila|||southwestern Namibia and northwestern South Africa (western Northern Cape)|V
+Prinia subflava|Prinia subflava pondoensis|||southern Mozambique to KwaZulu-Natal, eastern Eswatini, and eastern Cape Province|V
+Prionops plumatus|Prionops plumatus poliocephalus|||eastern Tanzania, Malawi, southern and eastern Zambia and Mozambique to eastern South Africa|V
+Prionops plumatus|Prionops plumatus talacoma|||central and southern Kenya and Uganda to Angola, northern Namibia, northern and eastern Botswana, Zimbabwe, and northeastern South Africa|V
+Prionops retzii|Prionops retzii retzii|||far southern Angola and southern Zambia to Namibia, Botswana, Zimbabwe, and northeastern South Africa|V
+Prionops retzii|Prionops retzii tricolor|||Tanzania to Malawi, Zambia, Mozambique, and eastern South Africa (southward to northern KwaZulu-Natal)|V
+Prodotiscus regulus|Prodotiscus regulus regulus|||east-central Sudan to southern Democratic Republic of the Congo, Angola, northeastern Namibia, and eastern South Africa|V
+Promerops gurneyi|Promerops gurneyi ardens|||eastern Zimbabwe to west-central Mozambique north of Limpopo River|V
+Promerops gurneyi|Promerops gurneyi gurneyi|||northern and eastern South Africa (Limpopo southward along the Drakensberg escarpment to Eastern Cape)|V
+Psalidoprocne pristoptera|Psalidoprocne pristoptera holomelas|||southern Zimbabwe and southern Mozambique southward through eastern South Africa to the Cape region; some northward migration|V
+Pseudhirundo griseopyga|Pseudhirundo griseopyga griseopyga|||southern Ethiopia and Sudan to Kenya, Uganda, Cameroon, and northern Southern Africa|V
+Pternistis afer|Pternistis afer castaneiventer|||South Africa (southern and eastern Cape Province)|V
+Pterocles bicinctus|Pterocles bicinctus bicinctus|||Namibia, Botswana and northwestern Cape Province|V
+Pterocles bicinctus|Pterocles bicinctus multicolor|||Zambia and Malawi southward to Mozambique, Zimbabwe, and northeastern South Africa|V
+Pterocles gutturalis|Pterocles gutturalis gutturalis|||southern Zambia and Botswana to north-central South Africa|V
+Ptyonoprogne fuligula|Ptyonoprogne fuligula fuligula|||southern Namibia, Botswana, and western South Africa|V
+Ptyonoprogne fuligula|Ptyonoprogne fuligula pretoriae|||southwestern Zimbabwe and southern Mozambique to eastern South Africa|V
+Pycnonotus nigricans|Pycnonotus nigricans nigricans|||southwestern Angola to Namibia, Botswana, and northern South Africa|V
+Pycnonotus nigricans|Pycnonotus nigricans superior|||east-central South Africa and Lesotho|V
+Pygoscelis papua|Pygoscelis papua taeniata|||subantarctic waters, breeding on southern Indian Ocean islands (Prince Edward, Marion, Crozet, Heard), Macquarie Island (southeast of Australia); population on Kerguelen Island tentatively placed here, but represent a distinct taxon|V
+Pytilia melba|Pytilia melba melba|||Congo and Democratic Republic of the Congo to southwestern Tanzania, western Malawi, and South Africa|V
+Quelea quelea|Quelea quelea lathamii|||South Africa|V
+Rhinopomastus cyanomelas|Rhinopomastus cyanomelas cyanomelas|||Angola and Namibia eastward to northeastern South Africa|V
+Rhinopomastus cyanomelas|Rhinopomastus cyanomelas schalowi|||western Uganda eastward to southern Somalia, southward to eastern South Africa (western KwaZulu-Natal)|V
+Rhinoptilus cinctus|Rhinoptilus cinctus seebohmi|||southern Angola and northern Namibia to Zimbabwe and northern South Africa|V
+Riparia paludicola|Riparia paludicola paludicola|||Angola to Zambia, southern Tanzania, and South Africa|V
+Sarothrura affinis|Sarothrura affinis affinis|||South Africa|V
+Sarothrura elegans|Sarothrura elegans elegans|||southern Ethiopia, far southern South Sudan, and western Kenya southward to southern South Africa|V
+Sarothrura rufa|Sarothrura rufa rufa|||central Kenya to southern Democratic Republic of the Congo, Angola, and South Africa|V
+Saxicola torquatus|Saxicola torquatus clanceyi|||coastal western Namibia to northwestern Cape Province|V
+Saxicola torquatus|Saxicola torquatus oreobates|||highlands of Lesotho; winters to eastern Zimbabwe and southern Mozambique|V
+Saxicola torquatus|Saxicola torquatus stonei|||southern Democratic Republic of the Congo and western Tanzania to southern and eastern Angola, northeastern Namibia, Zambia, central Zimbabwe, eastern and northern Botswana, and northern South Africa|V
+Saxicola torquatus|Saxicola torquatus torquatus|||South Africa (Western Cape to Limpopo) and western Eswatini|V
+Scleroptila gutturalis|Scleroptila gutturalis jugularis|||Kalahari Desert of northern Namibia to southwestern Angola|V
+Scleroptila gutturalis|Scleroptila gutturalis levalliantoides|||eastern Namibia and southern Botswana to central South Africa|V
+Scleroptila levaillantii|Scleroptila levaillantii levaillantii|||eastern South Africa, Eswatini, and Lesotho|V
+Scleroptila shelleyi|Scleroptila shelleyi shelleyi|||southern Uganda and central Tanzania to western Mozambique and northeastern South Africa|V
+Scopus umbretta|Scopus umbretta umbretta|||tropical Africa, Madagascar, and southwestern Arabia|V
+Serinus alario|Serinus alario alario|||South Africa and Lesotho|V
+Serinus alario|Serinus alario leucolaemus|||Namibia and northwestern South Africa|V
+Serinus canicollis|Serinus canicollis canicollis|||southern South Africa (Western Cape eastward to western Free State and northeastern Eastern Cape)|V
+Serinus canicollis|Serinus canicollis thompsonae|||northern and eastern South Africa (southward to eastern Free State and southern KwaZulu-Natal), Lesotho, and western Eswatini|V
+Sigelus silens|Sigelus silens lawsoni|||southern Botswana and northern South Africa|V
+Sigelus silens|Sigelus silens silens|||central and southern South Africa, Eswatini, and Lesotho|V
+Smithornis capensis|Smithornis capensis capensis|||eastern South Africa (coastal KwaZulu-Natal and northeastern Eastern Cape)|V
+Smithornis capensis|Smithornis capensis cryptoleucus|||southeastern Tanzania and southern Malawi to eastern Zimbabwe, Mozambique, northeastern South Africa, and Eswatini|V
+Smutsornis africanus|Smutsornis africanus africanus|||Namibia (except northwest), western and southern Botswana, and northwestern South Africa (northern Northern Cape)|V
+Smutsornis africanus|Smutsornis africanus granti|||western Cape Province and Karoo of South Africa|V
+Spermestes cucullata|Spermestes cucullata scutata|||Ethiopia and adjacent southeastern Sudan and eastern South Sudan to Angola, northern and eastern Botswana, and eastern South Africa; Comoros|V
+Sphenoeacus afer|Sphenoeacus afer afer|||southwestern South Africa (Western Cape and southwestern Eastern Cape, eastward to about the Gamtoos River)|V
+Sphenoeacus afer|Sphenoeacus afer intermedius|||eastern South Africa (far southern KwaZulu-Natal and eastern and southern Eastern Cape), and probably southern Lesotho|V
+Sphenoeacus afer|Sphenoeacus afer natalensis|||northeastern South Africa (North West to northern and eastern Free State and KwaZulu-Natal), western Eswatini, and northern Lesotho|V
+Spilopelia senegalensis|Spilopelia senegalensis senegalensis|||sub-Saharan Africa, western Arabian Peninsula, and Socotra|V
+Spizocorys conirostris|Spizocorys conirostris barlowi|||southern Namibia to southern Botswana and northwestern Cape Province|V
+Spizocorys conirostris|Spizocorys conirostris conirostris|||South Africa and northwestern Lesotho|V
+Sporopipes squamifrons|Sporopipes squamifrons fuligescens|||Botswana, Zimbabwe, and northeastern South Africa|V
+Sporopipes squamifrons|Sporopipes squamifrons squamifrons|||southwestern Angola to northwestern South Africa|V
+Stactolaema leucotis|Stactolaema leucotis leucotis|||Malawi and Mozambique southward to Eswatini and KwaZulu-Natal|V
+Stenostira scita|Stenostira scita rudebecki|||breeds Lesotho; winters in northeastern South Africa|V
+Stenostira scita|Stenostira scita saturatior|||breeds south-central South Africa; winters to Free State (South Africa)|V
+Stenostira scita|Stenostira scita scita|||breeds southwestern South Africa; winters northward to southern Namibia|V
+Stercorarius antarcticus|Stercorarius antarcticus lonnbergi|||subantarctic and Antarctic islands of Indian and Pacific oceans, including Cape Horn, Antarctic Peninsula, South Georgia, South Shetlands, and New Zealand region; wanders to waters off southern Africa and Malagasy region|V
+Stercorarius longicaudus|Stercorarius longicaudus longicaudus|||breeds tundra of northern Scandinavia (including Svalbard) and northern Russia eastward to Lena River (east-central Siberia); winters to southern South America and South Africa|V
+Stercorarius longicaudus|Stercorarius longicaudus pallescens|||breeds tundra from Lena River (east-central Siberia) eastward to northeastern Siberia including Kamchatka, and Alaska through high Arctic Canada to Ellesmere and Baffin islands and Greenland; winters to southern South America and South Africa|V
+Sterna dougallii|Sterna dougallii dougallii|||breeds patchily, islands and coasts of Azores, British Isles, and western France, Somalia to southern Africa, also coastal southeastern Canada and northeastern USA, Florida Keys, Belize cays, islands off n Honduras, West Indies and islands north of Venezuela|V
+Sterna virgata|Sterna virgata mercuri|||Prince Edward, Marion, and Crozet islands (southern Indian Ocean); largely sedentary|V
+Sterna vittata|Sterna vittata vittata|||breeds Prince Edward, Marion, Crozet, Kerguelen, and Heard islands (southern Indian Ocean)|V
+Streptopelia capicola|Streptopelia capicola capicola|||western Cape Province|V
+Streptopelia capicola|Streptopelia capicola tropica|||central Kenya to Angola, Zimbabwe, South Africa, and Zanzibar|V
+Streptopelia decipiens|Streptopelia decipiens ambigua|||eastern Angola to southeastern Democratic Republic of the Congo, Zambia, Malawi, and the Limpopo Valley|V
+Strix woodfordii|Strix woodfordii woodfordii|||southern Angola to southern Democratic Republic of the Congo, southwestern Tanzania, Botswana, and South Africa|V
+Struthio camelus|Struthio camelus australis|||southern Africa|V
+Sylvia atricapilla|Sylvia atricapilla atricapilla|||breeds Europe to western Siberia and northwestern Africa; winters to southern Africa|V
+Sylvia borin|Sylvia borin borin|||breeds British Isles to Scandinavia, southern Urals, and Caucasus; winters to southern Africa|V
+Sylvia borin|Sylvia borin woodwardi|||breeds northern European Russia and western Siberia; winters to southern Africa|V
+Sylvietta rufescens|Sylvietta rufescens diverga|||central South Africa|V
+Sylvietta rufescens|Sylvietta rufescens pallida|||southeastern Zambia, southern Malawi, eastern Zimbabwe, Mozambique, and northeastern South Africa|V
+Sylvietta rufescens|Sylvietta rufescens resurga|||eastern South Africa (KwaZulu-Natal)|V
+Sylvietta rufescens|Sylvietta rufescens rufescens|||southern Botswana to north-central South Africa|V
+Tachybaptus ruficollis|Tachybaptus ruficollis capensis|||Africa, primarily south of the Sahara but breeding north to Egypt in the east; also the Comoros and Madagascar|V
+Tachymarptis melba|Tachymarptis melba africanus|||Ethiopia to Cape Province and southwestern Angola|V
+Tachymarptis melba|Tachymarptis melba marjoriae|||north-central Namibia to northwestern Cape Province|V
+Tachyspiza badia|Tachyspiza badia polyzonoides|||southern Democratic Republic of the Congo and southern Tanzania to northern South Africa|V
+Tachyspiza minulla|Tachyspiza minulla minulla|||Ethiopia southward to Angola and South Africa|V
+Tauraco corythaix|Tauraco corythaix corythaix|||southern Eswatini and southeastern South Africa (KwaZulu-Natal southward to eastern Western Cape)|V
+Tauraco corythaix|Tauraco corythaix phoebus|||northeastern South Africa (Limpopo and Mpumalanga) and northwestern Eswatini|V
+Tauraco livingstonii|Tauraco livingstonii reichenowi|||Tanzania to Mozambique and eastern South Africa|V
+Tchagra australis|Tchagra australis australis|||southeastern Zimbabwe, northeastern South Africa (southward to northern KwaZulu-Natal), eastern Eswatini, and southern Mozambique|V
+Tchagra australis|Tchagra australis damarensis|||Namibia to far southwestern Angola, Botswana, and northern South Africa|V
+Tchagra senegalus|Tchagra senegalus kalahari|||southern Angola, northern Namibia, southwestern Zambia, and northwestern Zimbabwe to northern South Africa|V
+Tchagra senegalus|Tchagra senegalus orientalis|||southern Somalia southward through coastal Kenya and eastern Tanzania to central and eastern Zimbabwe, Mozambique, eastern South Africa (south to Eastern Cape), and Eswatini|V
+Tchagra tchagra|Tchagra tchagra caffrariae|||southeastern South Africa (eastern Eastern Cape, from Great Fish River to the KwaZulu-Natal border)|V
+Tchagra tchagra|Tchagra tchagra natalensis|||northeastern South Africa (eastern Mpumalanga and KwaZulu-Natal) and western Eswatini|V
+Tchagra tchagra|Tchagra tchagra tchagra|||southern South Africa (southern Western Cape and southwestern Eastern Cape)|V
+Telophorus viridis|Telophorus viridis quadricolor|||eastern South Africa (Limpopo to northeastern Eastern Cape) and Eswatini|V
+Telophorus zeylonus|Telophorus zeylonus thermophilus|||Namibia, southern Botswana, and western and northern South Africa (east to western Free State and Limpopo)|V
+Telophorus zeylonus|Telophorus zeylonus zeylonus|||eastern and southern South Africa (southeastern Western Cape to central and eastern Free State and KwaZulu-Natal), Lesotho, and Eswatini|V
+Terpsiphone viridis|Terpsiphone viridis granti|||KwaZulu-Natal to southwestern Cape Province; winters to southern Tanzania|V
+Terpsiphone viridis|Terpsiphone viridis plumbeiceps|||southern Angola to western Democratic Republic of the Congo, southwestern Tanzania, and northeastern South Africa|V
+Thalassarche cauta|Thalassarche cauta cauta|||breeds Albatross, Mewstone, and Pedra Branca islands (off Tasmania); ranges westward to southern Africa|V
+Thalasseus bengalensis|Thalasseus bengalensis bengalensis|||breeds Red Sea and Persian Gulf eastward to Sind (southern Pakistan) and (perhaps) Lakshadweep and Maldives (Indian Ocean) and Odisha (Bay of Bengal); winters to coastal southern Africa, Seychelles, Malagasy region, and Sri Lanka|V
+Thalasseus bergii|Thalasseus bergii bergii|||coastal southern Africa (Namibia to Mozambique)|V
+Thalassornis leuconotus|Thalassornis leuconotus leuconotus|||local in sub-Saharan Africa|V
+Thamnolaea cinnamomeiventris|Thamnolaea cinnamomeiventris autochthones|||northeastern South Africa (southward to northern KwaZulu-Natal), Eswatini, and southern Mozambique|V
+Thamnolaea cinnamomeiventris|Thamnolaea cinnamomeiventris cinnamomeiventris|||central South Africa|V
+Thinornis tricollaris|Thinornis tricollaris tricollaris|||northern Nigeria and northern Cameroon in the west and Egypt (recently colonized) and Eritrea in the east through southern South Africa|V
+Tockus leucomelas|Tockus leucomelas leucomelas|||northern and central Namibia eastward to southern Malawi, western Mozambique, and northern and eastern South Africa|V
+Torgos tracheliotos|Torgos tracheliotos tracheliotos|||southern Mauritania eastward to southeastern Egypt and Somalia, southward to Namibia, northern South Africa, and Swaziland; extirpated in northwestern Africa (southwestern Morocco and Western Sahara)|V
+Trachyphonus vaillantii|Trachyphonus vaillantii vaillantii|||southern Angola and northeastern Namibia to Botswana, Mozambique, and southeastern Africa|V
+Treron calvus|Treron calvus delalandii|||coast from southeastern Tanzania southward to South Africa (Eastern Cape Province)|V
+Tricholaema leucomelas|Tricholaema leucomelas affinis|||eastern Zimbabwe and southwestern Mozambique to eastern Cape Province and northern KwaZulu-Natal|V
+Tricholaema leucomelas|Tricholaema leucomelas centralis|||Angola, far southwestern Zambia, and western Zimbabwe to northern Cape Province|V
+Tricholaema leucomelas|Tricholaema leucomelas leucomelas|||South Africa (central, southern, and southwestern Cape Province)|V
+Trochocercus cyanomelas|Trochocercus cyanomelas cyanomelas|||coastal southern South Africa (west to Western Cape)|V
+Trochocercus cyanomelas|Trochocercus cyanomelas megalolophus|||Malawi and northern Mozambique to Zimbabwe and northeastern South Africa (eastern KwaZulu-Natal)|V
+Trochocercus cyanomelas|Trochocercus cyanomelas segregus|||northeastern South Africa (eastern North West to western KwaZulu-Natal)|V
+Turdoides jardineii|Turdoides jardineii jardineii|||northern and eastern southern Africa, southern Mozambique, Zimbabwe, and central and northwestern Zambia|V
+Turdus libonyana|Turdus libonyana libonyana|||eastern Botswana to Mozambique, northeastern South Africa, and Eswatini|V
+Turdus libonyana|Turdus libonyana peripheris|||eastern South Africa (KwaZulu-Natal), southeastern Eswatini, and southern Mozambique|V
+Turdus litsitsirupa|Turdus litsitsirupa litsitsirupa|||central Namibia to Botswana, Zimbabwe, Mozambique, and South Africa|V
+Turdus olivaceus|Turdus olivaceus culminans|||eastern South Africa (western KwaZulu-Natal)|V
+Turdus olivaceus|Turdus olivaceus olivaceus|||southwestern South Africa (Western Cape)|V
+Turdus olivaceus|Turdus olivaceus pondoensis|||southeastern South Africa (eastern KwaZulu-Natal and Eastern Cape)|V
+Turdus olivaceus|Turdus olivaceus transvaalensis|||northeastern South Africa and western Eswatini|V
+Turnix sylvaticus|Turnix sylvaticus lepurana|||sub-Saharan Africa and far southern Arabian Peninsula|V
+Tychaedon coryphoeus|Tychaedon coryphoeus abboti|||southern Namibia and northwestern South Africa|V
+Tychaedon coryphoeus|Tychaedon coryphoeus cinerea|||coastal western South Africa|V
+Tychaedon coryphoeus|Tychaedon coryphoeus coryphoeus|||Namibia, western South Africa (eastward to Free State), and Lesotho|V
+Tychaedon quadrivirgata|Tychaedon quadrivirgata quadrivirgata|||southern Somalia to Kenya, Tanzania, Botswana, Zambia, and northeastern southern Africa|V
+Tychaedon signata|Tychaedon signata signata|||South Africa (Limpopo southward to southern KwaZulu-Natal and westward along the coast of Eastern Cape)|V
+Tychaedon signata|Tychaedon signata tongensis|||far southern Mozambique, eastern Eswatini, and northeastern South Africa (southward to northern KwaZulu-Natal)|V
+Tyto alba|Tyto alba poensis|||Africa south of the Sahara, including Bioko Island (Gulf of Guinea)|V
+Uraeginthus angolensis|Uraeginthus angolensis niassensis|||eastern Tanzania southward to central, eastern Zambia, Malawi, Mozambique, southern Zimbabwe, and eastern South Africa|V
+Urocolius indicus|Urocolius indicus indicus|||South Africa (southern Cape Province eastward to Great Kei River)|V
+Urocolius indicus|Urocolius indicus transvaalensis|||southern Mozambique to Zimbabwe, southwestern Zambia, and northern Cape Province|V
+Urolestes melanoleucus|Urolestes melanoleucus expressus|||southeastern Zimbabwe to northeastern South Africa (Mpumalanga and northeastern KwaZulu-Natal), eastern Eswatini, and southern Mozambique|V
+Urolestes melanoleucus|Urolestes melanoleucus melanoleucus|||Africa south of the Zambezi River to eastern Angola and north-central South Africa|V
+Vanellus coronatus|Vanellus coronatus coronatus|||arid brush and desert of Ethiopia to South Africa|V
+Vanellus crassirostris|Vanellus crassirostris leucopterus|||Democratic Republic of the Congo to Tanzania, Angola, northern Botswana, and northeastern South Africa|V
+Vanellus melanopterus|Vanellus melanopterus minor|||southwestern Kenya and northwestern Tanzania, eastern and southern South Africa (Limpopo southward to western KwaZulu-Natal, Free State, Eastern Cape, and eastern Western Cape); winters on coastal plain north to southern Mozambique|V
+Vanellus senegallus|Vanellus senegallus lateralis|||southern Congo and Angola to Mozambique and northeastern South Africa|V
+Vidua chalybeata|Vidua chalybeata amauropteryx|||coastal eastern Africa from southern Somalia to South Africa|V
+Vidua funerea|Vidua funerea funerea|||South Africa, Eswatini, and Mozambique south of the Limpopo River|V
+Zapornia pusilla|Zapornia pusilla intermedia|||breeds Europe eastward to Asia Minor, and southward locally in northern, eastern, and southern Africa and Madagascar; European birds winter to southern Africa|V
+Zosterops virens|Zosterops virens capensis|||southwestern South Africa (eastward to western Eastern Cape), Lesotho, and western KwaZulu-Natal|V
+Zosterops virens|Zosterops virens virens|||eastern and southeastern Botswana, southwestern Mozambique, eastern South Africa (southward to eastern Eastern Cape), and Eswatini|V

@@ -1,0 +1,5 @@
+# Subspecies shown on the trees: Species|full name|common name|status|where it lives, or a note|source
+# S SANBI National Biodiversity Assessment 2025 list; V AviList 2025 (range as given there, for the whole subspecies)
+# A African Snakebite Institute checklists 2025; E Endangered Wildlife Trust, Mammal Red List 2025
+# Coverage is not complete. A subspecies is added only when a source places it in South Africa.
+Protopterus annectens|Protopterus annectens brieni||LC||S

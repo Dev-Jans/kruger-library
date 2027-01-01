@@ -1,0 +1,373 @@
+# Common names for South African species whose national list gives only a scientific name.
+# One per line: Scientific name|Common name|source
+# A African Snakebite Institute checklists (Marais; reptiles 30 June 2025, frogs 26 May 2025)
+# B SANBI Biodiversity Series 16, butterflies (2010)
+# N iNaturalist (names entered by its community, read 2027-01-01)
+# G GBIF and UniProt names, by way of the npm package all-the-species (CC BY 4.0)
+Acontias albigularis|White-throated Legless Skink|A
+Acontias breviceps|Short-headed Legless Skink|A
+Acontias cregoi|Cregoi's Legless Skink|A
+Acontias fitzsimonsi|FitzSimons' Blind Legless Skink|A
+Acontias gariepensis|Mier Kalahari Legless Skink|A
+Acontias gracilicauda|Thin-tailed Legless Skink|A
+Acontias grayi|Gray's Dwarf Legless Skink|A
+Acontias kgalagadi|Kgalagadi Legless Skink|A
+Acontias lineatus|Striped Dwarf Legless Skink|A
+Acontias lineicauda|Algoa Legless Skink|A
+Acontias litoralis|Coastal Dwarf Legless Skink|A
+Acontias meleagris|Cape Legless Skink|A
+Acontias namaquensis|Namaqualand Legless Skink|A
+Acontias occidentalis|Savanna Legless Skink|A
+Acontias orientalis|Eastern Cape Legless Skink|A
+Acontias parietalis|Maputaland Blind Legless Skink|A
+Acontias plumbeus|Giant Legless Skink|A
+Acontias richardi|Richard's Legless Skink|A
+Acontias rieppeli|Woodbush Legless Skink|A
+Acontias tristis|Namaqualand Dwarf Legless Skink|A
+Acontias wakkerstroomensis|Wakkerstroom Legless Skink|A
+Afroedura amatolica|Amatola Flat Gecko|A
+Afroedura broadleyi|Broadley's Flat Gecko|A
+Afroedura granitica|Lillie Flat Gecko|A
+Afroedura haackei|Haacke's Flat Gecko|A
+Afroedura halli|Hall's Flat Gecko|A
+Afroedura hawequensis|Hawequa Flat Gecko|A
+Afroedura karroica|Karoo Flat Gecko|A
+Afroedura langi|Lang's Flat Gecko|A
+Afroedura leoloensis|Sekhukhuneland Flat Gecko|A
+Afroedura maripi|Mariepskop Flat Gecko|A
+Afroedura marleyi|Marley's Flat Gecko|A
+Afroedura multiporis|Woodbush Flat Gecko|A
+Afroedura namaquensis|Namaqua Flat Gecko|A
+Afroedura nivaria|Drakensberg Flat Gecko|A
+Afroedura pienaari|Pienaar's Flat Gecko|A
+Afroedura pondolia|Pondo Flat Gecko|A
+Afroedura pongola|Pongola Flat Gecko|A
+Afroedura rondavelica|Blyde River Flat Gecko|A
+Afroedura rupestris|Abel Erasmus Flat Gecko|A
+Afroedura tembulica|Tembu Flat Gecko|A
+Afroedura transvaalica|Limpopo Flat Gecko|A
+Afroedura waterbergensis|Waterberg Flat Gecko|A
+Afrogecko porphyreus|Marbled Leaf-toed Gecko|A
+Afrotyphlops bibronii|Bibron's Blind Snake|A
+Afrotyphlops fornasinii|Fornasini's Blind Snake|A
+Afrotyphlops mucruso|Zambezi Blind Snake|G
+Afrotyphlops schlegelii|Schlegel's Blind Snake|A
+Agama aculeata|Common Ground Agama|A
+Agama anchietae|Anchieta's Agama|A
+Agama armata|Peters' Ground Agama|A
+Agama atra|Southern Rock Agama|A
+Agama hispida|Southern Spiny Ground Agama|A
+Amblyodipsas concolor|Natal Purple-glossed Snake|A
+Amblyodipsas microphthalma|Eastern Purple-glossed Snake|A
+Amblyodipsas ventrimaculata|Kalahari Purple-glossed Snake|A
+Amplorhinus multimaculatus|Many-spotted Reed Snake|A
+Aparallactus capensis|Black-headed Centipede-eater|A
+Aparallactus lunulatus|Reticulated Centipede-eater|A
+Aspidelaps lubricus|Cape Coral Snake|A
+Aspidelaps scutatus|Speckled Shield-nose Snake|A
+Atractaspis duerdeni|Beaked Stiletto Snake|A
+Australolacerta australis|Southern Rock Lizard|A
+Bitis albanica|Albany Adder|A
+Bitis armata|Southern Adder|A
+Bitis atropos|Berg Adder|A
+Bitis caudalis|Horned Adder|A
+Bitis cornuta|Many-horned Adder|A
+Bitis gabonica|Gaboon Adder|A
+Bitis inornata|Plain Mountain Adder|A
+Bitis rubida|Red Adder|A
+Bitis schneideri|Namaqua Dwarf Adder|A
+Bitis xeropaga|Desert Mountain Adder|A
+Boaedon mentalis|Bug-eyed House Snake|A
+Bradypodion atromontanum|Swartberg Dwarf Chameleon|A
+Bradypodion barbatulum|Beardless Dwarf Chameleon|A
+Bradypodion baviaanense|Baviaans Dwarf Chameleon|A
+Bradypodion caeruleogula|uMlalazi Dwarf Chameleon|A
+Bradypodion caffrum|Pondo Dwarf Chameleon|A
+Bradypodion damaranum|Knysna Dwarf Chameleon|A
+Bradypodion dracomontanum|Drakensberg Dwarf Chameleon|A
+Bradypodion gutturale|Little Karoo Dwarf Chameleon|A
+Bradypodion kentanicum|Kentani Dwarf Chameleon|A
+Bradypodion melanocephalum|KwaZulu Dwarf Chameleon|A
+Bradypodion nemorale|Qudeni Dwarf Chameleon|A
+Bradypodion ngomeense|Ngome Dwarf Chameleon|A
+Bradypodion occidentale|Western Dwarf Chameleon|A
+Bradypodion pumilum|Cape Dwarf Chameleon|A
+Bradypodion setaroi|Setaro's Dwarf Chameleon|A
+Bradypodion taeniabronchum|Elandsberg Dwarf Chameleon|A
+Bradypodion thamnobates|Natal Midlands Dwarf Chameleon|A
+Bradypodion transvaalense|Wolkberg Dwarf Chameleon|A
+Bradypodion ventrale|Eastern Cape Dwarf Chameleon|A
+Bradypodion venustum|Grootvadersbosch Dwarf Chameleon|A
+Caretta caretta|Loggerhead Turtle|A
+Chamaeleo namaquensis|Namaqua Chameleon|A
+Chamaesaura aenea|Coppery Snake Lizard|A
+Chamaesaura anguina|Cape Snake Lizard|A
+Chamaesaura macrolepis|Large-scaled Grass Lizard|A
+Chelonia mydas|Green Turtle|A
+Chersina angulata|Angulate Tortoise|A
+Chersobius boulengeri|Karoo Padloper|A
+Chersobius signatus|Speckled Padloper|A
+Chirindia langi|Lang's Worm Lizard|A
+Chondrodactylus angulifer|Giant Ground Gecko|A
+Chondrodactylus bibronii|Bibron's Giant Gecko|A
+Chondrodactylus laevigatus|Button-scaled Gecko|A
+Chondrodactylus turneri|Turner's Giant Gecko|A
+Cordylosaurus subtessellatus|Dwarf Plated Lizard|A
+Cordylus cordylus|Cape Girdled Lizard|A
+Cordylus imkeae|Rooiberg Girdled Lizard|A
+Cordylus jonesii|Jones' Girdled Lizard|A
+Cordylus macropholis|Large-scaled Girdled Lizard|A
+Cordylus mclachlani|McLachlan's Girdled Lizard|A
+Cordylus minor|Dwarf Girdled Lizard|A
+Cordylus niger|Black Girdled Lizard|A
+Cordylus oelofseni|Oelofsen's Girdled Lizard|A
+Cordylus vittifer|Common Girdled Lizard|A
+Cryptactites peringueyi|Saltmarsh Gecko|A
+Cryptoblepharus africanus|African Coral Rag Skink|A
+Dalophia pistillum|Pestle-tailed Worm Lizard|A
+Dasypeltis inornata|Brown Egg-eater|A
+Dasypeltis medici|East African Egg-eater|A
+Dendroaspis angusticeps|Green Mamba|A
+Dermochelys coriacea|Leatherback Turtle|A
+Dipsina multimaculata|Dwarf Beaked Snake|A
+Duberria lutrix|Common Slug-eater|A
+Duberria variegata|Variegated Slug-eater|A
+Elapsoidea boulengeri|Boulenger's Garter Snake|A
+Elapsoidea sundevallii|Sundevall's Garter Snake|A
+Eretmochelys imbricata|Hawksbill Turtle|A
+Gerrhosaurus auritus|Kalahari Plated Lizard|A
+Gerrhosaurus flavigularis|Yellow-throated Plated Lizard|A
+Gerrhosaurus typicus|Karoo Plated Lizard|A
+Goggia braacki|Braack's Pygmy Gecko|A
+Goggia essexi|Essex's Pygmy Gecko|A
+Goggia gemmula|Richtersveld Pygmy Gecko|A
+Goggia hewitti|Hewitt's Pygmy Gecko|A
+Goggia hexapora|Cederberg Pygmy Gecko|A
+Goggia incognita|Southern Striped Pygmy Gecko|A
+Goggia lineata|Northern Striped Pygmy Gecko|A
+Goggia matzikamaensis|Kliprand Pygmy Gecko|A
+Goggia microlepidota|Small-scaled Gecko|A
+Goggia rupicola|Namaqua Pygmy Gecko|A
+Heliobolus lugubris|Bushveld Lizard|A
+Hemachatus haemachatus|Southern Rinkhals|A
+Hemicordylus capensis|Graceful Crag Lizard|A
+Hemicordylus nebulosus|Dwarf Crag Lizard|A
+Hemidactylus mabouia|Common Tropical House Gecko|A
+Hemirhagerrhis nototaenia|Eastern Bark Snake|A
+Homopholis arnoldi|Arnold's Velvet Gecko|A
+Homopholis mulleri|Muller's Velvet Gecko|A
+Homopus areolatus|Parrot-beaked Tortoise|A
+Homopus femoralis|Greater Padloper|A
+Homoroselaps dorsalis|Striped Harlequin Snake|A
+Homoroselaps lacteus|Spotted Harlequin Snake|A
+Hydrophis platurus|Yellow-bellied Sea Snake|A
+Ichnotropis capensis|Ornate Rough-scaled Lizard|A
+Inyoka swazicus|Swazi Rock Snake|A
+Karusasaurus polyzonus|Karoo Girdled Lizard|A
+Kinixys lobatsiana|Lobatse Hinged Tortoise|A
+Kinixys natalensis|Natal Hinged Tortoise|A
+Kinixys zombensis|Eastern Hinged Tortoise|A
+Lamprophis aurora|Aurora House Snake|A
+Lamprophis fiskii|Fisk's House Snake|A
+Lamprophis fuscus|Yellow-bellied Snake|A
+Lamprophis guttatus|Spotted Rock Snake|A
+Lepidochelys olivacea|Olive Ridley Turtle|A
+Leptotyphlops conjunctus|Eastern Cape Thread Snake|A
+Leptotyphlops distanti|Distant's Thread Snake|A
+Leptotyphlops incognitus|Incognito Thread Snake|A
+Leptotyphlops jacobseni|Jacobsen's Thread Snake|A
+Leptotyphlops nigricans|Black Thread Snake|A
+Leptotyphlops sylvicolus|Forest Thread Snake|A
+Limaformosa capensis|Common File Snake|A
+Lycodonomorphus inornatus|Olive Snake|A
+Lycodonomorphus laevissimus|Dusky-bellied Water Snake|A
+Lycodonomorphus obscuriventris|Floodplain Water Snake|A
+Lycodonomorphus rufulus|Brown Water Snake|A
+Lycophidion capense|Common Wolf Snake|A
+Lycophidion pygmaeum|Pygmy Wolf Snake|A
+Lycophidion variegatum|Variegated Wolf Snake|A
+Lygodactylus bradfieldi|Bradfield's Dwarf Gecko|A
+Lygodactylus capensis|Common Dwarf Gecko|A
+Lygodactylus graniticolus|Granite Dwarf Gecko|A
+Lygodactylus incognitus|Cryptic Dwarf Gecko|A
+Lygodactylus methueni|Methuen's Dwarf Gecko|A
+Lygodactylus montiscaeruli|Makgabeng Dwarf Gecko|A
+Lygodactylus nigropunctatus|Black-spotted Dwarf Gecko|A
+Lygodactylus ocellatus|Spotted Dwarf Gecko|A
+Lygodactylus soutpansbergensis|Soutpansberg Dwarf Gecko|A
+Lygodactylus stevensoni|Stevenson's Dwarf Gecko|A
+Lygodactylus waterbergensis|Waterberg Dwarf Gecko|A
+Macrelaps microlepidotus|Natal Black Snake|A
+Meizodon semiornatus|Semiornate Snake|A
+Meroles ctenodactylus|Giant Desert Lizard|A
+Meroles cuneirostris|Wedge-snouted Desert Lizard|A
+Meroles knoxii|Knox's Desert Lizard|A
+Meroles squamulosus|Common Rough-scaled Lizard|A
+Meroles suborbitalis|Spotted Desert Lizard|A
+Monopeltis capensis|Southern Worm Lizard|A
+Monopeltis decosteri|De Coster's Worm Lizard|A
+Monopeltis infuscata|Dusky Worm Lizard|A
+Monopeltis leonhardi|Kalahari Worm Lizard|A
+Monopeltis mauricei|Maurice's Worm Lizard|A
+Monopeltis sphenorhynchus|Slender Worm Lizard|A
+Montaspis gilvomaculata|Cream-spotted Mountain Snake|A
+Myriopholis longicauda|Long-tailed Thread Snake|A
+Naja nigricincta|Black Spitting Cobra|A
+Naja nivea|Cape Cobra|A
+Naja subfulva|Brown Forest Cobra|A
+Namazonurus lawrenci|Lawrence's Girdled Lizard|A
+Namazonurus peersi|Peers' Girdled Lizard|A
+Namibiana gracilior|Slender Thread Snake|A
+Namibiana occidentalis|Western Thread Snake|A
+Natriciteres sylvatica|Forest Marsh Snake|A
+Ninurta coeruleopunctatus|Blue-spotted Girdled Lizard|A
+Nucras aurantiaca|Lambert's Bay Sandveld Lizard|A
+Nucras caesicaudata|Blue-tailed Sandveld Lizard|A
+Nucras holubi|Holub's Sandveld Lizard|A
+Nucras intertexta|Spotted Sandveld Lizard|A
+Nucras lalandii|Delalande's Sandveld Lizard|A
+Nucras livida|Karoo Sandveld Lizard|A
+Nucras ornata|Ornate Sandveld Lizard|A
+Nucras taeniolata|Albany Sandveld Lizard|A
+Nucras tessellata|Western Sandveld Lizard|A
+Ouroborus cataphractus|Armadillo Girdled Lizard|A
+Pachydactylus affinis|Transvaal Gecko|A
+Pachydactylus amoenus|Kamaggas Gecko|A
+Pachydactylus atorquatus|Augrabies Gecko|A
+Pachydactylus austeni|Austen's Gecko|A
+Pachydactylus barnardi|Barnard's Rough Gecko|A
+Pachydactylus capensis|Cape Gecko|A
+Pachydactylus carinatus|Richtersveld Gecko|A
+Pachydactylus formosus|Southern Rough Gecko|A
+Pachydactylus geitje|Ocellated Gecko|A
+Pachydactylus haackei|Haacke's Gecko|A
+Pachydactylus kladaroderma|Thin-skinned Gecko|A
+Pachydactylus labialis|Western Cape Gecko|A
+Pachydactylus latirostris|Quartz Gecko|A
+Pachydactylus macrolepis|Large-scaled Thick-toed Gecko|N
+Pachydactylus maculatus|Spotted Gecko|A
+Pachydactylus mariquensis|Marico Gecko|A
+Pachydactylus monicae|Monica's Gecko|A
+Pachydactylus montanus|Namaqua Mountain Gecko|A
+Pachydactylus namaquensis|Namaqua Gecko|A
+Pachydactylus oculatus|Golden Spotted Gecko|A
+Pachydactylus punctatus|Speckled Gecko|A
+Pachydactylus purcelli|Purcell's Gecko|A
+Pachydactylus rangei|Namib Web-footed Gecko|A
+Pachydactylus rugosus|Common Rough Gecko|A
+Pachydactylus tigrinus|Tiger Gecko|A
+Pachydactylus vansoni|Van Son's Gecko|A
+Pachydactylus visseri|Visser's Gecko|A
+Pachydactylus wahlbergii|Kalahari Ground Gecko|A
+Pachydactylus weberi|Weber's Gecko|A
+Panaspis maculicollis|Spotted-neck Snake-eyed Skink|A
+Panaspis wahlbergii|Wahlberg's Snake-eyed Skink|A
+Pedioplanis burchelli|Burchell's Sand Lizard|A
+Pedioplanis inornata|Plain Sand Lizard|A
+Pedioplanis laticeps|Karoo Sand Lizard|A
+Pedioplanis lineoocellata|Spotted Sand Lizard|A
+Pedioplanis namaquensis|Namaqua Sand Lizard|A
+Pelomedusa galeata|Southern Marsh Terrapin|A
+Pelomedusa subrufa|Central Marsh Terrapin|A
+Pelusios castanoides|Yellow-bellied Hinged Terrapin|A
+Pelusios rhodesianus|Variable Hinged Terrapin|A
+Pelusios subniger|Pan Hinged Terrapin|A
+Philothamnus angolensis|Angola Green Snake|A
+Philothamnus occidentalis|Western Natal Green Snake|A
+Platysaurus attenboroughi|Attenborough's Flat Lizard|A
+Platysaurus broadleyi|Augrabies Flat Lizard|A
+Platysaurus capensis|Namaqua Flat Lizard|A
+Platysaurus guttatus|Dwarf Flat Lizard|A
+Platysaurus intermedius|Common Flat Lizard|A
+Platysaurus lebomboensis|Lebombo Flat Lizard|A
+Platysaurus minor|Waterberg Flat Lizard|A
+Platysaurus monotropis|Orange-throated Flat Lizard|A
+Platysaurus orientalis|Sekhukhune Flat Lizard|A
+Platysaurus relictus|Soutpansberg Flat Lizard|A
+Prosymna bivittata|Two-striped Shovel-snout|A
+Prosymna frontalis|South-western Shovel-snout|A
+Prosymna janii|Jan's Shovel-snout|A
+Prosymna lineata|Lined Shovel-snout|A
+Prosymna stuhlmanni|East African Shovel-snout|A
+Prosymna sundevallii|Sundevall's Shovel-snout|A
+Psammobates geometricus|Geometric Tortoise|A
+Psammobates oculifer|Serrated Tent Tortoise|A
+Psammobates tentorius|Tent Tortoise|A
+Psammophis angolensis|Dwarf Sand Snake|A
+Psammophis brevirostris|Short-snouted Grass Snake|A
+Psammophis crucifer|Cross-marked Grass Snake|A
+Psammophis jallae|Jalla's Sand Snake|A
+Psammophis leightoni|Fork-marked Sand Snake|A
+Psammophis mossambicus|Olive Grass Snake|A
+Psammophis notostictus|Karoo Sand Snake|A
+Psammophis trigrammus|Western Sand Snake|A
+Psammophylax tritaeniatus|Striped Skaapsteker|A
+Pseudocordylus langi|Lang's Crag Lizard|A
+Pseudocordylus melanotus|Common Crag Lizard|A
+Pseudocordylus microlepidotus|Cape Crag Lizard|A
+Pseudocordylus spinosus|Spiny Crag Lizard|A
+Pseudocordylus transvaalensis|Northern Crag Lizard|A
+Ptenopus garrulus|Common Barking Gecko|A
+Ramigekko swartbergensis|Swartberg Leaf-toed Gecko|A
+Rhamphiophis rostratus|Rufous Beaked Snake|A
+Rhinotyphlops lalandei|Delalande's Beaked Blind Snake|A
+Rhinotyphlops schinzi|Schinz's Beaked Blind Snake|A
+Rhoptropella ocellata|Namaqua Day Gecko|A
+Scelotes anguineus|Algoa Dwarf Burrowing Skink|A
+Scelotes arenicola|Zululand Dwarf Burrowing Skink|A
+Scelotes bidigittatus|Lowveld Dwarf Burrowing Skink|A
+Scelotes bipes|Silvery Dwarf Burrowing Skink|A
+Scelotes bourquini|Bourquin's Dwarf Burrowing Skink|A
+Scelotes caffer|Cape Dwarf Burrowing Skink|A
+Scelotes capensis|Western Dwarf Burrowing Skink|A
+Scelotes fitzsimonsi|FitzSimons' Dwarf Burrowing Skink|A
+Scelotes gronovii|Gronovi's Dwarf Burrowing Skink|A
+Scelotes guentheri|Günther's Dwarf Burrowing Skink|A
+Scelotes inornatus|Durban Dwarf Burrowing Skink|A
+Scelotes kasneri|Kasner's Dwarf Burrowing Skink|A
+Scelotes limpopoensis|Limpopo Dwarf Burrowing Skink|A
+Scelotes mirus|Montane Dwarf Burrowing Skink|A
+Scelotes montispectus|Bloubergstrand Dwarf Burrowing Skink|A
+Scelotes mossambicus|Mozambique Dwarf Burrowing Skink|A
+Scelotes sexlineatus|Striped Dwarf Burrowing Skink|A
+Scelotes vestigifer|Coastal Dwarf Burrowing Skink|A
+Smaug barbertonensis|Barberton Girdled Lizard|A
+Smaug breyeri|Waterberg Girdled Lizard|A
+Smaug depressus|Flat Girdled Lizard|A
+Smaug giganteus|Giant Girdled Lizard|A
+Smaug swazicus|Swazi Girdled Lizard|A
+Smaug vandami|Van Dam's Girdled Lizard|A
+Smaug warreni|Warren's Girdled Lizard|A
+Telescopus beetzii|Beetz's Tiger Snake|A
+Tetradactylus africanus|Eastern Long-tailed Seps|A
+Tetradactylus breyeri|Breyer's Long-tailed Seps|A
+Tetradactylus eastwoodae|Eastwood's Long-tailed Seps|A
+Tetradactylus fitzsimonsi|FitzSimons' Long-tailed Seps|A
+Tetradactylus seps|Short-legged Seps|A
+Tetradactylus tetradactylus|Cape Long-tailed Seps|A
+Trachylepis capensis|Cape Skink|A
+Trachylepis damarana|Damara Variable Skink|A
+Trachylepis depressa|Eastern Coastal Skink|A
+Trachylepis homalocephala|Red-sided Skink|A
+Trachylepis laevigata|Striped Variable Skink|A
+Trachylepis occidentalis|Western Three-striped Skink|A
+Trachylepis punctatissima|Speckled Rock Skink|A
+Trachylepis punctulata|Speckled Sand Skink|A
+Trachylepis sparsa|Karasburg Tree Skink|A
+Trachylepis spilogaster|Kalahari Tree Skink|A
+Trachylepis sulcata|Western Rock Skink|A
+Trachylepis variegata|Variegated Skink|A
+Tropidosaura cottrelli|Cottrell's Mountain Lizard|A
+Tropidosaura essexi|Essex's Mountain Lizard|A
+Tropidosaura gularis|Cape Mountain Lizard|A
+Tropidosaura montana|Common Mountain Lizard|A
+Typhlosaurus caecus|Southern Blind Legless Skink|A
+Typhlosaurus lomiae|Lomi's Blind Legless Skink|A
+Typhlosaurus meyeri|Meyer's Blind Legless Skink|A
+Typhlosaurus vermis|Pink Blind Legless Skink|A
+Vhembelacerta rupicola|Soutpansberg Rock Lizard|A
+Xenocalamus bicolor|Bicoloured Quill-snouted Snake|A
+Xenocalamus transvaalensis|Speckled Quill-snouted Snake|A
+Zygaspis arenicola|Maputaland Dwarf Worm Lizard|A
+Zygaspis quadrifrons|Kalahari Dwarf Worm Lizard|A
+Zygaspis vandami|Van Dam's Dwarf Worm Lizard|A

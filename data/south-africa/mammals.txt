@@ -51,7 +51,7 @@ Balaenoptera acutorostrata|Dwarf Minke Whale|Balaenopteridae|LC|2025||S||
 Balaenoptera bonaerensis|Antarctic Minke Whale|Balaenopteridae|LC|2025||S||
 Balaenoptera borealis|Sei Whale|Balaenopteridae|EN|2025||S||
 Balaenoptera edeni|Bryde's Whale - inshore form|Balaenopteridae|VU|2025||S||
-Balaenoptera musculus|Pygmy Blue Whale|Balaenopteridae||2025||S||brevicauda DD, intermedia CR
+Balaenoptera musculus|Blue Whale|Balaenopteridae||2025||S||brevicauda DD, intermedia CR
 Balaenoptera physalus|Southern Hemisphere Fin Whale|Balaenopteridae|EN|2025||S||
 Bathyergus janetta|Namaqua Dune Mole-rat|Bathyergidae|EN|2025||S||
 Bathyergus suillus|Cape Dune Mole-rat|Bathyergidae|LC|2025|e|S||
@@ -64,7 +64,7 @@ Cephalophorus natalensis|Natal Red Duiker|Cephalophini|NT|2025||S|Cephalophus na
 Cephalorhynchus cruciger|Hourglass Dolphin|Delphinidae|LC|2025||S|Lagenorhynchus cruciger|
 Cephalorhynchus heavisidii|Heaviside's Dolphin|Delphinidae|LC|2025||S||
 @white-rhino|Ceratotherium simum|NT|2025||S||
-Cercopithecus albogularis|Stairs's White-collared Monkey|Cercopithecidae||2025||S||erythrarchus NT, labiatus VU, schwarzi EN
+Cercopithecus albogularis|Samango Monkey|Cercopithecidae||2025||S||erythrarchus NT, labiatus VU, schwarzi EN
 @vervet-monkey|Chlorocebus pygerythrus|LC|2025||S||
 Chlorotalpa duthieae|Duthie's Golden Mole|Chrysochloridae|VU|2025|e|S||
 Chlorotalpa sclateri|Sclater's Golden Mole|Chrysochloridae|LC|2025|e|S||
@@ -93,7 +93,7 @@ Cryptochloris zyli|Van Zyl's Golden Mole|Chrysochloridae|EN|2025|e|S||
 @common-molerat|Cryptomys hottentotus||2025||S||hottentotus LC, mahali LC, natalensis LC, nimrodi DD, pretoriae LC
 Cynictis penicillata|Yellow Mongoose|Herpestinae|LC|2025||S||
 @tsessebe|Damaliscus lunatus|VU|2025||S||
-Damaliscus pygargus|Blesbok|Alcelaphini||2025|e|S||phillipsi LC, pygargus VU
+Damaliscus pygargus|Blesbok and Bontebok|Alcelaphini||2025|e|S||phillipsi LC, pygargus VU
 Dasymys capensis|Cape Shaggy Rat|Muridae|VU|2025|e|S||
 Dasymys incomtus|African Shaggy Rat|Muridae|VU|2025|e|S||
 Dasymys robertsii|Roberts's Shaggy Rat|Muridae|VU|2025||S||
@@ -113,7 +113,7 @@ Elephantulus rupestris|Western Rock Elephant Shrew|Macroscelididae|LC|2025||S||
 Epomophorus crypturus|Peter's Epauletted Fruit Bat|Pteropodidae|LC|2025||S||
 @wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi|LC|2025||S||
 @burchells-zebra|Equus quagga|LC|2025||S||
-Equus zebra|Hartmann's Mountain Zebra|Equidae||2025||S||hartmannae NT, zebra LC
+Equus zebra|Mountain Zebra|Equidae||2025||S||hartmannae NT, zebra LC
 Eremitalpa granti|Grant's Golden Mole|Chrysochloridae|VU|2025||S||
 Eubalaena australis|Southern Right Whale|Balaenidae|LC|2025||S||
 Felis nigripes|Black-footed Cat|Felinae|VU|2025||S||

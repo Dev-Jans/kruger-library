@@ -1,0 +1,69 @@
+# Common names for South African species whose national list gives only a scientific name.
+# One per line: Scientific name|Common name|source
+# A African Snakebite Institute checklists (Marais; reptiles 30 June 2025, frogs 26 May 2025)
+# B SANBI Biodiversity Series 16, butterflies (2010)
+# N iNaturalist (names entered by its community, read 2027-01-01)
+# G GBIF and UniProt names, by way of the npm package all-the-species (CC BY 4.0)
+Acropora digitifera|Staghorn coral|G
+Acropora tenuis|Purple tipped acropora|G
+Acropora valida|Staghorn coral|G
+Alveopora allingi|Net coral|G
+Alveopora spongiosa|Net coral|G
+Astreopora listeri|Starflower coral|G
+Balanoglossus capensis|Cape acorn worm|G
+Blastomussa merleti|Branched cup coral|G
+Bullia natalensis|Pleated plough shell|G
+Capitella capitata|Gallery worm|G
+Chaetopleura papilio|Hairy chiton|G
+Choromytilus meridionalis|Black mussel|G
+Chrysaora fulgida|Sea nettle|G
+Conus mozambicus|Elongate cone|G
+Conus natalis|Natal textile cone|G
+Conus tinianus|Variable cone|G
+Coscinaraea columna|Wrinkle coral|G
+Coscinaraea monile|Wrinkle coral|G
+Coscinasterias muricata|Eleven armed sea star|G
+Cyphastrea chalcidicum|Lesser knob coral|G
+Doto pinnatifida|Feathered doto|G
+Echinophyllia aspera|Flat lettuce coral|G
+Echinopora gemmacea|Hedgehog coral|G
+Echinopora hirsutissima|Hedgehog coral|G
+Favites abdita|Larger star coral|G
+Favites chinensis|Larger star coral|G
+Favites flexuosa|Larger star coral|G
+Favites pentagona|War coral|G
+Fissidentalium candidum|Meridian tuskshell|G
+Goniastrea pectinata|Lesser star coral|G
+Goniopora djiboutiensis|Anemone coral|G
+Goniopora somaliensis|Anemone coral|G
+Goniopora stokesi|Anemone coral|G
+Halocynthia spinosa|Spiny ascidian|G
+Helcion pruinosus|Rayed limpet|G
+Horastrea indica|Blister coral|G
+Hydnophora exesa|Spine coral|G
+Hydnophora microconos|Spine coral|G
+Leptastrea purpurea|Crust coral|G
+Leptoseris explanata|Porcelain coral|G
+Lobactis scutaria|Mushroom coral|G
+Montipora digitata|Pore coral|G
+Montipora monasteriata|Pore coral|G
+Montipora spongodes|Pore coral|G
+Montipora tuberculosa|Pore coral|G
+Montipora turgescens|Pore coral|G
+Montipora venosa|Pore coral|G
+Montipora verrucosa|Pore coral|G
+Pachyseris speciosa|Serpent coral|G
+Pavona minuta|Leaf coral|G
+Pocillopora damicornis|Cauliflower coral|G
+Pocillopora verrucosa|Cauliflower coral|G
+Podabacia crustacea|Bracket coral|G
+Porites cylindrica|Hump coral|G
+Porites lichen|Hump coral|G
+Porites lobata|Hump coral|G
+Porites lutea|Hump coral|G
+Porites nigrescens|Hump coral|G
+Stylocoeniella guentheri|Thorn coral|G
+Stylophora pistillata|Smooth cauliflower coral|G
+Tambja capensis|Black nudibranch|G
+Turbinaria mesenterina|Disc coral|G
+Turbinaria stellulata|Disc coral|G

@@ -1,0 +1,35 @@
+# Common names for South African species whose national list gives only a scientific name.
+# One per line: Scientific name|Common name|source
+# A African Snakebite Institute checklists (Marais; reptiles 30 June 2025, frogs 26 May 2025)
+# B SANBI Biodiversity Series 16, butterflies (2010)
+# N iNaturalist (names entered by its community, read 2027-01-01)
+# G GBIF and UniProt names, by way of the npm package all-the-species (CC BY 4.0)
+Aspidontus tractus|Mimic blenny|G
+Avocettina paucipora|Avocet snipe eel|G
+Bathophilus longipinnis|Longfin dragonfish|G
+Caffrogobius caffer|Banded goby|G
+Cirrhimuraena playfairii|Fringelip snake-eel|G
+Cirripectes polyzona|Barred blenny|G
+Clinus superciliosus|Super klipfish|G
+Coris cuvieri|African coris|G
+Electrona antarctica|Antarctic lanternfish|G
+Etrumeus wongratanai|Red-eye round herring|G
+Glossogobius callidus|River goby|G
+Halichoeres iridis|Rainbow Wrasse|G
+Hoplichthys acanthopleurus|Spiny flathead|G
+Labeo rosae|Rednose labeo|G
+Lepidamia natalensis|Smallscale cardinal|G
+Lycodes terraenovae|Atlantic eelpout|G
+Microctenopoma intermedium|Blackspot climbing perch|G
+Ophidion smithi|Natal cusk-eel|G
+Oxyurichthys tentacularis|Redspot arrowfin goby|G
+Parablennius cornutus|Horned blenny|G
+Pempheris nesogallica|Vanikoro sweeper|G
+Pogonoperca punctata|Clown grouper|G
+Pseudobarbus capensis|Berg-Breede river whitefish|G
+Pseudobarbus erubescens|Twee River redfin|G
+Pseudobarbus quathlambae|Drakensberg minnow|G
+Pseudobarbus serra|Clanwilliam sawfin|G
+Solea turbynei|Blackhand sole|G
+Stemonosudis macrura|Sharpchin barracudina|G
+Thamnaconus septentrionalis|Greenfin horse-faced filefish|G

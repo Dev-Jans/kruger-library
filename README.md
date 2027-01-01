@@ -1,7 +1,7 @@
 # Greater Kruger Field Library
 
 A static website (no server, no build step on GitHub) for researched articles on the animals,
-plants, diseases and night sky of the Greater Kruger and Sabi Sand. It works on phones,
+plants, diseases and astronomy of the Greater Kruger and Sabi Sand. It works on phones,
 tablets and computers, has a side menu, a search box on every page, and an "Ask a question"
 button on every page.
 
@@ -63,11 +63,13 @@ category page for every id in `cats`.
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `species/`, `qa/`, `digests/`, `sky/`, `about/`, `search/`, `404.html` | Generated pages (do not edit by hand) |
+| `index.html`, `species/`, `qa/`, `astronomy/`, `sky/` (old address), `about/`, `search/`, `404.html` | Generated pages (do not edit by hand) |
 | `data/taxonomy.json` | The species list: categories, sub-groups, species |
-| `data/site.json`, `data/digests.json`, `data/qa.json` | Site text, digest archive, answered questions |
+| `data/site.json`, `data/qa.json` | Site text, answered questions |
 | `data/tree/` | The evolutionary tree for each category |
 | `data/south-africa/` | The other South African animals, added to those trees |
+| `data/names/` | Common names for species that the national lists give only in Latin, and wording for groups |
+| `data/subspecies/` | Subspecies shown under their species on the trees |
 | `content/` | Article fragments |
 | `tools/build_site.py` | Builds every page and the search data |
 | `tools/inbox.py` | Lists waiting questions, queries and research requests |

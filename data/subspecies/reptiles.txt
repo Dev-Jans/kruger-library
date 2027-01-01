@@ -1,0 +1,58 @@
+# Subspecies shown on the trees: Species|full name|common name|status|where it lives, or a note|source
+# S SANBI National Biodiversity Assessment 2025 list; V AviList 2025 (range as given there, for the whole subspecies)
+# A African Snakebite Institute checklists 2025; E Endangered Wildlife Trust, Mammal Red List 2025
+# Coverage is not complete. A subspecies is added only when a source places it in South Africa.
+Agama aculeata|Agama aculeata aculeata|Common Ground Agama|||A
+Agama aculeata|Agama aculeata distanti|Distant's Ground Agama|||A
+Amblyodipsas microphthalma|Amblyodipsas microphthalma microphthalma|Eastern Purple-glossed Snake|||A
+Amblyodipsas microphthalma|Amblyodipsas microphthalma nigra|Soutpansberg Purple-glossed Snake|||A
+Amblyodipsas polylepis|Amblyodipsas polylepis polylepis|Common Purple-glossed Snake|||A
+Aparallactus lunulatus|Aparallactus lunulatus lunulatus|Reticulated Centipede-eater|||A
+Aspidelaps lubricus|Aspidelaps lubricus lubricus|Cape Coral Snake|||A
+Aspidelaps scutatus|Aspidelaps scutatus intermedius|Intermediate Shield-nose Snake|||A
+Aspidelaps scutatus|Aspidelaps scutatus scutatus|Speckled Shield-nose Snake|||A
+Bitis arietans|Bitis arietans arietans|Puff Adder|||A
+Chirindia langi|Chirindia langi langi|Lang's Worm Lizard|||A
+Chirindia langi|Chirindia langi occidentalis|Soutpansberg Worm Lizard|||A
+Dispholidus typus|Dispholidus typus typus|Cape Boomslang|||A
+Dispholidus typus|Dispholidus typus viridis|Common Boomslang|||A
+Elapsoidea sundevallii|Elapsoidea sundevallii decosteri|De Coster's Garter Snake|||A
+Elapsoidea sundevallii|Elapsoidea sundevallii fitzsimonsi|Kalahari Garter Snake|||A
+Elapsoidea sundevallii|Elapsoidea sundevallii longicauda|Long-tailed Garter Snake|||A
+Elapsoidea sundevallii|Elapsoidea sundevallii media|Highveld Garter Snake|||A
+Elapsoidea sundevallii|Elapsoidea sundevallii sundevallii|Sundevall's Garter Snake|||A
+Lycophidion capense|Lycophidion capense capense|Common Wolf Snake|||A
+Meizodon semiornatus|Meizodon semiornatus semiornatus|Semiornate Snake|||A
+Naja nigricincta|Naja nigricincta woodi|Black Spitting Cobra|||A
+Pachydactylus wahlbergii|Pachydactylus wahlbergii furcifer|Striped Ground Gecko|||A
+Pachydactylus wahlbergii|Pachydactylus wahlbergii wahlbergii|Kalahari Ground Gecko|||A
+Pedioplanis lineoocellata|Pedioplanis lineoocellata lineoocellata|Spotted Sand Lizard|||A
+Pedioplanis lineoocellata|Pedioplanis lineoocellata pulchella|Common Sand Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius inopinus|Unexpected Flat Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius intermedius|Common Flat Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius natalensis|Natal Flat Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius parvus|Blouberg Flat Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius rhodesianus|Zimbabwe Flat Lizard|||A
+Platysaurus intermedius|Platysaurus intermedius wilhelmi|Wilhelm's Flat Lizard|||A
+Platysaurus orientalis|Platysaurus orientalis fitzsimonsi|FitzSimons' Flat Lizard|||A
+Platysaurus orientalis|Platysaurus orientalis orientalis|Sekhukhune Flat Lizard|||A
+Psammobates tentorius|Psammobates tentorius tentorius|Karoo Tent Tortoise|||A
+Psammobates tentorius|Psammobates tentorius trimeni|Namaqua Tent Tortoise|||A
+Psammobates tentorius|Psammobates tentorius verroxii|Verrox's Tent Tortoise|||A
+Pseudocordylus melanotus|Pseudocordylus melanotus melanotus|Common Crag Lizard|||A
+Pseudocordylus melanotus|Pseudocordylus melanotus subviridis|Drakensberg Crag Lizard|||A
+Pseudocordylus microlepidotus|Pseudocordylus microlepidotus fasciatus|Karoo Crag Lizard|||A
+Pseudocordylus microlepidotus|Pseudocordylus microlepidotus microlepidotus|Cape Crag Lizard|||A
+Pseudocordylus microlepidotus|Pseudocordylus microlepidotus namaquensis|Nuweveldberg Crag Lizard|||A
+Ptenopus garrulus|Ptenopus garrulus garrulus|Common Barking Gecko|||A
+Ptenopus garrulus|Ptenopus garrulus maculatus|Spotted Barking Gecko|||A
+Scelotes limpopoensis|Scelotes limpopoensis albiventris|White-bellied Dwarf Burrowing Skink|||A
+Scelotes limpopoensis|Scelotes limpopoensis limpopoensis|Limpopo Dwarf Burrowing Skink|||A
+Thelotornis capensis|Thelotornis capensis capensis|Southern Vine Snake|||A
+Tropidosaura montana|Tropidosaura montana montana|Common Mountain Lizard|||A
+Tropidosaura montana|Tropidosaura montana natalensis|Natal Mountain Lizard|||A
+Tropidosaura montana|Tropidosaura montana rangeri|Ranger's Mountain Lizard|||A
+Varanus albigularis|Varanus albigularis albigularis|Rock Monitor|||A
+Xenocalamus bicolor|Xenocalamus bicolor australis|Waterberg Quill-snouted Snake|||A
+Xenocalamus bicolor|Xenocalamus bicolor bicolor|Bicoloured Quill-snouted Snake|||A
+Xenocalamus bicolor|Xenocalamus bicolor lineatus|Striped Quill-snouted Snake|||A

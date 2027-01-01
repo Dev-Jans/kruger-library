@@ -33,7 +33,7 @@
     var host = $('#sidebar'); if (!host) return;
     var h = '<nav aria-label="Site menu">';
     h += '<h2>Explore</h2><ul>';
-    [['Home', 'index.html'], ['Digest archive', 'digests/index.html'], ['Night sky', 'sky/index.html'], ['Questions and answers', 'qa/index.html'], ['About and method', 'about/index.html']].forEach(function (p) {
+    [['Home', 'index.html'], ['Astronomy', 'astronomy/index.html'], ['Questions and answers', 'qa/index.html'], ['About and method', 'about/index.html']].forEach(function (p) {
       var href = ROOT + p[1]; h += '<li><a href="' + href + '"' + (same(href) ? ' aria-current="page"' : '') + '>' + p[0] + '</a></li>';
     });
     h += '</ul><h2>Species and topics</h2>';
@@ -135,7 +135,7 @@
     if (CFG.repo) return CFG.repo;
     var h = location.hostname; if (!/\.github\.io$/.test(h)) return null;
     var owner = h.split('.')[0], seg = location.pathname.split('/')[1] || '';
-    if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'digests', 'sky', 'search', 'about', 'connect', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
+    if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'astronomy', 'sky', 'search', 'about', 'connect', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
     return owner + '/' + seg;
   }
   /* ---------- sending without leaving the site ----------
