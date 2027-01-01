@@ -12,8 +12,8 @@ publish a group before starting the next. Articles follow the standards in `CLAU
 | 3 | Parasitic plants | 3 | done 2027-01-01 |
 | 4 | Figs | 5 | done 2027-01-01 |
 | 5 | Corkwoods | 5 | done 2027-01-01 |
-| 6 | Other succulents | 5 | next |
-| 7 | Reeds, bulrushes, sedges and waterlilies | 7 | |
+| 6 | Other succulents | 5 | done 2027-01-01 |
+| 7 | Reeds, bulrushes, sedges and waterlilies | 7 | next |
 | 8 | Bushwillows, leadwood and cluster-leaves | 12 | |
 | 9 | Thorn trees (acacias) | 13 | |
 | 10 | Lilies, bulbs and orchids | 13 | |
@@ -31,7 +31,10 @@ Still to check: whether "Matches" in the reserve is *Agelanthus transvaalensis* 
 flowering specimen or photograph would settle it); a Xitsonga name for the bushveld
 candelabra, naboom, red-leaved fig, and the poison-grub, glossy-leaved and tall firethorn corkwoods (none found in a reliable source); whether
 *xifata* means the common corkwood, the tall firethorn corkwood or both; whether arrow-poison beetles (*Diamphidia*) live on corkwoods in the
-reserve (photographs of beetles, grubs or cocoons would help); and the three Xitsonga names Tree SA gives for rubber hedge-euphorbia.
+reserve (photographs of beetles, grubs or cocoons would help); and the three Xitsonga names Tree SA gives for rubber hedge-euphorbia. For the
+succulents: Xitsonga names for kudu lily, pig's ears, white crassula and common kalanchoe; where each grows in the reserve; whether the local
+"white" crassula has red, white or yellow flowers (yellow or white could be *Crassula vaginata*); and which forms of the *Kalanchoe rotundifolia*
+complex are here (photographs of leaves and flowers together).
 
 Useful for the groups to come: Tshikalange et al. 2016 (PMC5412206) lists Xitsonga names and uses, recorded in the villages next to the
 Sabi Sand, for 82 plants; Ribeiro et al. 2010 (doi 10.1186/1746-4269-6-33) does the same for Canhane, near Massingir.
