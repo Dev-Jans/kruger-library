@@ -1,130 +1,130 @@
-Mammalia|Mammals
- Afrotheria|African-born lineage
-  Proboscidea|Elephants
+Mammalia|Mammals|class
+ Afrotheria|African-born lineage|superorder
+  Proboscidea|Elephants|order
    @elephant|Loxodonta africana
-  Tubulidentata|Aardvark
+  Tubulidentata|Aardvark|order
    @aardvark|Orycteropus afer
- Boreoeutheria|Northern-born lineage
-  Euarchontoglires|Primates, rodents and hares
-   Primates|Primates
-    Galagidae|Bushbabies
+ Boreoeutheria|Northern-born lineage|magnorder
+  Euarchontoglires|Primates, rodents and hares|superorder
+   Primates|Primates|order
+    Galagidae|Bushbabies|family
      @lesser-galago-bush-baby|Galago moholi
      @greater-galago-bush-baby|Otolemur crassicaudatus
-    Cercopithecidae|Old World monkeys
+    Cercopithecidae|Old World monkeys|family
      @chacma-baboon|Papio ursinus
      @vervet-monkey|Chlorocebus pygerythrus
-   Glires|Rodents and hares
-    Lagomorpha|Hares
+   Glires|Rodents and hares|clade
+    Lagomorpha|Hares|order
      @scrub-hare|Lepus saxatilis
-    Rodentia|Rodents
-     Sciuromorpha|Squirrels and dormice
+    Rodentia|Rodents|order
+     Sciuromorpha|Squirrels and dormice|suborder
       @smiths-bush-squirrel|Paraxerus cepapi
       @woodland-dormouse|Graphiurus murinus
-     Hystricomorpha|Porcupine, cane-rat and mole-rat
+     Hystricomorpha|Porcupine, cane-rat and mole-rat|suborder
       @cape-porcupine|Hystrix africaeaustralis
       @greater-cane-rat|Thryonomys swinderianus
       @common-molerat|Cryptomys hottentotus
-     Muroidea|Rats, mice and gerbils
-      Nesomyidae|Pouched mice
+     Muroidea|Rats, mice and gerbils|superfamily
+      Nesomyidae|Pouched mice|family
        @pouched-mouse|Saccostomus campestris
-      Muridae|True rats, mice and gerbils
+      Muridae|True rats, mice and gerbils|family
        @bushveld-gerbil|Gerbilliscus leucogaster
-       @multimammate-mouse|Mastomys sp.
+       @multimammate-mouse|Mastomys sp.|genus
        @pygmy-mouse|Mus minutoides
        @house-rat|Rattus rattus
-       @vlei-rat|Otomys sp.
-  Laurasiatheria|Shrews, bats, carnivores and hoofed mammals
-   Eulipotyphla|Shrews
-    @musk-shrew|Crocidura sp.
-   Chiroptera|Bats
-    Pteropodidae|Fruit bats
+       @vlei-rat|Otomys sp.|genus
+  Laurasiatheria|Shrews, bats, carnivores and hoofed mammals|superorder
+   Eulipotyphla|Shrews|order
+    @musk-shrew|Crocidura sp.|genus
+   Chiroptera|Bats|order
+    Pteropodidae|Fruit bats|family
      @wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi
-    Yangochiroptera|Insect-eating bats
-     Emballonuridae|Sheath-tailed bats
+    Yangochiroptera|Insect-eating bats|suborder
+     Emballonuridae|Sheath-tailed bats|family
       @mauritian-tomb-bat|Taphozous mauritianus
-     Nycteridae|Slit-faced bats
+     Nycteridae|Slit-faced bats|family
       @egyptian-slit-faced-bat|Nycteris thebaica
-     Vespertilionoidea|Free-tailed, long-fingered and vesper bats
-      Molossidae|Free-tailed bats
+     Vespertilionoidea|Free-tailed, long-fingered and vesper bats|superfamily
+      Molossidae|Free-tailed bats|family
        @angola-free-tailed-bat|Mops condylurus
-      Miniopteridae|Long-fingered bats
+      Miniopteridae|Long-fingered bats|family
        @schreibers-long-fingered-bat|Miniopterus natalensis
-      Vespertilionidae|Vesper bats
+      Vespertilionidae|Vesper bats|family
        @cape-serotine-bat|Laephotis capensis
        @schlieffens-bat|Nycticeinops schlieffenii
        @yellow-house-bat|Scotophilus dinganii
-   Ferae|Pangolins and carnivores
-    Pholidota|Pangolins
+   Ferae|Pangolins and carnivores|clade
+    Pholidota|Pangolins|order
      @ground-pangolin|Smutsia temminckii
-    Carnivora|Carnivores
-     Feliformia|Cat branch
-      Felidae|Cats
-       Pantherinae|Roaring cats
+    Carnivora|Carnivores|order
+     Feliformia|Cat branch|suborder
+      Felidae|Cats|family
+       Pantherinae|Roaring cats|subfamily
         @lion|Panthera leo
         @leopard|Panthera pardus
-       Felinae|Cheetah and small cats
+       Felinae|Cheetah and small cats|subfamily
         @cheetah|Acinonyx jubatus
         @caracal|Caracal caracal
         @serval|Leptailurus serval
         @african-wildcat|Felis lybica
-      Viverridae|Civets and genets
+      Viverridae|Civets and genets|family
        @civet|Civettictis civetta
        @large-spotted-genet|Genetta maculata group
        @small-spotted-genet|Genetta genetta
-      Hyaenidae|Hyenas
+      Hyaenidae|Hyenas|family
        @spotted-hyena|Crocuta crocuta
-      Herpestidae|Mongooses
-       Mungotinae|Social mongooses
+      Herpestidae|Mongooses|family
+       Mungotinae|Social mongooses|subfamily
         @banded-mongoose|Mungos mungo
         @dwarf-mongoose|Helogale parvula
-       Herpestinae|Solitary mongooses
+       Herpestinae|Solitary mongooses|subfamily
         @mellers-mongoose|Rhynchogale melleri
         @slender-mongoose|Herpestes sanguineus
         @white-tailed-mongoose|Ichneumia albicauda
-     Caniformia|Dog branch
-      Canidae|Dogs and jackals
+     Caniformia|Dog branch|suborder
+      Canidae|Dogs and jackals|family
        @african-wild-dog|Lycaon pictus
        @black-backed-jackal|Lupulella mesomelas
        @side-striped-jackal|Lupulella adusta
-      Mustelidae|Badger, polecat and otter
+      Mustelidae|Badger, polecat and otter|family
        @honey-badger|Mellivora capensis
        @striped-polecat|Ictonyx striatus
        @cape-clawless-otter|Aonyx capensis
-   Perissodactyla|Odd-toed hoofed mammals
-    Equidae|Zebras
+   Perissodactyla|Odd-toed hoofed mammals|order
+    Equidae|Zebras|family
      @burchells-zebra|Equus quagga
-    Rhinocerotidae|Rhinos
+    Rhinocerotidae|Rhinos|family
      @black-rhino|Diceros bicornis
      @white-rhino|Ceratotherium simum
-   Artiodactyla|Even-toed hoofed mammals
-    Suidae|Pigs
+   Artiodactyla|Even-toed hoofed mammals|order
+    Suidae|Pigs|family
      @warthog|Phacochoerus africanus
-    Cetruminantia|Hippos, whales and ruminants
-     Whippomorpha|Hippos (and, off this list, whales)
+    Cetruminantia|Hippos, whales and ruminants|clade
+     Whippomorpha|Hippos (and, off this list, whales)|clade
       @hippopotamus|Hippopotamus amphibius
-     Ruminantia|Ruminants
-      Giraffidae|Giraffes
+     Ruminantia|Ruminants|suborder
+      Giraffidae|Giraffes|family
        @giraffe|Giraffa giraffa
-      Bovidae|Buffalo and antelope
-       Bovinae|Buffalo and spiral-horned antelope
+      Bovidae|Buffalo and antelope|family
+       Bovinae|Buffalo and spiral-horned antelope|subfamily
         @buffalo|Syncerus caffer
-        Tragelaphini|Spiral-horned antelope
+        Tragelaphini|Spiral-horned antelope|tribe
          @bushbuck|Tragelaphus scriptus
          @eland|Tragelaphus oryx
          @kudu|Tragelaphus strepsiceros
          @nyala|Tragelaphus angasii
-       Antilopinae|The other antelope
-        Aepycerotini|Impala
+       Antilopinae|The other antelope|subfamily
+        Aepycerotini|Impala|tribe
          @impala|Aepyceros melampus
-        Cephalophini|Duikers
+        Cephalophini|Duikers|tribe
          @common-duiker|Sylvicapra grimmia
-        Oreotragini|Klipspringer
+        Oreotragini|Klipspringer|tribe
          @klipspringer|Oreotragus oreotragus
-        Antilopini|Steenbok and relatives
+        Antilopini|Steenbok and relatives|tribe
          @steenbok|Raphicerus campestris
-        Reduncini|Reedbuck and waterbuck
+        Reduncini|Reedbuck and waterbuck|tribe
          @common-reedbuck|Redunca arundinum
          @waterbuck|Kobus ellipsiprymnus
-        Alcelaphini|Tsessebe and wildebeest
+        Alcelaphini|Tsessebe and wildebeest|tribe
          @tsessebe|Damaliscus lunatus
          @blue-wildebeest|Connochaetes taurinus

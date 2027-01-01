@@ -1,54 +1,54 @@
-Angiosperms|Flowering plants
- Nymphaeales|Waterlilies
-  Nymphaeaceae|Waterlilies
+Angiosperms|Flowering plants|clade
+ Nymphaeales|Waterlilies|order
+  Nymphaeaceae|Waterlilies|family
    @blue-waterlily|Nymphaea noucha
- Magnoliids|Pepperbark lineage
-  Canellales|Pepperbark
-   Canellaceae|Pepperbark family
+ Magnoliids|Pepperbark lineage|clade
+  Canellales|Pepperbark|order
+   Canellaceae|Pepperbark family|family
     @pepperbark-tree|Warburgia salutaris
- Monocots|Grasses, lilies, aloes and palms
-  Pandanales|Black-stick lilies
-   Velloziaceae|Black-stick lilies
+ Monocots|Grasses, lilies, aloes and palms|clade
+  Pandanales|Black-stick lilies|order
+   Velloziaceae|Black-stick lilies|family
     @black-stick-lily|Xerophyta retinervis
-  Liliales|Flame lily
-   Colchicaceae|Flame lily family
+  Liliales|Flame lily|order
+   Colchicaceae|Flame lily family|family
     @flame-lily|Gloriosa superba
-  Asparagales|Aloes, orchids and lilies
-   Amaryllidaceae|Lilies of the amaryllis family
+  Asparagales|Aloes, orchids and lilies|order
+   Amaryllidaceae|Lilies of the amaryllis family|family
     @poison-bulb|Boophone disticha
     @natal-candelabra|Brunsvigia natalensis
     @grass-lily|Crinum gramicola
     @moores-crinum|Crinum moorei
     @fireball-lily|Scadoxus multiflorus
     @blood-lily|Scadoxus puniceus
-   Asparagaceae|Asparagus and squill family
+   Asparagaceae|Asparagus and squill family|family
     @transvaal-anthericum|Anthericum transvaalense
     @cape-smilax|Asparagus asparagoides
     @white-scilla|Scilla nervosa
     @tall-white-squill|Urginea altissima
-   Asphodelaceae|Aloes
+   Asphodelaceae|Aloes|family
     @mountain-aloe|Aloe marlothi
-   Hypoxidaceae|Star-flowers
+   Hypoxidaceae|Star-flowers|family
     @star-flower-wild-potato|Hypoxis hemerocallidea
-   Orchidaceae|Orchids
+   Orchidaceae|Orchids|family
     @leopard-orchid|Ansellia gigantea
-  Commelinids|Palms, dayflowers, grasses and sedges
-   Arecales|Palms
-    Arecaceae|Palms
+  Commelinids|Palms, dayflowers, grasses and sedges|clade
+   Arecales|Palms|order
+    Arecaceae|Palms|family
      @wild-date-palm|Phoenix reclinata
-   Commelinales|Dayflowers
-    Commelinaceae|Dayflowers
+   Commelinales|Dayflowers|order
+    Commelinaceae|Dayflowers|family
      @yellow-commelina|Commelina africana
      @benghal-commelina|Commelina benghalensis
-   Poales|Grasses, sedges and bulrushes
-    Cyperaceae|Sedges
-     Cyperus|Flat-sedges
+   Poales|Grasses, sedges and bulrushes|order
+    Cyperaceae|Sedges|family
+     Cyperus|Flat-sedges|genus
       @giant-sedge|Cyperus dives
       @yellow-sedge|Cyperus obtusiflorus sphaerocephalus
       @thornicroft-sedge|Cyperus thornicrofti
      @white-button-sedge|Kyllinga alba
-    Poaceae|Grasses
-     Aristida|Three-awns
+    Poaceae|Grasses|family
+     Aristida|Three-awns|genus
       @spreading-three-awn|Aristida congesta barbicollis
       @tassel-three-awn|Aristida congesta congesta
       @giant-three-awn|Aristida meridionalis
@@ -66,7 +66,7 @@ Angiosperms|Flowering plants
      @finger-grass|Digitaria eriantha
      @goose-grass|Eleusine coracana
      @wire-grass|Elionurus muticus
-     Eragrostis|Love grasses
+     Eragrostis|Love grasses|genus
       @sticky-love-grass|Eragrostis gummiflua
       @lehmanns-love-grass|Eragrostis lehmanniana
       @curly-leaf-love-grass|Eragrostis rigidior
@@ -81,12 +81,12 @@ Angiosperms|Flowering plants
      @common-reed|Phragmites mauritianus
      @herringbone-grass|Pogonarthria squarrosa
      @sand-quick|Schmidtia pappophoroides
-     Setaria|Bristle grasses
+     Setaria|Bristle grasses|genus
       @vlei-bristle-grass|Setaria incrassate
       @black-seed-bristle-grass|Setaria nigrirostris
       @common-bristle-grass|Setaria sphacelate
      @common-wild-sorghum|Sorghum bicolor
-     Sporobolus|Dropseeds
+     Sporobolus|Dropseeds|genus
       @rats-tail-dropseed|Sporobolus africanus
       @pan-dropseed|Sporobolus ioclados
       @curly-dropseed|Sporobolus nitens
@@ -96,72 +96,72 @@ Angiosperms|Flowering plants
      @blue-seed-grass|Tricholaena monachne
      @bushveld-signal-grass|Urochloa mosambicensis
      @perennial-signal|Urochloa oligotricha
-    Typhaceae|Bulrushes
+    Typhaceae|Bulrushes|family
      @bulrush|Typha capensis
- Eudicots|Most trees, shrubs and herbs
-  Superrosids|Rosids and crassulas
-   Saxifragales|Crassulas
-    Crassulaceae|Succulents of the crassula family
+ Eudicots|Most trees, shrubs and herbs|clade
+  Superrosids|Rosids and crassulas|clade
+   Saxifragales|Crassulas|order
+    Crassulaceae|Succulents of the crassula family|family
      @pigs-ears|Cotyledon orbiculate
      @white-crassula|Crassula alba
      @common-kalanchoe|Kalanchoe rotundifolia
-   Rosids|Legumes, figs, bushwillows and more
-    Vitales|Wild grapes
-     Vitaceae|Grapes
+   Rosids|Legumes, figs, bushwillows and more|clade
+    Vitales|Wild grapes|order
+     Vitaceae|Grapes|family
       @ivy-grape|Cissus cornifolia
       @northern-bushmans-grape|Rhoicissus tridentata
-    Fabids|Legumes, figs, euphorbias and spike-thorns
-     Zygophyllales|Torchwood
-      Zygophyllaceae|Torchwood family
+    Fabids|Legumes, figs, euphorbias and spike-thorns|clade
+     Zygophyllales|Torchwood|order
+      Zygophyllaceae|Torchwood family|family
        @greenthorn-torchwood|Balanites maughamii
-     Celastrales|Spike-thorns
-      Celastraceae|Spike-thorns and khat
+     Celastrales|Spike-thorns|order
+      Celastraceae|Spike-thorns and khat|family
        @khat|Catha edulis
        @bushveld-saffron|Elaeodendron transvaalense
-       Gymnosporia|Spike-thorns
+       Gymnosporia|Spike-thorns|genus
         @common-spikethorn|Gymnosporia buxifolia
         @hedge-spikethorn|Gymnosporia polyacanthus
         @red-spikethorn|Gymnosporia senegalensis
        @large-fruited-koobooberry|Mystroxylon aethiopicum
-     Malpighiales|Euphorbias, ochnas and potato bush
-      Euphorbiaceae|Euphorbias, crotons and tamboti
+     Malpighiales|Euphorbias, ochnas and potato bush|order
+      Euphorbiaceae|Euphorbias, crotons and tamboti|family
        @feverberry-croton|Croton megalobotrys
        @wild-hop|Dalechampia capensis
-       Euphorbia|Tree euphorbias
+       Euphorbia|Tree euphorbias|genus
         @bushveld-candelabra|Euphorbia cooperi
         @naboom-tree-euphorbia|Euphorbia ingens
         @rubber-hedge-euphorbia|Euphorbia tirucalli
        @verfbol|Jatropha zeyheri
        @tamboti|Spirostachys africana
-      Ochnaceae|Ochnas (planes)
+      Ochnaceae|Ochnas (planes)|family
        @boat-fruited-plane|Ochna inermis
        @showy-plane|Ochna natalitia
-      Passifloraceae|Passion-flower family
+      Passifloraceae|Passion-flower family|family
        @lions-eye|Tricliceras longipedunculatum
-      Phyllanthaceae|Potato bush family
+      Phyllanthaceae|Potato bush family|family
        @tasselberry|Antidesma venosum
        @mitzeeri|Bridelia micrantha
        @whiteberry-bush|Flueggea virosa
        @potato-bush|Phyllanthus reticulatus
-      Salicaceae|Governor’s plum family
+      Salicaceae|Governor’s plum family|family
        @governors-plum|Flacourtia indica
-     Fabales|Legumes
-      Fabaceae|Legumes: thorn trees, peas and beans
-       Detarioideae|Boer-beans
+     Fabales|Legumes|order
+      Fabaceae|Legumes: thorn trees, peas and beans|family
+       Detarioideae|Boer-beans|subfamily
         @weeping-boerbean|Schotia brachypetala
         @dwarf-boerbean|Schotia capitata
-       Cercidoideae|Bauhinias and gemsbok bean
+       Cercidoideae|Bauhinias and gemsbok bean|subfamily
         @pride-of-de-kaap|Bauhinia galpinii
         @yellow-bauhinia|Bauhinia tomentosa
         @gemsbok-bean|Tylosema fassoglense
-       Caesalpinioideae|Thorn trees, cassias and weeping wattle
+       Caesalpinioideae|Thorn trees, cassias and weeping wattle|subfamily
         @worm-bark-false-thorn|Albizia anthelmintica
         @bushveld-albizia|Albizia harveyi
         @long-tailed-cassia|Cassia abbreviate
         @trailing-dwarf-cassia|Chamaecrista comosa
         @sicklebush|Dichrostachys cinerea
         @african-weeping-wattle|Peltophorum africanum
-        Senegalia|Hook-thorn acacias
+        Senegalia|Hook-thorn acacias|genus
          @black-monkey-thorn|Senegalia burkei
          @common-hook-thorn|Senegalia caffra
          @knob-thorn|Senegalia nigrescens
@@ -169,7 +169,7 @@ Angiosperms|Flowering plants
          @bushy-three-hooked-thorn|Senegalia senegal rostrata
         @elands-pea|Senna italica arachoides
         @eared-senna|Senna petersiana
-        Vachellia|Straight-thorn acacias
+        Vachellia|Straight-thorn acacias|genus
          @sticky-thorn|Vachellia borleae
          @flaky-barked-thorn|Vachellia exuvialis
          @red-thorn|Vachellia gerrardii
@@ -179,7 +179,7 @@ Angiosperms|Flowering plants
          @river-thorn|Vachellia robusta clavigera
          @umbrella-thorn|Vachellia tortilis
          @fever-tree|Vachellia xanthophloea
-       Papilionoideae|Pea-flowered legumes
+       Papilionoideae|Pea-flowered legumes|subfamily
         @lucky-bean-creeper-witches-eye|Abrus precatorius
         @tree-wisteria|Bolusanthus speciosus
         @thorny-rope|Dalbergia armata
@@ -193,31 +193,31 @@ Angiosperms|Flowering plants
         @round-leaved-teak|Pterocarpus rotundifolius
         @sesbania|Sesbania bispinosa
         @wild-cow-pea|Vigna unguiculata
-     Rosales|Figs, buffalo-thorn and stinkwood
-      Cannabaceae|White stinkwood and pigeonwood
+     Rosales|Figs, buffalo-thorn and stinkwood|order
+      Cannabaceae|White stinkwood and pigeonwood|family
        @white-stinkwood|Celtis africana
        @pigeonwood|Trema orientalis
-      Moraceae|Figs
+      Moraceae|Figs|family
        @large-leaved-rock-fig|Ficus abutilifolia
        @common-wild-fig|Ficus burkei
        @red-leaved-fig|Ficus ingens
        @lowveld-fig|Ficus stuhlmanni
        @sycomore-fig|Ficus sycomorus
-      Rhamnaceae|Buffalo-thorn and ivories
+      Rhamnaceae|Buffalo-thorn and ivories|family
        @brown-ivory|Berchemia discolor
        @red-ivory|Berchemia zeyheri
        @buffalo-thorn|Ziziphus mucronate
-      Urticaceae|Nettles
+      Urticaceae|Nettles|family
        @soap-nettle|Pouzolzia mixta
-     Cucurbitales|Cucumbers
-      Cucurbitaceae|Cucumbers and melons
+     Cucurbitales|Cucumbers|order
+      Cucurbitaceae|Cucumbers and melons|family
        @horned-cucumber|Cucumis metuliferus
        @wild-cucumber|Cucumis zeyheri
        @wild-melon|Lagenaria sphaerica
-    Malvids|Bushwillows, marula, hibiscus and capers
-     Myrtales|Bushwillows and waterberries
-      Combretaceae|Bushwillows and cluster-leaves
-       Combretum|Bushwillows
+    Malvids|Bushwillows, marula, hibiscus and capers|clade
+     Myrtales|Bushwillows and waterberries|order
+      Combretaceae|Bushwillows and cluster-leaves|family
+       Combretum|Bushwillows|genus
         @red-bushwillow|Combretum apiculatum
         @weeping-bushwillow|Combretum collinum suluense
         @river-bushwillow|Combretum erythrophyllum
@@ -227,45 +227,45 @@ Angiosperms|Flowering plants
         @velvet-bushwillow|Combretum mole
         @knobbly-creeper-bushwillow|Combretum mossambicense
         @large-fruited-bushwillow|Combretum zeyheri
-       Terminalia|Cluster-leaves
+       Terminalia|Cluster-leaves|genus
         @lebombo-cluster-leaf|Terminalia phanerophlebia
         @purplepod-cluster-leaf|Terminalia prunioides
         @silver-cluster-leaf|Terminalia sericea
-      Myrtaceae|Waterberries and lavender tree
+      Myrtaceae|Waterberries and lavender tree|family
        @lavendertree|Heteropyxis natalensis
        @waterberry|Syzygium cordatum
        @waterpear|Syzygium guineense
-     Sapindales|Marula, corkwoods, citrus and mahoganies
-      Anacardiaceae|Marula and mango family
+     Sapindales|Marula, corkwoods, citrus and mahoganies|order
+      Anacardiaceae|Marula and mango family|family
        @false-marula|Lannea schweinfurthii stuhlmannii
        @bushveld-resintree|Ozoroa paniculosa
        @currant-resintree|Ozoroa sphaerocarpa
        @marula|Sclerocarya birrea
-       Searsia|Crowberries and karees
+       Searsia|Crowberries and karees|genus
         @spikethorn-crowberry|Searsia gueinzii
         @mountain-karee|Searsia leptodictya
         @firethorn-crowberry|Searsia pyroides
-      Burseraceae|Corkwoods
+      Burseraceae|Corkwoods|family
        @poison-grub-corkwood|Commiphora africana
        @tall-firethorn-corkwood|Commiphora glandulosa
        @velvet-corkwood|Commiphora mollis
        @common-corkwood|Commiphora pyracanthoides
        @glossy-leaved-corkwood|Commiphora schimperi
-      Meliaceae|Mahoganies
+      Meliaceae|Mahoganies|family
        @bushveld-natal-mahogany|Trichilia emetic
        @lowveld-honeysuckle|Turraea nilotica
-      Rutaceae|Citrus family
+      Rutaceae|Citrus family|family
        @sneezewood|Ptaeroxylon obliquum
        @winged-cherry-orange|Teclea pilosa
        @small-knobwood|Zanthoxylum capense
-      Sapindaceae|Jacket-plum family
+      Sapindaceae|Jacket-plum family|family
        @jacketplum|Pappea capensis
-     Malvales|Hibiscus and raisin bushes
-      Malvaceae|Hibiscus, raisin-bush and star-chestnut family
+     Malvales|Hibiscus and raisin bushes|order
+      Malvaceae|Hibiscus, raisin-bush and star-chestnut family|family
        @igusha|Corchorus asplenifolius
        @wild-pear|Dombeya rotundifolia
        @wild-cotton|Gossypium herbaceum
-       Grewia|Raisin bushes
+       Grewia|Raisin bushes|genus
         @white-raisin|Grewia bicolor
         @climbing-raisin|Grewia caffra
         @velvet-raisin|Grewia flava
@@ -281,57 +281,57 @@ Angiosperms|Flowering plants
        @flannel-weed|Sida cordifolia
        @star-chestnut|Sterculia rogersii
        @meidebossie|Waltheria indica
-     Brassicales|Capers and spider flowers
-      Capparaceae|Capers and shepherd’s trees
+     Brassicales|Capers and spider flowers|order
+      Capparaceae|Capers and shepherd’s trees|family
        @shepherds-tree|Boscia albitrunca
        @grey-leaved-wormbush|Cadaba termitaria
        @woolly-capper-bush|Capparis tomentosa
        @beadbean|Maerua angloensis
        @dwarf-bush-cherry|Maerua parvifolia
-      Cleomaceae|Spider flowers
+      Cleomaceae|Spider flowers|family
        @yellow-cleome|Cleome augustifolia
-  Superasterids|Asterids, mistletoes and amaranths
-   Santalales|Sourplums and mistletoes
-    Loranthaceae|Showy mistletoes
+  Superasterids|Asterids, mistletoes and amaranths|clade
+   Santalales|Sourplums and mistletoes|order
+    Loranthaceae|Showy mistletoes|family
      @matches|Tapinanthus kraussianus
-    Olacaceae|Sourplums
+    Olacaceae|Sourplums|family
      @sourplum|Ximenia caffra
-    Santalaceae|True mistletoes
+    Santalaceae|True mistletoes|family
      @mistletoe|Viscum rotundifolium
-   Caryophyllales|Amaranths
-    Amaranthaceae|Amaranths
+   Caryophyllales|Amaranths|order
+    Amaranthaceae|Amaranths|family
      @bachelors-button|Gomphrena celosioides
-   Asterids|Ebonies, gardenias, sages and daisies
-    Ericales|Ebonies and milkwoods
-     Ebenaceae|Ebonies and guarris
+   Asterids|Ebonies, gardenias, sages and daisies|clade
+    Ericales|Ebonies and milkwoods|order
+     Ebenaceae|Ebonies and guarris|family
       @bushveld-bluebush|Diospyros lyciodes
       @jackalberry|Diospyros mespiliformis
-      Euclea|Guarris
+      Euclea|Guarris|genus
        @magic-guarri|Euclea divinorum
        @natal-hairy-guarri|Euclea natalensis angustifolia
        @common-guarri|Euclea undulata
-     Sapotaceae|Milkwoods
+     Sapotaceae|Milkwoods|family
       @lowveld-milkberry|Manilkara mochisia
       @moepel|Mimusops zeyheri
       @northern-white-milkwood|Sideroxylon inerme
-    Lamiids|Gardenias, morning glories, sages
-     Boraginales|Borages
-      Boraginaceae|Borage family
+    Lamiids|Gardenias, morning glories, sages|clade
+     Boraginales|Borages|order
+      Boraginaceae|Borage family|family
        @sandpaper-bush|Ehretia amoena
        @puzzlebush|Ehretia rigida
        @string-of-stars|Heliotropium steudneri
-     Gentianales|Gardenias, milkweeds and monkey-oranges
-      Apocynaceae|Milkweeds, impala lily and num-nums
+     Gentianales|Gardenias, milkweeds and monkey-oranges|order
+      Apocynaceae|Milkweeds, impala lily and num-nums|family
        @impala-lily|Adenium multiflorum
        @milkweed|Asclepias decipiens
        @lowveld-num-num|Carissa bispinosa
        @climbing-num-num|Carissa edulis
        @kudu-lily|Pachypodium saundersii
-      Gentianaceae|Gentians
+      Gentianaceae|Gentians|family
        @chironia|Chironia purpurascens
-      Loganiaceae|Monkey-oranges
+      Loganiaceae|Monkey-oranges|family
        @black-monkey-orange|Strychnos madagascariensis
-      Rubiaceae|Gardenia and coffee family
+      Rubiaceae|Gardenia and coffee family|family
        @matumi|Breonadia salicina
        @false-turkeyberry|Canthium armatum
        @thorny-bone-apple|Catunaregam spinosa
@@ -340,56 +340,56 @@ Angiosperms|Flowering plants
        @bride-poison-bush|Pavetta lanceolata
        @porcupine-bush|Pyrostria hystrix
        @wild-medlar|Vangueria infausta
-     Solanales|Morning glories and nightshades
-      Convolvulaceae|Morning glories
+     Solanales|Morning glories and nightshades|order
+      Convolvulaceae|Morning glories|family
        @blue-haze|Evolvulus alsinoides
        @white-carpet|Falkia oblonga
-       Ipomoea|Morning glories
+       Ipomoea|Morning glories|genus
         @narrow-leaved-morning-glory|Ipomoea bolusiana
         @wild-petunia|Ipomoea obscura
         @purple-ipomoea|Ipomoea purpurea
         @wild-morning-glory|Ipomoea rugosa
-      Solanaceae|Nightshades
+      Solanaceae|Nightshades|family
        @poison-apple|Solanum panduriforme
-     Lamiales|Sages, sesames and sausage tree
-      Acanthaceae|Acanthus family
+     Lamiales|Sages, sesames and sausage tree|order
+      Acanthaceae|Acanthus family|family
        @violet-bush|Barleria obtuse
        @saxatillis|Barleria saxatilis
        @yellow-justicia|Justicia flava
        @veld-violet|Ruellia cordata
        @black-eyed-susan|Thunbergia alata
        @haarbossie|Thunbergia dregeana
-      Bignoniaceae|Sausage tree family
+      Bignoniaceae|Sausage tree family|family
        @sausage-tree|Kigelia africana
        @mopane-pomegranate|Rhigozum zambesiacum
        @cape-honeysuckle|Tecoma capensis
-      Lamiaceae|Sages and basils
+      Lamiaceae|Sages and basils|family
        @dwarf-sage-bush|Hemizygia pretoriae
        @wild-dagga|Leonotis dysophylla
        @wild-basil|Ocimum americanum americanum
-      Oleaceae|Olives and jasmines
+      Oleaceae|Olives and jasmines|family
        @common-wild-jasmine|Jasminum multipartitum
-      Orobanchaceae|Ink plants and broomrapes
+      Orobanchaceae|Ink plants and broomrapes|family
        @ink-plant|Cycnium adonense
-      Pedaliaceae|Sesames and devil’s claw
+      Pedaliaceae|Sesames and devil’s claw|family
        @wild-foxglove|Ceratotheca triloba
        @devils-thorn|Dicerocaryum senecioides
        @grappel-thorn-devils-claw|Harpagophytum procumbens
        @wingseeded-sesame|Sesamum alatum
-      Scrophulariaceae|Figwort family
+      Scrophulariaceae|Figwort family|family
        @carpet-flower-wild-violet|Aptosimum lineare
-      Stilbaceae|Water-elder family
+      Stilbaceae|Water-elder family|family
        @water-elder|Nuxia oppositifolia
-      Verbenaceae|Verbenas
+      Verbenaceae|Verbenas|family
        @birds-brandy|Lantana rugosa
        @wild-fever-tea|Lippia javanica
-    Campanulids|Daisies and lobelias
-     Asterales|Daisies and lobelias
-      Asteraceae|Daisies
+    Campanulids|Daisies and lobelias|clade
+     Asterales|Daisies and lobelias|order
+      Asteraceae|Daisies|family
        @blue-weed|Ageratum houstonianum
        @protea-dolls|Dicoma zeyheri
        @vermeersiektebossie|Geigeria burkei
        @barberton-daisy|Gerbera jamesonii
        @silver-vernonia|Vernonia natalensis
-      Campanulaceae|Bellflowers and lobelias
+      Campanulaceae|Bellflowers and lobelias|family
        @lobelia-butterfly|Monopsis decipiens

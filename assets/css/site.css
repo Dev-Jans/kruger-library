@@ -191,6 +191,8 @@ dialog input[readonly]{background:var(--soft);color:var(--muted)}
 .tree .sg{stroke:var(--panel);stroke-width:2;fill:none}
 .tree text{fill:var(--ink);font-size:14px}.tree .nm{font-weight:600}.tree .tip .nm{font-weight:500}.tree .tip:hover .nm{text-decoration:underline}
 .tree .sc,.tree .sc2{font-style:italic;font-size:12.5px;fill:var(--muted)}.tree .plain,.tree .ct{font-size:12.5px;fill:var(--muted)}.tree .nm2{font-size:12.5px;font-weight:600}.tree .sc2{font-size:11px}
+.tree .rk{font-style:normal;font-weight:600;font-size:12.5px;fill:var(--brand)}.tree .sc2 .rk{font-size:11px}.tree .fo{font-weight:400;fill:var(--muted)}
+.lineage .rk{color:var(--muted);font-size:13px}
 .tree-list{margin:12px 2px;font-size:14px}.tree-list summary{cursor:pointer;color:var(--link)}.tree-list ul{padding-left:1.2em;margin:.2em 0}
 .groups{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));align-items:start}
 .group{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}

@@ -1,65 +1,65 @@
-Reptilia|Reptiles
- Testudines|Tortoises and terrapins
-  Pelomedusidae|Side-necked terrapins
-   @marsh-helmeted-terrapin|Pelomedusa sp.
+Reptilia|Reptiles|class
+ Testudines|Tortoises and terrapins|order
+  Pelomedusidae|Side-necked terrapins|family
+   @marsh-helmeted-terrapin|Pelomedusa sp.|genus
    @serrated-hinged-terrapin|Pelusios sinuatus
-  Testudinidae|Tortoises
+  Testudinidae|Tortoises|family
    @leopard-tortoise|Stigmochelys pardalis
    @spekes-hinged-tortoise|Kinixys spekii
- Archosauria|Crocodiles (and, off this page, birds)
+ Archosauria|Crocodiles (and, off this page, birds)|clade
   @nile-crocodile|Crocodylus niloticus
- Squamata|Lizards and snakes
-  Gekkota|Geckos
+ Squamata|Lizards and snakes|order
+  Gekkota|Geckos|infraorder
    @wahlbergs-velvet-gecko|Homopholis wahlbergii
-   @thick-toed-gecko|Pachydactylus sp.
-  Scincoidea|Skinks and plated lizards
-   Scincidae|Skinks
-    @legless-skink|Acontias sp.
+   @thick-toed-gecko|Pachydactylus sp.|genus
+  Scincoidea|Skinks and plated lizards|clade
+   Scincidae|Skinks|family
+    @legless-skink|Acontias sp.|genus
     @burrowing-writhing-skink|Mochlus sundevallii
     @rainbow-skink|Trachylepis margaritifera
     @striped-skink|Trachylepis striata
     @variable-skink|Trachylepis varia
-   Gerrhosauridae|Plated lizards
+   Gerrhosauridae|Plated lizards|family
     @black-lined-plated-lizard|Gerrhosaurus intermedius
     @giant-plated-lizard|Matobosaurus validus
     @rough-scaled-plated-lizard|Broadleysaurus major
-  Lacertoidea|Typical lizards
-   @sandveld-lizard|Nucras sp.
-  Toxicofera|Snakes, monitors, agamas and chameleons
-   Iguania and Anguimorpha|Agamas, chameleons and monitors
-    Varanidae|Monitors
+  Lacertoidea|Typical lizards|clade
+   @sandveld-lizard|Nucras sp.|genus
+  Toxicofera|Snakes, monitors, agamas and chameleons|clade
+   Iguania and Anguimorpha|Agamas, chameleons and monitors|clade
+    Varanidae|Monitors|family
      @rock-monitor|Varanus albigularis
      @nile-monitor|Varanus niloticus
-    Acrodonta|Agamas and chameleons
+    Acrodonta|Agamas and chameleons|clade
      @southern-tree-agama|Acanthocercus atricollis
-     @?sun-basking-agama|Agama sp.
+     @?sun-basking-agama|Agama sp.|genus
      @flap-necked-chameleon|Chamaeleo dilepis
-   Serpentes|Snakes
-    Leptotyphlopidae|Thread snakes
+   Serpentes|Snakes|suborder
+    Leptotyphlopidae|Thread snakes|family
      @peters-thread-snake|Leptotyphlops scutifrons
-    Pythonidae|Pythons
+    Pythonidae|Pythons|family
      @southern-african-python|Python natalensis
-    Viperidae|Adders
+    Viperidae|Adders|family
      @puff-adder|Bitis arietans
      @rhombic-night-adder|Causus rhombeatus
      @snouted-night-adder|Causus defilippii
-    Elapoidea|Cobras, mambas, house snakes and relatives
-     Elapidae|Cobras and mambas
+    Elapoidea|Cobras, mambas, house snakes and relatives|superfamily
+     Elapidae|Cobras and mambas|family
       @black-mamba|Dendroaspis polylepis
       @snouted-cobra|Naja annulifera
       @mozambique-spitting-cobra|Naja mossambica
-     Atractaspididae|Stiletto and purple-glossed snakes
+     Atractaspididae|Stiletto and purple-glossed snakes|family
       @bibrons-stiletto-snake|Atractaspis bibronii
       @common-purple-glossed-snake|Amblyodipsas polylepis
-     Lamprophiidae|House and file snakes
+     Lamprophiidae|House and file snakes|family
       @brown-house-snake|Boaedon capensis
       @black-file-snake|Gracililima nyassae
-     Pseudaspididae|Mole snake
+     Pseudaspididae|Mole snake|family
       @mole-snake|Pseudaspis cana
-     Psammophiidae|Sand snakes and skaapstekers
+     Psammophiidae|Sand snakes and skaapstekers|family
       @western-yellow-bellied-sand-snake|Psammophis subtaeniatus
       @spotted-skaapsteker|Psammophylax rhombeatus
-    Colubridae|Boomslang, bush snakes and egg-eaters
+    Colubridae|Boomslang, bush snakes and egg-eaters|family
      @boomslang|Dispholidus typus
      @vine-snake|Thelotornis capensis
      @rhombic-egg-eater|Dasypeltis scabra

@@ -55,6 +55,7 @@ sure the evidence is; then `<h2 id="references">`. Every `<h2>` automatically ge
 
 ## Trees
 
-`data/tree/<category>.txt` holds one node per line, one space of indent per level: `Scientific name|plain name`. Tips are
-`@slug|scientific name`; `@?slug` marks a placement still to be confirmed. The build stops if an entry is missing or listed
-twice. When an article is written, check its scientific name and placement and correct the tree.
+`data/tree/<category>.txt` holds one node per line, one space of indent per level: `Scientific name|plain name|rank`,
+where rank is a formal rank, `clade` for a natural branch without one, or `group`, `informal group` or `unsettled`. Tips are
+`@slug|scientific name`, plus `|rank` when the entry stands for a group rather than one species; `@?slug` marks a placement still to be confirmed. The build stops if an entry is missing or listed twice,
+or if ranks do not nest. When an article is written, check its scientific name and placement and correct the tree.

@@ -1,8 +1,8 @@
-Aves|Birds
- Palaeognathae|Ostriches and kin
+Aves|Birds|class
+ Palaeognathae|Ostriches and kin|infraclass
   @common-ostrich|Struthio camelus
- Galloanserae|Waterfowl and gamebirds
-  Anatidae|Ducks and geese
+ Galloanserae|Waterfowl and gamebirds|clade
+  Anatidae|Ducks and geese|family
    @white-faced-whistling-duck|Dendrocygna viduata
    @spur-winged-goose|Plectropterus gambensis
    @comb-duck|Sarkidiornis melanotos
@@ -10,11 +10,11 @@ Aves|Birds
    @african-black-duck|Anas sparsa
    @yellow-billed-duck|Anas undulata
    @red-billed-teal|Anas erythrorhyncha
-  Galliformes|Gamebirds
-   Numididae|Guineafowl
+  Galliformes|Gamebirds|order
+   Numididae|Guineafowl|family
     @helmeted-guineafowl|Numida meleagris
     @crested-guineafowl|Guttera pucherani
-   Phasianidae|Francolins, spurfowl and quails
+   Phasianidae|Francolins, spurfowl and quails|family
     @coqui-francolin|Peliperdix coqui
     @crested-francolin|Ortygornis sephaena
     @shelleys-francolin|Scleroptila shelleyi
@@ -22,14 +22,14 @@ Aves|Birds
     @swainsons-spurfowl|Pternistis swainsonii
     @common-quail|Coturnix coturnix
     @harlequin-quail|Coturnix delegorguei
- Neoaves|All other living birds
-  Mirandornithes|Grebes (and flamingos)
+ Neoaves|All other living birds|clade
+  Mirandornithes|Grebes (and flamingos)|clade
    @little-grebe|Tachybaptus ruficollis
-  Columbaves|Doves, sandgrouse, cuckoos, bustards and turacos
-   Columbimorphae|Doves and sandgrouse
-    Pteroclidae|Sandgrouse
+  Columbaves|Doves, sandgrouse, cuckoos, bustards and turacos|clade
+   Columbimorphae|Doves and sandgrouse|clade
+    Pteroclidae|Sandgrouse|family
      @double-banded-sandgrouse|Pterocles bicinctus
-    Columbidae|Doves and pigeons
+    Columbidae|Doves and pigeons|family
      @rock-dove|Columba livia
      @african-green-pigeon|Treron calvus
      @emerald-spotted-wood-dove|Turtur chalcospilos
@@ -39,21 +39,21 @@ Aves|Birds
      @cape-turtle-dove|Streptopelia capicola
      @laughing-dove|Spilopelia senegalensis
      @red-eyed-dove|Streptopelia semitorquata
-   Otidimorphae|Cuckoos, bustards and turacos
-    Otididae|Bustards
+   Otidimorphae|Cuckoos, bustards and turacos|clade
+    Otididae|Bustards|family
      @kori-bustard|Ardeotis kori
      @black-bellied-bustard|Lissotis melanogaster
      @red-crested-korhaan|Lophotis ruficrista
-    Musophagidae|Turacos
+    Musophagidae|Turacos|family
      @grey-go-away-bird|Crinifer concolor
      @purple-crested-turaco|Gallirex porphyreolophus
-    Cuculidae|Cuckoos and coucals
+    Cuculidae|Cuckoos and coucals|family
      @burchells-coucal|Centropus burchellii
-     Clamator|Crested cuckoos
+     Clamator|Crested cuckoos|genus
       @great-spotted-cuckoo|Clamator glandarius
       @jacobin-cuckoo|Clamator jacobinus
       @levaillants-cuckoo|Clamator levaillantii
-     Cuculinae|Typical cuckoos
+     Cuculinae|Typical cuckoos|subfamily
       @thick-billed-cuckoo|Pachycoccyx audeberti
       @diderick-cuckoo|Chrysococcyx caprius
       @klaas-cuckoo|Chrysococcyx klaas
@@ -61,40 +61,40 @@ Aves|Birds
       @red-chested-cuckoo|Cuculus solitarius
       @african-cuckoo|Cuculus gularis
       @common-cuckoo|Cuculus canorus
-  Elementaves|Nightjars, swifts, waders, rails and waterbirds
-   Strisores|Nightjars and swifts
-    Caprimulgidae|Nightjars
+  Elementaves|Nightjars, swifts, waders, rails and waterbirds|clade
+   Strisores|Nightjars and swifts|clade
+    Caprimulgidae|Nightjars|family
      @european-nightjar|Caprimulgus europaeus
      @fiery-necked-nightjar|Caprimulgus pectoralis
      @freckled-nightjar|Caprimulgus tristigma
      @square-tailed-nightjar|Caprimulgus fossii
      @pennant-winged-nightjar|Caprimulgus vexillarius
-    Apodidae|Swifts
+    Apodidae|Swifts|family
      @african-palm-swift|Cypsiurus parvus
      @alpine-swift|Tachymarptis melba
      @african-black-swift|Apus barbatus
      @little-swift|Apus affinis
      @white-rumped-swift|Apus caffer
-   Gruiformes|Rails, crakes and finfoot
-    Sarothruridae|Flufftails
+   Gruiformes|Rails, crakes and finfoot|order
+    Sarothruridae|Flufftails|family
      @red-chested-flufftail|Sarothrura rufa
-    Heliornithidae|Finfoots
+    Heliornithidae|Finfoots|family
      @african-finfoot|Podica senegalensis
-    Rallidae|Rails, crakes and coots
+    Rallidae|Rails, crakes and coots|family
      @african-crake|Crecopsis egregia
      @corn-crake|Crex crex
      @black-crake|Zapornia flavirostra
      @red-knobbed-coot|Fulica cristata
-   Charadriiformes|Waders and shorebirds
-    Turnicidae|Buttonquails
+   Charadriiformes|Waders and shorebirds|order
+    Turnicidae|Buttonquails|family
      @kurrichane-buttonquail|Turnix sylvaticus
-    Glareolidae|Coursers
+    Glareolidae|Coursers|family
      @bronze-winged-courser|Rhinoptilus chalcopterus
      @temmincks-courser|Cursorius temminckii
-    Burhinidae|Thick-knees
+    Burhinidae|Thick-knees|family
      @spotted-thick-knee|Burhinus capensis
      @water-thick-knee|Burhinus vermiculatus
-    Charadriidae|Plovers and lapwings
+    Charadriidae|Plovers and lapwings|family
      @kittlitzs-plover|Anarhynchus pecuarius
      @three-banded-plover|Thinornis tricollaris
      @african-wattled-lapwing|Vanellus senegallus
@@ -102,12 +102,12 @@ Aves|Birds
      @crowned-lapwing|Vanellus coronatus
      @senegal-lapwing|Vanellus lugubris
      @white-crowned-lapwing|Vanellus albiceps
-    Scolopaci|Jacanas, painted-snipes and sandpipers
-     Rostratulidae|Painted-snipes
+    Scolopaci|Jacanas, painted-snipes and sandpipers|suborder
+     Rostratulidae|Painted-snipes|family
       @greater-painted-snipe|Rostratula benghalensis
-     Jacanidae|Jacanas
+     Jacanidae|Jacanas|family
       @african-jacana|Actophilornis africanus
-     Scolopacidae|Sandpipers and snipes
+     Scolopacidae|Sandpipers and snipes|family
       @african-snipe|Gallinago nigripennis
       @ruff|Calidris pugnax
       @little-stint|Calidris minuta
@@ -116,8 +116,8 @@ Aves|Birds
       @common-greenshank|Tringa nebularia
       @marsh-sandpiper|Tringa stagnatilis
       @wood-sandpiper|Tringa glareola
-   Aequornithes|Storks, herons, cormorants and ibises
-    Ciconiidae|Storks
+   Aequornithes|Storks, herons, cormorants and ibises|clade
+    Ciconiidae|Storks|family
      @yellow-billed-stork|Mycteria ibis
      @african-openbill|Anastomus lamelligerus
      @marabou-stork|Leptoptilos crumenifer
@@ -126,18 +126,18 @@ Aves|Birds
      @black-stork|Ciconia nigra
      @white-stork|Ciconia ciconia
      @woolly-necked-stork|Ciconia microscelis
-    Suliformes|Cormorants and darters
+    Suliformes|Cormorants and darters|order
      @african-darter|Anhinga rufa
      @reed-cormorant|Microcarbo africanus
      @white-breasted-cormorant|Phalacrocorax lucidus
-    Pelecaniformes|Ibises, herons and hamerkop
-     Threskiornithidae|Ibises and spoonbills
+    Pelecaniformes|Ibises, herons and hamerkop|order
+     Threskiornithidae|Ibises and spoonbills|family
       @african-sacred-ibis|Threskiornis aethiopicus
       @hadeda-ibis|Bostrychia hagedash
       @african-spoonbill|Platalea alba
-     Scopidae|Hamerkop
+     Scopidae|Hamerkop|family
       @hamerkop|Scopus umbretta
-     Ardeidae|Herons, egrets and bitterns
+     Ardeidae|Herons, egrets and bitterns|family
       @dwarf-bittern|Botaurus sturmii
       @little-bittern|Botaurus minutus
       @black-crowned-night-heron|Nycticorax nycticorax
@@ -152,33 +152,33 @@ Aves|Birds
       @purple-heron|Ardea purpurea
       @little-egret|Egretta garzetta
       @black-heron|Egretta ardesiaca
-  Telluraves|Core land birds
-   Afroaves|Raptors, owls, hornbills, kingfishers and woodpeckers
-    Accipitriformes|Hawks, eagles and vultures
-     Sagittariidae|Secretarybird
+  Telluraves|Core land birds|clade
+   Afroaves|Raptors, owls, hornbills, kingfishers and woodpeckers|clade
+    Accipitriformes|Hawks, eagles and vultures|order
+     Sagittariidae|Secretarybird|family
       @secretarybird|Sagittarius serpentarius
-     Pandionidae|Osprey
+     Pandionidae|Osprey|family
       @western-osprey|Pandion haliaetus
-     Accipitridae|Hawks, eagles, kites and vultures
-      Elaninae|Small grey kites
+     Accipitridae|Hawks, eagles, kites and vultures|family
+      Elaninae|Small grey kites|subfamily
        @black-shouldered-kite|Elanus caeruleus
-      Gypaetinae|Harrier-hawk
+      Gypaetinae|Harrier-hawk|subfamily
        @african-harrier-hawk|Polyboroides typus
-      Perninae|Cuckoo-hawks
+      Perninae|Cuckoo-hawks|subfamily
        @african-cuckoo-hawk|Aviceda cuculoides
-      Circaetinae|Snake eagles and bateleur
+      Circaetinae|Snake eagles and bateleur|subfamily
        @bateleur|Terathopius ecaudatus
        @black-chested-snake-eagle|Circaetus pectoralis
        @brown-snake-eagle|Circaetus cinereus
-      Aegypiinae|Vultures
+      Aegypiinae|Vultures|subfamily
        @cape-vulture|Gyps coprotheres
        @white-backed-vulture|Gyps africanus
        @hooded-vulture|Necrosyrtes monachus
        @lappet-faced-vulture|Torgos tracheliotos
        @white-headed-vulture|Trigonoceps occipitalis
-      Machaeramphus|Bat hawk
+      Macheiramphus|Bat hawk|genus
        @bat-hawk|Macheiramphus alcinus
-      Aquilinae|Booted eagles
+      Aquilinae|Booted eagles|subfamily
        @martial-eagle|Polemaetus bellicosus
        @long-crested-eagle|Lophaetus occipitalis
        @lesser-spotted-eagle|Clanga pomarina
@@ -187,7 +187,7 @@ Aves|Birds
        @steppe-eagle|Aquila nipalensis
        @tawny-eagle|Aquila rapax
        @african-hawk-eagle|Aquila spilogaster
-      Accipitrinae|Goshawks and sparrowhawks
+      Accipitrinae|Goshawks and sparrowhawks|subfamily
        @dark-chanting-goshawk|Melierax metabates
        @gabar-goshawk|Micronisus gabar
        @african-goshawk|Aerospiza tachiro
@@ -196,17 +196,17 @@ Aves|Birds
        @little-sparrow-hawk|Tachyspiza minulla (listed twice)
        @ovambo-sparrowhawk|Accipiter ovampensis
        @black-sparrowhawk|Astur melanoleucus
-      Buteoninae|Buzzards, kites and fish eagles
+      Buteoninae|Buzzards, kites and fish eagles|subfamily
        @african-fish-eagle|Icthyophaga vocifer
        @black-kite|Milvus migrans
        @yellow-billed-kite|Milvus aegyptius
        @lizard-buzzard|Kaupifalco monogrammicus
        @steppe-buzzard|Buteo buteo vulpinus
-    Strigiformes|Owls
-     Tytonidae|Barn owls
+    Strigiformes|Owls|order
+     Tytonidae|Barn owls|family
       @western-barn-owl|Tyto alba
       @african-grass-owl|Tyto capensis
-     Strigidae|Typical owls
+     Strigidae|Typical owls|family
       @african-barred-owlet|Glaucidium capense
       @pearl-spotted-owlet|Glaucidium perlatum
       @african-scops-owl|Otus senegalensis
@@ -216,39 +216,39 @@ Aves|Birds
       @spotted-eagle-owl|Bubo africanus
       @verreauxs-eagle-owl|Ketupa lactea
       @pels-fishing-owl|Scotopelia peli
-    Coraciimorphae|Mousebirds to woodpeckers
-     Coliidae|Mousebirds
+    Coraciimorphae|Mousebirds to woodpeckers|clade
+     Coliidae|Mousebirds|family
       @red-faced-mousebird|Urocolius indicus
       @speckled-mousebird|Colius striatus
-     Trogonidae|Trogons
+     Trogonidae|Trogons|family
       @narina-trogon|Apaloderma narina
-     Bucerotiformes|Hornbills and hoopoes
-      Bucorvidae|Ground hornbills
+     Bucerotiformes|Hornbills and hoopoes|order
+      Bucorvidae|Ground hornbills|family
        @southern-ground-hornbill|Bucorvus leadbeateri
-      Bucerotidae|Hornbills
+      Bucerotidae|Hornbills|family
        @african-grey-hornbill|Lophoceros nasutus
        @crowned-hornbill|Lophoceros alboterminatus
        @red-billed-hornbill|Tockus rufirostris
        @southern-yellow-billed-hornbill|Tockus leucomelas
        @trumpeter-hornbill|Bycanistes bucinator
-      Upupidae|Hoopoes
+      Upupidae|Hoopoes|family
        @african-hoopoe|Upupa africana
-      Phoeniculidae|Wood-hoopoes
+      Phoeniculidae|Wood-hoopoes|family
        @green-wood-hoopoe|Phoeniculus purpureus
        @common-scimitarbill|Rhinopomastus cyanomelas
-     Coraciiformes|Bee-eaters, rollers and kingfishers
-      Meropidae|Bee-eaters
+     Coraciiformes|Bee-eaters, rollers and kingfishers|order
+      Meropidae|Bee-eaters|family
        @little-bee-eater|Merops pusillus
        @white-fronted-bee-eater|Merops bullockoides
        @blue-cheeked-bee-eater|Merops persicus
        @european-bee-eater|Merops apiaster
        @southern-carmine-bee-eater|Merops nubicoides
-      Coraciidae|Rollers
+      Coraciidae|Rollers|family
        @broad-billed-roller|Eurystomus glaucurus
        @european-roller|Coracias garrulus
        @lilac-breasted-roller|Coracias caudatus
        @purple-roller|Coracias naevius
-      Alcedinidae|Kingfishers
+      Alcedinidae|Kingfishers|family
        @brown-hooded-kingfisher|Halcyon albiventris
        @grey-headed-kingfisher|Halcyon leucocephala
        @striped-kingfisher|Halcyon chelicuti
@@ -258,46 +258,46 @@ Aves|Birds
        @half-collared-kingfisher|Alcedo semitorquata
        @giant-kingfisher|Megaceryle maxima
        @pied-kingfisher|Ceryle rudis
-     Piciformes|Barbets, honeyguides and woodpeckers
-      Lybiidae|African barbets
+     Piciformes|Barbets, honeyguides and woodpeckers|order
+      Lybiidae|African barbets|family
        @black-collared-barbet|Lybius torquatus
        @acacia-pied-barbet|Tricholaema leucomelas
        @crested-barbet|Trachyphonus vaillantii
        @yellow-fronted-tinkerbird|Pogoniulus chrysoconus
-      Indicatoridae|Honeyguides
+      Indicatoridae|Honeyguides|family
        @brown-backed-honeybird|Prodotiscus regulus
        @greater-honeyguide|Indicator indicator
        @lesser-honeyguide|Indicator minor
        @scaly-throated-honeyguide|Indicator variegatus
-      Picidae|Woodpeckers
+      Picidae|Woodpeckers|family
        @bearded-woodpecker|Chloropicus namaquus
        @cardinal-woodpecker|Dendropicos fuscescens
        @bennetts-woodpecker|Campethera bennettii
        @golden-tailed-woodpecker|Campethera abingoni
-   Australaves|Falcons, parrots and songbirds
-    Falconidae|Falcons
+   Australaves|Falcons, parrots and songbirds|clade
+    Falconidae|Falcons|family
      @lesser-kestrel|Falco naumanni
      @rock-kestrel|Falco rupicolus
      @amur-falcon|Falco amurensis
      @eurasian-hobby|Falco subbuteo
      @lanner-falcon|Falco biarmicus
-    Psittacidae|Parrots
+    Psittacidae|Parrots|family
      @brown-headed-parrot|Poicephalus cryptoxanthus
-    Passeriformes|Perching birds (songbirds)
-     Corvides|Crows, shrikes and relatives
-      Oriolidae|Orioles
+    Passeriformes|Perching birds (songbirds)|order
+     Corvides|Crows, shrikes and relatives|clade
+      Oriolidae|Orioles|family
        @black-headed-oriole|Oriolus larvatus
        @eurasian-golden-oriole|Oriolus oriolus
-      Campephagidae|Cuckooshrikes
+      Campephagidae|Cuckooshrikes|family
        @black-cuckooshrike|Campephaga flava
        @white-breasted-cuckooshrike|Ceblepyris pectoralis
-      Malaconotoidea|Bush-shrikes, helmet-shrikes and batises
-       Vangidae|Helmet-shrikes
+      Malaconotoidea|Bush-shrikes, helmet-shrikes and batises|superfamily
+       Vangidae|Helmet-shrikes|family
         @retzs-helmet-shrike|Prionops retzii
         @white-crested-helmet-shrike|Prionops plumatus
-       Platysteiridae|Batises
+       Platysteiridae|Batises|family
         @chinspot-batis|Batis molitor
-       Malaconotidae|Bush-shrikes, tchagras and boubous
+       Malaconotidae|Bush-shrikes, tchagras and boubous|family
         @southern-boubou|Laniarius ferrugineus
         @brubru|Nilaus afer
         @black-backed-puffback|Dryoscopus cubla
@@ -306,28 +306,28 @@ Aves|Birds
         @gorgeous-bush-shrike|Telophorus viridis
         @orange-breasted-bush-shrike|Chlorophoneus sulfureopectus
         @grey-headed-bush-shrike|Malaconotus blanchoti
-      Corvoidea|Drongos, monarchs, true shrikes and crows
-       Dicruridae|Drongos
+      Corvoidea|Drongos, monarchs, true shrikes and crows|superfamily
+       Dicruridae|Drongos|family
         @fork-tailed-drongo|Dicrurus adsimilis
-       Monarchidae|Monarchs and paradise flycatchers
+       Monarchidae|Monarchs and paradise flycatchers|family
         @african-paradise-flycatcher|Terpsiphone viridis
-       Laniidae|True shrikes
+       Laniidae|True shrikes|family
         @common-fiscal|Lanius collaris
         @lesser-grey-shrike|Lanius minor
         @red-backed-shrike|Lanius collurio
         @magpie-shrike|Lanius melanoleucus
         @southern-white-crowned-shrike|Eurocephalus anguitimens
-       Corvidae|Crows
+       Corvidae|Crows|family
         @pied-crow|Corvus albus
-     Passerides|Tits, warblers, thrushes, finches and weavers
-      Sylviida|Tits, larks, swallows and warblers
-       Paridae|Tits
+     Passerides|Tits, warblers, thrushes, finches and weavers|clade
+      Sylviida|Tits, larks, swallows and warblers|clade
+       Paridae|Tits|family
         @southern-black-tit|Melaniparus niger
-       Remizidae|Penduline tits
+       Remizidae|Penduline tits|family
         @grey-penduline-tit|Anthoscopus caroli
-       Nicatoridae|Nicators
+       Nicatoridae|Nicators|family
         @eastern-nicator|Nicator gularis
-       Alaudidae|Larks
+       Alaudidae|Larks|family
         @chestnut-backed-sparrow-lark|Eremopterix leucotis
         @dusky-lark|Pinarocorys nigricans
         @flappet-lark|Mirafra rufocinnamomea
@@ -335,9 +335,9 @@ Aves|Birds
         @rufous-naped-lark|Mirafra africana
         @sabota-lark|Calendulauda sabota
         @red-capped-lark|Calandrella cinerea
-       Macrosphenidae|African warblers
+       Macrosphenidae|African warblers|family
         @long-billed-crombec|Sylvietta rufescens
-       Cisticolidae|Cisticolas and allies
+       Cisticolidae|Cisticolas and allies|family
         @green-backed-camaroptera|Camaroptera brachyura
         @yellow-breasted-apalis|Apalis flavida
         @stierlings-wren-warbler|Calamonastes stierlingi
@@ -351,14 +351,14 @@ Aves|Birds
         @rattling-cisticola|Cisticola chiniana
         @red-faced-cisticola|Cisticola erythrops
         @zitting-cisticola|Cisticola juncidis
-       Acrocephalidae|Reed warblers
+       Acrocephalidae|Reed warblers|family
         @icterine-warbler|Hippolais icterina
         @african-reed-warbler|Acrocephalus baeticatus
         @great-reed-warbler|Acrocephalus arundinaceus
         @lesser-swamp-warbler|Acrocephalus gracilirostris
-       Locustellidae|Rush warblers
+       Locustellidae|Rush warblers|family
         @little-rush-warbler|Bradypterus baboecala
-       Hirundinidae|Swallows and martins
+       Hirundinidae|Swallows and martins|family
         @brown-throated-martin|Riparia paludicola
         @common-house-martin|Delichon urbicum
         @barn-swallow|Hirundo rustica
@@ -367,25 +367,25 @@ Aves|Birds
         @lesser-striped-swallow|Cecropis abyssinica
         @red-breasted-swallow|Cecropis semirufa
         @mosque-swallow|Cecropis senegalensis
-       Pycnonotidae|Bulbuls
+       Pycnonotidae|Bulbuls|family
         @dark-capped-bulbul|Pycnonotus tricolor
         @terrestrial-brownbul|Phyllastrephus terrestris
         @yellow-streaked-greenbul|Phyllastrephus flavostriatus
         @yellow-bellied-greenbul|Chlorocichla flaviventris
         @sombre-greenbul|Andropadus importunus
-       Phylloscopidae|Leaf warblers
+       Phylloscopidae|Leaf warblers|family
         @willow-warbler|Phylloscopus trochilus
-       Sylviidae|Typical warblers
+       Sylviidae|Typical warblers|family
         @garden-warbler|Sylvia borin
-       Zosteropidae|White-eyes
+       Zosteropidae|White-eyes|family
         @cape-white-eye|Zosterops virens
-       Leiothrichidae|Babblers
+       Leiothrichidae|Babblers|family
         @arrow-marked-babbler|Turdoides jardineii
-      Muscicapida|Thrushes, flycatchers, starlings and oxpeckers
-       Buphagidae|Oxpeckers
+      Muscicapida|Thrushes, flycatchers, starlings and oxpeckers|clade
+       Buphagidae|Oxpeckers|family
         @red-billed-oxpecker|Buphagus erythrorynchus
         @yellow-billed-oxpecker|Buphagus africanus
-       Sturnidae|Starlings and mynas
+       Sturnidae|Starlings and mynas|family
         @common-myna|Acridotheres tristis
         @wattled-starling|Creatophora cinerea
         @violet-backed-starling|Cinnyricinclus leucogaster
@@ -393,10 +393,10 @@ Aves|Birds
         @burchells-starling|Lamprotornis australis
         @cape-glossy-starling|Lamprotornis nitens
         @greater-blue-eared-starling|Lamprotornis chalybaeus
-       Turdidae|Thrushes
+       Turdidae|Thrushes|family
         @groundscraper-thrush|Turdus litsitsirupa
         @kurrichane-thrush|Turdus libonyana
-       Muscicapidae|Flycatchers, chats and robins
+       Muscicapidae|Flycatchers, chats and robins|family
         @bearded-scrub-robin|Tychaedon quadrivirgata
         @white-browed-scrub-robin|Cercotrichas leucophrys
         @african-dusky-flycatcher|Muscicapa adusta
@@ -411,18 +411,18 @@ Aves|Birds
         @african-stone-chat|Saxicola torquatus
         @mocking-cliff-chat|Thamnolaea cinnamomeiventris
         @familiar-chat|Oenanthe familiaris
-      Passerida|Sunbirds, weavers, waxbills and finches
-       Nectariniidae|Sunbirds
+      Passerida|Sunbirds, weavers, waxbills and finches|clade
+       Nectariniidae|Sunbirds|family
         @collared-sunbird|Hedydipna collaris
         @amethyst-sunbird|Chalcomitra amethystina
         @scarlet-chested-sunbird|Chalcomitra senegalensis
         @marico-sunbird|Cinnyris mariquensis
         @white-bellied-sunbird|Cinnyris talatala
-       Passeridae|Sparrows
+       Passeridae|Sparrows|family
         @house-sparrow|Passer domesticus
         @southern-grey-headed-sparrow|Passer diffusus
         @yellow-throated-petronia|Gymnoris superciliaris
-       Ploceidae|Weavers, bishops and queleas
+       Ploceidae|Weavers, bishops and queleas|family
         @red-billed-buffalo-weaver|Bubalornis niger
         @thick-billed-weaver|Amblyospiza albifrons
         @spectacled-weaver|Ploceus ocularis
@@ -433,13 +433,13 @@ Aves|Birds
         @red-billed-quelea|Quelea quelea
         @southern-red-bishop|Euplectes orix
         @white-winged-widowbird|Euplectes albonotatus
-       Viduidae|Whydahs and indigobirds
+       Viduidae|Whydahs and indigobirds|family
         @dusky-indigobird|Vidua funerea
         @village-indigobird|Vidua chalybeata
         @pin-tailed-whydah|Vidua macroura
         @shaft-tailed-whydah|Vidua regia
         @long-tailed-paradise-whydah|Vidua paradisaea
-       Estrildidae|Waxbills, mannikins and firefinches
+       Estrildidae|Waxbills, mannikins and firefinches|family
         @bronze-mannikin|Spermestes cucullata
         @red-backed-mannikin|Spermestes nigriceps
         @african-quail-finch|Ortygospiza atricollis
@@ -453,7 +453,7 @@ Aves|Birds
         @african-firefinch|Lagonosticta rubricata
         @jamesons-firefinch|Lagonosticta rhodopareia
         @red-billed-firefinch|Lagonosticta senegala
-       Motacillidae|Wagtails, pipits and longclaws
+       Motacillidae|Wagtails, pipits and longclaws|family
         @african-pied-wagtail|Motacilla aguimp
         @cape-wagtail|Motacilla capensis
         @yellow-throated-longclaw|Macronyx croceus
@@ -461,9 +461,9 @@ Aves|Birds
         @bushveld-pipit|Anthus caffer
         @long-billed-pipit|Anthus similis
         @plain-backed-pipit|Anthus leucophrys
-       Fringillidae|Canaries and seedeaters
+       Fringillidae|Canaries and seedeaters|family
         @yellow-fronted-canary|Crithagra mozambica
         @streaky-headed-seedeater|Crithagra gularis
-       Emberizidae|Buntings
+       Emberizidae|Buntings|family
         @golden-breasted-bunting|Emberiza flaviventris
         @cinnamon-breasted-bunting|Emberiza tahapisi

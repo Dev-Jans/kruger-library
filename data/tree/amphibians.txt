@@ -1,43 +1,43 @@
-Anura|Frogs and toads
- Pipidae|Platannas
+Anura|Frogs and toads|order
+ Pipidae|Platannas|family
   @mullers-platanna|Xenopus muelleri
-  @?tropical-platanna|Xenopus sp.
- Neobatrachia|Modern frogs
-  Bufonidae|True toads
+  @?tropical-platanna|Xenopus sp.|genus
+ Neobatrachia|Modern frogs|suborder
+  Bufonidae|True toads|family
    @red-toad|Schismaderma carens
    @northern-pygmy-toad|Poyntonophrynus fenoulheti
    @eastern-olive-toad|Sclerophrys garmani
    @flat-backed-toad|Sclerophrys pusilla
    @guttural-toad|Sclerophrys gutturalis
    @raucous-toad|Sclerophrys capensis
-  Ranoidea|Frogs of the ranoid branch
-   Microhylidae|Rubber frogs
+  Ranoidea|Frogs of the ranoid branch|clade
+   Microhylidae|Rubber frogs|family
     @banded-rubber-frog|Phrynomantis bifasciatus
-   Afrobatrachia|Rain frogs, reed frogs and tree frogs
-    Brevicipitidae|Rain frogs
+   Afrobatrachia|Rain frogs, reed frogs and tree frogs|clade
+    Brevicipitidae|Rain frogs|family
      @bushveld-rain-frog|Breviceps adspersus
-    Hemisotidae|Shovel-nosed frogs
+    Hemisotidae|Shovel-nosed frogs|family
      @mottled-shovel-nosed-frog|Hemisus marmoratus
-    Arthroleptidae|Leaf-dwelling tree frogs
+    Arthroleptidae|Leaf-dwelling tree frogs|family
      @brown-backed-tree-frog|Leptopelis mossambicus
-    Hyperoliidae|Reed frogs and kassinas
+    Hyperoliidae|Reed frogs and kassinas|family
      @bubbling-kassina|Kassina senegalensis
      @golden-leaf-folding-frog|Afrixalus aureus
      @painted-reed-frog|Hyperolius marmoratus
      @waterlily-reed-frog|Hyperolius pusillus
      @?painted-tree-frog|Name on the list unclear
-   Natatanura|Grass, puddle, river and sand frogs
-    Ptychadenidae|Grass frogs
+   Natatanura|Grass, puddle, river and sand frogs|clade
+    Ptychadenidae|Grass frogs|family
      @broad-banded-grass-frog|Ptychadena mossambica
      @plain-grass-frog|Ptychadena anchietae
      @sharp-nosed-grass-frog|Ptychadena oxyrhynchus
-    Phrynobatrachidae|Puddle frogs
+    Phrynobatrachidae|Puddle frogs|family
      @dwarf-puddle-frog|Phrynobatrachus mababiensis
      @snoring-puddle-frog|Phrynobatrachus natalensis
-    Pyxicephalidae|Bullfrogs, river frogs, cacos and sand frogs
+    Pyxicephalidae|Bullfrogs, river frogs, cacos and sand frogs|family
      @african-bullfrog|Pyxicephalus edulis
      @boettgers-caco|Cacosternum boettgeri
-     @common-river-frog|Amietia sp.
+     @common-river-frog|Amietia sp.|genus
      @natal-sand-frog|Tomopterna natalensis
      @russet-backed-sand-frog|Tomopterna marmorata
      @tremolo-sand-frog|Tomopterna cryptotis

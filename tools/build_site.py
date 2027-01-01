@@ -133,20 +133,32 @@ def write(path, s):
 def fix_root(s, depth): return s.replace('{{ROOT}}', '../' * depth or './')
 
 # ------------------------------------------------------------------ trees (data/tree/<category>.txt)
+RANKS = 'domain phylum subphylum class infraclass magnorder superorder order suborder infraorder superfamily family subfamily tribe genus'.split()
+LOOSE = ('clade', 'group', 'informal group', 'unsettled')
+def ranked(n, i='em'):
+    """'order Rodentia': the rank, then the scientific name."""
+    nm = n['i'] if 's' in n else n['n']
+    return (f'{n["r"]} ' if n.get('r') in RANKS or n.get('r') == 'clade' else '') + f'<{i}>{E(nm)}</{i}>'
 def read_tree(cat):
-    """One node per line, one space of indent per level: `Scientific name|plain name`; a tip is `@slug|scientific name`
-    (`@?slug` marks a placement that still has to be confirmed)."""
+    """One node per line, one space of indent per level: `Scientific name|plain name|rank`; a tip is
+    `@slug|scientific name`, with `|rank` only when it stands for a group rather than one species
+    (`@?slug` marks a placement that still has to be confirmed). Ranks must nest: a family inside an order, and so on."""
     bysl = {x['slug']: x for x in flat if x['_cat']['id'] == cat}; stack = []; root = None; seen = set()
     for ln in open(f'data/tree/{cat}.txt', encoding='utf-8'):
         if not ln.strip(): continue
-        d = len(ln) - len(ln.lstrip(' ')); a, _, b = ln.strip().partition('|')
+        d = len(ln) - len(ln.lstrip(' ')); a, b, rk = (ln.strip().split('|') + [''])[:3]
         if a[0] == '@':
             u = a[1] == '?'; sl = a[2:] if u else a[1:]; sp = bysl[sl]; assert sl not in seen, f'{cat}: {sl} twice in tree'; seen.add(sl)
             node = {'s': sl, 'n': sp['name'], 'i': b}
             if sp['_art']: node['p'] = 1
+            if rk: node['r'] = rk; node['i'] = re.sub(r' sp\.$', '', b)
             sp['_line'] = [x for _, x in stack[:d]]; sp['_sci'] = b; sp['_unsure'] = u
-        else: node = {'n': a, 'c': b, 'k': []}
+        else:
+            assert rk in RANKS or rk in LOOSE, f'{cat}: {a} needs a rank'
+            node = {'n': a, 'c': b, 'r': rk, 'k': []}
         del stack[d:]
+        above = [x['r'] for _, x in stack if x['r'] in RANKS]
+        if rk in RANKS and above: assert RANKS.index(rk) > RANKS.index(above[-1]) or ('s' in node and rk == above[-1]), f'{cat}: {rk} {a} inside {above[-1]}'
         if stack: stack[-1][1]['k'].append(node)
         else: root = node
         if a[0] != '@': stack.append((d, node))
@@ -155,17 +167,17 @@ def read_tree(cat):
 TREES = {c['id']: read_tree(c['id']) for c in TAX}
 def tips(n): return [n] if 's' in n else [t for k in n['k'] for t in tips(k)]
 def tree_list(n):
-    if 's' in n: return f'<li><a href="{n["s"]}.html">{E(n["n"])}</a>' + (f' <em>{E(n["i"])}</em>' if n['i'] else '') + '</li>'
-    return f'<li>{E(n["c"])} <em>{E(n["n"])}</em><ul>' + ''.join(tree_list(k) for k in n['k']) + '</ul></li>'
+    if 's' in n: return f'<li><a href="{n["s"]}.html">{E(n["n"])}</a>' + (f' {ranked(n)}' if n['i'] else '') + '</li>'
+    return f'<li>{E(n["c"])} {"" if n["r"] in LOOSE[1:] else ranked(n)}<ul>' + ''.join(tree_list(k) for k in n['k']) + '</ul></li>'
 
 def lineage(sp):
     """'On the tree' strip on a species page, with its nearest relatives on the list."""
     path = sp['_line']; cid = sp['_cat']['id']
-    chain = [n for i, n in enumerate(path) if i == 0 or len(tips(n)) != len(tips(path[i-1]))]
+    chain = [n for i, n in enumerate(path) if i == 0 or len(tips(n)) != len(tips(path[i-1])) or n['r'] in ('order', 'family')]
     near = next((n for n in reversed(path) if len(tips(n)) > 1), None)
     kin = [t for t in tips(near) if t['s'] != sp['slug']][:6] if near else []
     more = len(tips(near)) - 1 - len(kin) if near else 0
-    h = f'<div class="lineage"><strong>{"By cause" if cid == "diseases" else "On the tree"}</strong> ' + ' &rsaquo; '.join(E(n['c'].split(' (')[0]) for n in chain) + f' &rsaquo; <b>{E(sp["name"])}</b>. <a href="index.html?focus={sp["slug"]}">See it on the tree</a>'
+    h = f'<div class="lineage"><strong>{"By cause" if cid == "diseases" else "On the tree"}</strong> ' + ' &rsaquo; '.join(E(n['c'].split(' (')[0]) + ('' if n['r'] in LOOSE[1:] else f' <span class="rk">({ranked(n)})</span>') for n in chain) + f' &rsaquo; <b>{E(sp["name"])}</b>. <a href="index.html?focus={sp["slug"]}">See it on the tree</a>'
     if kin: h += f'<br><span class="small">Nearest on the list: ' + ', '.join(f'<a href="{t["s"]}.html">{E(t["n"])}</a>' for t in kin) + (f' and {more} more' if more > 0 else '') + '.</span>'
     if sp['_unsure']: h += '<br><span class="small">Its place on the tree still has to be confirmed.</span>'
     return h + '</div>'
@@ -270,6 +282,7 @@ for sp in flat: species_page(sp)
 # ------------------------------------------------------------------ category pages
 def A(u, t): return f'<a href="{u}">{t}</a>'
 SIMPLE = ' The tree shows who is related to whom, not when they split. Single-branch steps are folded together. Scientific names are checked again when each article is written.'
+RANK_NOTE = '<p class="small"><strong>The ranks, from wide to narrow:</strong> class, order, family, genus, species. Each can be split further, for example suborder, superfamily, subfamily and tribe. A <strong>clade</strong> is an ancestor and all its descendants; here the word marks a natural branch that has no formal rank. Experts do not always give a branch the same rank, so another book may differ.</p>'
 TREE_NOTES = {
  'mammals': 'Main branches follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC6892540', 'Upham et al. (2019)') + '. Names and families were checked against the ' + A('https://www.mammaldiversity.org/', 'Mammal Diversity Database') + '.' + SIMPLE,
  'birds': 'Main branches follow the genome tree of ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC11111414/', 'Stiller et al. (2024)') + ', whose authors say some deep branches remain hard to resolve. The order of families among songbirds is simplified.' + SIMPLE,
@@ -286,8 +299,8 @@ for c in TAX:
     b += f'<p><span class="status {"done" if c["done"] else "todo"}">{c["done"]} of {c["n"]} articles published</span></p><div class="bar" style="max-width:340px"><i style="width:{pct}%"></i></div>'
     dis = c['id'] == 'diseases'
     b += f'<h2 id="tree-h">{"What causes them" if dis else "Evolutionary tree"}</h2>'
-    b += f'<div id="tree" class="tree"></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
-    b += f'<details class="tree-list"><summary>About this tree, and a plain list</summary><p class="small">{TREE_NOTES[c["id"]]}</p><ul>{tree_list(TREES[c["id"]])}</ul></details>'
+    b += f'<div id="tree" class="tree"{"" if dis else " data-ranks='1'"}></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
+    b += f'<details class="tree-list"><summary>About this tree, and a plain list</summary><p class="small">{TREE_NOTES[c["id"]]}</p>{"" if dis else RANK_NOTE}<ul>{tree_list(TREES[c["id"]])}</ul></details>'
     b += f'<h2 id="groups">Browse by group</h2><p class="small">These groups are reading aids for field use, not a formal classification. A filled dot means the article is published.</p><div class="groups">'
     for s in c['subcats']:
         done = sum(1 for x in s['species'] if x['_art'])
