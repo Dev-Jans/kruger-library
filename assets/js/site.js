@@ -135,9 +135,51 @@
     if (CFG.repo) return CFG.repo;
     var h = location.hostname; if (!/\.github\.io$/.test(h)) return null;
     var owner = h.split('.')[0], seg = location.pathname.split('/')[1] || '';
-    if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'digests', 'sky', 'search', 'about', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
+    if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'digests', 'sky', 'search', 'about', 'connect', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
     return owner + '/' + seg;
   }
+  /* ---------- sending without leaving the site ----------
+     The owner can store a GitHub key on his own device (connect/index.html). It may only read and write the issues of this
+     one repository, stays in this browser, and is sent only to api.github.com. Without it, requests open on GitHub as before. */
+  var KEY = 'gk-github-key';
+  function key() { return store(KEY) || ''; }
+  function setKey(v) { var ok = true; try { if (v) { localStorage.setItem(KEY, v); ok = localStorage.getItem(KEY) === v; } else localStorage.removeItem(KEY); } catch (e) { ok = false; } mark(); return ok; }
+  function mark() { document.documentElement.classList.toggle('linked', !!(key() && repo())); }
+  function post(k, data) {
+    return fetch('https://api.github.com/repos/' + repo() + '/issues', { method: 'POST', credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer',
+      headers: { 'Accept': 'application/vnd.github+json', 'Authorization': 'Bearer ' + k, 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { code: r.status, number: +j.number || 0 }; }); }, function () { return { code: 0 }; });
+  }
+  function why(c) {
+    return c === 401 ? 'GitHub did not accept the key. It may have expired or been deleted.' : c === 403 || c === 404 ? 'The key works, but it may not write issues in this repository.' :
+      c === 0 ? 'GitHub could not be reached. Check the connection and try again.' : 'GitHub answered with error ' + c + '.';
+  }
+  /* same headings as the GitHub forms, so tools/inbox.py reads both alike */
+  function send(title, label, parts) {
+    return post(key(), { title: title.slice(0, 200), labels: [label], body: parts.filter(function (p) { return p[1]; }).map(function (p) { return '### ' + p[0] + '\n\n' + String(p[1]).replace(/^###/gm, '\\###'); }).join('\n\n') });
+  }
+  function sentHTML(n) { return 'Sent as request <a href="https://github.com/' + esc(repo()) + '/issues/' + n + '" target="_blank" rel="noopener">number ' + n + '</a>.'; }
+  function connectPage() {
+    var f = $('#key-form'); if (!f) return;
+    var inp = $('#key'), out = $('#key-out'), r = repo();
+    function say(t, bad) { out.textContent = t; out.className = 'key-out' + (bad ? ' bad' : ''); }
+    function draw() { $('#key-on').hidden = !key(); $('#key-off').hidden = !!key(); }
+    draw();
+    if (!r) { say('This copy of the site is not connected to a GitHub repository.', true); return; }
+    $('#key-make').href = 'https://github.com/settings/personal-access-tokens/new?name=Field+library+requests&description=' + encodeURIComponent('Sends requests from the field library. Issues only, one repository.') + '&target_name=' + encodeURIComponent(r.split('/')[0]) + '&expires_in=366&issues=write';
+    f.addEventListener('submit', function (e) {
+      e.preventDefault(); var k = inp.value.trim();
+      if (!/^github_pat_\w{20,}$/.test(k)) { say(/^gh[a-z]_/.test(k) ? 'This is a classic key, which opens far more than this site needs. Please delete it on GitHub and make a fine-grained one with the button above.' : 'That does not look like the key. It starts with github_pat_', true); return; }
+      say('Checking the key\u2026');
+      /* a request without a title: GitHub refuses it (422) if the key may write issues, so nothing is created */
+      post(k, {}).then(function (x) {
+        if (x.code !== 422) { say(why(x.code) + (x.code === 403 || x.code === 404 ? ' Check step 2.' : ''), true); return; }
+        inp.value = ''; var ok = setKey(k); draw(); say(ok ? 'Connected. Requests from this device are now sent straight from the site.' : 'The key works, but this browser does not allow the site to keep it. Private browsing does this.', !ok);
+      });
+    });
+    $('#key-del').addEventListener('click', function () { setKey(''); draw(); say('The key was removed from this device. Delete it on GitHub too if you no longer need it.'); });
+  }
+
   var mode = 'question', ref = '';
   function openAsk(about, text, m, r0) {
     var d = $('#ask-dlg'); if (!d) return; mode = m || 'question'; ref = r0 || '';
@@ -147,8 +189,10 @@
     $('#ask-q-l').textContent = fix ? 'What do you think is wrong, and why?' : 'Your question';
     $('#ask-q').placeholder = fix ? 'For example: the 2015 count looks too high, because\u2026' : 'For example: why do hippos make their distinct call, and how?';
     $('#ask-q').value = text || ''; $('#ask-src').value = ''; $('#ask-about').value = about || ''; $('#ask-about').readOnly = !!ref;
-    $('#ask-copy').textContent = 'Copy text';
-    $('#ask-note').innerHTML = r ? (fix ? 'Your query opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then checks the claim against the sources and adds the result, with more detail, to this section.' : 'Your question opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' You need a free GitHub account to press the final button there.' :
+    $('#ask-copy').textContent = 'Copy text'; var on = r && key();
+    $('#ask-send').textContent = on ? 'Send' : 'Send as GitHub issue'; $('#ask-send').disabled = false; $('#ask-cancel').textContent = 'Cancel';
+    $('#ask-note').innerHTML = on ? (fix ? 'Claude checks the claim against the sources and adds the result, with more detail, to this section.' : 'Claude researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' It is sent straight from this device.' :
+      r ? (fix ? 'Your query opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then checks the claim against the sources and adds the result, with more detail, to this section.' : 'Your question opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' You need a free GitHub account to press the final button there.' :
       'This site is not connected to a GitHub repository here, so this cannot be sent. Use <em>Copy text</em> instead.';
     $('#ask-send').style.display = r ? '' : 'none';
     if (d.showModal) d.showModal(); else d.setAttribute('open', '');
@@ -158,8 +202,18 @@
   function research(b) {
     var r = repo(), ab = b.getAttribute('data-about') || '', name = ab.split(' \u203A ').pop(), sci = b.getAttribute('data-sci') || '';
     if (!r) { b.textContent = 'Not connected to GitHub here'; return; }
-    window.open('https://github.com/' + r + '/issues/new?template=research.yml&title=' + encodeURIComponent('Research: ' + name + (sci && sci !== name ? ' (' + sci + ')' : '')) +
-      '&about=' + encodeURIComponent(ab) + '&ref=' + encodeURIComponent(b.getAttribute('data-ref')) + '&page=' + encodeURIComponent(location.href.split('#')[0]), '_blank', 'noopener');
+    var title = 'Research: ' + name + (sci && sci !== name ? ' (' + sci + ')' : ''), page = location.href.split('#')[0];
+    if (key()) {
+      var was = b.textContent, out = b.nextElementSibling; if (!out || !out.classList.contains('sent')) { b.insertAdjacentHTML('afterend', '<span class="sent" role="status"></span>'); out = b.nextElementSibling; }
+      b.disabled = true; b.textContent = 'Sending\u2026'; out.className = 'sent'; out.textContent = '';
+      send(title, 'research', [['Species or topic', ab], ['Section code', b.getAttribute('data-ref')], ['Page you were on', page]]).then(function (x) {
+        if (x.code === 201) { b.textContent = 'Request sent'; out.innerHTML = sentHTML(x.number) + ' It asks for the full article.'; return; }
+        b.disabled = false; b.textContent = was; out.className = 'sent bad'; out.innerHTML = 'Not sent. ' + esc(why(x.code)) + ' <a href="' + ROOT + 'connect/index.html">Check the connection</a>';
+      });
+      return;
+    }
+    window.open('https://github.com/' + r + '/issues/new?template=research.yml&title=' + encodeURIComponent(title) +
+      '&about=' + encodeURIComponent(ab) + '&ref=' + encodeURIComponent(b.getAttribute('data-ref')) + '&page=' + encodeURIComponent(page), '_blank', 'noopener');
   }
   function askSetup() {
     var d = $('#ask-dlg'); if (!d) return;
@@ -180,8 +234,17 @@
       var q = $('#ask-q').value.trim(); if (q.length < 8) { $('#ask-q').focus(); return; }
       var r = repo(); if (!r) return;
       var fix = mode === 'correction', ab = $('#ask-about').value, pg = location.href.split('#')[0] + (ref.split('#')[1] ? '#' + ref.split('#')[1] : '');
+      var title = (fix ? 'Query: ' : 'Question: ') + (fix && ab ? ab.split(' \u203A ').slice(1).join(' \u203A ') || ab : q.slice(0, 80));
+      if (key()) {
+        var s = $('#ask-send'), note = $('#ask-note'); s.disabled = true; s.textContent = 'Sending\u2026';
+        send(title, fix ? 'correction' : 'question', [[fix ? 'What do you think is wrong, and why?' : 'Your question', q], ['A source that disagrees', fix ? $('#ask-src').value.trim() : ''], ['Where it belongs', ab], ['Section code', ref], ['Page you were on', pg]]).then(function (x) {
+          if (x.code === 201) { s.textContent = 'Sent'; note.innerHTML = '<strong>' + sentHTML(x.number) + '</strong>'; $('#ask-cancel').textContent = 'Close'; return; }
+          s.disabled = false; s.textContent = 'Send'; note.innerHTML = '<strong>Not sent.</strong> ' + esc(why(x.code)) + ' Your text is still here. <a href="' + ROOT + 'connect/index.html" target="_blank">Check the connection</a>';
+        });
+        return;
+      }
       var u = 'https://github.com/' + r + '/issues/new?template=' + (fix ? 'correction.yml' : encodeURIComponent(CFG.issueTemplate || 'question.yml')) +
-        '&title=' + encodeURIComponent((fix ? 'Query: ' : 'Question: ') + (fix && ab ? ab.split(' \u203A ').slice(1).join(' \u203A ') || ab : q.slice(0, 80))) +
+        '&title=' + encodeURIComponent(title) +
         (fix ? '&claim=' : '&question=') + encodeURIComponent(q.slice(0, 3000)) + (fix ? '&source=' + encodeURIComponent($('#ask-src').value) : '') +
         '&about=' + encodeURIComponent(ab) + '&ref=' + encodeURIComponent(ref) + '&page=' + encodeURIComponent(pg);
       window.open(u, '_blank', 'noopener');
@@ -220,7 +283,7 @@
   }
 
   function init() {
-    themeBtn(); buildSidebar(); menuToggle(); searchBox(); searchPage(); askSetup(); toc(); qaBlocks(); qaPage();
+    mark(); themeBtn(); buildSidebar(); menuToggle(); searchBox(); searchPage(); askSetup(); toc(); qaBlocks(); qaPage(); connectPage();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

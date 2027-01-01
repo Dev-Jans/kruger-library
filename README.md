@@ -28,6 +28,8 @@ All links are relative, so the site works at that address or from a custom domai
 - **?** on every section asks a follow-up question. **Query** reports something that looks wrong.
 - **Research this species**, on every species page, asks for a full article, with nothing to fill in. **Ask a question** is for one specific question.
 - All of them open a pre-filled **GitHub issue** here. The person asking needs a free GitHub account and presses the final button.
+  The owner can skip that step: `connect/index.html` stores a GitHub key (Issues only, this repository only) in his own browser, and requests are then sent
+  from the page through the GitHub API. The key is never part of the site. Revoke it on GitHub if a device is lost.
 - Claude lists them with `python3 tools/inbox.py`, researches them, and adds each answer or article, as
   set out in `CLAUDE.md`. Claude works on the owner's own issues at once. To let Claude answer someone else's, add the
   label `approved` to that issue.

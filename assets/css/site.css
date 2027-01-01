@@ -230,3 +230,10 @@ dialog input[readonly]{background:var(--soft);color:var(--muted)}
   body{background:#fff;color:#000} main{padding:0} .wrap{max-width:none}
   a{color:#000}
 }
+
+/* sending from a connected device */
+.linked .if-not{display:none}
+.btn[disabled]{opacity:.7;cursor:default}
+.sent{font-size:14px;display:block;margin-top:8px}.research-row .sent{margin:0}.sent.bad,.key-out.bad{color:var(--clay,#a4492c);font-weight:600}
+.steps li{margin-bottom:14px}.steps p{margin:0 0 8px}
+.key-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.key-form label{font-weight:600}.key-form input{flex:1 1 220px;min-width:0;font:inherit;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}

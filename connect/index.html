@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-ZA" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect this device | Greater Kruger Field Library</title>
+<meta name="description" content="Send requests straight from the site.">
+<meta name="theme-color" content="#1f4d3a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css?v=86424b0d">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">&#9776;</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24h26" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M16 24V13" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M5 13c2-5 7-6 11-3 4-3 9-2 11 3-4-1-8 0-11 2-3-2-7-3-11-2z" fill="#b8892b"/></svg><span class="t">Greater Kruger Field Library<small>Sabi Sand and the Lowveld</small></span></a>
+  <div class="searchbox" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search species, topics, answers…  ( / )" autocomplete="off" aria-label="Search the site" aria-controls="results">
+    <div class="results" id="results" role="listbox"></div>
+  </div>
+  <button class="ask-btn hdr" data-ask="" data-about="" type="button">Ask a question</button>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Change theme">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Menu"><nav><ul><li><a href="../species/mammals/index.html">Mammals</a></li><li><a href="../species/birds/index.html">Birds</a></li><li><a href="../species/reptiles/index.html">Reptiles</a></li><li><a href="../species/amphibians/index.html">Amphibians</a></li><li><a href="../species/fish/index.html">Fish</a></li><li><a href="../species/arthropods/index.html">Arthropods: spiders, scorpions, insects and crustaceans</a></li><li><a href="../species/invertebrates/index.html">Other invertebrates: shells, corals, worms and starfishes</a></li><li><a href="../species/plants/index.html">Plants: grasses, trees and shrubs</a></li><li><a href="../species/diseases/index.html">Diseases</a></li></ul></nav></aside>
+  <div class="scrim"></div>
+  <main id="main"><div class="wrap">
+<h1>Connect this device</h1>
+<p class="lede">For the owner of this site. Do this once on each phone or computer, and your requests are sent straight from the page, without opening GitHub.</p>
+<div id="key-on" class="notice" hidden><p><strong>This device is connected.</strong> The Research, <b>?</b> and Query buttons send straight away.</p><p><button type="button" class="btn ghost" id="key-del">Disconnect this device</button></p></div>
+<div id="key-off">
+<ol class="steps">
+<li><p><strong>Make a key on GitHub.</strong> The button opens the form with the name, the one-year limit and the Issues permission already filled in.</p><p><a class="btn primary" id="key-make" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Make the key on GitHub</a></p></li>
+<li><p><strong>Limit it to this site.</strong> Under <em>Repository access</em>, choose <em>Only select repositories</em> and pick <b>kruger-library</b>. Check that <em>Issues</em> says <em>Read and write</em>, then press <em>Generate token</em> and copy the key.</p></li>
+<li><p><strong>Paste it here.</strong></p>
+<form id="key-form" class="key-form"><label for="key">Key</label><input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"><button class="btn primary">Connect</button></form></li>
+</ol>
+</div>
+<p id="key-out" class="key-out" role="status"></p>
+<h2>What the key can do</h2>
+<ul>
+<li>Limited as in step 2, it can read and write requests (issues) in this one repository. It cannot change the site, its files or your other repositories.</li>
+<li>It is kept in this browser only and sent only to GitHub. It is never added to the site.</li>
+<li>Anyone who can use this browser can send requests in your name, and Claude treats those as approved. Connect only your own devices.</li>
+<li>If a device is lost, delete the key on GitHub under <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener noreferrer">Settings, Developer settings, Fine-grained tokens</a>. It stops working at once.</li>
+<li>Never paste the key into a chat, an email or a request.</li>
+</ul>
+  </div></main>
+</div>
+<button class="ask-btn fab" data-ask="" data-about="" type="button">Ask a question</button>
+<dialog id="ask-dlg" aria-labelledby="ask-h">
+  <form method="dialog" onsubmit="return false">
+    <h2 id="ask-h">Ask a research question</h2>
+    <p class="small" id="ask-note"></p>
+    <label for="ask-q" id="ask-q-l">Your question</label>
+    <textarea id="ask-q" placeholder="For example: why do hippos make their distinct call, and how?"></textarea>
+    <div class="fix-only"><label for="ask-src">A source that disagrees (optional)</label><input id="ask-src" placeholder="Link, book or paper"></div>
+    <label for="ask-about">Where it belongs</label>
+    <input id="ask-about" list="ask-list" placeholder="e.g. Birds › Vultures, or a species name">
+    <datalist id="ask-list"></datalist>
+    <div class="row">
+      <button type="button" class="btn ghost" id="ask-cancel">Cancel</button>
+      <button type="button" class="btn ghost" id="ask-copy">Copy text</button>
+      <button type="button" class="btn primary" id="ask-send">Send as GitHub issue</button>
+    </div>
+  </form>
+</dialog>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/data.js?v=4c2918cf"></script>
+<script src="../assets/js/qa-data.js?v=4c2918cf"></script>
+<script src="../assets/js/site.js?v=86424b0d"></script>
+</body>
+</html>

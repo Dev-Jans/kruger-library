@@ -360,7 +360,7 @@ def species_page(sp):
         body += '<div class="article">' + sections(sp, fix_root(art['body'], 2)) + '</div>'
     else:
         body += '<p><span class="status todo">Article not written yet</span></p>'
-        body += '<div class="research-box"><p><strong>Want this one next?</strong> Press the button, then <b>Create</b> on GitHub. Claude researches a full article covering every section below. There is nothing to fill in.</p>' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species'), sci) + '</div>' + lineage(sp)
+        body += '<div class="research-box"><p><strong>Want this one next?</strong> Claude researches a full article covering every section below. There is nothing to fill in.<span class="if-not"> Press the button, then <b>Create</b> on GitHub.</span></p>' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species'), sci) + '</div>' + lineage(sp)
         facts = {}
         if sp.get('listed_as'): facts['As written in your list'] = sp['listed_as']
         facts['Group'] = f'{c["name"].split(":")[0]} › {s["name"]}'
@@ -505,7 +505,9 @@ b = f'''<h1>About and method</h1>
 <h2>Asking questions</h2>
 <p>Every section of an article has a <b>?</b> button for a follow-up question, and <em>Ask a question</em> is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. Claude researches it, and the answer is added to the section it came from and to the Q&amp;A.</p>
 <h2>Asking for an article</h2>
-<p>Every species page has a <b>Research this species</b> button. It always asks for a full article, so there is nothing to fill in: press <b>Create</b> on the GitHub page that opens. Claude then researches every section of the article and publishes it on that page. Requests are done one at a time. For one specific question, use <b>Ask a question</b> instead.</p>
+<p>Every species page has a <b>Research this species</b> button. It always asks for a full article, so there is nothing to fill in. Unless the device is connected, a GitHub page opens, where you press <b>Create</b>. Claude then researches every section of the article and publishes it on that page. Requests are done one at a time. For one specific question, use <b>Ask a question</b> instead.</p>
+<h2>For the owner: sending without GitHub</h2>
+<p>The owner of this site can <a href="../connect/index.html">connect a device once</a>. After that, requests, questions and queries from that device are sent straight from the page.</p>
 <h2>Querying an article</h2>
 <p>If something looks wrong, press <b>Query</b> in that section. Claude checks the claim against the sources, goes into more detail, and adds the result to the section. It says whether the article was wrong, partly right, still right, or whether the evidence is unclear. Nothing is removed silently.</p>
 <h2>Where the list comes from</h2>
@@ -514,6 +516,26 @@ b = f'''<h1>About and method</h1>
 <p>The trees also hold {len(sx0):,} animals that are not on that list, so that each Lowveld species can be seen among its relatives. They come from {L_SANBI} (licence CC BY-NC-SA 4.0), {L_FB} and {L_SLB} (2021 releases, CC BY-NC). Bird genera and families follow {L_AVI}, and mammal names follow the {A("https://www.mammaldiversity.org/", "Mammal Diversity Database")}. These records were taken over as they stand and have not been checked one by one.</p>
 <p><strong>It is not every animal in the country.</strong> Mammals, birds, reptiles, frogs, sharks, freshwater fishes, butterflies, dragonflies and spiders are close to complete in the source. Most other insects, mites, land snails, worms and many sea creatures are missing, because no open national list of them was found.</p>
 <p class="small">{TOTAL:,} entries on the list and {SATOTAL:,} South African animal species on the trees; {DONE} articles published. Built {TODAY}.</p>'''
+write('connect/index.html', shell(f'Connect this device | {SITE["title"]}', 1, '''<h1>Connect this device</h1>
+<p class="lede">For the owner of this site. Do this once on each phone or computer, and your requests are sent straight from the page, without opening GitHub.</p>
+<div id="key-on" class="notice" hidden><p><strong>This device is connected.</strong> The Research, <b>?</b> and Query buttons send straight away.</p><p><button type="button" class="btn ghost" id="key-del">Disconnect this device</button></p></div>
+<div id="key-off">
+<ol class="steps">
+<li><p><strong>Make a key on GitHub.</strong> The button opens the form with the name, the one-year limit and the Issues permission already filled in.</p><p><a class="btn primary" id="key-make" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Make the key on GitHub</a></p></li>
+<li><p><strong>Limit it to this site.</strong> Under <em>Repository access</em>, choose <em>Only select repositories</em> and pick <b>kruger-library</b>. Check that <em>Issues</em> says <em>Read and write</em>, then press <em>Generate token</em> and copy the key.</p></li>
+<li><p><strong>Paste it here.</strong></p>
+<form id="key-form" class="key-form"><label for="key">Key</label><input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"><button class="btn primary">Connect</button></form></li>
+</ol>
+</div>
+<p id="key-out" class="key-out" role="status"></p>
+<h2>What the key can do</h2>
+<ul>
+<li>Limited as in step 2, it can read and write requests (issues) in this one repository. It cannot change the site, its files or your other repositories.</li>
+<li>It is kept in this browser only and sent only to GitHub. It is never added to the site.</li>
+<li>Anyone who can use this browser can send requests in your name, and Claude treats those as approved. Connect only your own devices.</li>
+<li>If a device is lost, delete the key on GitHub under <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener noreferrer">Settings, Developer settings, Fine-grained tokens</a>. It stops working at once.</li>
+<li>Never paste the key into a chat, an email or a request.</li>
+</ul>''', 'Send requests straight from the site.'))
 write('about/index.html', shell(f'About and method | {SITE["title"]}', 1, b, 'How the articles are researched and written.'))
 
 # ------------------------------------------------------------------ search page
