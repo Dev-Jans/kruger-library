@@ -9,8 +9,8 @@ publish a group before starting the next. Articles follow the standards in `CLAU
 |---|---|---|---|
 | 1 | Aloes | 1 | done 2027-01-01 |
 | 2 | Euphorbias | 3 | done 2027-01-01 |
-| 3 | Parasitic plants | 3 | next |
-| 4 | Figs | 5 | |
+| 3 | Parasitic plants | 3 | done 2027-01-01 |
+| 4 | Figs | 5 | next |
 | 5 | Corkwoods | 5 | |
 | 6 | Other succulents | 5 | |
 | 7 | Reeds, bulrushes, sedges and waterlilies | 7 | |
@@ -27,5 +27,6 @@ Before publishing each article: check every number and name against the source a
 say where each study was done, and mark each source as full text, extract or abstract. Put a warning with the Poisons Information
 Helpline (0861 555 777) at the top of any poisonous plant.
 
-Still to check: a Xitsonga name for the mountain aloe, bushveld candelabra and naboom (none found in a reliable source), and the three
+Still to check: whether "Matches" in the reserve is *Agelanthus transvaalensis* (the list has the old name *Tapinanthus kraussianus*; a
+flowering specimen or photograph would settle it); a Xitsonga name for the mountain aloe, bushveld candelabra and naboom (none found in a reliable source), and the three
 Xitsonga names Tree SA gives for rubber hedge-euphorbia.
