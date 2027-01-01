@@ -1,5 +1,5 @@
 Reptilia|Reptiles|class
- Testudines|Tortoises and terrapins|order
+ Testudines|Tortoises, terrapins and turtles|order
   Pelomedusidae|Side-necked terrapins|family
    @marsh-helmeted-terrapin|Pelomedusa sp.|genus
    @serrated-hinged-terrapin|Pelusios sinuatus
@@ -7,33 +7,38 @@ Reptilia|Reptiles|class
    @leopard-tortoise|Stigmochelys pardalis
    @spekes-hinged-tortoise|Kinixys spekii
  Archosauria|Crocodiles (and, off this page, birds)|clade
-  @nile-crocodile|Crocodylus niloticus
+  Crocodylidae|Crocodiles|family
+   @nile-crocodile|Crocodylus niloticus
  Squamata|Lizards and snakes|order
   Gekkota|Geckos|infraorder
-   @wahlbergs-velvet-gecko|Homopholis wahlbergii
-   @thick-toed-gecko|Pachydactylus sp.|genus
-  Scincoidea|Skinks and plated lizards|clade
+   Gekkonidae|Typical geckos|family
+    @wahlbergs-velvet-gecko|Homopholis wahlbergii
+    @thick-toed-gecko|Pachydactylus sp.|genus
+  Scincoidea|Skinks, plated and girdled lizards|clade
    Scincidae|Skinks|family
     @legless-skink|Acontias sp.|genus
     @burrowing-writhing-skink|Mochlus sundevallii
-    @rainbow-skink|Trachylepis margaritifera
+    @rainbow-skink|Trachylepis margaritifer
     @striped-skink|Trachylepis striata
     @variable-skink|Trachylepis varia
    Gerrhosauridae|Plated lizards|family
     @black-lined-plated-lizard|Gerrhosaurus intermedius
     @giant-plated-lizard|Matobosaurus validus
     @rough-scaled-plated-lizard|Broadleysaurus major
-  Lacertoidea|Typical lizards|clade
-   @sandveld-lizard|Nucras sp.|genus
+  Lacertoidea|Typical lizards and worm lizards|clade
+   Lacertidae|Typical lizards|family
+    @sandveld-lizard|Nucras sp.|genus
   Toxicofera|Snakes, monitors, agamas and chameleons|clade
    Iguania and Anguimorpha|Agamas, chameleons and monitors|clade
     Varanidae|Monitors|family
      @rock-monitor|Varanus albigularis
      @nile-monitor|Varanus niloticus
     Acrodonta|Agamas and chameleons|clade
-     @southern-tree-agama|Acanthocercus atricollis
-     @?sun-basking-agama|Agama sp.|genus
-     @flap-necked-chameleon|Chamaeleo dilepis
+     Agamidae|Agamas|family
+      @southern-tree-agama|Acanthocercus atricollis
+      @?sun-basking-agama|Agama sp.|genus
+     Chamaeleonidae|Chameleons|family
+      @flap-necked-chameleon|Chamaeleo dilepis
    Serpentes|Snakes|suborder
     Leptotyphlopidae|Thread snakes|family
      @peters-thread-snake|Leptotyphlops scutifrons

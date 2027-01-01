@@ -1,5 +1,5 @@
 Arthropoda|Arthropods|phylum
- Chelicerata|Spiders, scorpions, ticks and sunspiders|subphylum
+ Chelicerata|Spiders, scorpions, ticks, sunspiders and sea spiders|subphylum
   Solifugae|Sunspiders|order
    @sunspider-solifuge|Solifugae|order
   Ixodidae|Hard ticks|family
@@ -19,13 +19,15 @@ Arthropoda|Arthropods|phylum
     @shiny-burrowing-scorpion|Opistophthalmus glabrifrons
     @transvaal-burrowing-scorpion|Opistophthalmus sp.|genus
   Araneae|Spiders|order
-   Mygalomorphae|Baboon spiders and kin|infraorder
-    @baboon-spider|Theraphosidae|family
-   Araneomorphae|All other spiders on the list|infraorder
-    Pholcidae|Daddy long-legs spiders|family
-     @daddy-long-legs-spider|Pholcidae|family
-    Sicariidae|Violin spiders|family
-     @violin-spider|Loxosceles sp.|genus
+   Mygalomorphae|Baboon and trapdoor spiders|infraorder
+    Theraphosidae|Baboon spiders|family
+     @baboon-spider|Theraphosidae|family
+   Araneomorphae|All other spiders|infraorder
+    Synspermiata|Spitting, violin and daddy long-legs spiders|clade
+     Pholcidae|Daddy long-legs spiders|family
+      @daddy-long-legs-spider|Pholcidae|family
+     Sicariidae|Violin spiders|family
+      @violin-spider|Loxosceles sp.|genus
     Deinopidae|Net-casting spiders|family
      @net-casting-spider|Deinopidae|family
     Araneoidea|Orb-web builders and comb-footed spiders|superfamily
@@ -62,9 +64,13 @@ Arthropoda|Arthropods|phylum
    @millipede|Diplopoda|class
    @centipede|Chilopoda|class
   Pancrustacea|Crustaceans and insects|clade
-   Malacostraca|Woodlice and crabs|class
-    @woodlouse|Isopoda|order
-    @freshwater-crab|Potamonautes sp.|genus
+   Malacostraca|Crabs, prawns, woodlice and relatives|class
+    Isopoda|Woodlice and other isopods|order
+     @woodlouse|Isopoda|order
+    Decapoda|Crabs, crayfish, prawns and hermit crabs|order
+     Brachyura|True crabs|infraorder
+      Potamonautidae|African river crabs|family
+       @freshwater-crab|Potamonautes sp.|genus
    Insecta|Insects|class
     Odonata|Dragonflies and damselflies|order
      Zygoptera|Damselflies|suborder
@@ -73,8 +79,10 @@ Arthropoda|Arthropods|phylum
       Chlorocyphidae|Jewels|family
        @dancing-jewel|Platycypha caligata
       Lestoidea|Spreadwings and malachites|superfamily
-       @spreadwings|Lestidae|family
-       @white-malachite|Chlorolestes sp.|genus
+       Lestidae|Spreadwings|family
+        @spreadwings|Lestidae|family
+       Synlestidae|Malachites|family
+        @white-malachite|Chlorolestes sp.|genus
       Platycnemididae|Threadtails and featherlegs|family
        @grey-threadtail|Elattoneura glauca
        @gold-tail-featherlegs|Allocnemis leucosticta
@@ -252,8 +260,9 @@ Arthropoda|Arthropods|phylum
          @ladybird|Coccinellidae|family
          @spotted-maize-beetle|Astylus atromaculatus
          @blister-beetle|Meloidae|family
-         @darkling-beetle|Tenebrionidae|family
-         @white-legged-toktokkie|Tenebrionidae|family
+         Tenebrionidae|Darkling beetles|family
+          @darkling-beetle|Tenebrionidae|family
+          @white-legged-toktokkie|Tenebrionidae|family
          @longhorn-beetle|Cerambycidae|family
          @fungus-weevil|Anthribidae|family
         Parasitic beetles|Family to be confirmed|unsettled
@@ -320,8 +329,8 @@ Arthropoda|Arthropods|phylum
           @blue-pansy|Junonia oenone
           @yellow-pansy|Junonia hierta
           Acraeini|Acraeas|tribe
-           @dancing-acraea|Acraea eponina
-           @dusky-acraea|Acraea esebria
+           @dancing-acraea|Telchinia serena
+           @dusky-acraea|Telchinia esebria
            @garden-acraea|Acraea horta
            @natal-acraea|Acraea natalica
         Pyraloidea|Snout and grass moths|superfamily

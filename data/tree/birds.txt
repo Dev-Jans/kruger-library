@@ -1,6 +1,7 @@
 Aves|Birds|class
  Palaeognathae|Ostriches and kin|infraclass
-  @common-ostrich|Struthio camelus
+  Struthionidae|Ostriches|family
+   @common-ostrich|Struthio camelus
  Galloanserae|Waterfowl and gamebirds|clade
   Anatidae|Ducks and geese|family
    @white-faced-whistling-duck|Dendrocygna viduata
@@ -13,9 +14,9 @@ Aves|Birds|class
   Galliformes|Gamebirds|order
    Numididae|Guineafowl|family
     @helmeted-guineafowl|Numida meleagris
-    @crested-guineafowl|Guttera pucherani
+    @crested-guineafowl|Guttera edouardi
    Phasianidae|Francolins, spurfowl and quails|family
-    @coqui-francolin|Peliperdix coqui
+    @coqui-francolin|Campocolinus coqui
     @crested-francolin|Ortygornis sephaena
     @shelleys-francolin|Scleroptila shelleyi
     @natal-spurfowl|Pternistis natalensis
@@ -23,8 +24,9 @@ Aves|Birds|class
     @common-quail|Coturnix coturnix
     @harlequin-quail|Coturnix delegorguei
  Neoaves|All other living birds|clade
-  Mirandornithes|Grebes (and flamingos)|clade
-   @little-grebe|Tachybaptus ruficollis
+  Mirandornithes|Grebes and flamingos|clade
+   Podicipedidae|Grebes|family
+    @little-grebe|Tachybaptus ruficollis
   Columbaves|Doves, sandgrouse, cuckoos, bustards and turacos|clade
    Columbimorphae|Doves and sandgrouse|clade
     Pteroclidae|Sandgrouse|family
@@ -61,7 +63,7 @@ Aves|Birds|class
       @red-chested-cuckoo|Cuculus solitarius
       @african-cuckoo|Cuculus gularis
       @common-cuckoo|Cuculus canorus
-  Elementaves|Nightjars, swifts, waders, rails and waterbirds|clade
+  Elementaves|Nightjars, swifts, waders, rails and water birds|clade
    Strisores|Nightjars and swifts|clade
     Caprimulgidae|Nightjars|family
      @european-nightjar|Caprimulgus europaeus
@@ -75,7 +77,7 @@ Aves|Birds|class
      @african-black-swift|Apus barbatus
      @little-swift|Apus affinis
      @white-rumped-swift|Apus caffer
-   Gruiformes|Rails, crakes and finfoot|order
+   Gruiformes|Rails, crakes, cranes and finfoot|order
     Sarothruridae|Flufftails|family
      @red-chested-flufftail|Sarothrura rufa
     Heliornithidae|Finfoots|family
@@ -85,7 +87,7 @@ Aves|Birds|class
      @corn-crake|Crex crex
      @black-crake|Zapornia flavirostra
      @red-knobbed-coot|Fulica cristata
-   Charadriiformes|Waders and shorebirds|order
+   Charadriiformes|Waders, gulls and terns|order
     Turnicidae|Buttonquails|family
      @kurrichane-buttonquail|Turnix sylvaticus
     Glareolidae|Coursers|family
@@ -116,7 +118,7 @@ Aves|Birds|class
       @common-greenshank|Tringa nebularia
       @marsh-sandpiper|Tringa stagnatilis
       @wood-sandpiper|Tringa glareola
-   Aequornithes|Storks, herons, cormorants and ibises|clade
+   Aequornithes|Storks, herons, penguins, petrels and cormorants|clade
     Ciconiidae|Storks|family
      @yellow-billed-stork|Mycteria ibis
      @african-openbill|Anastomus lamelligerus
@@ -126,11 +128,13 @@ Aves|Birds|class
      @black-stork|Ciconia nigra
      @white-stork|Ciconia ciconia
      @woolly-necked-stork|Ciconia microscelis
-    Suliformes|Cormorants and darters|order
-     @african-darter|Anhinga rufa
-     @reed-cormorant|Microcarbo africanus
-     @white-breasted-cormorant|Phalacrocorax lucidus
-    Pelecaniformes|Ibises, herons and hamerkop|order
+    Suliformes|Cormorants, darters, gannets and frigatebirds|order
+     Anhingidae|Darters|family
+      @african-darter|Anhinga rufa
+     Phalacrocoracidae|Cormorants|family
+      @reed-cormorant|Microcarbo africanus
+      @white-breasted-cormorant|Phalacrocorax lucidus
+    Pelecaniformes|Ibises, herons, pelicans and hamerkop|order
      Threskiornithidae|Ibises and spoonbills|family
       @african-sacred-ibis|Threskiornis aethiopicus
       @hadeda-ibis|Bostrychia hagedash
@@ -281,8 +285,9 @@ Aves|Birds|class
      @amur-falcon|Falco amurensis
      @eurasian-hobby|Falco subbuteo
      @lanner-falcon|Falco biarmicus
-    Psittacidae|Parrots|family
-     @brown-headed-parrot|Poicephalus cryptoxanthus
+    Psittaciformes|Parrots and lovebirds|order
+     Psittacidae|Parrots|family
+      @brown-headed-parrot|Poicephalus cryptoxanthus
     Passeriformes|Perching birds (songbirds)|order
      Corvides|Crows, shrikes and relatives|clade
       Oriolidae|Orioles|family
@@ -315,7 +320,7 @@ Aves|Birds|class
         @common-fiscal|Lanius collaris
         @lesser-grey-shrike|Lanius minor
         @red-backed-shrike|Lanius collurio
-        @magpie-shrike|Lanius melanoleucus
+        @magpie-shrike|Urolestes melanoleucus
         @southern-white-crowned-shrike|Eurocephalus anguitimens
        Corvidae|Crows|family
         @pied-crow|Corvus albus
@@ -330,9 +335,9 @@ Aves|Birds|class
        Alaudidae|Larks|family
         @chestnut-backed-sparrow-lark|Eremopterix leucotis
         @dusky-lark|Pinarocorys nigricans
-        @flappet-lark|Mirafra rufocinnamomea
+        @flappet-lark|Amirafra rufocinnamomea
         @monotonous-lark|Mirafra passerina
-        @rufous-naped-lark|Mirafra africana
+        @rufous-naped-lark|Corypha africana
         @sabota-lark|Calendulauda sabota
         @red-capped-lark|Calandrella cinerea
        Macrosphenidae|African warblers|family
@@ -459,7 +464,7 @@ Aves|Birds|class
         @yellow-throated-longclaw|Macronyx croceus
         @african-pipit|Anthus cinnamomeus
         @bushveld-pipit|Anthus caffer
-        @long-billed-pipit|Anthus similis
+        @long-billed-pipit|Anthus nicholsoni
         @plain-backed-pipit|Anthus leucophrys
        Fringillidae|Canaries and seedeaters|family
         @yellow-fronted-canary|Crithagra mozambica

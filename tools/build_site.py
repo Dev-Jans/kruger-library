@@ -6,6 +6,8 @@
 Inputs
   data/site.json        site title and tagline
   data/taxonomy.json    categories > subcategories > species (from the uploaded species list)
+  data/tree/*.txt       the tree for each category, holding every entry on the list
+  data/south-africa/*.txt  the other South African animals, hung onto the same trees
   data/qa.json          answered questions (added as research is done)
   data/digests.json     digest archive entries
   content/<category>/<slug>.html   a finished article body (optional; a species without one gets a "in preparation" page)
@@ -24,7 +26,7 @@ DIG = J('data/digests.json') if os.path.exists('data/digests.json') else []
 E = html.escape
 TODAY = datetime.date.today().isoformat()
 # changes only when a style or script changes, so browsers fetch the new one
-VER = hashlib.md5(b''.join(open('assets/' + f, 'rb').read() for f in ('css/site.css', 'js/site.js', 'js/tree.js'))).hexdigest()[:8]
+VER = hashlib.md5(b''.join(open('assets/' + f, 'rb').read() for f in ('css/site.css', 'js/site.js', 'js/tree.js', 'js/record.js'))).hexdigest()[:8]
 
 OUTLINE = {
  'mammals': ['How it got its name', 'Identification and anatomy', 'Behaviour and social life', 'Diet and foraging', 'Ecological role and niche', 'Symbiotic and other relationships', 'Movement, range and population history', 'Local names and beliefs', 'Diagrams and references'],
@@ -33,6 +35,7 @@ OUTLINE = {
  'amphibians': ['How it got its name', 'Identification and call', 'Biology and life cycle', 'Rain, breeding and the dry season', 'Ecological role and niche', 'Symbiotic and other relationships', 'Local names and beliefs', 'Diagrams and references'],
  'fish': ['How it got its name', 'Identification and anatomy', 'Biology and breeding', 'Feeding and place in the food web', 'Ecological role and niche', 'Symbiotic and other relationships', 'Status, introductions and threats', 'Diagrams and references'],
  'arthropods': ['How it got its name', 'Identification and body plan', 'Life cycle and biology', 'Behaviour and communication', 'Ecological role and niche', 'Symbiotic and other relationships', 'Medical, farming or ecological importance', 'Local names and beliefs', 'Diagrams and references'],
+ 'invertebrates': ['How it got its name', 'Identification and body plan', 'Life cycle and biology', 'Behaviour and feeding', 'Ecological role and niche', 'Symbiotic and other relationships', 'Uses, harvesting and threats', 'Diagrams and references'],
  'plants': ['How it got its name', 'Identification: how to tell it apart', 'Biology, growth and reproduction', 'Ecological role and niche', 'Symbiotic and other relationships', 'Medicinal and traditional uses', 'Traditions and cultural beliefs', 'Diagrams and references'],
  'diseases': ['What it is', 'Cause and how it spreads', 'Signs in animals', 'Risk to people (zoonotic?)', 'Effects on wildlife and the ecosystem', 'Detection, management and history in the Lowveld', 'Diagrams and references'],
 }
@@ -133,7 +136,7 @@ def write(path, s):
 def fix_root(s, depth): return s.replace('{{ROOT}}', '../' * depth or './')
 
 # ------------------------------------------------------------------ trees (data/tree/<category>.txt)
-RANKS = 'domain phylum subphylum class infraclass magnorder superorder order suborder infraorder superfamily family subfamily tribe genus'.split()
+RANKS = 'domain kingdom phylum subphylum class subclass infraclass magnorder superorder order suborder infraorder parvorder superfamily family subfamily tribe genus'.split()
 LOOSE = ('clade', 'group', 'informal group', 'unsettled')
 def ranked(n, i='em'):
     """'order Rodentia': the rank, then the scientific name."""
@@ -166,6 +169,86 @@ def read_tree(cat):
     return root
 TREES = {c['id']: read_tree(c['id']) for c in TAX}
 def tips(n): return [n] if 's' in n else [t for k in n['k'] for t in tips(k)]
+
+# ------------------------------------------------------------------ the rest of South Africa's animals (data/south-africa/<category>.txt)
+STATUS = {'LC': 'Least Concern', 'NT': 'Near Threatened', 'VU': 'Vulnerable', 'EN': 'Endangered', 'CR': 'Critically Endangered', 'CR (PE)': 'Critically Endangered, possibly extinct',
+          'EX': 'Extinct', 'RE': 'Regionally Extinct', 'DD': 'Data Deficient', 'NE': 'Not Evaluated', 'Rare': 'Rare', 'Critically Rare': 'Critically Rare'}
+def taxslug(t): return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
+def plural(w): return w[:-5] + 'mice' if w.endswith('mouse') else w if re.search(r'(fish|sheep|grouse|[^s]s)$|^(bass|kob)$', w) else w[:-1] + 'ies' if re.search(r'[^aeiou]y$', w) else w + 'es' if re.search(r'(s|x|ch|sh)$', w) else w + 's'
+def shared(names):
+    """The ending that all these names have in common, as a plural: Grant's Golden Mole and Cape Golden Mole give Golden moles."""
+    w = [re.sub(r' *\(.*?\)', '', n).lower().split() for n in names]; out = []
+    if not all(w): return ''
+    while min(map(len, w)) > len(out) and len({x[-1 - len(out)] for x in w}) == 1: out.insert(0, w[0][-1 - len(out)])
+    return (' '.join(out[:-1] + [plural(out[-1])])).capitalize() if out else ''
+def full_tree(cat):
+    """The list's own tree with every other species of the national lists added. Lines in data/south-africa/<category>.txt:
+      `+ Name|plain name|rank|parent`                                        a branch the list's tree does not have
+      `@slug|name in the national list|status|year|flags|source|other name|subspecies`   facts for an entry already on the list
+      `Scientific name|common name|parent|status|year|flags|source|other name|subspecies`  one more species
+    flags: e endemic, v vagrant, i introduced, x extinct. source: S SANBI, F FishBase, L SeaLifeBase.
+    Species that share a genus are then put on a genus branch."""
+    p = f'data/south-africa/{cat}.txt'
+    if not os.path.exists(p): return None
+    root = json.loads(json.dumps(TREES[cat])); by = {}; tip = {}; slugs = {x['slug']: x for x in flat if x['_cat']['id'] == cat}
+    def index(n):
+        if 's' in n: tip[n['s']] = n
+        else:
+            assert n['n'] not in by or n['r'] == 'unsettled', f'{cat}: two branches called {n["n"]}'; by[n['n']] = n
+            for k in n['k']: index(k)
+    index(root)
+    def facts(n, st, yr, fl, src, also, sub):
+        for k, v in (('t', st), ('y', yr), ('f', fl), ('a', src), ('o', also), ('u', sub)):
+            if v: n[k] = v
+        assert not st or st in STATUS, st
+    for ln in open(p, encoding='utf-8'):
+        ln = ln.rstrip('\n')
+        if not ln: continue
+        if ln[0] == '+':
+            n, c, r, up = ln[2:].split('|'); assert r in RANKS or r in LOOSE, ln
+            assert n not in by, f'{cat}: branch {n} given twice'; by[n] = {'n': n, 'c': c, 'r': r, 'k': []}; by[up]['k'].append(by[n])
+        elif ln[0] == '@':
+            f = ln[1:].split('|'); facts(tip[f[0]], *f[2:]); slugs[f[0]]['_sa'] = tip[f[0]]
+        else:
+            f = ln.split('|'); sl = taxslug(f[0]); assert sl not in tip, f'{cat}: {sl} twice'
+            tip[sl] = n = {'s': sl, 'n': f[1], 'i': f[0], 'z': 1}; facts(n, *f[3:]); by[f[2]]['k'].append(n)
+            if os.path.exists(f'content/{cat}/{sl}.html'): n['p'] = 1
+    def tidy(n, above):
+        """Genus branches, no empty branches, added species in alphabetical order, ranks that nest."""
+        if n['r'] in RANKS:
+            assert not above or RANKS.index(n['r']) > RANKS.index(above), f'{cat}: {n["r"]} {n["n"]} inside {above}'; above = n['r']
+        if any(k.get('z') for k in n['k']) and n['r'] != 'genus':
+            gen = {}; rest = []
+            for k in n['k']:
+                g = k['i'].split(' ')[0] if 's' in k and k.get('r', 'genus') == 'genus' else ''
+                if g and re.fullmatch(r'[A-Z][a-z]+', g) and k['i'] != 'To be confirmed': gen.setdefault(g, []).append(k)
+                else: rest.append(k)
+            new = []
+            for g in sorted(gen):
+                v = sorted(gen[g], key=lambda k: ('r' not in k, k['i']))
+                if len(v) == 1: new += v; continue
+                head = shared([k['n'] for k in v if 'r' not in k]) if any('r' not in k for k in v) else ''; head = head or g
+                assert g not in by, f'{cat}: genus {g} in two places'; by[g] = {'n': g, 'c': head, 'r': 'genus', 'k': v}; new.append(by[g])
+            n['k'] = rest + new
+        for k in n['k']:
+            if 's' not in k: tidy(k, above)
+        n['k'] = [k for k in n['k'] if 's' in k or k['k']]
+    tidy(root, '')
+    return root
+FULL = {c['id']: full_tree(c['id']) for c in TAX}
+# species that are not on the Sabi Sand list but do have an article
+EXTRA = []
+def path_to(n, sl, up=()):
+    if 's' in n: return list(up) if n['s'] == sl else None
+    return next((r for k in n['k'] for r in [path_to(k, sl, (*up, n))] if r is not None), None)
+for c in TAX:
+    c['sa'] = len({t['i'].split(' (listed')[0] for t in tips(FULL[c['id']]) if not t.get('r') and re.match(r'[A-Z][a-z]+ [a-z]', t['i']) and not re.match('To be|Name on|Probably|Oncorhynchus or', t['i'])}) if FULL[c['id']] else 0
+    for t in tips(FULL[c['id']]) if FULL[c['id']] else []:
+        if t.get('z') and t.get('p'):
+            sp = {'slug': t['s'], 'name': t['n'] or t['i'], 'sci': t['i'], '_cat': c, '_sub': {'id': 'tree-h', 'name': 'Elsewhere in South Africa'}, '_art': read_article(c['id'], t['s']), '_sci': t['i'], '_unsure': False, '_sa': t, '_line': path_to(FULL[c['id']], t['s']), '_x': 1}
+            EXTRA.append(sp); c['done'] += 1
+sx0 = [t for c in TAX if FULL[c['id']] for t in tips(FULL[c['id']]) if t.get('z')]
+DONE += len(EXTRA); SATOTAL = sum(c['sa'] for c in TAX)
 def tree_list(n):
     if 's' in n: return f'<li><a href="{n["s"]}.html">{E(n["n"])}</a>' + (f' {ranked(n)}' if n['i'] else '') + '</li>'
     return f'<li>{E(n["c"])} {"" if n["r"] in LOOSE[1:] else ranked(n)}<ul>' + ''.join(tree_list(k) for k in n['k']) + '</ul></li>'
@@ -179,6 +262,8 @@ def lineage(sp):
     more = len(tips(near)) - 1 - len(kin) if near else 0
     h = f'<div class="lineage"><strong>{"By cause" if cid == "diseases" else "On the tree"}</strong> ' + ' &rsaquo; '.join(E(n['c'].split(' (')[0]) + ('' if n['r'] in LOOSE[1:] else f' <span class="rk">({ranked(n)})</span>') for n in chain) + f' &rsaquo; <b>{E(sp["name"])}</b>. <a href="index.html?focus={sp["slug"]}">See it on the tree</a>'
     if kin: h += f'<br><span class="small">Nearest on the list: ' + ', '.join(f'<a href="{t["s"]}.html">{E(t["n"])}</a>' for t in kin) + (f' and {more} more' if more > 0 else '') + '.</span>'
+    sa = sp.get('_sa')
+    if sa and (sa.get('t') or sa.get('u')): h += f'<br><span class="small">Red List status in SANBI&rsquo;s 2025 list: <b>{STATUS[sa["t"]] if sa.get("t") else "given by subspecies (" + E(sa["u"]) + ")"}</b>{" (assessed " + sa["y"] + ")" if sa.get("y") else ""}{", found only in South Africa" if "e" in sa.get("f", "") else ""}{", a vagrant here" if "v" in sa.get("f", "") else ""}.</span>'
     if sp['_unsure']: h += '<br><span class="small">Its place on the tree still has to be confirmed.</span>'
     return h + '</div>'
 
@@ -219,6 +304,10 @@ def sections(sp, body):
         if r.get('slug') == sp['slug'] and r.get('cat') == sp['_cat']['id']: assert r.get('section') in ids, f'{e["id"]}: no section {r.get("section")} in {sp["slug"]}'
     return ''.join(out)
 
+# ------------------------------------------------------------------ research button
+def research(about, ref='', label='Research this species', sci=''):
+    return f'<button type="button" class="btn primary research" data-ask="" data-mode="research" data-about="{E(about)}" data-ref="{E(ref)}" data-sci="{E(sci)}">{E(label)}</button>'
+
 # ------------------------------------------------------------------ species pages
 def tags_html(sp):
     out = ''
@@ -237,6 +326,7 @@ for c in TAX:
     catflat[c['id']] = [sp for s in c['subcats'] for sp in s['species']]
 
 def pager(sp):
+    if sp.get('_x'): return ''
     lst = catflat[sp['_cat']['id']]; i = lst.index(sp)
     h = '<nav class="pager" aria-label="Previous and next">'
     if i > 0: h += f'<a href="{lst[i-1]["slug"]}.html"><small>&larr; Previous</small>{E(lst[i-1]["name"])}</a>'
@@ -250,6 +340,7 @@ def species_page(sp):
     body = crumbs(sp, 2) + f'<h1>{E(sp["name"])}</h1>'
     sci = (art['meta'].get('sci') if art else '') or sp.get('sci')
     if sci: body += f'<p class="sci">{E(sci)}</p>'
+    ab = f'{c["name"].split(":")[0]} › {sp["name"]}'; rf = f'{c["id"]}/{sp["slug"]}'; sci = sci or ('' if sp['_unsure'] or c['id'] == 'diseases' else sp['_sci'])
     body += tags_html(sp)
     if art:
         m = art['meta']
@@ -259,10 +350,12 @@ def species_page(sp):
         body += '</div>'
         if m.get('summary'): body += f'<p class="lede">{E(m["summary"])}</p>'
         body += lineage(sp)
+        body += '<p class="research-row">' + research(ab, rf, 'Research this further', sci) + ' <span class="small">Ask Claude for more research on this animal, plant or topic.</span></p>'
         body += '<p class="small tools-note">Every section has two buttons. <b>?</b> asks a follow-up question, and the answer is added to that section. <b>Query</b> reports something that looks wrong, so it can be checked.</p>'
         body += '<div class="article">' + sections(sp, fix_root(art['body'], 2)) + '</div>'
     else:
-        body += '<p><span class="status todo">Article in preparation</span></p>' + lineage(sp)
+        body += '<p><span class="status todo">Article not written yet</span></p>'
+        body += '<div class="research-box"><p><strong>Want this one next?</strong> The button opens a request on GitHub. Claude then researches the ' + ('topic' if c['id'] == 'diseases' else 'species') + ' and writes the article on this page.</p>' + research(ab, rf, 'Research this ' + ('topic' if c['id'] == 'diseases' else 'species'), sci) + '</div>' + lineage(sp)
         facts = {}
         if sp.get('listed_as'): facts['As written in your list'] = sp['listed_as']
         facts['Group'] = f'{c["name"].split(":")[0]} › {s["name"]}'
@@ -271,17 +364,23 @@ def species_page(sp):
         if sp.get('note'): body += f'<p class="small" style="margin-bottom:0">Note: {E(sp["note"])}</p>'
         body += '</div>'
         body += '<h2>What this article will cover</h2><ol class="outline">' + ''.join(f'<li>{E(x)} <button type="button" class="sec-btn" data-ask="" data-about="{E(c["name"].split(":")[0] + " › " + sp["name"] + " › " + x)}" data-ref="{c["id"]}/{sp["slug"]}#{slugify(x)}" title="Ask a question for this section" aria-label="Ask a question about: {E(x)}">?</button></li>' for x in OUTLINE[c['id']] if x != 'Diagrams and references') + '</ol>'
-        body += '<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. Use a <b>?</b> button to say what you would like a section to answer.</div>'
+        rs = 'topic' if c['id'] == 'diseases' else 'species'
+        body += f'<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. Press <b>Research this {rs}</b> to ask for it, or use a <b>?</b> button to say what you would like a section to answer.</div>'
     body += f'<h2>Questions about this {"topic" if c["id"]=="diseases" else "species"}</h2><div data-qa="{sp["slug"]}" data-label="{E(sp["name"])}" data-about="{E(c["name"].split(":")[0])} › {E(sp["name"])}"></div>'
     body += pager(sp)
-    desc = (art['meta'].get('summary') if art else '') or f'{sp["name"]}: {c["name"].split(":")[0].lower()} of the Greater Kruger and Sabi Sand. Article in preparation.'
+    desc = (art['meta'].get('summary') if art else '') or f'{sp["name"]}: {c["name"].split(":")[0].lower()} of the Greater Kruger and Sabi Sand. Article not written yet.'
     write(f'species/{c["id"]}/{sp["slug"]}.html', shell(f'{sp["name"]} | {SITE["title"]}', 2, body, desc, about=f'{c["name"].split(":")[0]} › {sp["name"]}'))
 
-for sp in flat: species_page(sp)
+for sp in flat + EXTRA: species_page(sp)
 
 # ------------------------------------------------------------------ category pages
 def A(u, t): return f'<a href="{u}">{t}</a>'
 SIMPLE = ' The tree shows who is related to whom, not when they split. Single-branch steps are folded together. Scientific names are checked again when each article is written.'
+SA_NOTE = ' <strong>South African species</strong> were added from '
+L_SANBI = A('https://github.com/SANBI-NBA/nba-website', 'SANBI&rsquo;s National Biodiversity Assessment 2025 species list')
+L_AVI = A('https://www.avilist.org/', 'AviList 2025')
+L_FB = A('https://www.fishbase.se/', 'FishBase')
+L_SLB = A('https://www.sealifebase.ca/', 'SeaLifeBase')
 RANK_NOTE = '<p class="small"><strong>The ranks, from wide to narrow:</strong> class, order, family, genus, species. Each can be split further, for example suborder, superfamily, subfamily and tribe. A <strong>clade</strong> is an ancestor and all its descendants; here the word marks a natural branch that has no formal rank. Experts do not always give a branch the same rank, so another book may differ.</p>'
 TREE_NOTES = {
  'mammals': 'Main branches follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC6892540', 'Upham et al. (2019)') + '. Names and families were checked against the ' + A('https://www.mammaldiversity.org/', 'Mammal Diversity Database') + '.' + SIMPLE,
@@ -290,18 +389,37 @@ TREE_NOTES = {
  'amphibians': 'Families follow ' + A('https://amphibiansoftheworld.amnh.org/', 'Amphibian Species of the World') + '. Branches above the family level are simplified and still need a reference.' + SIMPLE,
  'fish': 'A simplified tree. Its branches still need a reference.' + SIMPLE,
  'arthropods': 'Insect orders follow ' + A('https://pubmed.ncbi.nlm.nih.gov/25378627/', 'Misof et al. (2014)') + ' and ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC4000048', 'Peters et al. (2014)') + '. The spider, scorpion and tick branches are simplified and still need references. Many entries are groups, so the tip shows a family.' + SIMPLE,
+ 'invertebrates': 'A simplified tree of the animal phyla. Classes, orders and families follow SeaLifeBase, with some older order names replaced.' + SIMPLE,
  'plants': 'Orders and families follow ' + A('https://doi.org/10.1111/boj.12385', 'APG IV (2016)') + ', with each genus looked up in the ' + A('https://github.com/traitecoevo/taxonlookup', 'taxonlookup') + ' list. Obvious misspellings of genera on the original list are corrected here.' + SIMPLE,
  'diseases': 'This is not an evolutionary tree. It groups each disease by what causes it: a virus, a prion, a bacterium or a parasite.',
 }
+SAJ = {k: json.dumps(v, ensure_ascii=False, separators=(',', ':')) for k, v in FULL.items() if v}
+SAVER = {k: hashlib.md5(v.encode()).hexdigest()[:8] for k, v in SAJ.items()}
+COVER = {
+ 'mammals': f'The tree holds {{n}} South African mammals, on land and at sea, from {L_SANBI}.',
+ 'birds': f'The tree holds {{n}} birds recorded in South Africa, including {{v}} vagrants (rare visitors), from {L_SANBI}. Genera follow {L_AVI}.',
+ 'reptiles': f'The tree holds {{n}} South African reptiles from {L_SANBI}. SANBI notes that six marine reptiles are missing from that list.',
+ 'amphibians': f'The tree holds {{n}} South African frogs and toads from {L_SANBI}.',
+ 'fish': f'The tree holds {{n}} fishes recorded in South Africa. Sharks, rays and indigenous freshwater fishes come from {L_SANBI}; sea fishes and introduced fishes come from {L_FB} (2021 release).',
+ 'arthropods': f'The tree holds {{n}} species. Spiders, butterflies, dragonflies, freshwater crabs and fairy shrimps come from {L_SANBI}, and {{l}} sea crustaceans and sea spiders from {L_SLB} (2021 release). <strong>It is not complete.</strong> No open national list was found for beetles, flies, bees, wasps, ants, moths, bugs, grasshoppers, scorpions, ticks, mites, millipedes or centipedes, so those branches show only what is on the Sabi Sand list.',
+ 'invertebrates': f'The tree holds {{n}} South African corals, molluscs, worms, starfishes, sea squirts and other animals without a backbone, mostly from {L_SLB} (2021 release), with reef corals from {L_SANBI}. <strong>It is not complete.</strong> Many sea creatures, and nearly all land snails, earthworms and microscopic animals, are missing.',
+}
+for c in TAX:
+    if c['sa']:
+        t = tips(FULL[c['id']]); COVER[c['id']] = COVER[c['id']].format(n=f'{c["sa"]:,}'.replace(',', '&nbsp;'), v=sum('v' in x.get('f', '') for x in t), l=sum(x.get('a') == 'L' for x in t))
+os.makedirs('assets/data', exist_ok=True)
 for c in TAX:
     pct = round(100 * c['done'] / c['n']) if c['n'] else 0
     b = f'<div class="crumbs"><a href="../../index.html">Home</a> &rsaquo; {E(c["name"])}</div><h1>{E(c["name"])}</h1><p class="lede">{E(c["blurb"])}</p>'
-    b += f'<p><span class="status {"done" if c["done"] else "todo"}">{c["done"]} of {c["n"]} articles published</span></p><div class="bar" style="max-width:340px"><i style="width:{pct}%"></i></div>'
-    dis = c['id'] == 'diseases'
+    b += f'<p><span class="status {"done" if c["done"] else "todo"}">{c["done"]} of {c["n"]} articles published</span></p><div class="bar" style="max-width:340px"><i style="width:{pct}%"></i></div>' if c['n'] else f'<p><span class="status todo">{c["done"]} articles published</span></p>'
+    dis = c['id'] == 'diseases'; nm0 = c['name'].split(':')[0]
+    if c['sa']: b += f'<p class="small cover">{COVER[c["id"]]}</p>'
+    b += '<p class="research-row">' + research(nm0, '', 'Request research', '') + f' <span class="small">For a single {"disease" if dis else "species"}, open its page from the tree and press its own Research button.</span></p>'
     b += f'<h2 id="tree-h">{"What causes them" if dis else "Evolutionary tree"}</h2>'
-    b += f'<div id="tree" class="tree"{"" if dis else " data-ranks='1'"}></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
-    b += f'<details class="tree-list"><summary>About this tree, and a plain list</summary><p class="small">{TREE_NOTES[c["id"]]}</p>{"" if dis else RANK_NOTE}<ul>{tree_list(TREES[c["id"]])}</ul></details>'
-    b += f'<h2 id="groups">Browse by group</h2><p class="small">These groups are reading aids for field use, not a formal classification. A filled dot means the article is published.</p><div class="groups">'
+    sa = f' data-sa="../../assets/data/tree-{c["id"]}.json?v={SAVER[c["id"]]}" data-n="{c["n"]}" data-nsa="{c["sa"]}"' if c['sa'] else ''
+    b += f'<div id="tree" class="tree"{"" if dis else " data-ranks='1'"}{sa}></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]] if c["n"] else None, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
+    b += f'<details class="tree-list"><summary>About this tree, and a plain list</summary><p class="small">{TREE_NOTES[c["id"]]}</p>{"" if dis else RANK_NOTE}{'<ul>' + tree_list(TREES[c["id"]]) + '</ul>' if c["n"] else ''}</details>'
+    if c['n']: b += f'<h2 id="groups">Browse the Sabi Sand list by group</h2><p class="small">These groups are reading aids for field use, not a formal classification. A filled dot means the article is published.</p><div class="groups">'
     for s in c['subcats']:
         done = sum(1 for x in s['species'] if x['_art'])
         b += f'<details class="group" id="{s["id"]}"><summary>{E(s["name"])}<span class="count">{f"{done} of " if done else ""}{len(s["species"])}</span></summary><ul class="splist">'
@@ -309,15 +427,16 @@ for c in TAX:
             sc = sp.get('sci') or ''
             b += f'<li><a href="{sp["slug"]}.html"><span>{E(sp["name"])}' + (f'<br><span class="small">{E(sc)}</span>' if sc else '') + f'</span><span class="dot{" on" if sp["_art"] else ""}" title="{"article published" if sp["_art"] else "article in preparation"}"></span></a></li>'
         b += '</ul></details>'
-    b += '</div>'
+    if c['n']: b += '</div>'
     b += f'<h2>Questions about {E(c["name"].split(":")[0].lower())}</h2><div data-qa="" data-qa-cat="{c["id"]}" data-label="{E(c["name"].split(":")[0].lower())}" data-about="{E(c["name"].split(":")[0])}"></div>'
+    if c['sa']: write(f'assets/data/tree-{c["id"]}.json', SAJ[c['id']])
     write(f'species/{c["id"]}/index.html', shell(f'{c["name"]} | {SITE["title"]}', 2, b, c['blurb'], about=c['name'].split(':')[0], wide=True, script=f'<script src="../../assets/js/tree.js?v={VER}"></script>'))
 
 # ------------------------------------------------------------------ Q&A pages
 def qa_preview(e):
     t = re.sub(r'<[^>]+>', ' ', e.get('answer_html', '')); t = re.sub(r'\s+', ' ', t).strip()
     return t[:220] + ('…' if len(t) > 220 else '')
-slug2sp = {sp['slug']: sp for sp in flat}
+slug2sp = {sp['slug']: sp for sp in flat + EXTRA}
 qa_js = []
 for e in QA:
     sps = [slug2sp[s] for s in e.get('species', []) if s in slug2sp]
@@ -335,7 +454,7 @@ for e in QA:
     write(f'qa/{e["id"]}.html', shell(f'{e["question"]} | {SITE["title"]}', 1, b, qa_preview(e)))
 
 b = '<h1>Questions and answers</h1><p class="lede">Questions from readers, researched and answered in the same way as the articles. Each answer is attached to the species or group it belongs to.</p>'
-b += '<p><button class="btn primary" data-ask="" type="button">Ask a question</button></p>'
+b += '<p class="research-row"><button class="btn primary" data-ask="" type="button">Ask a question</button>' + research('', '', 'Request research') + '</p>'
 b += '<div class="filters"><select id="qa-cat" aria-label="Filter by category"></select><input id="qa-text" type="search" placeholder="Filter questions…" aria-label="Filter questions"></div><div id="qa-list"></div>'
 write('qa/index.html', shell(f'Questions and answers | {SITE["title"]}', 1, b, 'Researched answers to reader questions.'))
 
@@ -353,7 +472,7 @@ write('digests/index.html', shell(f'Digest archive | {SITE["title"]}', 1, b, 'Da
 sky_py = 'sky/index.html'
 b = '''<h1>Night sky from the Lowveld</h1>
 <p class="lede">What can be seen from the Greater Kruger each week, with the local names and beliefs that go with it.</p>
-<div class="notice"><strong>This section is a framework.</strong> Weekly sky notes are added to the digest archive first (see the latest digest PDF), and the finished material is moved here.</div>
+<div class="notice"><strong>This section is a framework.</strong> Sky notes are in the digest archive (see the latest digest PDF). Finished material will be moved here.</div>
 <h2>What each sky page will contain</h2>
 <ul>
 <li>Events visible from the area that week, with times worked out for Skukuza and the method stated.</li>
@@ -363,6 +482,7 @@ b = '''<h1>Night sky from the Lowveld</h1>
 <li>Sky maps drawn for the week.</li>
 </ul>
 <p><a class="btn primary" href="../digests/index.html">Open the digest archive</a></p>
+<p class="research-row">''' + research('Night sky', '', 'Request research') + '''</p>
 <h2>Questions about the night sky</h2><div data-qa="" data-qa-cat="sky" data-label="the night sky" data-about="Night sky"></div>'''
 write(sky_py, shell(f'Night sky | {SITE["title"]}', 1, b, 'Weekly night sky notes for the Lowveld.'))
 
@@ -380,11 +500,16 @@ b = f'''<h1>About and method</h1>
 </ol>
 <h2>Asking questions</h2>
 <p>Every section of an article has a <b>?</b> button for a follow-up question, and <em>Ask a question</em> is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. Claude researches it, and the answer is added to the section it came from and to the Q&amp;A.</p>
+<h2>Asking for an article</h2>
+<p>Every species page has a <b>Research this species</b> button. It opens a request as a GitHub issue. Claude then researches the species and writes the article on its page. Requests are done one at a time.</p>
 <h2>Querying an article</h2>
 <p>If something looks wrong, press <b>Query</b> in that section. Claude checks the claim against the sources, goes into more detail, and adds the result to the section. It says whether the article was wrong, partly right, still right, or whether the evidence is unclear. Nothing is removed silently.</p>
 <h2>Where the list comes from</h2>
 <p>The categories and species follow a field-guide species list for the Sabi Sand area of the Greater Kruger. Spellings follow that list and are checked when each article is researched. Groupings inside a category are reading aids chosen for this site. In the list as supplied, bird number 344 is missing, so 346 birds appear.</p>
-<p class="small">{TOTAL} entries in total; {DONE} articles published. Built {TODAY}.</p>'''
+<h2>The other South African animals</h2>
+<p>The trees also hold {len(sx0):,} animals that are not on that list, so that each Lowveld species can be seen among its relatives. They come from {L_SANBI} (licence CC BY-NC-SA 4.0), {L_FB} and {L_SLB} (2021 releases, CC BY-NC). Bird genera and families follow {L_AVI}, and mammal names follow the {A("https://www.mammaldiversity.org/", "Mammal Diversity Database")}. These records were taken over as they stand and have not been checked one by one.</p>
+<p><strong>It is not every animal in the country.</strong> Mammals, birds, reptiles, frogs, sharks, freshwater fishes, butterflies, dragonflies and spiders are close to complete in the source. Most other insects, mites, land snails, worms and many sea creatures are missing, because no open national list of them was found.</p>
+<p class="small">{TOTAL:,} entries on the list and {SATOTAL:,} South African animal species on the trees; {DONE} articles published. Built {TODAY}.</p>'''
 write('about/index.html', shell(f'About and method | {SITE["title"]}', 1, b, 'How the articles are researched and written.'))
 
 # ------------------------------------------------------------------ search page
@@ -401,17 +526,17 @@ write('404.html', shell(f'Not found | {SITE["title"]}', 0, b).replace('<meta cha
 cards = ''
 for c in TAX:
     pct = round(100 * c['done'] / c['n']) if c['n'] else 0
-    cards += f'<a class="catcard" href="species/{c["id"]}/index.html"><h3>{E(c["name"].split(":")[0])}</h3><p>{E(c["blurb"])}</p><div class="bar"><i style="width:{pct}%"></i></div><div class="small" style="margin-top:6px">{c["done"]} of {c["n"]} articles published</div></a>'
+    cards += f'<a class="catcard" href="species/{c["id"]}/index.html"><h3>{E(c["name"].split(":")[0])}</h3><p>{E(c["blurb"])}</p><div class="bar"><i style="width:{pct}%"></i></div><div class="small" style="margin-top:6px">{str(c["done"]) + " of " + str(c["n"]) + " articles published" if c["n"] else str(c["done"]) + " articles published"}{"<br>" + f"{c['sa']:,}".replace(",", "&nbsp;") + " South African species on the tree" if c["sa"] else ""}</div></a>'
 cards += '<a class="catcard" href="sky/index.html"><h3>Night sky</h3><p>What to see from the Lowveld each week, with Tsonga names and beliefs.</p><div class="small">Weekly notes in the digest archive</div></a>'
 latest = sorted(DIG, key=lambda x: x['date'], reverse=True)[:3]
 lt = ''.join(f'<li><a href="{E(d["file"])}">{E(d["title"])}</a><br><span class="small">{E(d["summary"])}</span></li>' for d in latest)
-pub = [sp for sp in flat if sp['_art']]
+pub = [sp for sp in flat + EXTRA if sp['_art']]
 pub_html = ''.join(f'<li><a href="{slug_url(sp["_cat"]["id"], sp["slug"])}">{E(sp["name"])}</a> <span class="small">&middot; {E(sp["_cat"]["name"].split(":")[0])}</span></li>' for sp in pub[:8])
 bg = '<svg class="bg" viewBox="0 0 200 120" aria-hidden="true"><path d="M0 100h200" stroke="#fff" stroke-width="3"/><path d="M100 100V52" stroke="#fff" stroke-width="4"/><path d="M20 52c10-24 38-30 80-14 42-16 70-10 80 14-30-6-56-2-80 10-24-12-50-16-80-10z" fill="#fff"/></svg>'
 b = f'''<section class="hero">{bg}
 <h1>{E(SITE['title'])}</h1>
 <p>{E(SITE['tagline'])}</p>
-<div class="actions"><a class="btn primary" href="species/mammals/index.html">Browse the species</a><button class="btn ghost" type="button" data-ask="">Ask a question</button></div>
+<div class="actions"><a class="btn primary" href="species/mammals/index.html">Browse the species</a><button class="btn ghost" type="button" data-ask="">Ask a question</button><button class="btn ghost" type="button" data-ask="" data-mode="research">Request research</button></div>
 </section>
 <p class="lede" style="font-family:var(--read)">{E(SITE['intro'])}</p>
 <h2>Browse by category</h2>
@@ -421,7 +546,7 @@ b = f'''<section class="hero">{bg}
  <div class="card"><h3 style="margin-top:0">Questions and answers</h3><p>Ask anything about the animals, plants, rocks and sky of the Greater Kruger. Questions are researched properly and the answers are kept here, attached to the right species.</p><p><a class="btn primary" href="qa/index.html">See the Q&amp;A</a></p></div>
  <div class="card"><h3 style="margin-top:0">How the articles are made</h3><p>Technical enough for a guide, clear enough for anyone: sources are named, evidence is graded, and every article explains where the name came from.</p><p><a href="about/index.html">About and method &rarr;</a></p></div>
 </div>
-<p class="small" style="margin-top:22px">{TOTAL} species and topics listed; {DONE} articles published so far. New articles are added one section at a time.</p>'''
+<p class="small" style="margin-top:22px">{TOTAL:,} species and topics on the Sabi Sand list, and {SATOTAL:,} South African animal species on the trees; {DONE} article{'' if DONE == 1 else 's'} published so far. New articles are added one section at a time.</p>'''
 write('index.html', shell(SITE['title'], 0, b, SITE['tagline']))
 
 # ------------------------------------------------------------------ data files for the browser
@@ -436,13 +561,32 @@ for c in TAX:
             if x['_art']:
                 text += ' ' + x['_art']['meta'].get('summary', '') + ' ' + ' '.join(re.findall(r'<h[23][^>]*>(.*?)</h[23]>', x['_art']['body']))
             idx.append([x['name'], slug_url(c['id'], x['slug']), c['name'].split(':')[0], s['name'], x.get('sci') or (x['_sci'] if c['id'] != 'diseases' and not x['_unsure'] else ''), 1 if x['_art'] else 0, re.sub(r'<[^>]+>', '', text), 'sp'])
-    cats_js.append({'id': c['id'], 'name': c['name'], 'blurb': c['blurb'], 'n': c['n'], 'done': c['done'], 'subs': subs})
+    cats_js.append({'id': c['id'], 'name': c['name'], 'blurb': c['blurb'], 'sa': c['sa'], 'n': c['n'], 'done': c['done'], 'subs': subs})
+for x in EXTRA:
+    idx.append([x['name'], slug_url(x['_cat']['id'], x['slug']), x['_cat']['name'].split(':')[0], 'Elsewhere in South Africa', x['sci'], 1, x['_art']['meta'].get('summary', ''), 'sp'])
 for e in qa_js:
     idx.append([e['q'], f'qa/{e["id"]}.html', 'Q&A', '', '', 1, e['preview'], 'qa'])
 idx.append(['Night sky', 'sky/index.html', 'Night sky', '', '', 1, 'astronomy planets moon stars constellations Tsonga', 'page'])
 idx.append(['Digest archive', 'digests/index.html', 'Digests', '', '', 1, 'weekly research digest pdf', 'page'])
-write('assets/js/data.js', 'window.SITE=' + json.dumps({'title': SITE['title'], 'cats': cats_js, 'idx': idx}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+# every South African animal that is not on the list, loaded only when someone searches
+fam = {}
+def walk(n, f, c, out):
+    if 's' in n:
+        if n.get('z') and not n.get('p'): out.append([n['n'], n['i'], c, n['s'], f])
+        return
+    for k in n['k']: walk(k, n['n'] if n['r'] == 'family' else f, c, out)
+sx = []
+for i, c in enumerate(TAX):
+    if FULL[c['id']]: walk(FULL[c['id']], '', i, sx)
+SXJ = json.dumps(sx, ensure_ascii=False, separators=(',', ':')); write('assets/data/sa-index.json', SXJ)
+
+# ------------------------------------------------------------------ one page that shows any species without a page of its own
+b = '<div id="record"><noscript><div class="notice">This page needs JavaScript. The species are also named on the trees of the category pages.</div></noscript><p class="small">Loading…</p></div><div hidden id="status-names">' + E(json.dumps({'status': STATUS, 'outline': {k: [x for x in v if x != 'Diagrams and references'] for k, v in OUTLINE.items()}, 'ver': SAVER})) + '</div>'
+write('species/record.html', shell(f'Species record | {SITE["title"]}', 1, b, 'A South African species without an article yet.', script=f'<script src="../assets/js/record.js?v={VER}"></script>'))
+
+write('assets/js/data.js', 'window.SITE=' + json.dumps({'title': SITE['title'], 'sa': hashlib.md5(SXJ.encode()).hexdigest()[:8], 'cats': cats_js, 'idx': idx}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 write('assets/js/qa-data.js', 'window.QA=' + json.dumps(qa_js, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 # sitemap-style list for checking
+print(f'{SATOTAL} South African animals on the trees, {len(sx)} of them not on the list')
 print(f'built {TOTAL} species pages ({DONE} published), {len(QA)} Q&A, {len(DIG)} digests')

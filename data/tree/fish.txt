@@ -1,18 +1,30 @@
-Teleostei|Bony fishes|infraclass
- Ostariophysi|Carps, barbs, labeos and catfishes|superorder
-  Cypriniformes|Carps and barbs|order
-   @carp|Cyprinus carpio
-   @mudfish|Labeo sp.|genus
-   @?bard|Probably a barb; name on the list unclear
-  Siluriformes|Catfishes|order
-   @sharptooth-catfish|Clarias gariepinus
- Euteleostei|Trout, bass and tilapias|clade
-  Salmoniformes|Trout and salmon|order
-   @trout|Oncorhynchus or Salmo
-  Acanthomorpha|Spiny-rayed fishes|clade
-   Centrarchidae|Bass|family
-    @bass|Micropterus sp.|genus
-   Cichlidae|Tilapias|family
-    @banded-tilapia|Tilapia sparrmanii
-    @mozambique-tilapia|Oreochromis mossambicus
-    @red-breasted-tilapia|Coptodon rendalli
+Vertebrata|Fishes|subphylum
+ Osteichthyes|Bony fishes and lungfishes|clade
+  Actinopterygii|Ray-finned fishes|class
+   Teleostei|Modern bony fishes|infraclass
+    Otocephala|Sardines, carps, catfishes and relatives|clade
+     Ostariophysi|Carps, barbs, tigerfish and catfishes|superorder
+      Cypriniformes|Carps and barbs|order
+       Cyprinidae|Carps, barbs, yellowfishes and labeos|family
+        @carp|Cyprinus carpio
+        @mudfish|Labeo sp.|genus
+        @?bard|Probably a barb; name on the list unclear
+      Siluriformes|Catfishes|order
+       Clariidae|Air-breathing catfishes|family
+        @sharptooth-catfish|Clarias gariepinus
+    Euteleostei|Trout, lanternfishes, hakes and spiny-rayed fishes|clade
+     Salmoniformes|Trout and salmon|order
+      Salmonidae|Trout and salmon|family
+       @trout|Oncorhynchus or Salmo
+     Acanthomorpha|Spiny-rayed fishes|clade
+      Percomorpha|Perch-like fishes|clade
+       Eupercaria|Seabreams, rockcods, wrasses, puffers and many more|clade
+        Centrarchiformes|Bass, grunters and hawkfishes|order
+         Centrarchidae|Black bass and sunfishes|family
+          @bass|Micropterus sp.|genus
+       Ovalentaria|Tilapias, mullets, blennies and flyingfishes|clade
+        Cichliformes|Tilapias and cichlids|order
+         Cichlidae|Tilapias|family
+          @banded-tilapia|Tilapia sparrmanii
+          @mozambique-tilapia|Oreochromis mossambicus
+          @red-breasted-tilapia|Coptodon rendalli

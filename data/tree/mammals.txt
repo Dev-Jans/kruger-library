@@ -1,9 +1,11 @@
 Mammalia|Mammals|class
  Afrotheria|African-born lineage|superorder
   Proboscidea|Elephants|order
-   @elephant|Loxodonta africana
+   Elephantidae|Elephants|family
+    @elephant|Loxodonta africana
   Tubulidentata|Aardvark|order
-   @aardvark|Orycteropus afer
+   Orycteropodidae|Aardvark|family
+    @aardvark|Orycteropus afer
  Boreoeutheria|Northern-born lineage|magnorder
   Euarchontoglires|Primates, rodents and hares|superorder
    Primates|Primates|order
@@ -14,32 +16,41 @@ Mammalia|Mammals|class
      @chacma-baboon|Papio ursinus
      @vervet-monkey|Chlorocebus pygerythrus
    Glires|Rodents and hares|clade
-    Lagomorpha|Hares|order
-     @scrub-hare|Lepus saxatilis
+    Lagomorpha|Hares and rabbits|order
+     Leporidae|Hares and rabbits|family
+      @scrub-hare|Lepus saxatilis
     Rodentia|Rodents|order
      Sciuromorpha|Squirrels and dormice|suborder
-      @smiths-bush-squirrel|Paraxerus cepapi
-      @woodland-dormouse|Graphiurus murinus
+      Sciuridae|Squirrels|family
+       @smiths-bush-squirrel|Paraxerus cepapi
+      Gliridae|Dormice|family
+       @woodland-dormouse|Graphiurus murinus
      Hystricomorpha|Porcupine, cane-rat and mole-rat|suborder
-      @cape-porcupine|Hystrix africaeaustralis
-      @greater-cane-rat|Thryonomys swinderianus
-      @common-molerat|Cryptomys hottentotus
-     Muroidea|Rats, mice and gerbils|superfamily
-      Nesomyidae|Pouched mice|family
-       @pouched-mouse|Saccostomus campestris
-      Muridae|True rats, mice and gerbils|family
-       @bushveld-gerbil|Gerbilliscus leucogaster
-       @multimammate-mouse|Mastomys sp.|genus
-       @pygmy-mouse|Mus minutoides
-       @house-rat|Rattus rattus
-       @vlei-rat|Otomys sp.|genus
+      Hystricidae|Porcupines|family
+       @cape-porcupine|Hystrix africaeaustralis
+      Thryonomyidae|Cane-rats|family
+       @greater-cane-rat|Thryonomys swinderianus
+      Bathyergidae|Mole-rats|family
+       @common-molerat|Cryptomys hottentotus
+     Supramyomorpha|Mouse-like rodents and springhares|suborder
+      Muroidea|Rats, mice and gerbils|superfamily
+       Nesomyidae|Pouched mice|family
+        @pouched-mouse|Saccostomus campestris
+       Muridae|True rats, mice and gerbils|family
+        @bushveld-gerbil|Gerbilliscus leucogaster
+        @multimammate-mouse|Mastomys sp.|genus
+        @pygmy-mouse|Mus minutoides
+        @house-rat|Rattus rattus
+        @vlei-rat|Otomys sp.|genus
   Laurasiatheria|Shrews, bats, carnivores and hoofed mammals|superorder
-   Eulipotyphla|Shrews|order
-    @musk-shrew|Crocidura sp.|genus
+   Eulipotyphla|Shrews and hedgehogs|order
+    Soricidae|Shrews|family
+     @musk-shrew|Crocidura sp.|genus
    Chiroptera|Bats|order
-    Pteropodidae|Fruit bats|family
-     @wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi
-    Yangochiroptera|Insect-eating bats|suborder
+    Yinpterochiroptera|Fruit bats and horseshoe bats|suborder
+     Pteropodidae|Fruit bats|family
+      @wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi
+    Yangochiroptera|Sheath-tailed, slit-faced, free-tailed and vesper bats|suborder
      Emballonuridae|Sheath-tailed bats|family
       @mauritian-tomb-bat|Taphozous mauritianus
      Nycteridae|Slit-faced bats|family
@@ -55,7 +66,8 @@ Mammalia|Mammals|class
        @yellow-house-bat|Scotophilus dinganii
    Ferae|Pangolins and carnivores|clade
     Pholidota|Pangolins|order
-     @ground-pangolin|Smutsia temminckii
+     Manidae|Pangolins|family
+      @ground-pangolin|Smutsia temminckii
     Carnivora|Carnivores|order
      Feliformia|Cat branch|suborder
       Felidae|Cats|family
@@ -74,19 +86,19 @@ Mammalia|Mammals|class
       Hyaenidae|Hyenas|family
        @spotted-hyena|Crocuta crocuta
       Herpestidae|Mongooses|family
-       Mungotinae|Social mongooses|subfamily
+       Mungosinae|Social mongooses|subfamily
         @banded-mongoose|Mungos mungo
         @dwarf-mongoose|Helogale parvula
        Herpestinae|Solitary mongooses|subfamily
         @mellers-mongoose|Rhynchogale melleri
         @slender-mongoose|Herpestes sanguineus
         @white-tailed-mongoose|Ichneumia albicauda
-     Caniformia|Dog branch|suborder
-      Canidae|Dogs and jackals|family
+     Caniformia|Dog and seal branch|suborder
+      Canidae|Dogs, jackals and foxes|family
        @african-wild-dog|Lycaon pictus
        @black-backed-jackal|Lupulella mesomelas
        @side-striped-jackal|Lupulella adusta
-      Mustelidae|Badger, polecat and otter|family
+      Mustelidae|Badger, polecat, weasel and otters|family
        @honey-badger|Mellivora capensis
        @striped-polecat|Ictonyx striatus
        @cape-clawless-otter|Aonyx capensis
@@ -100,8 +112,9 @@ Mammalia|Mammals|class
     Suidae|Pigs|family
      @warthog|Phacochoerus africanus
     Cetruminantia|Hippos, whales and ruminants|clade
-     Whippomorpha|Hippos (and, off this list, whales)|clade
-      @hippopotamus|Hippopotamus amphibius
+     Whippomorpha|Hippos and whales|clade
+      Hippopotamidae|Hippos|family
+       @hippopotamus|Hippopotamus amphibius
      Ruminantia|Ruminants|suborder
       Giraffidae|Giraffes|family
        @giraffe|Giraffa giraffa

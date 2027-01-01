@@ -1,0 +1,3899 @@
++ Pycnogonida|Sea spiders|class|Chelicerata
++ Pantopoda|Sea spiders|order|Pycnogonida
++ Palpimanoidea|Palp-footed and pelican spiders|superfamily|Araneomorphae
++ Ichthyostraca|Fish lice|class|Pancrustacea
++ Arguloida|Fish lice|order|Ichthyostraca
++ Argulidae|Fish lice|family|Arguloida
++ Copepoda|Copepods|class|Pancrustacea
++ Calanoida|Free-swimming copepods|order|Copepoda
++ Thecostraca|Barnacles|class|Pancrustacea
++ Pedunculata|Goose barnacles|order|Thecostraca
++ Sessilia|Acorn barnacles|order|Thecostraca
++ Akentrogonida|Parasitic barnacles|order|Thecostraca
++ Branchiopoda|Fairy shrimps and brine shrimps|class|Pancrustacea
++ Anostraca|Fairy shrimps and brine shrimps|order|Branchiopoda
++ Leptostraca|Leptostracans|order|Malacostraca
++ Stomatopoda|Mantis shrimps|order|Malacostraca
++ Euphausiacea|Krill|order|Malacostraca
++ Mysida|Opossum shrimps|order|Malacostraca
++ Lophogastrida|Lophogastrids|order|Malacostraca
++ Cumacea|Hooded shrimps|order|Malacostraca
++ Tanaidacea|Tanaids|order|Malacostraca
++ Amphipoda|Sandhoppers and other amphipods|order|Malacostraca
++ Dendrobranchiata|Prawns|suborder|Decapoda
++ Caridea|True shrimps|infraorder|Decapoda
++ Stenopodidea|Boxer shrimps|infraorder|Decapoda
++ Polychelida|Blind lobsters|infraorder|Decapoda
++ Achelata|Spiny and slipper lobsters|infraorder|Decapoda
++ Astacidea|Clawed lobsters|infraorder|Decapoda
++ Axiidea|Ghost and lobster shrimps|infraorder|Decapoda
++ Gebiidea|Mud shrimps|infraorder|Decapoda
++ Anomura|Hermit crabs, squat lobsters and mole crabs|infraorder|Decapoda
++ Hesperiidae|Skippers|family|Papilionoidea
++ Corduliidae|Emeralds and presbas|family|Anisoptera
++ Macromiidae|Cruisers|family|Anisoptera
++ Nephropidae|Clawed lobsters|family|Astacidea
++ Scyllaridae|Slipper lobsters|family|Achelata
++ Oplophoridae|Deepsea shrimps|family|Caridea
++ Archaeobalanidae|Archaeobalanidae|family|Sessilia
++ Sergestidae|Sergestid shrimps|family|Dendrobranchiata
++ Inachidae|Inachidae|family|Brachyura
++ Ammotheidae|Ammotheidae|family|Pantopoda
++ Xanthidae|Stone and mud crabs|family|Brachyura
++ Leucosiidae|Purse crabs|family|Brachyura
++ Aegidae|Aegidae|family|Isopoda
++ Crangonidae|Crangonid shrimps|family|Caridea
++ Salticidae|Jumping spiders|family|RTA clade
++ Archaeidae|Pelican spiders|family|Palpimanoidea
++ Linyphiidae|Dwarf and hammock-web spiders|family|Araneoidea
++ Ctenidae|Wandering spiders|family|RTA clade
++ Talitridae|Sandhoppers|family|Amphipoda
++ Orsolobidae|Orsolobidae|family|Synspermiata
++ Trachelidae|Trachelid sac spiders|family|RTA clade
++ Filistatidae|Crevice weavers|family|Araneomorphae
++ Pisauridae|Nursery-web and fishing spiders|family|RTA clade
++ Agelenidae|Funnel-web (grass) spiders|family|RTA clade
++ Munididae|Munididae|family|Anomura
++ Zodariidae|Ant-eating and burrowing ground spiders|family|Araneomorphae
++ Galatheidae|Squat lobsters|family|Anomura
++ Euagridae|Euagridae|family|Mygalomorphae
++ Alpheidae|Snapping shrimps|family|Caridea
++ Benthesicymidae|Benthesicymid shrimps|family|Dendrobranchiata
++ Bodotriidae|Bodotriidae|family|Cumacea
++ Anthuridae|Anthuridae|family|Isopoda
++ Lysianassidae|Lysianassidae|family|Amphipoda
++ Anyphaenidae|Anyphaenidae|family|RTA clade
++ Calocarididae|Calocarididae|family|Axiidea
++ Ammoxenidae|Termite-hunting spiders|family|RTA clade
++ Gnaphosidae|Flat-bellied ground spiders|family|RTA clade
++ Mimetidae|Pirate spiders|family|Araneoidea
++ Cyrtaucheniidae|Cyrtaucheniidae|family|Mygalomorphae
++ Liocranidae|Liocranidae|family|RTA clade
++ Phoxichilidiidae|Phoxichilidiidae|family|Pantopoda
++ Haploniscidae|Haploniscidae|family|Isopoda
++ Corinnidae|Dark sac spiders|family|RTA clade
++ Metapseudidae|Metapseudidae|family|Tanaidacea
++ Sparassidae|Huntsman and rain spiders|family|RTA clade
++ Dictynidae|Mesh-web weavers|family|RTA clade
++ Arcturidae|Arcturidae|family|Isopoda
++ Segestriidae|Tube-web spiders|family|Synspermiata
++ Aristeidae|Gamba prawns|family|Dendrobranchiata
++ Artemiidae|Artemiidae|family|Anostraca
++ Gallieniellidae|Long-jawed ground spiders|family|RTA clade
++ Oonopidae|Dwarf hunting spiders|family|Synspermiata
++ Balanidae|Acorn barnacles|family|Sessilia
++ Axiidae|Lobster shrimp|family|Axiidea
++ Desidae|Desidae|family|RTA clade
++ Lampropidae|Lampropidae|family|Cumacea
++ Bathysquillidae|Bathysquillid mantis shrimps|family|Stomatopoda
++ Thamnocephalidae|Fairy shrimps|family|Anostraca
++ Branchipodidae|Fairy shrimps|family|Anostraca
++ Calanticidae|Calanticidae|family|Pedunculata
++ Calanidae|Calanidae|family|Calanoida
++ Calappidae|Box crabs|family|Brachyura
++ Diogenidae|Left-handed hermit crabs|family|Anomura
++ Callianassidae|Ghost shrimp|family|Axiidea
++ Callipallenidae|Callipallenidae|family|Pantopoda
++ Atypidae|Purse-web spiders|family|Mygalomorphae
++ Nannastacidae|Nannastacidae|family|Cumacea
++ Telemidae|Long-legged cave spiders|family|Synspermiata
++ Portunidae|Swimming crabs|family|Brachyura
++ Caponiidae|Orange lungless spiders|family|Synspermiata
++ Gecarcinidae|Land crabs|family|Brachyura
++ Carpiliidae|Reef crabs|family|Brachyura
++ Cymothoidae|Cymothoidae|family|Isopoda
++ Geryonidae|Deepsea crabs|family|Brachyura
++ Isaeidae|Isaeidae|family|Amphipoda
++ Pandalidae|Pandalid shrimps|family|Caridea
++ Amaurobiidae|Amaurobiidae|family|RTA clade
++ Cirolanidae|Scavenging isopods|family|Isopoda
++ Cithaeroniidae|Cithaeroniidae|family|RTA clade
++ Squillidae|Squillid mantis shrimps|family|Stomatopoda
++ Clubionidae|Leaf-curling sac spiders|family|RTA clade
++ Colossendeidae|Colossendeidae|family|Pantopoda
++ Anapidae|Anapidae|family|Araneoidea
++ Dromiidae|Sponge crabs|family|Brachyura
++ Solenoceridae|Solenocerid shrimps|family|Dendrobranchiata
++ Idiopidae|Front-eyed and African trapdoor spiders|family|Mygalomorphae
++ Cyatholipidae|Tree sheet-web spiders|family|Araneoidea
++ Sphaeromatidae|Sphaeromatidae|family|Isopoda
++ Parthenopidae|Elbow crabs|family|Brachyura
++ Palpimanidae|Palp-footed spiders|family|Palpimanoidea
++ Diastylidae|Diastylidae|family|Cumacea
++ Gynodiastylidae|Gynodiastylidae|family|Cumacea
++ Tetragnathidae|Long-jawed water orb-weavers|family|Araneoidea
++ Eresidae|Velvet spiders|family|Araneomorphae
++ Munnopsidae|Munnopsidae|family|Isopoda
++ Dysderidae|Dysderidae|family|Synspermiata
++ Expanathuridae|Expanathuridae|family|Isopoda
++ Hippidae|Sand crabs|family|Anomura
++ Endeidae|Endeidae|family|Pantopoda
++ Enoplometopidae|Reef lobsters|family|Astacidea
++ Entypesidae|Entypesidae|family|Mygalomorphae
++ Oziidae|Oziidae|family|Brachyura
++ Eriphiidae|Stone and mud crabs|family|Brachyura
++ Mysidae|Mysidae|family|Mysida
++ Penaeidae|Penaeid shrimps|family|Dendrobranchiata
++ Ocypodidae|Fiddler and ghost crabs|family|Brachyura
++ Philodromidae|Running crab spiders|family|RTA clade
++ Glyphocrangonidae|Armoured shrimps|family|Caridea
++ Poecilasmatidae|Poecilasmatidae|family|Pedunculata
++ Gnathiidae|Gnathiidae|family|Isopoda
++ Gnathophausiidae|Gnathophausiidae|family|Lophogastrida
++ Gonodactylidae|Gonodactylid mantis shrimps|family|Stomatopoda
++ Grapsidae|Shore crabs|family|Brachyura
++ Phoxocephalidae|Phoxocephalidae|family|Amphipoda
++ Zoropsidae|Zoropsid spiders|family|RTA clade
++ Plagusiidae|Plagusiidae|family|Brachyura
++ Hahniidae|Comb-tailed spiders|family|RTA clade
++ Cryptochiridae|Gall crab|family|Brachyura
++ Chirostylidae|Chirostylidae|family|Anomura
++ Aethridae|Aethridae|family|Brachyura
++ Hersiliidae|Long-spinnered bark spiders|family|Araneomorphae
++ Tetrasquillidae|Tetrasquillid mantis shrimps|family|Stomatopoda
++ Hippolytidae|Cock shrimps|family|Caridea
++ Homolidae|Carrier crabs|family|Brachyura
++ Bemmeridae|Bemmeridae|family|Mygalomorphae
++ Uloboridae|Hackled orb-weavers|family|Araneomorphae
++ Mysmenidae|Mysmenidae|family|Araneoidea
++ Drymusidae|False violin spiders|family|Synspermiata
++ Palinuridae|Spiny lobsters|family|Achelata
++ Joeropsididae|Joeropsididae|family|Isopoda
++ Atelecyclidae|Horse crabs|family|Brachyura
++ Phyxelididae|Hackled-mesh spiders|family|Araneomorphae
++ Latreilliidae|Longleg crabs|family|Brachyura
++ Palaemonidae|Palaemonid shrimps|family|Caridea
++ Lepadidae|Goose barnacles|family|Pedunculata
++ Leptocheliidae|Leptocheliidae|family|Tanaidacea
++ Leuconidae|Leuconidae|family|Cumacea
++ Lithodidae|Stone and king crabs|family|Anomura
++ Luciferidae|Luciferidae|family|Dendrobranchiata
++ Macrophthalmidae|Macrophthalmidae|family|Brachyura
++ Maeridae|Maeridae|family|Amphipoda
++ Epialtidae|Epialtidae|family|Brachyura
++ Verrucidae|Verrucidae|family|Sessilia
++ Majidae|Spider crabs|family|Brachyura
++ Microstigmatidae|Microstigmatidae|family|Mygalomorphae
++ Migidae|Tree trapdoor spiders|family|Mygalomorphae
++ Nebaliidae|Nebaliidae|family|Leptostraca
++ Nematocarcinidae|Spider shrimps|family|Caridea
++ Paguridae|Right-handed hermit crabs|family|Anomura
++ Nesticidae|Scaffold-web cave spiders|family|Araneoidea
++ Euphausiidae|Euphausiidae|family|Euphausiacea
++ Nymphonidae|Nymphonidae|family|Pantopoda
++ Oecobiidae|Round-headed house spiders|family|Araneomorphae
++ Porcellanidae|Porcelain crabs|family|Anomura
++ Austrodecidae|Austrodecidae|family|Pantopoda
++ Miturgidae|Miturgidae|family|RTA clade
++ Sesarmidae|Sesarmid mangrove crabs|family|Brachyura
++ Camptandriidae|Camptandriidae|family|Brachyura
++ Idoteidae|Idoteidae|family|Isopoda
++ Pasiphaeidae|Glass shrimps|family|Caridea
++ Penestomidae|Penestomidae|family|Araneomorphae
++ Ampithoidae|Ampithoidae|family|Amphipoda
++ Pilumnidae|Hairy crabs|family|Brachyura
++ Pinnotheridae|Pea crabs|family|Brachyura
++ Pycnothelidae|Pycnothelidae|family|Mygalomorphae
++ Barychelidae|Barychelidae|family|Mygalomorphae
++ Trochanteriidae|Trochanteriidae|family|RTA clade
++ Processidae|Night shrimp|family|Caridea
++ Cyphocarididae|Cyphocarididae|family|Amphipoda
++ Bopyridae|Bopyridae|family|Isopoda
++ Pseudocumatidae|Pseudocumatidae|family|Cumacea
++ Pseudojaniridae|Pseudojaniridae|family|Isopoda
++ Goneplacidae|Rhomboid crabs|family|Brachyura
++ Pycnogonidae|Pycnogonidae|family|Pantopoda
++ Rhynchocinetidae|Hingebeak shrimp|family|Caridea
++ Scytodidae|Spitting spiders|family|Synspermiata
++ Sicyoniidae|Rock shrimps|family|Dendrobranchiata
++ Stasimopidae|Cork-lid trapdoor spiders|family|Mygalomorphae
++ Stenetriidae|Stenetriidae|family|Isopoda
++ Stenopodidae|Coral shrimps|family|Stenopodidea
++ Polychelidae|Blind lobsters|family|Polychelida
++ Streptocephalidae|Fairy shrimps with forked antennae|family|Anostraca
++ Parapaguridae|Deepwater hermit crabs|family|Anomura
++ Symphytognathidae|Dwarf orb-weavers|family|Araneoidea
++ Tetraclitidae|Tetraclitidae|family|Sessilia
++ Ischnothelidae|Ischnothelidae|family|Mygalomorphae
++ Thompsoniidae|Thompsoniidae|family|Akentrogonida
++ Trapeziidae|Trapeziidae|family|Brachyura
++ Tylidae|Beach pill bugs|family|Isopoda
++ Upogebiidae|Mud shrimps|family|Gebiidea
+Abantis bicolor||Hesperiidae|NT|2016|e|S||
+Abantis paradisea||Hesperiidae|LC|2016||S||
+Abantis tettensis||Hesperiidae|LC|2016||S||
+Abantis venosa||Hesperiidae|LC|2016||S||
+Acada biseriata||Hesperiidae|LC|2016||S||
+Acanthacaris tenuimana|prickly deep-sea lobster|Nephropidae||||L||
+Acantharctus ornatus||Scyllaridae||||L||
+Acanthephyra eximia|dressed deep-sea shrimp|Oplophoridae||||L||
+Acanthephyra pelagica||Oplophoridae||||L||
+Acanthephyra stylorostratis||Oplophoridae||||L||
+Acanthoscelis ruficornis|Beach Ground Beetle|Carabidae|EN|2025||S||
+Acasta spongites||Archaeobalanidae||||L||
+Acetes erythraeus|tsivakihini paste shrimp|Sergestidae||||L||
+Acetes natalensis||Sergestidae||||L||
+Achaearanea globispira||Theridiidae|DD|2016|e|S||
+Achaeus lacertosus||Inachidae||||L||
+Achelia barnardi||Ammotheidae||||L||
+Achelia brevicauda||Ammotheidae||||L||
+Aciagrion dondoense|Opal Slim|Coenagrionidae|VU|2018||S||
+Aciagrion gracile|Graceful Slim|Coenagrionidae|NT|2018||S||
+Acisoma inflatum|Stout Pintail|Libellulidae|LC|2018||S||
+Acisoma panorpoides|Asian Pintail|Libellulidae|LC|2018||S||
+Acisoma variegatum|Slender Pintail|Libellulidae|LC|2018||S||
+Acleros mackenii||Hesperiidae|LC|2016||S||
+Acraea acara||Nymphalidae|LC|2016||S||
+Acraea acrita||Nymphalidae|LC|2016||S||
+Acraea aganice||Nymphalidae|LC|2016||S||
+Acraea aglaonice||Nymphalidae|LC|2016||S||
+Acraea anemosa||Nymphalidae|LC|2016||S||
+Acraea axina||Nymphalidae|LC|2016||S||
+Acraea barberi||Nymphalidae|LC|2016||S||
+Acraea boopis||Nymphalidae|LC|2016||S||
+Acraea caldarena||Nymphalidae|LC|2016||S||
+@garden-acraea|Acraea horta|LC|2016||S||
+Acraea lygus||Nymphalidae|LC|2016||S||
+Acraea machequena||Nymphalidae|LC|2016||S||
+@natal-acraea|Acraea natalica|LC|2016||S||
+Acraea neobule||Nymphalidae|LC|2016||S||
+Acraea nohara||Nymphalidae|LC|2016||S||
+Acraea oncaea||Nymphalidae|LC|2016||S||
+Acraea petraea||Nymphalidae|LC|2016||S||
+Acraea rabbaiae||Nymphalidae|LC|2016||S||
+Acraea satis||Nymphalidae|LC|2016||S||
+Acraea stenobea||Nymphalidae|LC|2016||S||
+Acraea trimeni||Nymphalidae|LC|2016||S||
+Acraea violarum||Nymphalidae|LC|2016||S||
+Actaeodes tomentosus||Xanthidae||||L||
+Actaeomorpha erosa||Leucosiidae||||L||
+Actizera lucida||Lycaenidae|LC|2016||S||
+Actizera stellata||Lycaenidae|LC|2016||S||
+Acusilas africanus||Araneidae|LC|2016||S||
+Aega alazon||Aegidae||||L||
+Aega kwazulu||Aegidae||||L||
+Aega urotoma||Aegidae||||L||
+Aegaeon lacazei|hardshell shrimp|Crangonidae||||L||
+Aelurillus cristatopalpus||Salticidae|DD|2016|e|S||
+Aeropetes tulbaghia||Nymphalidae|LC|2016||S||
+Aethiothemis ellioti|Plump Flasher|Libellulidae|LC|2009||S||
+Aethriamanta rezia|Pygmy Basker|Libellulidae|LC|2018||S||
+Aethriscus olivaceus||Araneidae|LC|2016||S||
+Afracantha camerunensis||Araneidae|LC|2016||S||
+Afraflacilla altera||Salticidae|LC|2016||S||
+Afraflacilla bipunctata||Salticidae|DD|2016|e|S||
+Afraflacilla braunsi||Salticidae|LC|2016||S||
+Afraflacilla elegans||Salticidae|LC|2016||S||
+Afraflacilla histrionica||Salticidae|DD|2016|e|S||
+Afraflacilla imitator||Salticidae|DD|2016|e|S||
+Afraflacilla karinae||Salticidae|DD|2016|e|S||
+Afraflacilla venustula||Salticidae|LC|2016|e|S||
+Afraflacilla zuluensis||Salticidae|DD|2016|e|S||
+Afrarchaea ansiae||Archaeidae|DD|2016|e|S||
+Afrarchaea bergae||Archaeidae|LC|2016|e|S||
+Afrarchaea cornuta||Archaeidae|VU|2016|e|S||
+Afrarchaea entabeniensis||Archaeidae|CR|2016|e|S||
+Afrarchaea fernkloofensis||Archaeidae|CR|2016|e|S||
+Afrarchaea godfreyi||Archaeidae|LC|2016|e|S||
+Afrarchaea haddadi||Archaeidae|DD|2016|e|S||
+Afrarchaea harveyi||Archaeidae|DD|2016|e|S||
+Afrarchaea kranskopensis||Archaeidae|DD|2016|e|S||
+Afrarchaea lawrencei||Archaeidae|DD|2016|e|S||
+Afrarchaea neethlingi||Archaeidae|Rare|2016|e|S||
+Afrarchaea ngomensis||Archaeidae|VU|2016|e|S||
+Afrarchaea royalensis||Archaeidae|DD|2016|e|S||
+Afrarchaea woodae||Archaeidae|EN|2016|e|S||
+Afribactrus stylifrons||Linyphiidae|DD|2016|e|S||
+Africactenus tridentatus||Ctenidae|LC|2016||S||
+@swamp-bluet|Africallagma glaucum|LC|2018||S||
+Africallagma sapphirinum|Sapphire Bluet|Coenagrionidae|LC|2018|e|S||
+Africallagma sinuatum|Sprite Bluet|Coenagrionidae|LC|2018||S||
+Africorchestia quadrispinosa||Talitridae|NT|2025||S||
+Afrilobus australis||Orsolobidae|DD|2016|e|S||
+Afrilobus capensis||Orsolobidae|LC|2016|e|S||
+Afroceto africana||Trachelidae|LC|2016||S||
+Afroceto ansieae||Trachelidae|DD|2016|e|S||
+Afroceto bisulca||Trachelidae|DD|2016|e|S||
+Afroceto bulla||Trachelidae|DD|2016|e|S||
+Afroceto capensis||Trachelidae|Rare|2016|e|S||
+Afroceto coenosa||Trachelidae|LC|2016|e|S||
+Afroceto corcula||Trachelidae|DD|2016|e|S||
+Afroceto croeseri||Trachelidae|DD|2016|e|S||
+Afroceto dippenaarea||Trachelidae|DD|2016|e|S||
+Afroceto flabella||Trachelidae|DD|2016|e|S||
+Afroceto gracilis||Trachelidae|DD|2016|e|S||
+Afroceto martini||Trachelidae|LC|2016||S||
+Afroceto plana||Trachelidae|LC|2016||S||
+Afroceto porrecta||Trachelidae|DD|2016|e|S||
+Afroceto rotunda||Trachelidae|DD|2016|e|S||
+Afroceto spicula||Trachelidae|DD|2016|e|S||
+@autumn-leaf-vagrant|Afrodryas leda|LC|2016||S||
+Afrofilistata fradei||Filistatidae|LC|2016||S||
+Afromarengo bimaculata||Salticidae|LC|2016|e|S||
+Afromarengo coriacea||Salticidae|LC|2016||S||
+Afromarengo plana||Salticidae|LC|2016|e|S||
+Afropisaura ducis||Pisauridae|LC|2016||S||
+Afropisaura rothiformis||Pisauridae|LC|2016||S||
+Agelena australis||Agelenidae|LC|2016||S||
+Agelena gaerdesi||Agelenidae|LC|2016||S||
+Agononida incerta|squat lobsters|Munididae||||L||
+Agriocnemis exilis|Little Wisp|Coenagrionidae|LC|2018||S||
+Agriocnemis falcifera|White-masked Wisp|Coenagrionidae|LC|2018|e|S||
+Agriocnemis gratiosa|Gracious Wisp|Coenagrionidae|NT|2018||S||
+Agriocnemis pinheyi|Pinhey's Wisp|Coenagrionidae|LC|2018||S||
+Agriocnemis ruberrima|Orange Wisp|Coenagrionidae|EN|2018|e|S||
+Agyneta gracilipes||Linyphiidae|LC|2016||S||
+Agyneta habra||Linyphiidae|LC|2016||S||
+Agyneta natalensis||Linyphiidae|LC|2016|e|S||
+Agyneta prosectes||Linyphiidae|LC|2016||S||
+Agyneta prosectoides||Linyphiidae|LC|2016||S||
+Akyttara homunculus||Zodariidae|LC|2016||S||
+Alaena amazoula||Lycaenidae|LC|2016||S||
+Alaena margaritacea||Lycaenidae|CR|2016|e|S||
+Alenia namaqua||Hesperiidae|LC|2016||S||
+Alenia sandaster||Hesperiidae|LC|2016|e|S||
+@gold-tail-featherlegs|Allocnemis leucosticta|LC|2008|e|S||
+Allocosa algoensis||Lycosidae|DD|2016|e|S||
+Allocosa aurata||Lycosidae|LC|2016|e|S||
+Allocosa aurichelis||Lycosidae|DD|2016|e|S||
+Allocosa exserta||Lycosidae|LC|2016||S||
+Allocosa faberrima||Lycosidae|LC|2016||S||
+Allocosa gracilitarsis||Lycosidae|LC|2016||S||
+Allocosa lawrencei||Lycosidae|LC|2016||S||
+Allocosa montana||Lycosidae|LC|2016||S||
+Allocosa nebulosa||Lycosidae|LC|2016||S||
+Allocosa schoenlandi||Lycosidae|DD|2016|e|S||
+Allocosa testacea||Lycosidae|DD|2016|e|S||
+Allocosa tuberculipalpa||Lycosidae|LC|2016||S||
+Allocosa umtalica||Lycosidae|LC|2016||S||
+Allogalathea elegans|elegant squat lobster|Galatheidae||||L||
+Allothele australis||Euagridae|LC|2016|e|S||
+Allothele caffer||Euagridae|LC|2016|e|S||
+Allothele malawi||Euagridae|LC|2016||S||
+Allothele teretis||Euagridae|LC|2016|e|S||
+Aloeides almeida||Lycaenidae|LC|2016|e|S||
+Aloeides apicalis||Lycaenidae|LC|2016|e|S||
+Aloeides aranda||Lycaenidae|LC|2016||S||
+Aloeides arida||Lycaenidae|LC|2016|e|S||
+Aloeides bamptoni||Lycaenidae|LC|2016||S||
+Aloeides barbarae||Lycaenidae|EN|2016|e|S||
+Aloeides barklyi||Lycaenidae|LC|2016||S||
+Aloeides braueri||Lycaenidae|LC|2016|e|S||
+Aloeides caffrariae||Lycaenidae|LC|2016|e|S||
+Aloeides caledoni||Lycaenidae|Rare|2016|e|S||
+Aloeides carolynnae||Lycaenidae||2016|e|S||aurata NT, carolynnae EN
+Aloeides clarki||Lycaenidae|EN|2016|e|S||
+Aloeides damarensis||Lycaenidae|LC|2016||S||
+Aloeides dentatis||Lycaenidae||2016|e|S||dentatis EN, maseruna LC
+Aloeides depicta||Lycaenidae|LC|2016|e|S||
+Aloeides dicksoni||Lycaenidae|LC|2016|e|S||
+Aloeides dryas||Lycaenidae|LC|2016|e|S||
+Aloeides egerides||Lycaenidae|VU|2016|e|S||
+Aloeides gowani||Lycaenidae|LC|2016|e|S||
+Aloeides henningi||Lycaenidae|LC|2016|e|S||
+Aloeides juana||Lycaenidae|LC|2016|e|S||
+Aloeides kaplani||Lycaenidae|LC|2016|e|S||
+Aloeides lutescens||Lycaenidae|EN|2016|e|S||
+Aloeides macmasteri||Lycaenidae|LC|2016|e|S||
+Aloeides maluti||Lycaenidae|LC|2016|e|S||
+Aloeides margaretae||Lycaenidae|LC|2016|e|S||
+Aloeides mbuluensis||Lycaenidae|LC|2016|e|S||
+Aloeides merces||Lycaenidae|LC|2016|e|S||
+Aloeides molomo||Lycaenidae|LC|2016||S||
+Aloeides monticola||Lycaenidae|Rare|2016|e|S||
+Aloeides nollothi||Lycaenidae|LC|2016||S||
+Aloeides nubilus||Lycaenidae|EN|2016|e|S||
+Aloeides oreas||Lycaenidae|LC|2016|e|S||
+Aloeides pallida||Lycaenidae||2016|e|S||grandis LC, jonathani Rare, juno EN, littoralis NT, liversidgei LC, pallida LC
+Aloeides penningtoni||Lycaenidae|LC|2016|e|S||
+Aloeides pierus||Lycaenidae|LC|2016|e|S||
+Aloeides pringlei||Lycaenidae|LC|2016|e|S||
+Aloeides quickelbergei||Lycaenidae|LC|2016|e|S||
+Aloeides rileyi||Lycaenidae|LC|2016|e|S||
+Aloeides rossouwi||Lycaenidae|CR|2016|e|S||
+Aloeides simplex||Lycaenidae|LC|2016||S||
+Aloeides stevensoni||Lycaenidae|CR|2016|e|S||
+Aloeides susanae||Lycaenidae|LC|2016|e|S||
+Aloeides swanepoeli||Lycaenidae|LC|2016|e|S||
+Aloeides taikosama||Lycaenidae|LC|2016||S||
+Aloeides thyra||Lycaenidae||2025|e|S||orientis EN, thyra LC
+Aloeides titei||Lycaenidae|LC|2016|e|S||
+Aloeides trimeni||Lycaenidae||2025||S||southeyae EN, trimeni LC
+Aloeides vansoni||Lycaenidae|LC|2016|e|S||
+Alpheus albatrossae||Alpheidae||||L||
+Alpheus architectus||Alpheidae||||L||
+Alpheus bidens|mottled snapping prawn|Alpheidae||||L||
+Alpheus bisincisus|flathead snapping shrimp|Alpheidae||||L||
+Alpheus bucephalus||Alpheidae||||L||
+Alpheus collumianus||Alpheidae||||L||
+Alpheus deuteropus|petroglyph shrimp|Alpheidae||||L||
+Alpheus dissodontonotus||Alpheidae||||L||
+Alpheus edwardsii||Alpheidae||||L||
+Alpheus hippothoe||Alpheidae||||L||
+Alpheus lobidens|brownbar snapping shrimp|Alpheidae||||L||
+Alpheus longecarinatus||Alpheidae||||L||
+Alpheus lottini|coral snapping shrimp|Alpheidae||||L||
+Alpheus nonalter||Alpheidae||||L||
+Alpheus paracrinitus|smoothclaw snapping shrimp|Alpheidae||||L||
+Alpheus parvirostris||Alpheidae||||L||
+Alpheus rapacida||Alpheidae||||L||
+Alpheus rapax|marbled snapping shrimp|Alpheidae||||L||
+Alpheus sulcatus||Alpheidae||||L||
+Altelatipes carinatus||Benthesicymidae||||L||
+Alticuma bellum||Bodotriidae||||L||
+Amakusanthura dubia||Anthuridae||||L||
+Amaryllis maculata||Lysianassidae||||L||
+Amauris albimaculata||Nymphalidae|LC|2016||S||
+Amauris echeria||Nymphalidae|LC|2016|e|S||
+Amauris niavius||Nymphalidae|LC|2016||S||
+Amauris ochlea||Nymphalidae|LC|2016||S||
+Amaurobioides africana||Anyphaenidae|LC|2016||S||
+Ambiaxius alcocki||Calocarididae||||L||
+Amblyothele albocincta||Lycosidae|LC|2016||S||
+Amblyothele ecologica||Lycosidae|LC|2016|e|S||
+Amblyothele latedissipata||Lycosidae|LC|2016||S||
+Ammothella indica||Ammotheidae||||L||
+Ammoxenus amphalodes||Ammoxenidae|LC|2016|e|S||
+Ammoxenus coccineus||Ammoxenidae|LC|2016||S||
+Ammoxenus daedalus||Ammoxenidae|DD|2016|e|S||
+Ammoxenus kalaharicus||Ammoxenidae|LC|2016||S||
+Ammoxenus pentheri||Ammoxenidae|LC|2016||S||
+Ammoxenus psammodromus||Ammoxenidae|LC|2016||S||
+Amusia cataracta||Gnaphosidae|LC|2016||S||
+Anaciaeschna triangulifera|Evening Hawker|Aeshnidae|LC|2018||S||
+Anansi natalensis||Mimetidae|LC|2016|e|S||
+Anax ephippiger|Vagrant Emperor|Aeshnidae|LC|2018||S||
+@blue-emperor|Anax imperator|LC|2018||S||
+Anax speratus|Orange Emperor|Aeshnidae|LC|2018||S||
+Anax tristis|Black Emperor|Aeshnidae|LC|2018||S||
+Ancylotrypa barbertoni||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa brevicornis||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa brevipalpis||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa breyeri||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa bulcocki||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa coloniae||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa cornuta||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa dentata||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa dreyeri||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa elongata||Cyrtaucheniidae|LC|2016||S||
+Ancylotrypa flavidofusula||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa lateralis||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa magnisigillata||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa namaquensis||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa nigriceps||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa nuda||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa nudipes||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa oneili||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa pallidipes||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa parva||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa pretoriae||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa pusilla||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa rufescens||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa sororum||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa spinosa||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa tookei||Cyrtaucheniidae|DD|2016|e|S||
+Ancylotrypa vryheidensis||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa zebra||Cyrtaucheniidae|LC|2016|e|S||
+Ancylotrypa zuluensis||Cyrtaucheniidae|DD|2016|e|S||
+Andromma raffrayi||Liocranidae|LC|2016||S||
+Andronymus caesar||Hesperiidae|LC|2016||S||
+Andronymus neander||Hesperiidae|LC|2016||S||
+Anelosimus nelsoni||Theridiidae|LC|2016|e|S||
+Aneplasa balnearia||Gnaphosidae|DD|2016|e|S||
+Aneplasa facies||Gnaphosidae|LC|2016|e|S||
+Aneplasa interrogationis||Gnaphosidae|LC|2016|e|S||
+Aneplasa nigra||Gnaphosidae|LC|2016|e|S||
+Aneplasa primaris||Gnaphosidae|DD|2016|e|S||
+Aneplasa sculpturata||Gnaphosidae|DD|2016|e|S||
+Anoplodactylus aculeatus||Phoxichilidiidae||||L||
+Anoplodactylus capensis||Phoxichilidiidae||||L||
+Anoplodactylus speculus||Phoxichilidiidae||||L||
+Anoplodactylus unilobus||Phoxichilidiidae||||L||
+Ansiae tuckeri||Thomisidae|LC|2016||S||
+Antanartia schaeneia||Nymphalidae|LC|2016|e|S||
+Antennuloniscus armatus||Haploniscidae||||L||
+Antennuloniscus dimeroceras||Haploniscidae||||L||
+Anthene amarah||Lycaenidae|LC|2016||S||
+Anthene crawshayi||Lycaenidae|Rare|2016|e|S||
+Anthene definita||Lycaenidae|LC|2016||S||
+Anthene dulcis||Lycaenidae|LC|2016||S||
+Anthene larydas||Lycaenidae|LC|2016||S||
+Anthene lemnos||Lycaenidae|LC|2016||S||
+Anthene lindae||Lycaenidae|VU|2016|e|S||
+Anthene liodes||Lycaenidae|LC|2016||S||
+Anthene livida||Lycaenidae|LC|2016||S||
+Anthene millari||Lycaenidae|LC|2016||S||
+Anthene minima||Lycaenidae|Rare|2016||S||
+Anthene otacilia||Lycaenidae|LC|2016||S||
+Anthene princeps||Lycaenidae|LC|2016||S||
+Anthene talboti||Lycaenidae|LC|2016||S||
+Anyphops alticola||Selenopidae|DD|2016|e|S||
+Anyphops amatolae||Selenopidae|DD|2016|e|S||
+Anyphops atomarius||Selenopidae|LC|2016|e|S||
+Anyphops barbertonensis||Selenopidae|LC|2016||S||
+Anyphops barnardi||Selenopidae|LC|2016||S||
+Anyphops basutus||Selenopidae|LC|2016||S||
+Anyphops bechuanicus||Selenopidae|DD|2016|e|S||
+Anyphops braunsi||Selenopidae|LC|2016|e|S||
+Anyphops broomi||Selenopidae|LC|2016|e|S||
+Anyphops caledonicus||Selenopidae|DD|2016|e|S||
+Anyphops capensis||Selenopidae|LC|2016|e|S||
+Anyphops civicus||Selenopidae|LC|2016|e|S||
+Anyphops decoratus||Selenopidae|LC|2016|e|S||
+Anyphops dubiosus||Selenopidae|DD|2016|e|S||
+Anyphops fitzsimonsi||Selenopidae|LC|2016|e|S||
+Anyphops gilli||Selenopidae|LC|2016|e|S||
+Anyphops helenae||Selenopidae|DD|2016|e|S||
+Anyphops hessei||Selenopidae|LC|2016|e|S||
+Anyphops hewitti||Selenopidae|LC|2016||S||
+Anyphops immaculatus||Selenopidae|LC|2016|e|S||
+Anyphops karrooicus||Selenopidae|LC|2016|e|S||
+Anyphops kraussi||Selenopidae|Rare|2016|e|S||
+Anyphops lawrencei||Selenopidae|LC|2016||S||
+Anyphops leleupi||Selenopidae|LC|2016|e|S||
+Anyphops lesserti||Selenopidae|DD|2016|e|S||
+Anyphops lignicola||Selenopidae|LC|2016|e|S||
+Anyphops lochiel||Selenopidae|DD|2016|e|S||
+Anyphops longipedatus||Selenopidae|DD|2016|e|S||
+Anyphops lucia||Selenopidae|DD|2016|e|S||
+Anyphops lycosiformis||Selenopidae|LC|2016|e|S||
+Anyphops maculosus||Selenopidae|LC|2016|e|S||
+Anyphops marshalli||Selenopidae|LC|2016|e|S||
+Anyphops minor||Selenopidae|LC|2016|e|S||
+Anyphops montanus||Selenopidae|DD|2016|e|S||
+Anyphops mumai||Selenopidae|DD|2016|e|S||
+Anyphops namaquensis||Selenopidae|LC|2016|e|S||
+Anyphops narcissi||Selenopidae|LC|2016||S||
+Anyphops natalensis||Selenopidae|DD|2016|e|S||
+Anyphops ngome||Selenopidae|LC|2016|e|S||
+Anyphops parvulus||Selenopidae|DD|2016|e|S||
+Anyphops phallus||Selenopidae|DD|2016|e|S||
+Anyphops pococki||Selenopidae|LC|2016|e|S||
+Anyphops purcelli||Selenopidae|DD|2016|e|S||
+Anyphops regalis||Selenopidae|DD|2016|e|S||
+Anyphops reservatus||Selenopidae|LC|2016|e|S||
+Anyphops rubicundus||Selenopidae|LC|2016|e|S||
+Anyphops schoenlandi||Selenopidae|LC|2016|e|S||
+Anyphops septemspinatus||Selenopidae|LC|2016||S||
+Anyphops sexspinatus||Selenopidae|LC|2016|e|S||
+Anyphops silvicolellus||Selenopidae|LC|2016||S||
+Anyphops spenceri||Selenopidae|LC|2016|e|S||
+Anyphops stauntoni||Selenopidae|LC|2016||S||
+Anyphops stridulans||Selenopidae|DD|2016|e|S||
+Anyphops thornei||Selenopidae|DD|2016|e|S||
+Anyphops transvaalicus||Selenopidae|LC|2016|e|S||
+Anyphops tuckeri||Selenopidae|LC|2016|e|S||
+Anyphops tugelanus||Selenopidae|DD|2016|e|S||
+Anyphops whiteae||Selenopidae|LC|2016|e|S||
+Apallaga mokeezi||Hesperiidae|LC|2016||S||
+Aphantaulax australis||Gnaphosidae|DD|2016|e|S||
+Aphantaulax inornata||Gnaphosidae|LC|2016||S||
+Aphantaulax signicollis||Gnaphosidae|LC|2016||S||
+Aphantaulax stationis||Gnaphosidae|LC|2016||S||
+Aphnaeus hutchinsonii||Lycaenidae|LC|2016||S||
+Apochinomma decepta||Corinnidae|LC|2016||S||
+Apochinomma elongata||Corinnidae|LC|2016||S||
+Apochinomma formicaeforme||Corinnidae|LC|2016||S||
+Appias epaphia||Pieridae|LC|2016||S||
+Appias sabina||Pieridae|LC|2016||S||
+Apseudomorpha avicularia||Metapseudidae||||L||
+Arachnura scorpionoides||Araneidae|LC|2016||S||
+Araegeus mimicus||Salticidae|DD|2016|e|S||
+Araimnes campestratus||Theridiidae|LC|2016||S||
+Arandisa deserticola||Sparassidae|LC|2016||S||
+Araneus apricus||Araneidae|LC|2016||S||
+Araneus coccinella||Araneidae|LC|2016|e|S||
+Araneus drygalskii||Araneidae|DD|2016|e|S||
+Araneus fishoekensis||Araneidae|DD|2016|e|S||
+Araneus gazerti||Araneidae|DD|2016|e|S||
+Araneus graemii||Araneidae|DD|2016|e|S||
+Araneus holzapfelae||Araneidae|LC|2016||S||
+Araneus legonensis||Araneidae|LC|2016||S||
+Araneus nigroquadratus||Araneidae|LC|2016||S||
+Araneus strupifer||Araneidae|LC|2016||S||
+Araneus varus||Araneidae|DD|2016|e|S||
+Arcania septemspinosa||Leucosiidae||||L||
+Arcania undecimspinosa|three-spined box crab|Leucosiidae||||L||
+Archaeodictyna condocta||Dictynidae|LC|2016||S||
+Archaeodictyna ulova||Dictynidae|LC|2016|e|S||
+Archiacasta membranacea||Archaeobalanidae||||L||
+Arctosa albida||Lycosidae|DD|2016|e|S||
+Arctosa brevispina||Lycosidae|LC|2016||S||
+Arctosa capensis||Lycosidae|DD|2016|e|S||
+Arctosa lawrencei||Lycosidae|DD|2016|e|S||
+Arctosa lightfooti||Lycosidae|DD|2016|e|S||
+Arctosa nivosa||Lycosidae|LC|2016|e|S||
+Arctosa oneili||Lycosidae|DD|2016|e|S||
+Arctosa promontorii||Lycosidae|LC|2016|e|S||
+Arctosa tenuissima||Lycosidae|DD|2016|e|S||
+Arctosa transvaalana||Lycosidae|DD|2016|e|S||
+Arcturella lineata||Arcturidae||||L||
+Argiope anomalopalpis||Araneidae|LC|2016||S||
+Argiope aurocincta||Araneidae|LC|2016||S||
+Argiope australis||Araneidae|LC|2016||S||
+Argiope flavipalpis||Araneidae|LC|2016||S||
+Argiope levii||Araneidae|LC|2016||S||
+Argiope lobata||Araneidae|LC|2016||S||
+Argiope trifasciata||Araneidae|LC|2016||S||
+Argulus belones||Argulidae||||L||
+Argulus izintwala||Argulidae||||L||
+Argulus kosus||Argulidae||||L||
+Argulus multipocula||Argulidae||||L||
+Argulus smalei||Argulidae||||L||
+Argyraspodes argyraspis||Lycaenidae|LC|2016||S||
+Argyrodes argyrodes||Theridiidae|LC|2016||S||
+Argyrodes convivans||Theridiidae|LC|2016||S||
+Argyrodes sextuberculosus||Theridiidae|LC|2016||S||
+Argyrodes stridulator||Theridiidae|LC|2016|e|S||
+Argyrodes zonatus||Theridiidae|LC|2016||S||
+Ariadna bilineata||Segestriidae|LC|2016|e|S||
+Ariadna capensis||Segestriidae|DD|2016|e|S||
+Ariadna corticola||Segestriidae|LC|2016|e|S||
+Ariadna dentigera||Segestriidae|DD|2016|e|S||
+Ariadna gryllotalpa||Segestriidae|DD|2016|e|S||
+Ariadna hottentotta||Segestriidae|LC|2016|e|S||
+Ariadna insularis||Segestriidae|LC|2016||S||
+Ariadna jubata||Segestriidae|LC|2016|e|S||
+Ariadna karrooica||Segestriidae|LC|2016|e|S||
+Ariadna kolbei||Segestriidae|DD|2016|e|S||
+Ariadna lightfooti||Segestriidae|LC|2016|e|S||
+Ariadna scabripes||Segestriidae|DD|2016|e|S||
+Ariadna segestrioides||Segestriidae|DD|2016|e|S||
+Ariadna similis||Segestriidae|DD|2016|e|S||
+Ariadna umtalica||Segestriidae|LC|2016||S||
+Aristaeomorpha foliacea|giant red shrimp|Aristeidae||||L||
+Aristaeopsis edwardsiana|scarlet shrimp|Aristeidae||||L||
+Aristeus antennatus|blue and red shrimp|Aristeidae||||L||
+Aristeus virilis|stout red shrimp|Aristeidae||||L||
+Artema atlanta||Pholcidae|LC|2016||S||
+Artemia salina|brine shrimp|Artemiidae||||L||
+Artitropa erinnys||Hesperiidae|LC|2016||S||
+Artoria lycosimorpha||Lycosidae|DD|2016|e|S||
+Artoriellula bicolor||Lycosidae|DD|2016|e|S||
+Ascorhynchus inflatus||Ammotheidae||||L||
+Ascorhynchus ornatus||Ammotheidae||||L||
+Asemesthes albovittatus||Gnaphosidae|LC|2016||S||
+Asemesthes ales||Gnaphosidae|DD|2016|e|S||
+Asemesthes ceresicola||Gnaphosidae|LC|2016|e|S||
+Asemesthes decoratus||Gnaphosidae|LC|2016||S||
+Asemesthes flavipes||Gnaphosidae|LC|2016||S||
+Asemesthes fodina||Gnaphosidae|LC|2016||S||
+Asemesthes lamberti||Gnaphosidae|DD|2016|e|S||
+Asemesthes lineatus||Gnaphosidae|LC|2016||S||
+Asemesthes modestus||Gnaphosidae|DD|2016|e|S||
+Asemesthes montanus||Gnaphosidae|LC|2016|e|S||
+Asemesthes nigristernus||Gnaphosidae|DD|2016|e|S||
+Asemesthes numisma||Gnaphosidae|LC|2016||S||
+Asemesthes oconnori||Gnaphosidae|LC|2016|e|S||
+Asemesthes pallidus||Gnaphosidae|LC|2016|e|S||
+Asemesthes paynteri||Gnaphosidae|LC|2016|e|S||
+Asemesthes purcelli||Gnaphosidae|LC|2016||S||
+Asemesthes reflexus||Gnaphosidae|LC|2016|e|S||
+Asemesthes subnubilus||Gnaphosidae|LC|2016||S||
+Asemonea amatola||Salticidae|DD|2016|e|S||
+Asemonea clara||Salticidae|LC|2016|e|S||
+Asemonea murphyae||Salticidae|LC|2016||S||
+Asemonea stella||Salticidae|LC|2016||S||
+Aslauga australis||Lycaenidae|EN|2016|e|S||
+Astacilla corniger||Arcturidae||||L||
+Astacilla eminentia||Arcturidae||||L||
+Astictopterus inornatus||Hesperiidae|LC|2016|e|S||
+Atergatopsis signata|giant egg crab|Xanthidae||||L||
+Athanas areteformis||Alpheidae||||L||
+Athanas djiboutensis|Djibouti snapping shrimp|Alpheidae||||L||
+Athanas monikoensis||Alpheidae||||L||
+Augacephalus breyeri||Theraphosidae|LC|2016||S||
+Augacephalus junodi||Theraphosidae|LC|2016||S||
+Austrachelas bergi||Gallieniellidae|LC|2016|e|S||
+Austrachelas entabeni||Gallieniellidae|DD|2016|e|S||
+Austrachelas incertus||Gallieniellidae|VU|2016|e|S||
+Austrachelas kalaharinus||Gallieniellidae|DD|2016|e|S||
+Austrachelas merwei||Gallieniellidae|DD|2016|e|S||
+Austrachelas natalensis||Gallieniellidae|LC|2016|e|S||
+Austrachelas pondoensis||Gallieniellidae|DD|2016|e|S||
+Austrachelas reavelli||Gallieniellidae|DD|2016|e|S||
+Austrachelas sexoculata||Gallieniellidae|DD|2016|e|S||
+Austrachelas wassenaari||Gallieniellidae|Rare|2016|e|S||
+Australoonops granulatus||Oonopidae|LC|2016|e|S||
+Australoonops haddadi||Oonopidae|LC|2016||S||
+Australoonops skaife||Oonopidae|LC|2016|e|S||
+Australutica africana||Zodariidae|Rare|2016|e|S||
+Australutica normanlarseni||Zodariidae|DD|2016|e|S||
+Austroarcturus laevis||Arcturidae||||L||
+Austrodomus scaber||Gnaphosidae|LC|2016||S||
+Austrodomus zuluensis||Gnaphosidae|LC|2016||S||
+Austromegabalanus cylindricus||Balanidae||||L||
+Austropenaeus nitidus||Aristeidae||||L||
+Austrophaea zebra||Corinnidae|LC|2016|e|S||
+Avelis hystriculus||Thomisidae|LC|2016|e|S||
+Axiocerses amanga||Lycaenidae|LC|2016||S||
+Axiocerses coalescens||Lycaenidae|LC|2016||S||
+Axiocerses croesus||Lycaenidae|LC|2016|e|S||
+Axiocerses tjoane||Lycaenidae|LC|2016||S||
+Axiopsis serratifrons|serrated axiid|Axiidae||||L||
+Azanialobus lawrencei||Orsolobidae|LC|2016||S||
+Azanus jesous||Lycaenidae|LC|2016||S||
+Azanus mirza||Lycaenidae|LC|2016||S||
+Azanus moriqua||Lycaenidae|LC|2016||S||
+Azanus natalensis||Lycaenidae|LC|2016||S||
+Azanus ubaldus||Lycaenidae|LC|2016||S||
+Azuragrion nigridorsum|Sailing Azuret|Coenagrionidae|LC|2018||S||
+Badumna longinqua||Desidae|LC|2016||S||
+Balanus spongicola||Balanidae||||L||
+Baliochila aslanga||Lycaenidae|LC|2016||S||
+Baliochila lipara||Lycaenidae|LC|2016||S||
+Ballomma erasmus||Zodariidae|DD|2016|e|S||
+Ballomma haddadi||Zodariidae|DD|2016|e|S||
+Ballomma legala||Zodariidae|DD|2016|e|S||
+Ballomma neethlingi||Zodariidae|DD|2016|e|S||
+Baryphas ahenus||Salticidae|LC|2016||S||
+Bathycuma capense||Bodotriidae||||L||
+Bathycuma datum||Bodotriidae||||L||
+Bathycuma natalense||Bodotriidae||||L||
+Bathylamprops natalensis||Lampropidae||||L||
+Bathysquilla crassispinosa||Bathysquillidae||||L||
+@brown-veined-white|Belenois aurota|LC|2016||S||
+Belenois creona||Pieridae|LC|2016||S||
+Belenois gidica||Pieridae|LC|2016||S||
+Belenois thysa||Pieridae|LC|2016||S||
+Belenois zochalia||Pieridae|LC|2016||S||
+Belippo attenuata||Salticidae|Rare|2016||S||
+Belippo calcarata||Salticidae|LC|2016||S||
+Belippo meridionalis||Salticidae|LC|2016|e|S||
+Belippo pulchra||Salticidae|LC|2016|e|S||
+Benoitia deserticola||Agelenidae|LC|2016||S||
+Benoitia ocellata||Agelenidae|LC|2016||S||
+Benoitia raymondeae||Agelenidae|LC|2016||S||
+Bentheogennema intermedia||Benthesicymidae||||L||
+Bianor albobimaculatus||Salticidae|LC|2016||S||
+Bianor eximius||Salticidae|LC|2016||S||
+Bicyclus anynana||Nymphalidae|LC|2016||S||
+Bicyclus ena||Nymphalidae|LC|2016||S||
+@common-bush-brown|Bicyclus safitza|LC|2016||S||
+Bodotria australis||Bodotriidae||||L||
+Bodotria clara||Bodotriidae||||L||
+Bodotria elevata||Bodotriidae||||L||
+Bodotria falsinus||Bodotriidae||||L||
+Bodotria nitida||Bodotriidae||||L||
+Bodotria serica||Bodotriidae||||L||
+Bodotria tenuis||Bodotriidae||||L||
+Boehmia longirostris||Ammotheidae||||L||
+Boehmia tuberosa||Ammotheidae||||L||
+Borbo borbonica||Hesperiidae|LC|2016||S||
+Borbo detecta||Hesperiidae|LC|2016||S||
+Borbo fallax||Hesperiidae|LC|2016||S||
+Borbo fatuellus||Hesperiidae|LC|2016||S||
+Borbo ferruginea||Hesperiidae|LC|2016||S||
+Borbo gemella||Hesperiidae|LC|2016||S||
+Borbo lugens||Hesperiidae|LC|2016||S||
+Borbo micans||Hesperiidae|LC|2016||S||
+Borboropactus australis||Thomisidae|DD|2016|e|S||
+Borboropactus silvicola||Thomisidae|LC|2016|e|S||
+Borboropactus squalidus||Thomisidae|LC|2016||S||
+Brachionopus annulatus||Theraphosidae|DD|2016|e|S||
+Brachionopus pretoriae||Theraphosidae|DD|2016|e|S||
+Brachionopus robustus||Theraphosidae|DD|2016|e|S||
+Brachionopus tristis||Theraphosidae|VU|2016|e|S||
+Brachythemis lacustris|Red Groundling|Libellulidae|LC|2018||S||
+@banded-groundling|Brachythemis leucosticta|LC|2018||S||
+Bradinopyga cornuta|Flecked Wall-skimmer|Libellulidae|LC|2018||S||
+Brakefieldia perspicua||Nymphalidae|LC|2016||S||
+Branchinella ondonguae||Thamnocephalidae|LC|2025||S||
+Branchipodopsis barnardi||Branchipodidae|NT|2025||S||
+Branchipodopsis browni||Branchipodidae|LC|2025||S||
+Branchipodopsis dayae||Branchipodidae|EN|2025|e|S||
+Branchipodopsis drakensbergensis||Branchipodidae|LC|2025|e|S||
+Branchipodopsis hodgsoni||Branchipodidae|LC|2025|e|S||
+Branchipodopsis hutchinsoni||Branchipodidae|VU|2025|e|S||
+Branchipodopsis kaokoensis||Branchipodidae|LC|2025||S||
+Branchipodopsis karroensis||Branchipodidae|EN|2025|e|S||
+Branchipodopsis natalensis||Branchipodidae|LC|2025||S||
+Branchipodopsis scambus||Branchipodidae|DD|2025|e|S||
+Branchipodopsis transversus||Branchipodidae|EN|2025|e|S||
+Branchipodopsis tridens||Branchipodidae|LC|2025||S||
+Branchipodopsis underbergensis||Branchipodidae|LC|2025|e|S||
+Branchipodopsis wolfi||Branchipodidae|LC|2025||S||
+Brancus mustelus||Salticidae|LC|2016||S||
+Brancus muticus||Salticidae|LC|2016||S||
+Brephidium metophis||Lycaenidae|LC|2016||S||
+Brigittea civica||Dictynidae|LC|2016||S||
+Byblia anvatara||Nymphalidae|LC|2016||S||
+@spotted-joker|Byblia ilithyia|LC|2016||S||
+Cacyreus dicksoni||Lycaenidae|LC|2016||S||
+Cacyreus fracta||Lycaenidae|LC|2016||S||
+Cacyreus lingeus||Lycaenidae|LC|2016||S||
+Cacyreus marshalli||Lycaenidae|LC|2016||S||
+Cacyreus virilis||Lycaenidae|LC|2016||S||
+Caerostris corticosa||Araneidae|LC|2016||S||
+Caerostris sexcuspidata||Araneidae|LC|2016||S||
+Caerostris tinamaze||Araneidae|CR|2016|e|S||
+Caerostris vicina||Araneidae|LC|2016||S||
+Caesetius bevisi||Zodariidae|LC|2016||S||
+Caesetius biprocessiger||Zodariidae|LC|2016|e|S||
+Caesetius flavoplagiatus||Zodariidae|LC|2016||S||
+Caesetius globicoxis||Zodariidae|LC|2016|e|S||
+Caesetius inflatus||Zodariidae|LC|2016||S||
+Caesetius murinus||Zodariidae|LC|2016|e|S||
+Caesetius politus||Zodariidae|DD|2016|e|S||
+Caesetius schultzei||Zodariidae|LC|2016|e|S||
+Caesetius spenceri||Zodariidae|LC|2016|e|S||
+Calantica pollicipedoides||Calanticidae||||L||
+Calanus agulhensis||Calanidae||||L||
+Calappa gallus|rough box crab|Calappidae||||L||
+Calcinus elegans|elegant hermit|Diogenidae||||L||
+Calcinus laevimanus|Hawaiian hermit|Diogenidae||||L||
+Calcinus morgani|Morgan's hermit crab|Diogenidae||||L||
+Callichirus kraussi|pink ghost shrimp|Callianassidae||||L||
+Callipallene africana||Callipallenidae||||L||
+Callipallene vexator||Callipallenidae||||L||
+Calommata meridionalis||Atypidae|NT|2016|e|S||
+Calommata transvaalica||Atypidae|VU|2016|e|S||
+Camaricus nigrotesselatus||Thomisidae|LC|2016||S||
+Cambalida dippenaarae||Corinnidae|LC|2016||S||
+Cambalida fulvipes||Corinnidae|LC|2016||S||
+Camillina aldabrae||Gnaphosidae|LC|2016||S||
+Camillina biplagia||Gnaphosidae|LC|2016|e|S||
+Camillina capensis||Gnaphosidae|LC|2016|e|S||
+Camillina cordifera||Gnaphosidae|LC|2016||S||
+Camillina maun||Gnaphosidae|LC|2016||S||
+Camillina pavesii||Gnaphosidae|LC|2016||S||
+Camillina procurva||Gnaphosidae|LC|2016||S||
+Camillina setosa||Gnaphosidae|LC|2016|e|S||
+Camposcia retusa|decorator crab|Inachidae||||L||
+Campylaspis ovalis||Nannastacidae||||L||
+Campylaspis paeneglabra||Nannastacidae||||L||
+Cangoderces globosa||Telemidae|DD|2016|e|S||
+Cangoderces lewisi||Telemidae|Critically Rare|2016|e|S||
+Capeorchestia capensis|Beach Hopper|Talitridae|NT|2025|e|S||
+Capheris abrupta||Zodariidae|LC|2016|e|S||
+Capheris crassimana||Zodariidae|LC|2016||S||
+Capheris decorata||Zodariidae|LC|2016||S||
+Capheris fritzsimonsi||Zodariidae|LC|2016||S||
+Capheris langi||Zodariidae|LC|2016||S||
+Capheris subtilis||Zodariidae|LC|2016||S||
+Caphyra unidentata||Portunidae||||L||
+Caponia braunsi||Caponiidae|DD|2016|e|S||
+Caponia capensis||Caponiidae|LC|2016||S||
+Caponia chelifera||Caponiidae|LC|2016||S||
+Caponia forficifera||Caponiidae|DD|2016|e|S||
+Caponia hastifera||Caponiidae|LC|2016|e|S||
+Caponia karrooica||Caponiidae|DD|2016|e|S||
+Caponia natalensis||Caponiidae|LC|2016||S||
+Caponia secunda||Caponiidae|DD|2016|e|S||
+Caponia simoni||Caponiidae|DD|2016|e|S||
+Caponia spiralifera||Caponiidae|LC|2016|e|S||
+Caprona pillaana||Hesperiidae|LC|2016||S||
+Capys alpheus||Lycaenidae|LC|2016|e|S||
+Capys disjunctus||Lycaenidae|LC|2016||S||
+Capys penningtoni||Lycaenidae|CR|2016|e|S||
+Carcinus aestuarii|Mediterranean shore crab|Portunidae|||i|L||
+Carcinus maenas|green crab|Portunidae|||i|L||
+Cardisoma carnifex|brown land crab|Gecarcinidae||||L||
+Carinophallus ornata||Thamnocephalidae|LC|2025||S||
+Carpilius convexus|marbled stone crab|Carpiliidae||||L||
+Carpilius maculatus|clown crab|Carpiliidae||||L||
+Carrhotus singularis||Salticidae|DD|2016|e|S||
+Cassionympha camdeboo||Nymphalidae|Rare|2016|e|S||
+Cassionympha cassius||Nymphalidae|LC|2016|e|S||
+Cassionympha detecta||Nymphalidae|LC|2016|e|S||
+Cassionympha perissinottoi||Nymphalidae|DD|2016|e|S||
+Catacroptera cloanthe||Nymphalidae|LC|2016||S||
+Catopsilia florella||Pieridae|LC|2016||S||
+Cembalea heteropogon||Salticidae|LC|2016||S||
+Cembalea plumosa||Salticidae|LC|2016||S||
+Cembalea triloris||Salticidae|LC|2016||S||
+Cerataspis monstruosus|gamba prawns|Aristeidae||||L||
+Ceratinopsis dippenaari||Linyphiidae|LC|2016|e|S||
+Ceratinopsis idanrensis||Linyphiidae|LC|2016||S||
+Ceratocuma horridum||Lampropidae||||L||
+@common-thorntail|Ceratogomphus pictus|LC|2009||S||
+Ceratogomphus triceraticus|Cape Thorntail|Gomphidae|NT|2018|e|S||
+Ceratogyrus brachycephalus||Theraphosidae|LC|2016||S||
+Ceratogyrus darlingi||Theraphosidae|LC|2016||S||
+Ceratogyrus paulseni||Theraphosidae|VU|2016|e|S||
+Ceratothoa retusa||Cymothoidae||||L||
+@common-pond-damsel|Ceriagrion glabrum|LC|2018||S||
+Ceriagrion suave|Suave Citril|Coenagrionidae|VU|2018||S||
+Chaceon macphersoni|pink geryon|Geryonidae||||L||
+Chaceon maritae|West African geryon|Geryonidae||||L||
+Chalcostephia flavifrons|Inspector|Libellulidae|LC|2018||S||
+Charaxes achaemenes||Nymphalidae|LC|2016||S||
+Charaxes bohemani||Nymphalidae|LC|2016||S||
+@white-barred-charaxes|Charaxes brutus|LC|2016||S||
+Charaxes candiope||Nymphalidae|LC|2016||S||
+Charaxes castor||Nymphalidae|LC|2016||S||
+Charaxes cithaeron||Nymphalidae|LC|2016||S||
+Charaxes druceanus||Nymphalidae||2016|e|S||druceanus LC, entabeni LC, moerens LC, solitarius Rare
+Charaxes ethalion||Nymphalidae|LC|2016||S||
+Charaxes guderiana||Nymphalidae|LC|2016||S||
+@pearl-spotted-charaxes|Charaxes jahlusa|LC|2016||S||
+Charaxes karkloof||Nymphalidae|LC|2016|e|S||
+Charaxes marieps||Nymphalidae|Rare|2016|e|S||
+Charaxes pelias||Nymphalidae|LC|2016|e|S||
+Charaxes phaeus||Nymphalidae|LC|2016||S||
+Charaxes pondoensis||Nymphalidae|LC|2016|e|S||
+Charaxes protoclea||Nymphalidae|LC|2016||S||
+Charaxes saturnus||Nymphalidae|LC|2016||S||
+Charaxes tavetensis||Nymphalidae|LC|2016||S||
+Charaxes vansoni||Nymphalidae|LC|2016||S||
+Charaxes varanes||Nymphalidae|LC|2016||S||
+Charaxes wakefieldi||Nymphalidae|LC|2016||S||
+Charaxes xiphares||Nymphalidae||2016|e|S||bavenda LC, draconis LC, kenwayi LC, occidentalis Critically Rare, penningtoni LC, staudei Rare, thyestes LC, xiphares LC
+Charaxes zoolina||Nymphalidae|LC|2016||S||
+Chariobas cylindraceus||Zodariidae|LC|2016||S||
+Chariobas lineatus||Zodariidae|LC|2016|e|S||
+Chariobas mamillatus||Zodariidae|DD|2016|e|S||
+Chariobas navigator||Zodariidae|DD|2016|e|S||
+Charminus aethiopicus||Pisauridae|LC|2016||S||
+Charminus ambiguus||Pisauridae|LC|2016||S||
+Charminus atomarius||Pisauridae|LC|2016||S||
+Charminus natalensis||Pisauridae|LC|2016|e|S||
+Charybdis annulata|banded-legged swimming crab|Portunidae||||L||
+Charybdis feriatus|crucifix crab|Portunidae||||L||
+Charybdis hellerii|spiny hands|Portunidae||||L||
+Charybdis natator|ridged swimming crab|Portunidae||||L||
+Charybdis orientalis||Portunidae||||L||
+Chauliodoniscus princeps||Haploniscidae||||L||
+Cheiracanthium aculeatum||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium africanum||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium angolensis||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium dippenaarae||Cheiracanthiidae|LC|2016|e|S||
+Cheiracanthium foordi||Cheiracanthiidae|DD|2016|e|S||
+Cheiracanthium furculatum||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium minshullae||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium schenkeli||Cheiracanthiidae|LC|2016||S||
+Cheiracanthium shiluvanensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiracanthium vansoni||Cheiracanthiidae|LC|2016||S||
+Cheiramiona akermani||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona amarifontis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona ansiae||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona baviaan||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona boschrandensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona clavigera||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona collinita||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona debeeri||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona ferrumfontis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona filipes||Cheiracanthiidae|LC|2016||S||
+Cheiramiona florisbadensis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona fontanus||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona haddadi||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona hlathikulu||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona hogsbackensis||Cheiracanthiidae|Critically Rare|2016|e|S||
+Cheiramiona jakobsbaaiensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona kentaniensis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona kirkspriggsi||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona krugerensis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona lajuma||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona langi||Cheiracanthiidae|DD|2016||S||
+Cheiramiona lindae||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona mkhambathi||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona mlawula||Cheiracanthiidae|LC|2016||S||
+Cheiramiona mohalensis||Cheiracanthiidae|DD|2016||S||
+Cheiramiona paradisus||Cheiracanthiidae|LC|2016||S||
+Cheiramiona plaatbosensis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona qachasneki||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona regis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona robinae||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona saniensis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona silvicola||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona simplicitarsis||Cheiracanthiidae|LC|2016|e|S||
+Cheiramiona stellenboschiensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona tembensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiramiona upperbyensis||Cheiracanthiidae|DD|2016|e|S||
+Cheiriphotis megacheles||Isaeidae||||L||
+Chiasmopes hystrix||Pisauridae|LC|2016||S||
+Chiasmopes lineatus||Pisauridae|LC|2016||S||
+Chiasmopes namaquensis||Pisauridae|LC|2016||S||
+Chiasmopes signatus||Pisauridae|DD|2016|e|S||
+Chilades trochylus||Lycaenidae|LC|2016||S||
+Chinophrys trifasciata||Salticidae|Rare|2016|e|S||
+Chlorocypha consueta|Southern Red Jewel|Chlorocyphidae|RE|2018||S||
+Chlorodiella cytherea||Xanthidae||||L||
+Chlorolestes apricans|Amatola Malachite|Synlestidae|EN|2018|e|S||
+Chlorolestes conspicuus|Conspicuous Malachite|Synlestidae|LC|2007|e|S||
+Chlorolestes draconicus|Drakensberg Malachite|Synlestidae|LC|2007|e|S||
+Chlorolestes elegans|Elegant Malachite|Synlestidae|VU|2018||S||
+Chlorolestes fasciatus|Mountain Malachite|Synlestidae|LC|2007|e|S||
+Chlorolestes tessellatus|Forest Malachite|Synlestidae|LC|2007|e|S||
+Chlorolestes umbratus|White Malachite|Synlestidae|LC|2008|e|S||
+Chloroselas mazoensis||Lycaenidae|LC|2016||S||
+Chloroselas pseudozeritis||Lycaenidae|LC|2016||S||
+Chlorotocus crassicornis|green shrimp|Pandalidae||||L||
+Chorizopella tragardhi||Theridiidae|LC|2016|e|S||
+Chresiona convexa||Amaurobiidae|DD|2016|e|S||
+Chresiona invalida||Amaurobiidae|LC|2016|e|S||
+Chresiona nigrosignata||Amaurobiidae|DD|2016|e|S||
+Chrysoritis adonis||Lycaenidae||2016|e|S||adonis CR, aridimontis Critically Rare
+Chrysoritis aethon||Lycaenidae|LC|2016|e|S||
+Chrysoritis aridus||Lycaenidae|LC|2016|e|S||
+Chrysoritis aureus||Lycaenidae|EN|2016|e|S||
+Chrysoritis azurius||Lycaenidae|LC|2016|e|S||
+Chrysoritis beaufortia||Lycaenidae||2016|e|S||beaufortia LC, charlesi Rare, stepheni Rare, sutherlandensis LC
+Chrysoritis beulah||Lycaenidae|LC|2016|e|S||
+Chrysoritis blencathrae||Lycaenidae|Rare|2016|e|S||
+Chrysoritis braueri||Lycaenidae|LC|2016|e|S||
+Chrysoritis brooksi||Lycaenidae||2016|e|S||brooksi LC, tearei EN
+Chrysoritis chrysantas||Lycaenidae|LC|2016||S||
+Chrysoritis chrysaor||Lycaenidae|LC|2016|e|S||
+Chrysoritis daphne||Lycaenidae|Rare|2016|e|S||
+Chrysoritis dicksoni||Lycaenidae|CR|2016|e|S||
+Chrysoritis endymion||Lycaenidae|Rare|2016|e|S||
+Chrysoritis felthami||Lycaenidae|LC|2016|e|S||
+Chrysoritis irene||Lycaenidae|Rare|2016|e|S||
+Chrysoritis lycegenes||Lycaenidae|LC|2016|e|S||
+Chrysoritis lyncurium||Lycaenidae|VU|2016|e|S||
+Chrysoritis lyndseyae||Lycaenidae|Critically Rare|2016|e|S||
+Chrysoritis midas||Lycaenidae|LC|2016|e|S||
+Chrysoritis natalensis||Lycaenidae|LC|2016|e|S||
+Chrysoritis nigricans||Lycaenidae||2016|e|S||nigricans LC, rubrescens Critically Rare, zwartbergae LC
+Chrysoritis oreas||Lycaenidae|Rare|2016|e|S||
+Chrysoritis orientalis||Lycaenidae|Rare|2016|e|S||
+Chrysoritis palmus||Lycaenidae|LC|2016|e|S||
+Chrysoritis pan||Lycaenidae|LC|2016|e|S||
+Chrysoritis pelion||Lycaenidae|LC|2016|e|S||
+Chrysoritis penningtoni||Lycaenidae|VU|2016|e|S||
+Chrysoritis perseus||Lycaenidae|LC|2016|e|S||
+Chrysoritis phosphor||Lycaenidae||2016|e|S||borealis EN, phosphor LC
+Chrysoritis plutus||Lycaenidae|LC|2016|e|S||
+Chrysoritis pyramus||Lycaenidae||2016|e|S||balli LC, pyramus Rare
+Chrysoritis pyroeis||Lycaenidae|LC|2016|e|S||
+Chrysoritis rileyi||Lycaenidae|EN|2025|e|S||
+Chrysoritis swanepoeli||Lycaenidae||2016|e|S||hyperion Rare, swanepoeli LC
+Chrysoritis thysbe||Lycaenidae||2016|e|S||bamptoni LC, mithras CR (PE), osbecki LC, psyche LC, schloszae CR, thysbe LC, whitei VU
+Chrysoritis trimeni||Lycaenidae|VU|2016|e|S||
+Chrysoritis turneri||Lycaenidae||2016|e|S||amatola LC, turneri LC, wykehami Rare
+Chrysoritis uranus||Lycaenidae||2016|e|S||schoemani Rare, uranus LC
+Chrysoritis violescens||Lycaenidae|LC|2016|e|S||
+Chrysoritis zeuxo||Lycaenidae|LC|2016|e|S||
+Chrysoritis zonarius||Lycaenidae|LC|2016|e|S||
+Chrysoritis zwartbergae||Lycaenidae|VU|2025|e|S||
+Chumma bicolor||Amaurobiidae|DD|2016|e|S||
+Chumma foliata||Amaurobiidae|DD|2016|e|S||
+Chumma gastroperforata||Amaurobiidae|LC|2016|e|S||
+Chumma inquieta||Amaurobiidae|VU|2016|e|S||
+Chumma interfluvialis||Amaurobiidae|DD|2016|e|S||
+Chumma lesotho||Amaurobiidae|DD|2016||S||
+Chumma striata||Amaurobiidae|Rare|2016|e|S||
+Chumma subridens||Amaurobiidae|DD|2016|e|S||
+Chumma tsitsikamma||Amaurobiidae|DD|2016|e|S||
+Cicynethus acer||Zodariidae|LC|2016||S||
+Cicynethus decoratus||Zodariidae|DD|2016|e|S||
+Cicynethus floriumfontis||Zodariidae|DD|2016|e|S||
+Cicynethus peringueyi||Zodariidae|DD|2016|e|S||
+Cicynethus subtropicalis||Zodariidae|LC|2016|e|S||
+Cigaritis ella||Lycaenidae|LC|2016||S||
+Cigaritis mozambica||Lycaenidae|LC|2016||S||
+Cigaritis namaquus||Lycaenidae|LC|2016||S||
+Cigaritis natalensis||Lycaenidae|LC|2016||S||
+Cigaritis phanes||Lycaenidae|LC|2016||S||
+Cilunculus bifidus||Ammotheidae||||L||
+Cilunculus sewelli||Ammotheidae||||L||
+Cirolana bougaardti||Cirolanidae||||L||
+Cirolana incisicauda||Cirolanidae||||L||
+Cirolana meinerti||Cirolanidae||||L||
+Cirolana theleceps||Cirolanidae||||L||
+Cispius kimbius||Pisauridae|LC|2016||S||
+Cispius problematicus||Pisauridae|LC|2016||S||
+Cispius variegatus||Pisauridae|LC|2016||S||
+Cithaeron contentum||Cithaeroniidae|DD|2016|e|S||
+Cladomelea akermani||Araneidae|EN|2016|e|S||
+Cladomelea debeeri||Araneidae|EN|2016|e|S||
+Cladomelea longipes||Araneidae|LC|2016||S||
+Clibanarius eurysternus||Diogenidae||||L||
+Clibanarius longitarsus||Diogenidae||||L||
+Clibanarius padavensis||Diogenidae||||L||
+Clibanarius striolatus|Danas hermit crab|Diogenidae||||L||
+Clibanarius virescens|coastal hermit crabs|Diogenidae||||L||
+Clitaetra irenae||Araneidae|LC|2016||S||
+Clorida latreillei||Squillidae||||L||
+Clubiona abbajensis||Clubionidae|LC|2016||S||
+Clubiona africana||Clubionidae|LC|2016||S||
+Clubiona annuligera||Clubionidae|LC|2016||S||
+Clubiona aspidiphora||Clubionidae|DD|2016||S||
+Clubiona bevisi||Clubionidae|LC|2016|e|S||
+Clubiona biaculeata||Clubionidae|DD|2016|e|S||
+Clubiona capensis||Clubionidae|DD|2016|e|S||
+Clubiona citricolor||Clubionidae|DD|2016|e|S||
+Clubiona durbana||Clubionidae|LC|2016|e|S||
+Clubiona godfreyi||Clubionidae|LC|2016||S||
+Clubiona helva||Clubionidae|DD|2016|e|S||
+Clubiona kiboschensis||Clubionidae|LC|2016||S||
+Clubiona lawrencei||Clubionidae|LC|2016||S||
+Clubiona limpida||Clubionidae|DD|2016|e|S||
+Clubiona natalica||Clubionidae|DD|2016|e|S||
+Clubiona nollothensis||Clubionidae|DD|2016|e|S||
+Clubiona pongolensis||Clubionidae|LC|2016|e|S||
+Clubiona pupillaris||Clubionidae|LC|2016|e|S||
+Clubiona revillioidi||Clubionidae|LC|2016||S||
+Clubiona rumpiana||Clubionidae|DD|2016|e|S||
+Clubiona sigillata||Clubionidae|LC|2016|e|S||
+Clubiona sparassella||Clubionidae|DD|2016|e|S||
+Clubiona subtrivialis||Clubionidae|LC|2016||S||
+Clubiona umbilensis||Clubionidae|LC|2016|e|S||
+Clubiona vachoni||Clubionidae|DD|2016|e|S||
+Clubiona valens||Clubionidae|DD|2016|e|S||
+Cnodontes penningtoni||Lycaenidae|LC|2016||S||
+Coeliades forestan||Hesperiidae|LC|2016||S||
+Coeliades keithloa||Hesperiidae|LC|2016|e|S||
+Coeliades libeon||Hesperiidae|LC|2016||S||
+Coeliades lorenzo||Hesperiidae|LC|2016||S||
+Coeliades pisistratus||Hesperiidae|LC|2016||S||
+Coenoptychus mutillica||Corinnidae|LC|2016||S||
+Coenoptychus tropicalis||Corinnidae|LC|2016||S||
+Coenyra aurantiaca||Nymphalidae|LC|2016|e|S||
+Coenyra hebe||Nymphalidae|LC|2016||S||
+Coenyra rufiplaga||Nymphalidae|LC|2016|e|S||
+Coenyropsis natalii||Nymphalidae|LC|2016||S||
+Colaxes benjamini||Salticidae|LC|2016|e|S||
+Colias electo||Pieridae|LC|2016||S||
+Colossendeis curtirostris||Colossendeidae||||L||
+Colossendeis megalonyx||Colossendeidae||||L||
+Colossendeis oculifera||Colossendeidae||||L||
+@scarlet-tip|Colotis annae|LC|2016||S||
+Colotis antevippe||Pieridae|LC|2016||S||
+@sulphur-orange-tip|Colotis auxo|LC|2016||S||
+Colotis calais||Pieridae|LC|2016||S||
+Colotis celimene||Pieridae|LC|2016||S||
+Colotis doubledayi||Pieridae|LC|2016||S||
+Colotis erone||Pieridae|LC|2016|e|S||
+Colotis euippe||Pieridae|LC|2016||S||
+Colotis evagore||Pieridae|LC|2016||S||
+@orange-tip|Colotis evenina|LC|2016||S||
+Colotis ione||Pieridae|LC|2016||S||
+Colotis lais||Pieridae|LC|2016||S||
+Colotis pallene||Pieridae|LC|2016||S||
+Colotis regina||Pieridae|LC|2016||S||
+Colotis vesta||Pieridae|LC|2016||S||
+Copa flavoplumosa||Corinnidae|LC|2016||S||
+Copa kei||Corinnidae|LC|2016|e|S||
+Copuetta erecta||Corinnidae|LC|2016||S||
+Copuetta lacustris||Corinnidae|LC|2016||S||
+Copuetta lotzi||Corinnidae|LC|2016|e|S||
+Copuetta magna||Corinnidae|LC|2016||S||
+Copuetta maputa||Corinnidae|LC|2016||S||
+Corinnomma lawrencei||Corinnidae|LC|2016||S||
+Corinnomma semiglabrum||Corinnidae|LC|2016||S||
+Coryssiphus cinerascens||Liocranidae|DD|2016|e|S||
+Coryssiphus praeustus||Liocranidae|DD|2016|e|S||
+Coryssiphus unicolor||Liocranidae|DD|2016|e|S||
+Crenarctus bicuspidatus|slipper lobsters|Scyllaridae||||L||
+Crenigomphus cornutus|Horned Talontail|Gomphidae|RE|2018||S||
+Crenigomphus hartmanni|Clubbed Talontail|Gomphidae|LC|2018||S||
+Crocothemis divisa|Slender Scarlet|Libellulidae|LC|2018||S||
+Crocothemis erythraea|Common Scarlet-darter|Libellulidae|LC|2018||S||
+@small-scarlet|Crocothemis sanguinolenta|LC|2018||S||
+Crossopriza lyoni||Pholcidae|LC|2016||S||
+Crozetulus rhodesiensis||Anapidae|LC|2016||S||
+Crozetulus scutatus||Anapidae|Critically Rare|2016|e|S||
+Crudaria capensis||Lycaenidae|LC|2016|e|S||
+Crudaria leroma||Lycaenidae|LC|2016||S||
+Crudaria wykehami||Lycaenidae|LC|2016|e|S||
+Cryptodromia fallax||Dromiidae||||L||
+Cryptopenaeus catherinae||Solenoceridae||||L||
+Ctenolophus cregoei||Idiopidae|LC|2016|e|S||
+Ctenolophus fenoulheti||Idiopidae|LC|2016|e|S||
+Ctenolophus kolbei||Idiopidae|LC|2016|e|S||
+Ctenolophus oomi||Idiopidae|LC|2016|e|S||
+Ctenolophus pectinipalpis||Idiopidae|DD|2016|e|S||
+Ctenolophus spiricola||Idiopidae|LC|2016|e|S||
+Ctenus caligineus||Ctenidae|LC|2016||S||
+Ctenus corniger||Ctenidae|DD|2016|e|S||
+Ctenus gulosus||Ctenidae|LC|2016||S||
+Ctenus parvoculatus||Ctenidae|LC|2016|e|S||
+Ctenus pulchriventris||Ctenidae|LC|2016||S||
+Ctenus spectabilis||Ctenidae|LC|2016||S||
+Ctenus transvaalensis||Ctenidae|LC|2016|e|S||
+Cumella hartmanni||Nannastacidae||||L||
+Cumella schieckei||Nannastacidae||||L||
+Cupidopsis cissus||Lycaenidae|LC|2016||S||
+Cupidopsis jobates||Lycaenidae|LC|2016||S||
+Cyatholipus avus||Cyatholipidae|LC|2016|e|S||
+Cyatholipus hirsutissimus||Cyatholipidae|LC|2016|e|S||
+Cyatholipus icubatus||Cyatholipidae|DD|2016|e|S||
+Cyatholipus isolatus||Cyatholipidae|NT|2016|e|S||
+Cyatholipus quadrimaculatus||Cyatholipidae|LC|2016|e|S||
+Cyatholipus tortilis||Cyatholipidae|Rare|2016|e|S||
+Cyclaspis australora||Bodotriidae||||L||
+Cyclaspis scissa||Bodotriidae||||L||
+Cyclaspis spectabilis||Bodotriidae||||L||
+Cyclosa elongatus||Araneidae|LC|2016|e|S||
+Cyclosa insulana||Araneidae|LC|2016||S||
+Cyclosa oculata||Araneidae|LC|2016||S||
+Cydrela friedlanderae||Zodariidae|DD|2016|e|S||
+Cydrela schoemanae||Zodariidae|LC|2016|e|S||
+Cydrela spinifrons||Zodariidae|LC|2016|e|S||
+Cydrela spinimana||Zodariidae|LC|2016|e|S||
+Cydrela unguiculata||Zodariidae|DD|2016|e|S||
+Cymodoce valida|hump-tailed isopod|Sphaeromatidae||||L||
+Cymodocella algoense||Sphaeromatidae||||L||
+Cymothoe alcimeda||Nymphalidae|LC|2016|e|S||
+Cymothoe coranus||Nymphalidae|LC|2016||S||
+Cynathea bicolor||Thomisidae|LC|2016||S||
+Cyphalonotus larvatus||Araneidae|LC|2016||S||
+Cyrba boveyi||Salticidae|LC|2016||S||
+Cyrba dotata||Salticidae|DD|2016|e|S||
+Cyrba lineata||Salticidae|LC|2016||S||
+Cyrba nigrimana||Salticidae|LC|2016|e|S||
+Cyrestis camillus||Nymphalidae|LC|2016||S||
+Cyrioctea lotzi||Zodariidae|DD|2016|e|S||
+Cyrioctea marken||Zodariidae|DD|2016|e|S||
+Cyrioctea sawadee||Zodariidae|DD|2016|e|S||
+Cyrtarachne ixoides||Araneidae|LC|2016||S||
+Cyrtophora citricola||Araneidae|LC|2016||S||
+Cyrtophora petersi||Araneidae|LC|2016||S||
+Daldorfia horrida|horrid elbow crab|Parthenopidae||||L||
+Dalmasula dodebai||Oonopidae|DD|2016|e|S||
+Dalmasula griswoldi||Oonopidae|DD|2016|e|S||
+@african-monarch|Danaus chrysippus|LC|2016||S||
+Dardanus arrosor|striated hermit crab|Diogenidae||||L||
+Dardanus setifer||Diogenidae||||L||
+Dardanus tinctor|anemone carrier|Diogenidae||||L||
+Deinopis anchietae||Deinopidae|LC|2016||S||
+Deinopis aspectans||Deinopidae|LC|2016||S||
+Deinopis cornigera||Deinopidae|LC|2016||S||
+Deinopis cylindrica||Deinopidae|LC|2016||S||
+Deloneura immaculata||Lycaenidae|EX|2016|ex|S||
+Deloneura millari||Lycaenidae|Rare|2016||S||
+Dendryphantes acutus||Salticidae|DD|2016||S||
+Dendryphantes hararensis||Salticidae|LC|2016||S||
+Dendryphantes limpopo||Salticidae|DD|2016|e|S||
+Dendryphantes matumi||Salticidae|DD|2016|e|S||
+Dendryphantes neethlingi||Salticidae|DD|2016|e|S||
+Dendryphantes purcelli||Salticidae|LC|2016||S||
+Dendryphantes rafalskii||Salticidae|LC|2016||S||
+Dendryphantes schultzei||Salticidae|DD|2016||S||
+Dendryphantes silvestris||Salticidae|LC|2016|e|S||
+Desis formidabilis||Desidae|LC|2016||S||
+Deudorix antalus||Lycaenidae|LC|2016||S||
+Deudorix dariaves||Lycaenidae|LC|2016||S||
+@apricot-playboy|Deudorix dinochares|LC|2016||S||
+Deudorix dinomenes||Lycaenidae|LC|2016||S||
+Deudorix diocles||Lycaenidae|LC|2016||S||
+Deudorix vansoni||Lycaenidae|LC|2016||S||
+Diaea puncta||Thomisidae|LC|2016||S||
+Diaea rohani||Thomisidae|LC|2016||S||
+Diaea viridipes||Thomisidae|DD|2016|e|S||
+Diaphorocellus biplagiatus||Palpimanidae|LC|2016||S||
+Diaphractus leipoldti||Gnaphosidae|LC|2016|e|S||
+Diastylis algoae||Diastylidae||||L||
+Diastylis hexaceros||Diastylidae||||L||
+Dic calmani||Diastylidae||||L||
+Dic formosae||Diastylidae||||L||
+Dic platytelson||Diastylidae||||L||
+Dicoides siphonatus||Gynodiastylidae||||L||
+Dingana alaedeus||Nymphalidae|NT|2016|e|S||
+Dingana alticola||Nymphalidae|LC|2016|e|S||
+Dingana angusta||Nymphalidae|LC|2016|e|S||
+Dingana clara||Nymphalidae|EN|2016|e|S||
+Dingana dingana||Nymphalidae|EN|2016|e|S||
+Dingana fraterna||Nymphalidae|CR|2025|e|S||
+Dingana jerinae||Nymphalidae|VU|2016|e|S||
+Diogenes custos||Diogenidae||||L||
+Diores annetteae||Zodariidae|LC|2016|e|S||
+Diores auricula||Zodariidae|LC|2016||S||
+Diores bifurcatus||Zodariidae|LC|2016|e|S||
+Diores bivattatus||Zodariidae|DD|2016|e|S||
+Diores capensis||Zodariidae|VU|2016|e|S||
+Diores cognatus||Zodariidae|DD|2016|e|S||
+Diores decipiens||Zodariidae|DD|2016|e|S||
+Diores dowsetti||Zodariidae|VU|2016|e|S||
+Diores femoralis||Zodariidae|LC|2016|e|S||
+Diores godfreyi||Zodariidae|DD|2016|e|S||
+Diores griswoldorum||Zodariidae|LC|2016||S||
+Diores jonesi||Zodariidae|LC|2016|e|S||
+Diores leleupi||Zodariidae|Rare|2016|e|S||
+Diores lesserti||Zodariidae|LC|2016||S||
+Diores magicus||Zodariidae|LC|2016||S||
+Diores pauper||Zodariidae|LC|2016|e|S||
+Diores poweri||Zodariidae|LC|2016||S||
+Diores radulifer||Zodariidae|LC|2016|e|S||
+Diores rectus||Zodariidae|LC|2016||S||
+Diores recurvatus||Zodariidae|LC|2016||S||
+Diores russelli||Zodariidae|LC|2016||S||
+Diores sequax||Zodariidae|DD|2016|e|S||
+Diores setosus||Zodariidae|Rare|2016|e|S||
+Diores silvestris||Zodariidae|Rare|2016|e|S||
+Diores simoni||Zodariidae|LC|2016|e|S||
+Diores simplicior||Zodariidae|LC|2016||S||
+Diores spinulosus||Zodariidae|DD|2016|e|S||
+Diores termitophagus||Zodariidae|DD|2016|e|S||
+Diores triangulifer||Zodariidae|LC|2016||S||
+Diores triarmatus||Zodariidae|LC|2016||S||
+Diores youngai||Zodariidae|LC|2016|e|S||
+Diphya simoni||Tetragnathidae|LC|2016|e|S||
+Diphya tanikawai||Tetragnathidae|Rare|2016|e|S||
+Diplacodes lefebvrii|Black Percher|Libellulidae|LC|2018||S||
+Diplacodes luminans|Barbet Percher|Libellulidae|LC|2018||S||
+Diplacodes pumila|Dwarf Percher|Libellulidae|EN|2018|e|S||
+Diplogena arida||Caponiidae|LC|2016||S||
+Diploglena capensis||Caponiidae|DD|2016|e|S||
+Diploglena dippenaarae||Caponiidae|EN|2016|e|S||
+Diploglena karooica||Caponiidae|LC|2016||S||
+Diploglena major||Caponiidae|LC|2016||S||
+Diploglena proxila||Caponiidae|CR|2016|e|S||
+Dippenaaria luxurians||Anapidae|DD|2016|e|S||
+Dira clytus||Nymphalidae|LC|2016|e|S||
+Dira jansei||Nymphalidae|LC|2016|e|S||
+Dira oxylus||Nymphalidae|LC|2016|e|S||
+Dira swanepoeli||Nymphalidae||2016|e|S||isolata VU, swanepoeli LC
+Dixeia charina||Pieridae|LC|2016||S||
+Dixeia doxo||Pieridae|LC|2016||S||
+Dixeia leucophanes||Pieridae|LC|2016||S||
+Dixeia pigea||Pieridae|LC|2016||S||
+Dixeia spilleri||Pieridae|LC|2016||S||
+Drassodella amatola||Gallieniellidae|NE|2016|e|S||
+Drassodella aurostriata||Gallieniellidae|NE|2016|e|S||
+Drassodella baviaans||Gallieniellidae|NE|2016|e|S||
+Drassodella flava||Gallieniellidae|NE|2016|e|S||
+Drassodella guttata||Gallieniellidae|NE|2016|e|S||
+Drassodella lotzi||Gallieniellidae|NE|2016|e|S||
+Drassodella maculata||Gallieniellidae|NE|2016|e|S||
+Drassodella melana||Gallieniellidae|LC|2016|e|S||
+Drassodella montana||Gallieniellidae|NE|2016|e|S||
+Drassodella purcelli||Gallieniellidae|DD|2016|e|S||
+Drassodella quinquelabecula||Gallieniellidae|LC|2016|e|S||
+Drassodella salisburyi||Gallieniellidae|LC|2016|e|S||
+Drassodella septemmaculata||Gallieniellidae|LC|2016|e|S||
+Drassodella tenebrosa||Gallieniellidae|EN|2016|e|S||
+Drassodella tolkieni||Gallieniellidae|NE|2016|e|S||
+Drassodella transversa||Gallieniellidae|NE|2016|e|S||
+Drassodella trilineata||Gallieniellidae|NE|2016|e|S||
+Drassodella vasivulva||Gallieniellidae|LC|2016|e|S||
+Drassodella venda||Gallieniellidae|NE|2016|e|S||
+Drassodes bechuanicus||Gnaphosidae|LC|2016||S||
+Drassodes caffrerianus||Gnaphosidae|DD|2016|e|S||
+Drassodes calceatus||Gnaphosidae|DD|2016|e|S||
+Drassodes dregei||Gnaphosidae|DD|2016|e|S||
+Drassodes ereptor||Gnaphosidae|LC|2016|e|S||
+Drassodes gooldi||Gnaphosidae|DD|2016|e|S||
+Drassodes helenae||Gnaphosidae|LC|2016|e|S||
+Drassodes lophognathus||Gnaphosidae|LC|2016|e|S||
+Drassodes lyratus||Gnaphosidae|DD|2016|e|S||
+Drassodes masculus||Gnaphosidae|LC|2016||S||
+Drassodes sesquidentatus||Gnaphosidae|DD|2016|e|S||
+Drassodes solitarius||Gnaphosidae|LC|2016||S||
+Drassodes splendens||Gnaphosidae|LC|2016||S||
+Drassodes stationis||Gnaphosidae|LC|2016|e|S||
+Drassodes tesselatus||Gnaphosidae|LC|2016|e|S||
+Drassodes tortuosus||Gnaphosidae|DD|2016|e|S||
+Dresserus angusticeps||Eresidae|DD|2016|e|S||
+Dresserus collinus||Eresidae|DD|2016|e|S||
+Dresserus colsoni||Eresidae|LC|2016|e|S||
+Dresserus kannemeyeri||Eresidae|LC|2016|e|S||
+Dresserus laticeps||Eresidae|DD|2016|e|S||
+Dresserus namaquensis||Eresidae|LC|2016|e|S||
+Dresserus nigellus||Eresidae|DD|2016|e|S||
+Dresserus obscurus||Eresidae|DD|2016|e|S||
+Dresserus olivaceus||Eresidae|DD|2016|e|S||
+Dresserus schreineri||Eresidae|DD|2016|e|S||
+Dresserus tripartitus||Eresidae|DD|2016|e|S||
+Dubinectes intermedius||Munnopsidae||||L||
+Durbania amakosa||Lycaenidae||2016|e|S||albescens VU, amakosa LC, ayresi LC, flavida EN, natalensis LC, penningtoni LC, sagittata LC
+Durbania limbata||Lycaenidae|LC|2016|e|S||
+Durbaniella clarki||Lycaenidae||2016|e|S||belladonna Rare, clarki LC, jenniferae LC, phaea LC
+Durbaniopsis saga||Lycaenidae|LC|2016|e|S||
+Dynoides serratisinus||Sphaeromatidae||||L||
+Dysdera crocata||Dysderidae|LC|2016||S||
+Dysderina capensis||Oonopidae|DD|2016|e|S||
+Dysderina speculifera||Oonopidae|LC|2016||S||
+Eagris nottoana||Hesperiidae|LC|2016||S||
+Ecchlorolestes nylephtha|Queen Malachite|Synlestidae|NT|2007|e|S||
+Ecchlorolestes peringueyi|Marbled Malachite|Synlestidae|NT|2018|e|S||
+Echemus erutus||Gnaphosidae|LC|2016||S||
+Echinax natalensis||Corinnidae|LC|2016|e|S||
+Echinax similis||Corinnidae|DD|2016|e|S||
+Eicochrysops hippocrates||Lycaenidae|LC|2016||S||
+Eicochrysops messapus||Lycaenidae|LC|2016||S||
+Eilica fusca||Gnaphosidae|DD|2016|e|S||
+Eilica lotzi||Gnaphosidae|DD|2016|e|S||
+Eisothistos bifidus||Expanathuridae||||L||
+Elattoneura frenulata|Sooty Threadtail|Platycnemididae|LC|2007|e|S||
+@grey-threadtail|Elattoneura glauca|LC|2018||S||
+Eleleis crinita||Gnaphosidae|DD|2016|e|S||
+Eleleis haddadi||Gnaphosidae|NE|2016|e|S||
+Eleleis leleupi||Gnaphosidae|NE|2016|e|S||
+Eleleis limpopo||Gnaphosidae|NE|2016|e|S||
+Emerita austroafricana|Mole Crab|Hippidae|LC|2025||S||
+Endeis clipeata||Endeidae||||L||
+Enoplognatha inornata||Theridiidae|LC|2016|e|S||
+Enoplognatha molesta||Theridiidae|LC|2016|e|S||
+Enoplometopus occidentalis|red reef lobster|Enoplometopidae||||L||
+Entypesa schoutedeni||Entypesidae|LC|2016|e|S||
+Eocuma sarsii||Bodotriidae||||L||
+Eocuma winri||Bodotriidae||||L||
+Episinus bilineatus||Theridiidae|LC|2016||S||
+Episinus bishopi||Theridiidae|LC|2016||S||
+Episinus marignaci||Theridiidae|LC|2016||S||
+Epixanthus frontalis||Oziidae||||L||
+Eretis djaelaelae||Hesperiidae|LC|2016||S||
+Eretis umbra||Hesperiidae|LC|2016|e|S||
+Erigone irrita||Linyphiidae|LC|2016|e|S||
+Erigonops littoralis||Linyphiidae|VU|2016|e|S||
+Erikssonia edgei||Lycaenidae|CR (PE)|2025|e|S||
+Eriovixia excelsa||Araneidae|LC|2016||S||
+Eriphia sebana|smooth redeyed crab|Eriphiidae||||L||
+Eriphia smithii|rough redeyed crab|Eriphiidae||||L||
+Ero capensis||Mimetidae|LC|2016||S||
+Ero lawrencei||Mimetidae|LC|2016||S||
+Eronia cleodora||Pieridae|LC|2016||S||
+Etisus electra||Xanthidae||||L||
+Etisus laevimanus|smooth spooner|Xanthidae||||L||
+Euchaetomera intermedia||Mysidae||||L||
+Euchrysops barkeri||Lycaenidae|LC|2016||S||
+Euchrysops dolorosa||Lycaenidae|LC|2016||S||
+Euchrysops malathana||Lycaenidae|LC|2016||S||
+Euchrysops osiris||Lycaenidae|LC|2016||S||
+Euchrysops subpallida||Lycaenidae|LC|2016||S||
+Euophrys bifida||Salticidae|VU|2016|e|S||
+Euophrys capicola||Salticidae|DD|2016|e|S||
+Euophrys cochlea||Salticidae|LC|2016|e|S||
+Euophrys elizabethae||Salticidae|DD|2016|e|S||
+Euophrys falciger||Salticidae|LC|2016|e|S||
+Euophrys gracilis||Salticidae|LC|2016||S||
+Euophrys leipoldti||Salticidae|LC|2016|e|S||
+Euophrys limpopo||Salticidae|DD|2016|e|S||
+Euophrys maseruensis||Salticidae|DD|2016||S||
+Euophrys menemerella||Salticidae|DD|2016|e|S||
+Euophrys meridionalis||Salticidae|LC|2016|e|S||
+Euophrys miranda||Salticidae|DD|2016|e|S||
+Euophrys nana||Salticidae|DD|2016|e|S||
+Euophrys purcelli||Salticidae|LC|2016|e|S||
+Euophrys recta||Salticidae|DD|2016|e|S||
+Euophrys subtilis||Salticidae|DD|2016|e|S||
+Euophrys uphami||Salticidae|DD|2016|e|S||
+Euphaedra neophron||Nymphalidae|LC|2016||S||
+Euprosthenops australis||Pisauridae|LC|2016||S||
+Euprosthenops bayaonianus||Pisauridae|LC|2016||S||
+Euprosthenops proximus||Pisauridae|LC|2016||S||
+Euprosthenopsis armata||Pisauridae|LC|2016||S||
+Euprosthenopsis lamorali||Pisauridae|LC|2016|e|S||
+Euprosthenopsis pulchella||Pisauridae|LC|2016||S||
+Euprosthenopsis vuattouxi||Pisauridae|LC|2016||S||
+Eurema brigitta||Pieridae|LC|2016||S||
+Eurema desjardinsii||Pieridae|LC|2016||S||
+Eurema hecabe||Pieridae|LC|2016||S||
+Euryopis episinoides||Theridiidae|LC|2016||S||
+Euryopis funebris||Theridiidae|LC|2016||S||
+Euryphura achlys||Nymphalidae|LC|2016||S||
+Eurytela dryope||Nymphalidae|LC|2016||S||
+Eurytela hiarbas||Nymphalidae|LC|2016||S||
+Eusergestes arcticus||Sergestidae||||L||
+Eusparassus borakalalo||Sparassidae|LC|2016|e|S||
+Eusparassus jaegeri||Sparassidae|LC|2016||S||
+Eusparassus schoemanae||Sparassidae|LC|2016||S||
+Evarcha acuta||Salticidae|LC|2016||S||
+Evarcha amanzi||Salticidae|DD|2016|e|S||
+Evarcha annae||Salticidae|LC|2016|e|S||
+Evarcha brinki||Salticidae|DD|2016|e|S||
+Evarcha culicivora||Salticidae|LC|2016||S||
+Evarcha denticulata||Salticidae|LC|2016|e|S||
+Evarcha flagellaris||Salticidae|LC|2016||S||
+Evarcha ignea||Salticidae|LC|2016||S||
+Evarcha karas||Salticidae|LC|2016||S||
+Evarcha mirabilis||Salticidae|LC|2016|e|S||
+Evarcha prosimilis||Salticidae|LC|2016||S||
+Evarcha striolata||Salticidae|LC|2016|e|S||
+Evarcha villosa||Salticidae|DD|2016|e|S||
+Evarcha vittula||Salticidae|LC|2016|e|S||
+Evarcha werneri||Salticidae|LC|2016||S||
+Evarcha zimbabwensis||Salticidae|LC|2016||S||
+Evippomma plumipes||Lycosidae|LC|2016||S||
+Evippomma squamulatum||Lycosidae|LC|2016||S||
+Excirolana latipes||Cirolanidae|LC|2025|e|S||
+Excirolana natalensis||Cirolanidae|LC|2025|e|S||
+Exosphaeroma gigas||Sphaeromatidae||||L||
+Festucula haddadi||Salticidae|LC|2016|e|S||
+Festucula leroyae||Salticidae|LC|2016||S||
+Festucula robustus||Salticidae|DD|2016|e|S||
+Firmicus abnormis||Thomisidae|LC|2016|e|S||
+Firmicus bipunctatus||Thomisidae|LC|2016||S||
+Firmicus bragantinus||Thomisidae|LC|2016||S||
+Foveosa adunca||Lycosidae|LC|2016|e|S||
+Foveosa foveolata||Lycosidae|LC|2016||S||
+Fresna nyassae||Hesperiidae|LC|2016||S||
+Frontinellina locketi||Linyphiidae|LC|2016|e|S||
+Fuchiba aquilonia||Trachelidae|LC|2016||S||
+Fuchiba capensis||Trachelidae|LC|2016|e|S||
+Fuchiba montana||Trachelidae|LC|2016||S||
+Fuchiba similis||Trachelidae|DD|2016|e|S||
+Fuchiba tortilis||Trachelidae|DD|2016|e|S||
+Fuchiba venteri||Trachelidae|DD|2016|e|S||
+Fuchibotulus bicornis||Trachelidae|VU|2016|e|S||
+Fuchibotulus haddadi||Trachelidae|DD|2016|e|S||
+Fuchibotulus kigelia||Trachelidae|LC|2016||S||
+Funchalia villosa||Penaeidae||||L||
+Funchalia woodwardi|Woodward's pelagic shrimp|Penaeidae||||L||
+Gaillardiellus rueppelli||Xanthidae||||L||
+Galacantha rostrata||Galatheidae||||L||
+Galathea lumaria||Galatheidae||||L||
+Galathea pubescens|hairy squat lobster|Galatheidae||||L||
+Galearctus timidus||Scyllaridae||||L||
+Galeosoma coronatum||Idiopidae|DD|2016|e|S||
+Galeosoma crinitum||Idiopidae|DD|2016|e|S||
+Galeosoma hirsutum||Idiopidae|EN|2016|e|S||
+Galeosoma pallidum||Idiopidae|EN|2016|e|S||
+Galeosoma planiscutatum||Idiopidae|LC|2016|e|S||
+Galeosoma pluripunctatum||Idiopidae|DD|2016|e|S||
+Galeosoma robertsi||Idiopidae|VU|2016|e|S||
+Galeosoma schreineri||Idiopidae|DD|2016|e|S||
+Galeosoma scutatum||Idiopidae|EN|2016|e|S||
+Galeosoma vandami||Idiopidae|LC|2016|e|S||
+Gamasomorpha australis||Oonopidae|LC|2016|e|S||
+Gamasomorpha humicola||Oonopidae|LC|2016|e|S||
+Gamasomorpha longisetosa||Oonopidae|DD|2016|e|S||
+Gandanameno fumosa||Eresidae|LC|2016|e|S||
+Gandanameno purcelli||Eresidae|LC|2016|e|S||
+Gandanameno spenceri||Eresidae|LC|2016||S||
+Gasteracantha falcicornis||Araneidae|LC|2016||S||
+Gasteracantha milvoides||Araneidae|LC|2016||S||
+Gasteracantha sanguinolenta||Araneidae|LC|2016||S||
+Gasteracantha versicolor||Araneidae|LC|2016||S||
+Gastrosaccus sanctus||Mysidae||||L||
+Gastroxya benoiti||Araneidae|LC|2016|e|S||
+Gea infuscata||Araneidae|LC|2016||S||
+Gea transversovittata||Araneidae|LC|2016||S||
+Gegenes hottentota||Hesperiidae|LC|2016||S||
+Gegenes letterstedti||Hesperiidae|LC|2016||S||
+Gegenes pumilio||Hesperiidae|LC|2016||S||
+Gelasimus hesperiae||Ocypodidae||||L||
+Gennadas brevirostris||Benthesicymidae||||L||
+Gennadas parvus||Benthesicymidae||||L||
+Gennadas propinquus||Benthesicymidae||||L||
+Gennadas scutatus||Benthesicymidae||||L||
+Gennadas talismani||Benthesicymidae||||L||
+Gennadas tinayrei||Benthesicymidae||||L||
+Gennadas valens|valuable blunt-tail prawn|Benthesicymidae||||L||
+Geolycosa hectoria||Lycosidae|DD|2016|e|S||
+Geolycosa natalensis||Lycosidae|DD|2016|e|S||
+Geolycosa nolotthensis||Lycosidae|DD|2016||S||
+Geolycosa subvittata||Lycosidae|LC|2016|e|S||
+Gephyrota glauca||Philodromidae|LC|2016||S||
+Geraesta congoensis||Thomisidae|LC|2016||S||
+Glenognatha argyrostilba||Tetragnathidae|LC|2016||S||
+Glyphocrangon regalis||Glyphocrangonidae||||L||
+Glyptelasma carinatum||Poecilasmatidae||||L||
+Gnathia nkulu||Gnathiidae||||L||
+Gnathophausia zoea||Gnathophausiidae||||L||
+Gnophodes betsimena||Nymphalidae|LC|2016||S||
+Goleba puella||Salticidae|LC|2016||S||
+Gomalia elma||Hesperiidae|LC|2016||S||
+Gomphidia quarrei|Southern Fingertail|Gomphidae|NT|2018||S||
+Gonodactylellus lanchesteri||Gonodactylidae||||L||
+Gordonella kensleyi||Solenoceridae||||L||
+Gorgyrella inermis||Idiopidae|DD|2016|e|S||
+Gorgyrella namaquensis||Idiopidae|DD|2016|e|S||
+Gorgyrella schreineri||Idiopidae|LC|2016|e|S||
+Graphium angolanus||Papilionidae|LC|2016||S||
+Graphium antheus||Papilionidae|LC|2016||S||
+Graphium colonna||Papilionidae|LC|2016||S||
+Graphium leonidas||Papilionidae|LC|2016||S||
+Graphium morania||Papilionidae|LC|2016||S||
+Graphium policenes||Papilionidae|LC|2016||S||
+Graphium porthaon||Papilionidae|LC|2016||S||
+Grapsus grapsus|lightfoot crab|Grapsidae||||L||
+Grapsus tenuicrustatus|Natal lightfoot crab|Grapsidae||||L||
+Graptartia granulosa||Corinnidae|LC|2016||S||
+Griffithsius latipes|Spade-foot Amphipod|Phoxocephalidae|LC|2025||S||
+Griswoldia acaenata||Zoropsidae|LC|2016|e|S||
+Griswoldia disparilis||Zoropsidae|DD|2016|e|S||
+Griswoldia leleupi||Zoropsidae|LC|2016|e|S||
+Griswoldia meikleae||Zoropsidae|DD|2016|e|S||
+Griswoldia melana||Zoropsidae|VU|2016|e|S||
+Griswoldia natalensis||Zoropsidae|DD|2016|e|S||
+Griswoldia punctata||Zoropsidae|NT|2016|e|S||
+Griswoldia robusta||Zoropsidae|LC|2016|e|S||
+Griswoldia sibyna||Zoropsidae|DD|2016|e|S||
+Griswoldia transversa||Zoropsidae|DD|2016|e|S||
+Griswoldia urbensis||Zoropsidae|LC|2016|e|S||
+Griswoldia zuluensis||Zoropsidae|EN|2016|e|S||
+Guinusia chabrus||Plagusiidae||||L||
+Gynacantha manderica|Little Dusk-hawker|Aeshnidae|LC|2018||S||
+Gynacantha usambarica|Zulu Dusk-hawker|Aeshnidae|NT|2018||S||
+Gynacantha villosa|Brown Duskhawker|Aeshnidae|VU|2018||S||
+Gynodiastylis curvirostris||Gynodiastylidae||||L||
+Gynodiastylis fulgidus||Gynodiastylidae||||L||
+Gynodiastylis lineata||Gynodiastylidae||||L||
+Gynodiastylis sulcata||Gynodiastylidae||||L||
+Habrocestum africanum||Salticidae|LC|2016|e|S||
+Habrocestum albimanum||Salticidae|LC|2016|e|S||
+Habrocestum auricomum||Salticidae|DD|2016|e|S||
+Habrocestum flavimanum||Salticidae|DD|2016|e|S||
+Habrocestum laurae||Salticidae|DD|2016|e|S||
+Habrocestum luculentum||Salticidae|DD|2016|e|S||
+Habrocestum sapiens||Salticidae|LC|2016||S||
+Habrocestum superbum||Salticidae|LC|2016||S||
+Habrocestum tanzanicum||Salticidae|LC|2016||S||
+Hahnia abrahami||Hahniidae|DD|2016|e|S||
+Hahnia clathrata||Hahniidae|LC|2016||S||
+Hahnia larseni||Hahniidae|DD|2016|e|S||
+Hahnia laticeps||Hahniidae|LC|2016|e|S||
+Hahnia lobata||Hahniidae|LC|2016|e|S||
+Hahnia schubotzi||Hahniidae|LC|2016||S||
+Hahnia tabulicola||Hahniidae|LC|2016||S||
+Hahnia zodarioides||Hahniidae|LC|2016|e|S||
+Haliophasma foveolata||Anthuridae||||L||
+Haliophasma tricarinata||Anthuridae||||L||
+Haliporoides triarthrus|knife shrimp|Solenoceridae||||L||
+Haliporus taprobanensis|redbacked coral prawn|Solenoceridae||||L||
+Hamanumida daedalus||Nymphalidae|LC|2016||S||
+Hamataliwa fronticornis||Oxyopidae|LC|2016||S||
+Hamataliwa kulczynskii||Oxyopidae|LC|2016||S||
+Hamataliwa rostrifrons||Oxyopidae|LC|2016||S||
+Hamataliwa rufocaligata||Oxyopidae|LC|2016||S||
+Hamataliwa strandi||Oxyopidae|LC|2016||S||
+Hannonia spinipes||Callipallenidae||||L||
+Hapalocarcinus marsupialis|coral gall crab|Cryptochiridae||||L||
+Hapaloptyx difficilis||Chirostylidae||||L||
+Haploniscus capensis||Haploniscidae||||L||
+Haploniscus gernekei||Haploniscidae||||L||
+Haploniscus nondescriptus||Haploniscidae||||L||
+Haploniscus polaris||Haploniscidae||||L||
+Haploniscus rostratus||Haploniscidae||||L||
+Haploniscus rugosus||Haploniscidae||||L||
+Haploniscus spatulifrons||Haploniscidae||||L||
+Haploniscus telus||Haploniscidae||||L||
+Haploniscus tricornoides||Haploniscidae||||L||
+Harmochirus luculentus||Salticidae|LC|2016||S||
+Harpactira atra||Theraphosidae|LC|2016|e|S||
+Harpactira baviana||Theraphosidae|LC|2016|e|S||
+Harpactira cafreriana||Theraphosidae|NT|2016|e|S||
+Harpactira chrysogaster||Theraphosidae|LC|2016|e|S||
+Harpactira curator||Theraphosidae|DD|2016|e|S||
+Harpactira curvipes||Theraphosidae|DD|2016|e|S||
+Harpactira dictator||Theraphosidae|LC|2016|e|S||
+Harpactira gigas||Theraphosidae|LC|2016|e|S||
+Harpactira hamiltoni||Theraphosidae|LC|2016|e|S||
+Harpactira lineata||Theraphosidae|DD|2016|e|S||
+Harpactira lyrata||Theraphosidae|DD|2016|e|S||
+Harpactira marksi||Theraphosidae|NT|2016|e|S||
+Harpactira namaquensis||Theraphosidae|LC|2016|e|S||
+Harpactira pulchripes||Theraphosidae|LC|2016|e|S||
+Harpactira tigrina||Theraphosidae|LC|2016|e|S||
+Harpactirella domicola||Theraphosidae|DD|2016|e|S||
+Harpactirella helenae||Theraphosidae|CR|2016|e|S||
+Harpactirella karrooica||Theraphosidae|DD|2016|e|S||
+Harpactirella lapidaria||Theraphosidae|DD|2016|e|S||
+Harpactirella lightfooti||Theraphosidae|DD|2016|e|S||
+Harpactirella longipes||Theraphosidae|DD|2016|e|S||
+Harpactirella magna||Theraphosidae|DD|2016|e|S||
+Harpactirella overdijki||Theraphosidae|DD|2016|e|S||
+Harpactirella schwarzi||Theraphosidae|DD|2016|e|S||
+Harpactirella spinosa||Theraphosidae|DD|2016|e|S||
+Harpactirella treleaveni||Theraphosidae|VU|2016|e|S||
+Harpendyreus noquasa||Lycaenidae|LC|2016|e|S||
+Harpendyreus notoba||Lycaenidae|LC|2016||S||
+Harpendyreus tsomo||Lycaenidae|LC|2016|e|S||
+Harpiosquilla harpax|robber harpiosquillid mantis shrimp|Squillidae||||L||
+Hasarinella distincta||Salticidae|LC|2016|e|S||
+Hasarius adansoni||Salticidae|LC|2016||S||
+Hedgpethia magnirostris||Colossendeidae||||L||
+Heligmomerus caffer||Idiopidae|DD|2016|e|S||
+Heliophanus aberdarensis||Salticidae|LC|2016||S||
+Heliophanus africanus||Salticidae|EN|2016|e|S||
+Heliophanus bellus||Salticidae|DD|2016|e|S||
+Heliophanus berlandi||Salticidae|DD|2016|e|S||
+Heliophanus bisulcus||Salticidae|LC|2016||S||
+Heliophanus capensis||Salticidae|LC|2016|e|S||
+Heliophanus capicola||Salticidae|LC|2016||S||
+Heliophanus charlesi||Salticidae|LC|2016|e|S||
+Heliophanus claviger||Salticidae|LC|2016|e|S||
+Heliophanus deamatus||Salticidae|LC|2016||S||
+Heliophanus debilis||Salticidae|LC|2016||S||
+Heliophanus demonstrativus||Salticidae|LC|2016||S||
+Heliophanus deserticola||Salticidae|LC|2016|e|S||
+Heliophanus fascinatus||Salticidae|LC|2016||S||
+Heliophanus furvus||Salticidae|DD|2016||S||
+Heliophanus gramineus||Salticidae|LC|2016|e|S||
+Heliophanus hamifer||Salticidae|LC|2016||S||
+Heliophanus hastatus||Salticidae|LC|2016||S||
+Heliophanus horrifer||Salticidae|DD|2016|e|S||
+Heliophanus infaustus||Salticidae|LC|2016||S||
+Heliophanus insperatus||Salticidae|LC|2016||S||
+Heliophanus lesserti||Salticidae|LC|2016||S||
+Heliophanus maluti||Salticidae|LC|2016||S||
+Heliophanus marshalli||Salticidae|DD|2016|e|S||
+Heliophanus mirabilis||Salticidae|DD|2016|e|S||
+Heliophanus modicus||Salticidae|LC|2016||S||
+Heliophanus nanus||Salticidae|LC|2016||S||
+Heliophanus ndumoensis||Salticidae|LC|2016|e|S||
+Heliophanus orchesta||Salticidae|LC|2016||S||
+Heliophanus patellaris||Salticidae|LC|2016||S||
+Heliophanus pauper||Salticidae|LC|2016||S||
+Heliophanus peckhami||Salticidae|LC|2016|e|S||
+Heliophanus pistaciae||Salticidae|LC|2016||S||
+Heliophanus portentosus||Salticidae|DD|2016|e|S||
+Heliophanus pratti||Salticidae|LC|2016||S||
+Heliophanus proszynskii||Salticidae|LC|2016||S||
+Heliophanus pygmaeus||Salticidae|LC|2016||S||
+Heliophanus redimitus||Salticidae|DD|2016|e|S||
+Heliophanus sororius||Salticidae|LC|2016||S||
+Heliophanus termitophagus||Salticidae|LC|2016|e|S||
+Heliophanus thaleri||Salticidae|DD|2016|e|S||
+Heliophanus transvaalicus||Salticidae|LC|2016|e|S||
+Heliophanus transversus||Salticidae|LC|2016||S||
+Heliophanus trepidus||Salticidae|LC|2016||S||
+Hemicordulia africana|African Emerald|Corduliidae|VU|2018||S||
+Hemilamprops diversus||Lampropidae||||L||
+Hemilamprops glabrus||Lampropidae||||L||
+Hemilamprops pellucidus||Lampropidae||||L||
+Hemiolaus caeculus||Lycaenidae|LC|2016||S||
+@piedspot-skimmer|Hemistigma albipunctum|LC|2018||S||
+Hepatus pudibundus|flecked box crab|Aethridae||||L||
+Heradida bicincta||Zodariidae|LC|2016||S||
+Heradida extima||Zodariidae|LC|2016|e|S||
+Heradida loricata||Zodariidae|LC|2016|e|S||
+Heradida speculigera||Zodariidae|LC|2016|e|S||
+Heradida xerampelina||Zodariidae|DD|2016|e|S||
+Heriaeus allenjonesi||Thomisidae|LC|2016|e|S||
+Heriaeus copricola||Thomisidae|LC|2016||S||
+Heriaeus crassispinus||Thomisidae|LC|2016||S||
+Heriaeus foordi||Thomisidae|LC|2016|e|S||
+Heriaeus muizenberg||Thomisidae|CR|2016|e|S||
+Heriaeus peterwebbi||Thomisidae|LC|2016||S||
+Heriaeus sossusvlei||Thomisidae|LC|2016||S||
+Heriaeus transvaalicus||Thomisidae|LC|2016|e|S||
+Heriaeus xanderi||Thomisidae|LC|2016||S||
+Heriaeus zanii||Thomisidae|LC|2016|e|S||
+Hermacha bicolor||Entypesidae|VU|2016|e|S||
+Hermacha brevicauda||Entypesidae|DD|2016|e|S||
+Hermacha capensis||Entypesidae|DD|2016|e|S||
+Hermacha crudeni||Entypesidae|DD|2016|e|S||
+Hermacha curvipes||Entypesidae|LC|2016|e|S||
+Hermacha evanescens||Entypesidae|DD|2016|e|S||
+Hermacha fulva||Entypesidae|DD|2016|e|S||
+Hermacha grahami||Entypesidae|DD|2016|e|S||
+Hermacha lanata||Entypesidae|DD|2016|e|S||
+Hermacha mazoena||Entypesidae|LC|2016||S||
+Hermacha nigra||Entypesidae|DD|2016|e|S||
+Hermacha nigrispinosa||Entypesidae|LC|2016|e|S||
+Hermacha purcelli||Entypesidae|DD|2016|e|S||
+Hermacha sericea||Entypesidae|LC|2016|e|S||
+Hermacha tuckeri||Entypesidae|DD|2016|e|S||
+Hermippus loricatus||Zodariidae|LC|2016||S||
+Hermippus septemguttatus||Zodariidae|LC|2016|e|S||
+Hermippus tenebrosus||Zodariidae|DD|2016|e|S||
+Hersilia arborea||Hersiliidae|LC|2016||S||
+Hersilia sagitta||Hersiliidae|LC|2016||S||
+Hersilia sericea||Hersiliidae|LC|2016||S||
+Hersilia setifrons||Hersiliidae|LC|2016||S||
+Heterocarpus dorsalis|Madagascar nylon shrimp|Pandalidae||||L||
+Heterocarpus laevigatus|smooth nylon shrimp|Pandalidae||||L||
+Heterocarpus tricarinatus|scarred nylon shrimp|Pandalidae||||L||
+Heterosquilloides insignis||Tetrasquillidae||||L||
+Hewittia gracilis||Thomisidae|LC|2016||S||
+Hexophthalma albospinosa||Sicariidae|LC|2016||S||
+Hexophthalma hahni||Sicariidae|LC|2016||S||
+Hexophthalma leroyi||Sicariidae|DD|2016|e|S||
+Hexophthalma spatulatus||Sicariidae|LC|2016|e|S||
+Hippasa australis||Lycosidae|LC|2016||S||
+Hippasa elienae||Lycosidae|LC|2016||S||
+Hippasa funerea||Lycosidae|LC|2016||S||
+Hippolyte ventricosa||Hippolytidae||||L||
+Hirriusa arenacea||Philodromidae|LC|2016||S||
+Hirriusa bidentata||Philodromidae|LC|2016||S||
+Hirriusa variegata||Philodromidae|LC|2016|e|S||
+Hispo georgius||Salticidae|LC|2016||S||
+Histagonia deserticola||Theridiidae|LC|2016||S||
+Hogna adjacens||Lycosidae|DD|2016|e|S||
+Hogna bimaculata||Lycosidae|LC|2016||S||
+Hogna denisi||Lycosidae|DD|2016|e|S||
+Hogna deweti||Lycosidae|DD|2016|e|S||
+Hogna idonea||Lycosidae|DD|2016|e|S||
+Hogna infulata||Lycosidae|DD|2016|e|S||
+Hogna lawrencei||Lycosidae|LC|2016|e|S||
+Hogna placata||Lycosidae|DD|2016||S||
+Hogna schreineri||Lycosidae|LC|2016||S||
+Hogna simoni||Lycosidae|LC|2016||S||
+Hogna spenceri||Lycosidae|LC|2016||S||
+Hogna transvaalica||Lycosidae|LC|2016|e|S||
+Hogna unicolor||Lycosidae|LC|2016||S||
+Hogna zuluana||Lycosidae|LC|2016|e|S||
+Holcolaetis vellerae||Salticidae|LC|2016||S||
+Holcolaetis zuluensis||Salticidae|LC|2016||S||
+Holopelus albibarbis||Thomisidae|LC|2016||S||
+Holopelus almiae||Thomisidae|LC|2016|e|S||
+Homalattus coriaceus||Salticidae|LC|2016||S||
+Homalattus obscurus||Salticidae|DD|2016|e|S||
+Homalattus punctatus||Salticidae|EN|2016|e|S||
+Homarinus capensis|Cape lobster|Nephropidae||||L||
+Homola barbata|Homole crab|Homolidae||||L||
+Homostola abernethyi||Bemmeridae|DD|2016|e|S||
+Homostola pardalina||Bemmeridae|LC|2016|e|S||
+Homostola reticulata||Bemmeridae|DD|2016|e|S||
+Homostola vulpecula||Bemmeridae|LC|2016|e|S||
+Homostola zebrina||Bemmeridae|LC|2016||S||
+Hortipes aelurisiepae||Corinnidae|LC|2016||S||
+Hortipes atalante||Corinnidae|VU|2016|e|S||
+Hortipes coccinatus||Corinnidae|VU|2016|e|S||
+Hortipes contubernalis||Corinnidae|Rare|2016|e|S||
+Hortipes griswoldi||Corinnidae|DD|2016|e|S||
+Hortipes hyakutake||Corinnidae|DD|2016|e|S||
+Hortipes irimus||Corinnidae|DD|2016|e|S||
+Hortipes licnophorus||Corinnidae|DD|2016|e|S||
+Hortipes luytenae||Corinnidae|DD|2016|e|S||
+Hortipes merwei||Corinnidae|VU|2016|e|S||
+Hortipes mesembrinus||Corinnidae|DD|2016|e|S||
+Hortipes rothorum||Corinnidae|DD|2016|e|S||
+Hortipes schoemanae||Corinnidae|LC|2016||S||
+Hortipes wimmertensi||Corinnidae|EN|2016|e|S||
+Hygropoda tangana||Pisauridae|LC|2016||S||
+Hyllus argyrotoxus||Salticidae|LC|2016||S||
+Hyllus brevitarsis||Salticidae|LC|2016||S||
+Hyllus dotatus||Salticidae|LC|2016||S||
+Hyllus flavescens||Salticidae|DD|2016|e|S||
+Hyllus treleaveni||Salticidae|LC|2016||S||
+Hymenopenaeus halli||Solenoceridae||||L||
+Hypocuma dentatum||Bodotriidae||||L||
+Hypolimnas anthedon||Nymphalidae|LC|2016||S||
+Hypolimnas deceptor||Nymphalidae|LC|2016||S||
+Hypolimnas misippus||Nymphalidae|LC|2016||S||
+Hypolycaena buxtoni||Lycaenidae|LC|2016||S||
+Hypolycaena lochmophila||Lycaenidae|VU|2016||S||
+Hypolycaena philippus||Lycaenidae|LC|2016||S||
+Hypsacantha crucimaculata||Araneidae|LC|2016||S||
+Hypsosinga lithyphantoides||Araneidae|LC|2016||S||
+Hypsosinga pygmaea||Araneidae|LC|2016||S||
+Hyptiotes akermani||Uloboridae|LC|2016|e|S||
+Ibacus novemdentatus|smooth fan lobster|Scyllaridae||||L||
+Ibala arcus||Gnaphosidae|LC|2016||S||
+Ibala bilinearis||Gnaphosidae|LC|2016||S||
+Ibala bulawayensis||Gnaphosidae|LC|2016||S||
+Ibala lapidaria||Gnaphosidae|LC|2016||S||
+Ibala okorosave||Gnaphosidae|LC|2016||S||
+Icius dendryphantoides||Salticidae|DD|2016|e|S||
+Icius desertorum||Salticidae|DD|2016|e|S||
+Icius insolidus||Salticidae|LC|2016||S||
+Icius nigricaudus||Salticidae|EN|2016|e|S||
+Icius pulchellus||Salticidae|DD|2016|e|S||
+@common-tigertail|Ictinogomphus ferox|LC|2018||S||
+Ideocaira transversa||Araneidae|LC|2016|e|S||
+Ideocaira triquetra||Araneidae|LC|2016|e|S||
+Idiops castaneus||Idiopidae|LC|2016|e|S||
+Idiops crudeni||Idiopidae|DD|2016|e|S||
+Idiops flaveolus||Idiopidae|DD|2016|e|S||
+Idiops fryi||Idiopidae|LC|2016|e|S||
+Idiops gerhardti||Idiopidae|DD|2016|e|S||
+Idiops gracilipes||Idiopidae|DD|2016|e|S||
+Idiops grandis||Idiopidae|DD|2016|e|S||
+Idiops gunningi||Idiopidae|DD|2016|e|S||
+Idiops hamiltoni||Idiopidae|DD|2016|e|S||
+Idiops hepburni||Idiopidae|DD|2016||S||
+Idiops hirsutus||Idiopidae|DD|2016|e|S||
+Idiops kentanicus||Idiopidae|DD|2016|e|S||
+Idiops microps||Idiopidae|DD|2016|e|S||
+Idiops monticola||Idiopidae|LC|2016|e|S||
+Idiops mossambicus||Idiopidae|LC|2016||S||
+Idiops nigropilosus||Idiopidae|DD|2016|e|S||
+Idiops ochreolus||Idiopidae|DD|2016|e|S||
+Idiops parvus||Idiopidae|DD|2016|e|S||
+Idiops pretoriae||Idiopidae|VU|2016|e|S||
+Idiops pullus||Idiopidae|LC|2016|e|S||
+Idiops sylvestris||Idiopidae|DD|2016|e|S||
+Idiops thorelli||Idiopidae|DD|2016|e|S||
+Idiops vandami||Idiopidae|DD|2016|e|S||
+Idiothele mira||Theraphosidae|Rare|2016|e|S||
+Idiothele nigrofulva||Theraphosidae|LC|2016||S||
+Ilisoa conjugalis||Cyatholipidae|Rare|2016|e|S||
+Ilisoa hawequas||Cyatholipidae|DD|2016|e|S||
+Ilisoa knysna||Cyatholipidae|VU|2016|e|S||
+Iolaus aemulus||Lycaenidae|LC|2016|e|S||
+Iolaus alienus||Lycaenidae|LC|2016||S||
+Iolaus aphnaeoides||Lycaenidae|LC|2016|e|S||
+Iolaus diametra||Lycaenidae|Rare|2016||S||
+Iolaus lulua||Lycaenidae|VU|2016||S||
+Iolaus mimosae||Lycaenidae|LC|2016||S||
+Iolaus nasisii||Lycaenidae|LC|2016||S||
+Iolaus pallene||Lycaenidae|LC|2016||S||
+Iolaus sidus||Lycaenidae|LC|2016||S||
+Iolaus silarus||Lycaenidae|LC|2016||S||
+Iolaus silas||Lycaenidae|LC|2016|e|S||
+Iolaus trimeni||Lycaenidae|LC|2016||S||
+Iphinoe africana||Bodotriidae||||L||
+Iphinoe capensis||Bodotriidae||||L||
+Iphinoe crassipes||Bodotriidae||||L||
+Iphinoe dayi||Bodotriidae||||L||
+Iphinoe producta||Bodotriidae||||L||
+Iphinoe stebbingi||Bodotriidae||||L||
+Iphinoe truncata||Bodotriidae||||L||
+Iphinoe zimmeri||Bodotriidae||||L||
+Iranattus principalis||Salticidae|LC|2016||S||
+@march-bluetail|Ischnura senegalensis|LC|2018||S||
+Ischyromene australis||Sphaeromatidae||||L||
+Ischyromene australoides||Sphaeromatidae||||L||
+Ischyromene scabricula||Sphaeromatidae||||L||
+Isela okuncana||Mysmenidae|DD|2016||S||
+Isicabu reavelli||Cyatholipidae|DD|2016|e|S||
+Isicabu zuluensis||Cyatholipidae|VU|2016|e|S||
+Isoxya cicatricosa||Araneidae|LC|2016||S||
+Isoxya mossamedensis||Araneidae|LC|2016||S||
+Isoxya mucronata||Araneidae|LC|2016||S||
+Isoxya stuhlmanni||Araneidae|LC|2016||S||
+Isoxya tabulata||Araneidae|LC|2016||S||
+Isoxya yatesi||Araneidae|DD|2016|e|S||
+Izithunzi capense||Drymusidae|Rare|2016|e|S||
+Izithunzi lina||Drymusidae|Rare|2016|e|S||
+Izithunzi productum||Drymusidae|Rare|2016|e|S||
+Izithunzi silvicola||Drymusidae|Rare|2016|e|S||
+Izithunzi zondii||Drymusidae|DD|2016|e|S||
+Jasus lalandii|West Coast Rock Lobster|Palinuridae|EN|2025|e|S||
+Jocquestus capensis||Trachelidae|DD|2016|e|S||
+Jocquestus harrisi||Trachelidae|DD|2016|e|S||
+Jocquestus incurvus||Trachelidae|Rare|2016|e|S||
+Jocquestus roeweri||Trachelidae|DD|2016|e|S||
+Jocquestus schenkeli||Trachelidae|LC|2016||S||
+Joeropsis beuroisi||Joeropsididae||||L||
+Joeropsis integer||Joeropsididae||||L||
+Joeropsis serrulus||Joeropsididae||||L||
+Joeropsis stebbingi|Stebbing's isopod|Joeropsididae||||L||
+Joeropsis waltervadi||Joeropsididae||||L||
+@yellow-pansy|Junonia hierta|LC|2016||S||
+Junonia natalica||Nymphalidae|LC|2016||S||
+@blue-pansy|Junonia oenone|LC|2016||S||
+Junonia orithya||Nymphalidae|LC|2016||S||
+Junonia terea||Nymphalidae|LC|2016||S||
+Kedestes barberae||Hesperiidae||2016||S||barberae LC, bonsa LC, bunta CR
+Kedestes callicles||Hesperiidae|LC|2016||S||
+Kedestes chaca||Hesperiidae|LC|2016|e|S||
+Kedestes lenis||Hesperiidae||2016|e|S||alba LC, lenis EN
+Kedestes lepenula||Hesperiidae|LC|2016||S||
+Kedestes macomo||Hesperiidae|LC|2016||S||
+Kedestes mohozutza||Hesperiidae|LC|2016||S||
+Kedestes nerva||Hesperiidae|LC|2016|e|S||
+Kedestes niveostriga||Hesperiidae||2016|e|S||niveostriga LC, schloszi VU
+Kedestes sarahae||Hesperiidae|CR|2016|e|S||
+Kedestes wallengrenii||Hesperiidae|LC|2016||S||
+Kilima decens||Araneidae|LC|2016||S||
+Kima africana||Salticidae|LC|2016|e|S||
+Kima atra||Salticidae|LC|2016||S||
+Kima variabilis||Salticidae|LC|2016|e|S||
+Kobelana kobela||Hesperiidae|LC|2016|e|S||
+Kobelana krooni||Hesperiidae|LC|2016|e|S||
+Kraussia rugulosa||Atelecyclidae||||L||
+Lachnocnema bibulus||Lycaenidae|LC|2016||S||
+Lachnocnema durbani||Lycaenidae|LC|2016||S||
+Lachnocnema laches||Lycaenidae|LC|2016||S||
+Lachnoptera ayresii||Nymphalidae|LC|2016||S||
+Lamaika distincta||Phyxelididae|DD|2016|e|S||
+Lampides boeticus||Lycaenidae|LC|2016||S||
+Langellurillus squamiger||Salticidae|DD|2016|e|S||
+Langelurillus cedarbergensis||Salticidae|DD|2016|e|S||
+Langelurillus krugeri||Salticidae|DD|2016|e|S||
+Langelurillus minutus||Salticidae|LC|2016||S||
+Langelurillus namibicus||Salticidae|LC|2016||S||
+Langona bethae||Salticidae|LC|2016||S||
+Langona bisecta||Salticidae|LC|2016||S||
+Langona hirsuta||Salticidae|LC|2016|e|S||
+Langona lotzi||Salticidae|LC|2016||S||
+Langona manicata||Salticidae|DD|2016|e|S||
+Langona tortuosa||Salticidae|LC|2016||S||
+Langona warchalowskii||Salticidae|LC|2016||S||
+Larinia bifida||Araneidae|LC|2016||S||
+Larinia chloris||Araneidae|LC|2016||S||
+Larinia natalensis||Araneidae|LC|2016|e|S||
+Larsenia holtzi||Hesperiidae|LC|2016||S||
+Latreillia pennifera||Latreilliidae||||L||
+Latreillia valida|banded arrow crab|Latreilliidae||||L||
+Latrodectus cinctus||Theridiidae|LC|2016||S||
+Latrodectus geometricus||Theridiidae|LC|2016||S||
+Latrodectus indistinctus||Theridiidae|LC|2016||S||
+Latrodectus karrooensis||Theridiidae|LC|2016|e|S||
+Latrodectus renivulvatus||Theridiidae|LC|2016||S||
+Latrodectus rhodesiensis||Theridiidae|LC|2016||S||
+Latrodectus umbukwane||Theridiidae|NE|2016|e|S||
+Leander tenuicornis|brown grass shrimp|Palaemonidae||||L||
+Lepas anatifera|duck barnacle|Lepadidae||||L||
+Lepidochrysops asteris||Lycaenidae|LC|2016|e|S||
+Lepidochrysops australis||Lycaenidae|LC|2016|e|S||
+Lepidochrysops bacchus||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops badhami||Lycaenidae|LC|2016|e|S||
+Lepidochrysops balli||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops braueri||Lycaenidae|LC|2016|e|S||
+Lepidochrysops dukei||Lycaenidae|LC|2016|e|S||
+Lepidochrysops frederikeae||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops glauca||Lycaenidae|LC|2016||S||
+Lepidochrysops grahami||Lycaenidae|LC|2016|e|S||
+Lepidochrysops gydoae||Lycaenidae|Critically Rare|2016|e|S||
+Lepidochrysops hypopolia||Lycaenidae|EX|2016|ex|S||
+Lepidochrysops ignota||Lycaenidae|LC|2016|e|S||
+Lepidochrysops irvingi||Lycaenidae|VU|2016||S||
+Lepidochrysops jamesi||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops jefferyi||Lycaenidae|CR|2016|e|S||
+Lepidochrysops ketsi||Lycaenidae||2016|e|S||ketsi LC, leucomacula EN
+Lepidochrysops lerothodi||Lycaenidae|LC|2016|e|S||
+Lepidochrysops letsea||Lycaenidae|LC|2016||S||
+Lepidochrysops littoralis||Lycaenidae|EN|2016|e|S||
+Lepidochrysops loewensteini||Lycaenidae|LC|2016|e|S||
+Lepidochrysops lotana||Lycaenidae|EN|2016|e|S||
+Lepidochrysops mcgregori||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops methymna||Lycaenidae||2016|e|S||dicksoni EX, methymna LC
+Lepidochrysops oosthuizeni||Lycaenidae|LC|2016|e|S||
+Lepidochrysops oreas||Lycaenidae||2016|e|S||junae LC, oreas Rare
+Lepidochrysops ortygia||Lycaenidae|LC|2016|e|S||
+Lepidochrysops outeniqua||Lycaenidae|LC|2016|e|S||
+Lepidochrysops patricia||Lycaenidae|LC|2016||S||
+Lepidochrysops penningtoni||Lycaenidae|EN|2025|e|S||
+Lepidochrysops pephredo||Lycaenidae|VU|2016|e|S||
+Lepidochrysops plebeia||Lycaenidae|LC|2016||S||
+Lepidochrysops poseidon||Lycaenidae|LC|2016|e|S||
+Lepidochrysops praeterita||Lycaenidae|EN|2016|e|S||
+Lepidochrysops pringlei||Lycaenidae|LC|2016|e|S||
+Lepidochrysops procera||Lycaenidae|Rare|2016|e|S||
+Lepidochrysops puncticilia||Lycaenidae|LC|2016|e|S||
+Lepidochrysops quickelbergei||Lycaenidae|Critically Rare|2016|e|S||
+Lepidochrysops robertsoni||Lycaenidae|LC|2016|e|S||
+Lepidochrysops rossouwi||Lycaenidae|LC|2016||S||
+Lepidochrysops southeyae||Lycaenidae|LC|2016|e|S||
+Lepidochrysops swanepoeli||Lycaenidae|CR|2016|e|S||
+Lepidochrysops swartbergensis||Lycaenidae|LC|2016|e|S||
+Lepidochrysops tantalus||Lycaenidae|LC|2016|e|S||
+Lepidochrysops titei||Lycaenidae|LC|2016|e|S||
+Lepidochrysops trimeni||Lycaenidae|LC|2016|e|S||
+Lepidochrysops vansoni||Lycaenidae|LC|2016||S||
+Lepidochrysops variabilis||Lycaenidae|LC|2016||S||
+Lepidochrysops victori||Lycaenidae|VU|2016|e|S||
+Lepidochrysops wykehami||Lycaenidae|LC|2016|e|S||
+Lepthercus confusus||Entypesidae|NE|2016|e|S||
+Lepthercus dippenaarae||Entypesidae|NE|2016|e|S||
+Lepthercus dregei||Entypesidae|LC|2016|e|S||
+Lepthercus engelbrechti||Entypesidae|NE|2016|e|S||
+Lepthercus filmeri||Entypesidae|NE|2016|e|S||
+Lepthercus haddadi||Entypesidae|NE|2016|e|S||
+Lepthercus kwazuluensis||Entypesidae|NE|2016|e|S||
+Lepthercus lawrencei||Entypesidae|NE|2016|e|S||
+Lepthercus mandelai||Entypesidae|NE|2016|e|S||
+Lepthercus rattrayi||Entypesidae|LC|2016|e|S||
+Lepthercus sofiae||Entypesidae|NE|2016|e|S||
+Lepthyphantes rimicola||Linyphiidae|Critically Rare|2016|e|S||
+Leptochelia savignyi|tanaids|Leptocheliidae||||L||
+Leptodius exaratus|fan round crab|Xanthidae||||L||
+Leptodrassus bergensis||Gnaphosidae|DD|2016|e|S||
+Leptodrassus licentiosus||Gnaphosidae|DD|2016|e|S||
+Leptomyrina gorgias||Lycaenidae|LC|2016|e|S||
+Leptomyrina henningi||Lycaenidae|LC|2016||S||
+Leptomyrina hirundo||Lycaenidae|LC|2016||S||
+Leptomyrina lara||Lycaenidae|LC|2016||S||
+Leptomysis megalops||Mysidae||||L||
+Leptopholcus gracilis||Pholcidae|LC|2016||S||
+Leptosia alcesta||Pieridae|LC|2016||S||
+Leptostylis gilli||Diastylidae||||L||
+Leptostylis macruroides||Diastylidae||||L||
+Leptotes babaulti||Lycaenidae|LC|2016||S||
+Leptotes brevidentatus||Lycaenidae|LC|2016||S||
+Leptotes jeanneli||Lycaenidae|LC|2016||S||
+Leptotes pirithous||Lycaenidae|LC|2016||S||
+Leptotes pulchra||Lycaenidae|LC|2016||S||
+Lessertina capensis||Cheiracanthiidae|DD|2016|e|S||
+Lessertina mutica||Cheiracanthiidae|LC|2016|e|S||
+Lestes dissimulans|Cryptic Spreadwing|Lestidae|LC|2018||S||
+Lestes ictericus|Tawny Spreadwing|Lestidae|VU|2018||S||
+Lestes ochraceus|Ochre Spreadwing|Lestidae|LC|2018||S||
+Lestes pallidus|Pallid Spreadwing|Lestidae|LC|2018||S||
+Lestes plagiatus|Highland Spreadwing|Lestidae|LC|2018||S||
+Lestes tridens|Spotted Spreadwing|Lestidae|LC|2018||S||
+Lestes uncifer|Sickle Spreadwing|Lestidae|NT|2018||S||
+Lestes virgatus|Smoky Spreadwing|Lestidae|LC|2018||S||
+Lestinogomphus angustus|Spined Fairytail|Gomphidae|LC|2018||S||
+Leucauge argyrescens||Tetragnathidae|LC|2016||S||
+Leucauge decorata||Tetragnathidae|LC|2016||S||
+Leucauge festiva||Tetragnathidae|LC|2016||S||
+Leucauge fishoekensis||Tetragnathidae|DD|2016|e|S||
+Leucauge kibonotensis||Tetragnathidae|LC|2016||S||
+Leucauge levanderi||Tetragnathidae|LC|2016||S||
+Leucauge medjensis||Tetragnathidae|LC|2016||S||
+Leucauge thomeensis||Tetragnathidae|LC|2016||S||
+Leucochitonea levubu||Hesperiidae|LC|2016||S||
+Leucon kalluropus||Leuconidae||||L||
+Libythea laius||Nymphalidae|LC|2016||S||
+Limoneta sirimoni||Linyphiidae|LC|2016||S||
+Linuparus somniosus|African spear lobster|Palinuridae||||L||
+Liomera rugata|corrugated liomera|Xanthidae||||L||
+Lipocrea longissima||Araneidae|LC|2016||S||
+Lithodes murrayi|Subantarctic stone crab|Lithodidae||||L||
+Lophozozymus dodone||Xanthidae||||L||
+Loxosceles cederbergensis||Sicariidae|DD|2016|e|S||
+Loxosceles dejagerae||Sicariidae|LC|2016|e|S||
+Loxosceles haddadi||Sicariidae|DD|2016|e|S||
+Loxosceles makapanensis||Sicariidae|DD|2016|e|S||
+Loxosceles parramae||Sicariidae|LC|2016|e|S||
+Loxosceles pilosa||Sicariidae|LC|2016||S||
+Loxosceles rufescens||Sicariidae|LC|2016||S||
+Loxosceles simillima||Sicariidae|LC|2016||S||
+Loxosceles speluncarum||Sicariidae|EN|2016|e|S||
+Loxosceles spinulosa||Sicariidae|LC|2016|e|S||
+Lucifer chacei||Luciferidae||||L||
+Lucifer orientalis||Luciferidae||||L||
+Lucifer penicillifer||Luciferidae||||L||
+Lucifer typus||Luciferidae||||L||
+Lucrinus putus||Linyphiidae|DD|2016|e|S||
+Lybia plumosa||Xanthidae||||L||
+Lycaena clarki||Lycaenidae|LC|2016|e|S||
+Lycaena orus||Lycaenidae|LC|2016|e|S||
+Lycosa capensis||Lycosidae|DD|2016|e|S||
+Lycosa connexa||Lycosidae|DD|2016|e|S||
+Lycosa gigantea||Lycosidae|DD|2016|e|S||
+Lycosa inviolata||Lycosidae|DD|2016|e|S||
+Lycosa pachana||Lycosidae|LC|2016||S||
+Lycosa palliata||Lycosidae|DD|2016|e|S||
+Lycosa perspicua||Lycosidae|DD|2016|e|S||
+Lycosa rimicola||Lycosidae|DD|2016|e|S||
+Lydia annulipes||Oziidae||||L||
+Lysmata kuekenthali|Kükenthal's cleaner shrimp|Hippolytidae||||L||
+Lysmata vittata|Indian lined shrimp|Hippolytidae||||L||
+Macrobrachium dacqueti||Palaemonidae|||i|L||
+Macrobunus caffer||Amaurobiidae|DD|2016|e|S||
+Macrodiplax cora|Wandering Pennant|Libellulidae|LC|2010||S||
+Macromedaeus voeltzkowi||Xanthidae||||L||
+Macropetasma africana|swimming shrimp|Penaeidae||||L||
+Macrophthalmus depressus|mud crab|Macrophthalmidae||||L||
+Macrophthalmus grandidieri||Macrophthalmidae||||L||
+Mahembea hewitti||Araneidae|LC|2016||S||
+Makrokylindrus acanthodes||Diastylidae||||L||
+Makrokylindrus fragilis||Diastylidae||||L||
+Malaika delicatula||Phyxelididae|DD|2016|e|S||
+Malaika longipes||Phyxelididae|Rare|2016|e|S||
+Mallacoota subcarinata||Maeridae||||L||
+Mallinus nitidiventris||Zodariidae|LC|2016|e|S||
+Manzuna botswana||Salticidae|NE|2016||S||
+Manzuna petroae||Salticidae|NE|2016|e|S||
+Maritimonautes calcaratus||Potamonautidae|LC|2022||S||
+Marsupenaeus japonicus|kuruma prawn|Penaeidae|||i|L||
+Mashimo leleupi||Dictynidae|LC|2016||S||
+Massagris contortuplicata||Salticidae|LC|2016|e|S||
+Massagris honesta||Salticidae|LC|2016|e|S||
+Massagris maculosa||Salticidae|DD|2016|e|S||
+Massagris mirifica||Salticidae|LC|2016|e|S||
+Massagris mohale||Salticidae|DD|2016||S||
+Massagris natalensis||Salticidae|VU|2016|e|S||
+Massagris schisma||Salticidae|DD|2016|e|S||
+Massagris separata||Salticidae|DD|2016|e|S||
+Matundua silvatica||Phyxelididae|DD|2016|e|S||
+May bruno||Sparassidae|LC|2016|e|S||
+Maypacius bilineatus||Pisauridae|LC|2016||S||
+Maypacius christophei||Pisauridae|LC|2016||S||
+Maypacius roeweri||Pisauridae|LC|2016||S||
+Maypacius stuhlmanni||Pisauridae|LC|2016||S||
+Mecynidis dentipalpis||Linyphiidae|LC|2016||S||
+Medmassa semiaurantiaca||Corinnidae|LC|2016||S||
+Megabalanus tintinnabulum||Balanidae||||L||
+Megamyrmaekion schreineri||Gnaphosidae|LC|2016||S||
+Megamyrmaekion transvaalense||Gnaphosidae|LC|2016|e|S||
+Megaraneus gabonensis||Araneidae|LC|2016||S||
+Melampias huebneri||Nymphalidae|LC|2016|e|S||
+@evening-brown|Melanitis leda|LC|2016||S||
+Meleon kenti||Salticidae|LC|2016||S||
+Melicertus canaliculatus|witch prawn|Penaeidae||||L||
+Membranobalanus orcutti||Archaeobalanidae||||L||
+Menaethius monoceros|one-horned spider crab|Epialtidae||||L||
+Menemerus bifurcus||Salticidae|LC|2016||S||
+Menemerus bivittatus||Salticidae|LC|2016||S||
+Menemerus carlini||Salticidae|LC|2016||S||
+Menemerus congoensis||Salticidae|LC|2016||S||
+Menemerus eburnensis||Salticidae|LC|2016||S||
+Menemerus fagei||Salticidae|LC|2016||S||
+Menemerus lesnei||Salticidae|LC|2016||S||
+Menemerus lesserti||Salticidae|LC|2016||S||
+Menemerus meridionalis||Salticidae|DD|2016|e|S||
+Menemerus minshullae||Salticidae|LC|2016||S||
+Menemerus natalis||Salticidae|LC|2016|e|S||
+Menemerus pilosus||Salticidae|LC|2016||S||
+Menemerus rubicundus||Salticidae|LC|2016||S||
+Menemerus transvaalicus||Salticidae|LC|2016||S||
+Menemerus zimbabwensis||Salticidae|LC|2016||S||
+Menneus camelus||Deinopidae|LC|2016|e|S||
+Menneus capensis||Deinopidae|VU|2016|e|S||
+Menneus dromedarius||Deinopidae|LC|2016||S||
+Meotipa pulcherrima||Theridiidae|LC|2016||S||
+Merenius alberti||Corinnidae|LC|2016||S||
+Merenius simoni||Corinnidae|LC|2016||S||
+Mermessus fradeorum||Linyphiidae|LC|2016||S||
+Mesocnemis singularis|Savanna Brook-damsel|Platycnemididae|LC|2018||S||
+Messapus martini||Corinnidae|LC|2016||S||
+Messapus meridionalis||Corinnidae|DD|2016|e|S||
+Messapus natalis||Corinnidae|LC|2016||S||
+Meta meruensis||Tetragnathidae|LC|2016||S||
+Metacirolana anocula||Cirolanidae||||L||
+Metacirolana bicornis||Cirolanidae||||L||
+Metacirolana convexissima||Cirolanidae||||L||
+Metacnemis valida|Kubusi Featherlegs|Platycnemididae|EN|2018|e|S||
+Metadromia wilsoni||Dromiidae||||L||
+Metaleptyphantes familiaris||Linyphiidae|LC|2016|e|S||
+Metaleptyphantes perexiguus||Linyphiidae|LC|2016||S||
+Metanapis bimaculata||Anapidae|DD|2016|e|S||
+Metanephrops mozambicus|African lobster|Nephropidae||||L||
+Metapenaeopsis ceylonica||Penaeidae||||L||
+Metapenaeopsis hilarula|minstrel shrimp|Penaeidae||||L||
+Metapenaeopsis mogiensis|mogi velvet shrimp|Penaeidae||||L||
+Metapenaeopsis scotti||Penaeidae||||L||
+Metapenaeus monoceros|speckled shrimp|Penaeidae||||L||
+Metapenaeus stebbingi|peregrine shrimp|Penaeidae||||L||
+Metaverruca sculpta||Verrucidae||||L||
+Metellina haddadi||Tetragnathidae|DD|2016|e|S||
+Metisella aegipan||Hesperiidae|LC|2016|e|S||
+Metisella malgacha||Hesperiidae|LC|2016|e|S||
+Metisella meninx||Hesperiidae|NT|2016|e|S||
+Metisella metis||Hesperiidae|LC|2016||S||
+Metisella syrinx||Hesperiidae|VU|2016|e|S||
+Metisella willemi||Hesperiidae|LC|2016||S||
+Metopograpsus messor||Grapsidae||||L||
+Metopograpsus thukuhar||Grapsidae||||L||
+Mexcala elegans||Salticidae|LC|2016||S||
+Mexcala meridiana||Salticidae|DD|2016|e|S||
+Mexcala quadrimaculata||Salticidae|LC|2016||S||
+Mexcala rufa||Salticidae|LC|2016||S||
+Miagrammopes brevicaudus||Uloboridae|LC|2016||S||
+Miagrammopes constrictus||Uloboridae|LC|2016|e|S||
+Miagrammopes longicaudus||Uloboridae|LC|2016||S||
+Micaria beaufortia||Gnaphosidae|LC|2016||S||
+Micaria chrysis||Gnaphosidae|DD|2016|e|S||
+Micaria tersissima||Gnaphosidae|DD|2016|e|S||
+Micippa platipes||Majidae||||L||
+Microbianor furcatus||Salticidae|LC|2016|e|S||
+Microbianor globosus||Salticidae|DD|2016|e|S||
+Microbianor simplex||Salticidae|DD|2016|e|S||
+Microgomphus nyassicus||Gomphidae|LC|2009||S||
+Microlinyphia sterilis||Linyphiidae|LC|2016||S||
+Microstigmata amatola||Microstigmatidae|Rare|2016|e|S||
+Microstigmata geophila||Microstigmatidae|DD|2016|e|S||
+Microstigmata lawrencei||Microstigmatidae|DD|2016|e|S||
+Microstigmata longipes||Microstigmatidae|LC|2016|e|S||
+Microstigmata ukhahlamba||Microstigmatidae|LC|2016|e|S||
+Microstigmata zuluensis||Microstigmatidae|LC|2016|e|S||
+Mimetus cornutus||Mimetidae|LC|2016||S||
+Minicosa neptuna||Lycosidae|LC|2016||S||
+Mistaria zuluana||Agelenidae|LC|2016||S||
+Misumenops rubrodecoratus||Thomisidae|LC|2016||S||
+Miyakea nepa|smalleyed squillid mantis shrimp|Squillidae||||L||
+Modunda staintoni||Salticidae|LC|2016||S||
+Moggridgea albimaculata||Migidae|DD|2016|e|S||
+Moggridgea ampullata||Migidae|DD|2016|e|S||
+Moggridgea breyeri||Migidae|DD|2016|e|S||
+Moggridgea crudeni||Migidae|DD|2016|e|S||
+Moggridgea dyeri||Migidae|LC|2016|e|S||
+Moggridgea intermedia||Migidae|Rare|2016|e|S||
+Moggridgea leipoldti||Migidae|DD|2016|e|S||
+Moggridgea loistata||Migidae|EN|2016|e|S||
+Moggridgea microps||Migidae|LC|2016|e|S||
+Moggridgea mordax||Migidae|DD|2016|e|S||
+Moggridgea paucispina||Migidae|LC|2016|e|S||
+Moggridgea peringueyi||Migidae|LC|2016|e|S||
+Moggridgea pseudocrudeni||Migidae|DD|2016|e|S||
+Moggridgea pymi||Migidae|LC|2016||S||
+Moggridgea quercina||Migidae|EN|2016|e|S||
+Moggridgea rupicola||Migidae|DD|2016|e|S||
+Moggridgea rupicoloides||Migidae|DD|2016|e|S||
+Moggridgea teresae||Migidae|Rare|2016|e|S||
+Moggridgea terrestris||Migidae|DD|2016|e|S||
+Moggridgea terricola||Migidae|VU|2016|e|S||
+Mogrus albogularis||Salticidae|LC|2016|e|S||
+Mogrus mathisi||Salticidae|LC|2016||S||
+Moltena fiara||Hesperiidae|LC|2016||S||
+Monaeses austrinus||Thomisidae|LC|2016||S||
+Monaeses fuscus||Thomisidae|LC|2016|e|S||
+Monaeses gibbus||Thomisidae|LC|2016|e|S||
+Monaeses griseus||Thomisidae|LC|2016||S||
+Monaeses paradoxus||Thomisidae|LC|2016||S||
+Monaeses pustulosus||Thomisidae|LC|2016||S||
+Monaeses quadrituberculatus||Thomisidae|LC|2016||S||
+Munidopsis antonii||Galatheidae||||L||
+Munidopsis dasypus||Galatheidae||||L||
+Munidopsis subsquamosa||Galatheidae||||L||
+@common-dotted-border|Mylothris agathina|LC|2016||S||
+Mylothris rueppellii||Pieridae|LC|2016||S||
+Mylothris trimenia||Pieridae|LC|2016|e|S||
+Myra subgranulata||Leucosiidae||||L||
+Myrina dermaptera||Lycaenidae|LC|2016||S||
+Myrina silenus||Lycaenidae|LC|2016||S||
+Myrmarachne albosetosa||Salticidae|DD|2016|e|S||
+Myrmarachne foreli||Salticidae|LC|2016||S||
+Myrmarachne ichneumon||Salticidae|LC|2016||S||
+Myrmarachne inflatipalpis||Salticidae|LC|2016||S||
+Myrmarachne laurentina||Salticidae|LC|2016||S||
+Myrmarachne leleupi||Salticidae|LC|2016|e|S||
+Myrmarachne lesserti||Salticidae|LC|2016|e|S||
+Myrmarachne lulengana||Salticidae|LC|2016||S||
+Myrmarachne marshalli||Salticidae|LC|2016||S||
+Myrmarachne natalica||Salticidae|DD|2016|e|S||
+Myrmarachne solitaria||Salticidae|LC|2016||S||
+Myrmarachne uvira||Salticidae|LC|2016||S||
+Mystaria flavogutatta||Thomisidae|LC|2016||S||
+Mystaria irmatrix||Thomisidae|LC|2016||S||
+Mystaria lata||Thomisidae|LC|2016||S||
+Mystaria lindaicapensis||Thomisidae|VU|2016|e|S||
+Mystaria mnyama||Thomisidae|DD|2016|e|S||
+Mystaria occidentalis||Thomisidae|LC|2016||S||
+Mystaria rufolimbata||Thomisidae|LC|2016||S||
+Mystaria savannensis||Thomisidae|LC|2016||S||
+Mystaria variabilis||Thomisidae|LC|2016||S||
+Namaquarachne angulata||Phyxelididae|DD|2016|e|S||
+Namaquarachne hottentotta||Phyxelididae|DD|2016|e|S||
+Namaquarachne khoikhoiana||Phyxelididae|DD|2016|e|S||
+Namaquarachne thaumatula||Phyxelididae|DD|2016|e|S||
+Namaquarachne tropata||Phyxelididae|LC|2016|e|S||
+Nannastacus erinaceus||Nannastacidae||||L||
+Natatolana hirtipes||Cirolanidae||||L||
+Natatolana natalensis||Cirolanidae||||L||
+Natatolana pilula||Cirolanidae||||L||
+Natatolana virilis||Cirolanidae||||L||
+Natta chionogaster||Salticidae|LC|2016||S||
+Natta horizontalis||Salticidae|LC|2016||S||
+Nauticaris marionis||Hippolytidae||||L||
+Neaetha irreperta||Salticidae|LC|2016||S||
+Nebalia capensis||Nebaliidae||||L||
+Nebalia ilheoensis||Nebaliidae||||L||
+Neita durbani||Nymphalidae|LC|2016|e|S||
+Neita extensa||Nymphalidae|LC|2016||S||
+Neita lotenia||Nymphalidae|Rare|2016|e|S||
+Neita neita||Nymphalidae|LC|2016|e|S||
+Nematocarcinus lanceopes||Nematocarcinidae||||L||
+Nematopagurus kosiensis||Paguridae||||L||
+Nematopagurus meiringae||Paguridae||||L||
+Nemoscolus cotti||Araneidae|LC|2016||S||
+Nemoscolus obscurus||Araneidae|DD|2016|e|S||
+Nemoscolus tubicola||Araneidae|LC|2016||S||
+Nemoscolus vigintipunctatus||Araneidae|LC|2016||S||
+Nemospiza conspicillata||Araneidae|DD|2016|e|S||
+Neolithodes capensis||Lithodidae||||L||
+Neosarmatium smithi||Grapsidae||||L||
+Neoscona alberti||Araneidae|LC|2016||S||
+Neoscona angulatula||Araneidae|LC|2016||S||
+Neoscona blondeli||Araneidae|LC|2016||S||
+Neoscona chiarinii||Araneidae|LC|2016||S||
+Neoscona hirta||Araneidae|LC|2016||S||
+Neoscona kivuensis||Araneidae|LC|2016||S||
+Neoscona moreli||Araneidae|LC|2016||S||
+Neoscona novella||Araneidae|LC|2016||S||
+Neoscona penicillipes||Araneidae|LC|2016||S||
+Neoscona quadrigibbosa||Araneidae|LC|2016||S||
+Neoscona quincasea||Araneidae|LC|2016||S||
+Neoscona rapta||Araneidae|LC|2016||S||
+Neoscona rufipalpis||Araneidae|LC|2016||S||
+Neoscona subfusca||Araneidae|LC|2016||S||
+Neoscona theisi||Araneidae|LC|2016||S||
+Neoscona triangula||Araneidae|LC|2016||S||
+Neoscona vigilans||Araneidae|LC|2016||S||
+Neotama corticola||Hersiliidae|LC|2016|e|S||
+Nepheronia argia||Pieridae|LC|2016||S||
+Nepheronia buquetii||Pieridae|LC|2016||S||
+Nepheronia thalassina||Pieridae|LC|2016||S||
+Nephilingis cruentata||Araneidae|LC|2016||S||
+Nephropsis sulcata|grooved lobsterette|Nephropidae||||L||
+Neptis goochii||Nymphalidae|LC|2016||S||
+Neptis jordani||Nymphalidae|LC|2016||S||
+Neptis laeta||Nymphalidae|LC|2016||S||
+Neptis saclava||Nymphalidae|LC|2016||S||
+Neptis serena||Nymphalidae|LC|2016||S||
+Neptis trigonophora||Nymphalidae|LC|2016||S||
+Neriene flammea||Linyphiidae|DD|2016|e|S||
+Neriene natalensis||Linyphiidae|LC|2016|e|S||
+Nesciothemis farinosa|Eastern Blacktail|Libellulidae|LC|2018||S||
+Nesticella benoiti||Nesticidae|LC|2016||S||
+Netrobalane canopus||Hesperiidae|LC|2016||S||
+Neurogomphus zambeziensis|Zambezi Siphontail|Gomphidae|VU|2018||S||
+Nigorella hirsuta||Salticidae|LC|2016||S||
+Nilus curtus||Pisauridae|LC|2016||S||
+Nilus margaritatus||Pisauridae|LC|2016||S||
+Nilus massajae||Pisauridae|LC|2016||S||
+Nilus radiatolineatus||Pisauridae|LC|2016||S||
+Nilus rossi||Pisauridae|LC|2016||S||
+Nomisia australis||Gnaphosidae|DD|2016|e|S||
+Nomisia frenata||Gnaphosidae|DD|2016|e|S||
+Nomisia notia||Gnaphosidae|DD|2016|e|S||
+Nomisia transvaalica||Gnaphosidae|LC|2016|e|S||
+Nomisia tubula||Gnaphosidae|LC|2016||S||
+Nomisia varia||Gnaphosidae|LC|2016||S||
+Notanthura caeca||Anthuridae||||L||
+Notioscopus australis||Linyphiidae|DD|2016|e|S||
+Notiothemis jonesi|Eastern Elf|Libellulidae|LC|2018||S||
+Notogomphus praetorius|Yellowjack Longlegs|Gomphidae|LC|2009||S||
+Nyctimus trimeni||Thomisidae|DD|2016|e|S||
+Nyctiphanes capensis||Euphausiidae||||L||
+Nymphon barnardi||Nymphonidae||||L||
+Nymphon bicornum||Nymphonidae||||L||
+Nymphon comes||Nymphonidae||||L||
+Nymphon crenatiunguis||Nymphonidae||||L||
+Nymphon distensum||Nymphonidae||||L||
+Nymphon granulatum||Nymphonidae||||L||
+Nymphon inerme||Nymphonidae||||L||
+Nymphon lobatum||Nymphonidae||||L||
+Nymphon microctenatum||Nymphonidae||||L||
+Nymphon modestum||Nymphonidae||||L||
+Nymphon natalense||Nymphonidae||||L||
+Nymphon obesum||Nymphonidae||||L||
+Nymphon paralobatum||Nymphonidae||||L||
+Nymphon pedunculatum||Nymphonidae||||L||
+Nymphon phasmatodes||Nymphonidae||||L||
+Nymphon pilosum||Nymphonidae||||L||
+Nymphon pleodon||Nymphonidae||||L||
+Nymphon serratidentatum||Nymphonidae||||L||
+Nymphon setimanus||Nymphonidae||||L||
+Nymphon signatum|scarlet sea spider|Nymphonidae||||L||
+Nymphonella lambertensis||Ammotheidae||||L||
+Nymphopsis varipes||Ammotheidae||||L||
+Obatala armata||Amaurobiidae|DD|2016|e|S||
+Octolasmis cor||Poecilasmatidae||||L||
+Octolasmis neptuni||Poecilasmatidae||||L||
+Octolasmis warwickii||Poecilasmatidae||||L||
+Octolasmis weberi||Poecilasmatidae||||L||
+Ocyale dewinterae||Lycosidae|LC|2016||S||
+Ocyale guttata||Lycosidae|LC|2016||S||
+Ocypode ceratophthalmus|Horned Ghost Crab|Ocypodidae|LC|2025||S||
+Ocypode madagascariensis||Ocypodidae|LC|2025||S||
+Ocypode ryderi|Pink Ghost Crab|Ocypodidae|LC|2025||S||
+Oecobius navus||Oecobiidae|LC|2016||S||
+Oecobius putus||Oecobiidae|LC|2016||S||
+Olios aristophanei||Sparassidae|LC|2016||S||
+Olios auricomis||Sparassidae|LC|2016||S||
+Olios biarmatus||Sparassidae|LC|2016|e|S||
+Olios brachycephalus||Sparassidae|LC|2016|e|S||
+Olios chelifer||Sparassidae|LC|2016|e|S||
+Olios chubbi||Sparassidae|LC|2016||S||
+Olios correvoni||Sparassidae|LC|2016||S||
+Olios derasus||Sparassidae|DD|2016|e|S||
+Olios fonticola||Sparassidae|DD|2016|e|S||
+Olios freyi||Sparassidae|LC|2016||S||
+Olios guttipes||Sparassidae|DD|2016|e|S||
+Olios kruegeri||Sparassidae|DD|2016|e|S||
+Olios lacticolor||Sparassidae|DD|2016|e|S||
+Olios machadoi||Sparassidae|LC|2016|e|S||
+Olios maculinotatus||Sparassidae|DD|2016|e|S||
+Olios marshalli||Sparassidae|DD|2016|e|S||
+Olios provocator||Sparassidae|DD|2016|e|S||
+Olios schonlandi||Sparassidae|DD|2016|e|S||
+Olios sherwoodi||Sparassidae|LC|2016||S||
+Olios sjostedti||Sparassidae|LC|2016||S||
+Olios spenceri||Sparassidae|DD|2016|e|S||
+Olios stictopus||Sparassidae|DD|2016|e|S||
+Olios zulu||Sparassidae|DD|2016|e|S||
+Olorunia punctata||Agelenidae|LC|2016||S||
+Olpogastra lugubris|Bottletail|Libellulidae|LC|2018||S||
+Onychogomphus supinus|Gorge Claspertail|Gomphidae|LC|2009||S||
+Oonops caecus||Oonopidae|LC|2016||S||
+Oplophorus typus||Oplophoridae||||L||
+Opopaea mattica||Oonopidae|LC|2016|e|S||
+Opopaea speciosa||Oonopidae|LC|2016||S||
+Orachrysops ariadne||Lycaenidae|EN|2016|e|S||
+Orachrysops brinkmani||Lycaenidae|Rare|2016|e|S||
+Orachrysops lacrimosa||Lycaenidae|LC|2016|e|S||
+Orachrysops mijburghi||Lycaenidae|EN|2025|e|S||
+Orachrysops montanus||Lycaenidae|VU|2016|e|S||
+Orachrysops nasutus||Lycaenidae|LC|2016|e|S||
+Orachrysops niobe||Lycaenidae|CR (PE)|2025|e|S||
+Orachrysops regalis||Lycaenidae|EN|2016|e|S||
+Orachrysops subravus||Lycaenidae|LC|2016|e|S||
+Orachrysops violescens||Lycaenidae|EN|2016|e|S||
+Orachrysops warreni||Lycaenidae|Critically Rare|2016|e|S||
+Oraidium barberae||Lycaenidae|LC|2016||S||
+Orchestina cincta||Oonopidae|DD|2016|e|S||
+Orchestina fannesi||Oonopidae|LC|2016||S||
+Ornipholidotos peucetia||Lycaenidae|NT|2016||S||
+Orthetrum abbotti|Abbott's Skimmer|Libellulidae|LC|2018||S||
+Orthetrum brachiale|Strong Skimmer|Libellulidae|LC|2018||S||
+Orthetrum caffrum|White-lined Skimmer|Libellulidae|LC|2018||S||
+Orthetrum chrysostigma|Epaulet Skimmer|Libellulidae|LC|2018||S||
+Orthetrum guineense|Guinea Skimmer|Libellulidae|LC|2018||S||
+Orthetrum hintzi|Dark-shouldered Skimmer|Libellulidae|LC|2018||S||
+Orthetrum icteromelas|Spectacled Skimmer|Libellulidae|LC|2018||S||
+@julia-skimmer|Orthetrum julia|LC|2018||S||
+Orthetrum machadoi|Highland Skimmer|Libellulidae|LC|2018||S||
+Orthetrum robustum|Robust Skimmer|Libellulidae|VU|2018||S||
+Orthetrum rubens|Elusive Skimmer|Libellulidae|CR|2011|e|S||
+Orthetrum stemmale|Bold Skimmer|Libellulidae|LC|2018||S||
+Orthetrum trinacria|Long Skimmer|Libellulidae|LC|2018||S||
+Orthobula infirma||Trachelidae|DD|2016|e|S||
+Orthobula radiata||Trachelidae|LC|2016||S||
+Ostearius melanopygius||Linyphiidae|LC|2016||S||
+Ovalipes punctatus|sand crab|Portunidae||||L||
+Ovalipes trimaculatus|rowing crab|Portunidae||||L||
+Oxyopes affinis||Oxyopidae|LC|2016||S||
+Oxyopes angulitarsus||Oxyopidae|LC|2016||S||
+Oxyopes bedoti||Oxyopidae|LC|2016||S||
+Oxyopes bonneti||Oxyopidae|LC|2016||S||
+Oxyopes bothai||Oxyopidae|LC|2016||S||
+Oxyopes castaneus||Oxyopidae|LC|2016||S||
+Oxyopes chapini||Oxyopidae|LC|2016||S||
+Oxyopes cornifrons||Oxyopidae|LC|2016||S||
+Oxyopes dumonti||Oxyopidae|LC|2016||S||
+Oxyopes falconeri||Oxyopidae|LC|2016||S||
+Oxyopes flavipalpis||Oxyopidae|LC|2016||S||
+Oxyopes galla||Oxyopidae|LC|2016||S||
+Oxyopes hoggi||Oxyopidae|LC|2016||S||
+Oxyopes jacksoni||Oxyopidae|LC|2016||S||
+Oxyopes longispinosus||Oxyopidae|LC|2016||S||
+Oxyopes pallidecoloratus||Oxyopidae|LC|2016||S||
+Oxyopes personatus||Oxyopidae|DD|2016|e|S||
+Oxyopes russoi||Oxyopidae|LC|2016||S||
+Oxyopes schenkeli||Oxyopidae|LC|2016||S||
+Oxyopes singularis||Oxyopidae|LC|2016||S||
+Oxyopes sjostedti||Oxyopidae|LC|2016||S||
+Oxyopes subabebae||Oxyopidae|LC|2016||S||
+Oxyopes tuberculatus||Oxyopidae|LC|2016||S||
+Oxyopes uncinatus||Oxyopidae|LC|2016||S||
+Oxyopes vanderysti||Oxyopidae|LC|2016||S||
+Oxyopes vogelsangeri||Oxyopidae|LC|2016||S||
+Oxytate argenteooculata||Thomisidae|LC|2016||S||
+Oxytate concolor||Thomisidae|LC|2016||S||
+Oxytate leruthi||Thomisidae|LC|2016||S||
+Oxytate phaenopomatiformis||Thomisidae|LC|2016||S||
+Oxytate ribes||Thomisidae|LC|2016||S||
+Ozyptila caenosa||Thomisidae|LC|2016||S||
+Pachyballus castaneus||Salticidae|LC|2016|e|S||
+Pachyballus flavipes||Salticidae|LC|2016||S||
+Pachyballus transversus||Salticidae|LC|2016||S||
+Pachycheles natalensis||Porcellanidae||||L||
+Pachycheles tomentosus||Porcellanidae||||L||
+Pachygnatha leleupi||Tetragnathidae|LC|2016||S||
+Pachygnatha zappa||Tetragnathidae|LC|2016||S||
+Pachygrapsus plicatus|pleated rock crab|Grapsidae||||L||
+Pachyphaleria capensis||Tenebrionidae|NT|2025||S||
+Pachypoessa lacertosa||Salticidae|LC|2016||S||
+Pactactes compactus||Thomisidae|LC|2016|e|S||
+Pactactes obesus||Thomisidae|LC|2016||S||
+Pactactes trimaculatus||Thomisidae|LC|2016||S||
+Paguropsis andersoni||Diogenidae||||L||
+Paguropsis confusa||Diogenidae||||L||
+Palaemon concinnus|mangrove prawn|Palaemonidae||||L||
+Palaemon debilis|feeble shrimp|Palaemonidae||||L||
+Palaemon pacificus|Pacific grass shrimp|Palaemonidae||||L||
+Palaemon serrifer|carpenter prawn|Palaemonidae||||L||
+Palfuria caputlari||Zodariidae|LC|2016||S||
+Palfuria retusa||Zodariidae|LC|2016||S||
+Palfuria spirembolis||Zodariidae|LC|2016||S||
+Palinurellus wieneckii|Indo-Pacific furry lobster|Palinuridae||||L||
+Palinurus delagoae|Natal Spiny Lobster|Palinuridae|LC|2025||S||
+Palinurus gilchristi|Southern Spiny Lobster|Palinuridae|VU|2025||S||
+Palinustus unicornutus|Unicorn Blunthorn Lobster|Palinuridae|LC|2025||S||
+Pallenoides proboscideum||Callipallenidae||||L||
+Pallenopsis californica||Phoxichilidiidae||||L||
+Pallenopsis capensis||Phoxichilidiidae||||L||
+Pallenopsis intermedia||Phoxichilidiidae||||L||
+Pallenopsis oscitans||Phoxichilidiidae||||L||
+Pallenopsis persimilis||Phoxichilidiidae||||L||
+Palpimanus armatus||Palpimanidae|LC|2016|e|S||
+Palpimanus aureus||Palpimanidae|DD|2016||S||
+Palpimanus capensis||Palpimanidae|LC|2016|e|S||
+Palpimanus crudeni||Palpimanidae|DD|2016|e|S||
+Palpimanus giltrayi||Palpimanidae|LC|2016||S||
+Palpimanus globulifer||Palpimanidae|DD|2016|e|S||
+Palpimanus leppanae||Palpimanidae|DD|2016|e|S||
+Palpimanus namaquensis||Palpimanidae|LC|2016||S||
+Palpimanus paroculus||Palpimanidae|DD|2016|e|S||
+Palpimanus potteri||Palpimanidae|LC|2016|e|S||
+Palpimanus pseudarmatus||Palpimanidae|LC|2016|e|S||
+Palpimanus subarmatus||Palpimanidae|DD|2016|e|S||
+Palpimanus transvaalicus||Palpimanidae|LC|2016|e|S||
+Palpimanus tuberculatus||Palpimanidae|DD|2016|e|S||
+Palpopleura deceptor|Deceptive Widow|Libellulidae|LC|2018||S||
+Palpopleura jucunda|Yellow-veined Widow|Libellulidae|LC|2018||S||
+Palpopleura lucia|Lucia Widow|Libellulidae|LC|2018||S||
+Palpopleura portia|Portia Widow|Libellulidae|LC|2018||S||
+Palystella namaquensis||Sparassidae|DD|2016|e|S||
+Palystella pallida||Sparassidae|LC|2016|e|S||
+Palystes ansiedippenaarae||Sparassidae|LC|2016|e|S||
+Palystes castaneus||Sparassidae|LC|2016||S||
+Palystes crawshayi||Sparassidae|LC|2016||S||
+Palystes johnstoni||Sparassidae|LC|2016||S||
+Palystes karooensis||Sparassidae|LC|2016|e|S||
+Palystes kreuzmanni||Sparassidae|EN|2016|e|S||
+Palystes leppanae||Sparassidae|LC|2016|e|S||
+Palystes leroyorum||Sparassidae|LC|2016|e|S||
+Palystes lunatus||Sparassidae|DD|2016|e|S||
+Palystes martinfilmeri||Sparassidae|Rare|2016|e|S||
+Palystes perornatus||Sparassidae|LC|2016|e|S||
+Palystes stilleri||Sparassidae|LC|2016|e|S||
+Palystes stuarti||Sparassidae|DD|2016|e|S||
+Palystes superciliosus||Sparassidae|LC|2016||S||
+Panaretella distincta||Sparassidae|NT|2016|e|S||
+Panaretella immaculata||Sparassidae|LC|2016|e|S||
+Panaretella minor||Sparassidae|LC|2016|e|S||
+Panaretella scutata||Sparassidae|DD|2016|e|S||
+Panaretella zuluana||Sparassidae|LC|2016|e|S||
+Pantala flavescens|Globe Wanderer|Libellulidae|LC|2018||S||
+Pantopipetta armata||Austrodecidae||||L||
+Pantopipetta auxiliata||Austrodecidae||||L||
+Pantopipetta bilobata||Austrodecidae||||L||
+Pantopipetta capensis||Austrodecidae||||L||
+Panulirus homarus|Scalloped Spiny Lobster|Palinuridae|LC|2025||S||
+Panulirus longipes|Longlegged Spiny Lobster|Palinuridae|LC|2025||S||
+Panulirus ornatus|Ornate Spiny Lobster|Palinuridae|LC|2025||S||
+Panulirus penicillatus|Pronghorn Spiny Lobster|Palinuridae|LC|2025||S||
+Panulirus versicolor|Painted Spiny Lobster|Palinuridae|LC|2025||S||
+Papilio constantinus||Papilionidae|LC|2016||S||
+Papilio dardanus||Papilionidae|LC|2016||S||
+@citrus-swallowtail|Papilio demodocus|LC|2016||S||
+Papilio echerioides||Papilionidae|LC|2016|e|S||
+Papilio euphranor||Papilionidae|LC|2016|e|S||
+@green-banded-swallowtail|Papilio nireus|LC|2016||S||
+Papilio ophidicephalus||Papilionidae||2016|e|S||ayresi LC, entabeni LC, phalusco LC, transvaalensis LC, zuluensis Rare
+Parabomis martini||Thomisidae|LC|2016||S||
+Paradonea parva||Eresidae|LC|2016||S||
+Paradonea presleyi||Eresidae|LC|2016||S||
+Paradonea splendens||Eresidae|DD|2016|e|S||
+Paradonea striatipes||Eresidae|LC|2016||S||
+Paradonea variegata||Eresidae|LC|2016||S||
+Paragomphus cognatus|Boulder Hooktail|Gomphidae|LC|2018||S||
+Paragomphus elpidius|Corkscrew Hooktail|Gomphidae|LC|2018||S||
+Paragomphus genei|Common Hooktail|Gomphidae|LC|2018||S||
+Paragomphus magnus|Great Hooktail|Gomphidae|LC|2018||S||
+Paragomphus sabicus|Flapper Hooktail|Gomphidae|LC|2018||S||
+Parajotus obscurofemoratus||Salticidae|LC|2016|e|S||
+Parajotus refulgens||Salticidae|LC|2016||S||
+Paralamprops margidens||Lampropidae||||L||
+Paralamprops peringueyi||Lampropidae||||L||
+Paralarinia bartelsi||Araneidae|LC|2016|e|S||
+Paralethe dendrophilus||Nymphalidae|LC|2016|e|S||
+Parapallene calmani||Callipallenidae||||L||
+Parapallene hodgsoni||Callipallenidae||||L||
+Parapallene invertichelata||Callipallenidae||||L||
+Parapallene nierstraszi||Callipallenidae||||L||
+Parapallene spinosa||Callipallenidae||||L||
+Parapalystes cultrifer||Sparassidae|LC|2016|e|S||
+Parapalystes euphorbiae||Sparassidae|LC|2016|e|S||
+Parapalystes lycosinus||Sparassidae|LC|2016|e|S||
+Parapalystes megacephalus||Sparassidae|DD|2016|e|S||
+Parapalystes whiteae||Sparassidae|DD|2016|e|S||
+Parapenaeopsis acclivirostris|hawknose shrimp|Penaeidae||||L||
+Parapenaeopsis atlantica|Guinea shrimp|Penaeidae||||L||
+Parapenaeus fissuroides||Penaeidae||||L||
+Parapenaeus fissurus|Neptune rose shrimp|Penaeidae||||L||
+Parapenaeus investigatoris|explorer rose shrimp|Penaeidae||||L||
+Parapenaeus murrayi||Penaeidae||||L||
+Paraplectana thorntoni||Araneidae|LC|2016||S||
+Paraplectana walleri||Araneidae|LC|2016||S||
+Parapostenus hewitti||Miturgidae|LC|2016|e|S||
+Pararaneus cyrtoscapus||Araneidae|LC|2016||S||
+Pararaneus perforatus||Araneidae|LC|2016||S||
+Pararaneus spectator||Araneidae|LC|2016||S||
+Parasesarma leptosoma||Sesarmidae||||L||
+Parasmodix quadrituberculata||Thomisidae|LC|2016||S||
+Parasteatoda tepidariorum||Theridiidae|LC|2016||S||
+Paratylodiplax blephariskios||Camptandriidae||||L||
+Parazyxomma flavicans|Banded Duskdarter|Libellulidae|VU|2018||S||
+Pardopsis punctatissima||Nymphalidae|LC|2016||S||
+Pardosa clavipalpis||Lycosidae|LC|2016||S||
+Pardosa crassipalpis||Lycosidae|LC|2016||S||
+Pardosa enucleata||Lycosidae|DD|2016|e|S||
+Pardosa injucunda||Lycosidae|LC|2016||S||
+Pardosa leipoldti||Lycosidae|LC|2016||S||
+Pardosa lycosina||Lycosidae|DD|2016|e|S||
+Pardosa manubriata||Lycosidae|LC|2016||S||
+Pardosa nostrorum||Lycosidae|LC|2016||S||
+Pardosa schreineri||Lycosidae|LC|2016||S||
+Pardosa umtalica||Lycosidae|LC|2016||S||
+Paridotea ungulata||Idoteidae||||L||
+Parnara monasi||Hesperiidae|LC|2016||S||
+Paroecobius nicolaii||Oecobiidae|DD|2016|e|S||
+Paromola cuvieri|paromola|Homolidae||||L||
+Parosmodes morantii||Hesperiidae|LC|2016||S||
+Parribacus antarcticus|sculptured mitten lobster|Scyllaridae||||L||
+Pasilobus dippenaarae||Araneidae|DD|2016|e|S||
+Pasiphaea barnardi||Pasiphaeidae||||L||
+Pasiphaea rathbunae||Pasiphaeidae||||L||
+Passiena auberti||Lycosidae|DD|2016|e|S||
+Patelloceto secutor||Trachelidae|LC|2016||S||
+Paternympha loxophthalma||Nymphalidae|LC|2016|e|S||
+Paternympha narycia||Nymphalidae|LC|2016|e|S||
+Pectinoacasta pectinipes||Archaeobalanidae||||L||
+Pehrforsskalia conopyga||Pholcidae|LC|2016||S||
+Pelecopsis intricata||Linyphiidae|LC|2016|e|S||
+Pelecopsis janus||Linyphiidae|LC|2016||S||
+Pelecopsis medusoides||Linyphiidae|DD|2016|e|S||
+Pellenes beani||Salticidae|DD|2016|e|S||
+Pellenes bulawayoensis||Salticidae|LC|2016||S||
+Pellenes cingulatus||Salticidae|LC|2016||S||
+Pellenes epularis||Salticidae|LC|2016||S||
+Pellenes geniculatus||Salticidae|LC|2016||S||
+Pellenes modicus||Salticidae|LC|2016||S||
+Pellenes pulcher||Salticidae|LC|2016||S||
+Pellenes rufoclypeatus||Salticidae|DD|2016|e|S||
+Pellenes tharinae||Salticidae|LC|2016||S||
+Pelopidas mathias||Hesperiidae|LC|2016||S||
+Pelopidas thrax||Hesperiidae|LC|2016||S||
+Penaeopsis balssi|scythe shrimp|Penaeidae||||L||
+Penaeus indicus|Indian white prawn|Penaeidae|||i|L||
+Penestomus armata||Penestomidae|DD|2016|e|S||
+Penestomus croeseri||Penestomidae|DD|2016|e|S||
+Penestomus egazini||Penestomidae|Rare|2016|e|S||
+Penestomus kruger||Penestomidae|DD|2016|e|S||
+Penestomus montanus||Penestomidae|Rare|2016||S||
+Penestomus planus||Penestomidae|DD|2016|e|S||
+Penestomus prendinii||Penestomidae|DD|2016|e|S||
+Penestomus stilleri||Penestomidae|DD|2016|e|S||
+Penestomus zulu||Penestomidae|DD|2016|e|S||
+Pentila tropicalis||Lycaenidae|LC|2016||S||
+Peplometus chlorophthalmus||Salticidae|DD|2016|e|S||
+Peramphithoe femorata|kelp curler|Ampithoidae||||L||
+Percnon planissimum|flat rock crab|Plagusiidae||||L||
+Perenethis simoni||Pisauridae|LC|2016||S||
+Perenethis symmetrica||Pisauridae|LC|2016||S||
+Perisesarma guttatum||Grapsidae||||L||
+Petalidium foliaceum||Sergestidae||||L||
+Petalidium obesum||Sergestidae||||L||
+Peucetia crucifera||Oxyopidae|LC|2016||S||
+Peucetia lucasi||Oxyopidae|LC|2016||S||
+Peucetia maculifera||Oxyopidae|LC|2016||S||
+Peucetia madalenae||Oxyopidae|LC|2016||S||
+Peucetia nicolae||Oxyopidae|LC|2016|e|S||
+Peucetia pulchra||Oxyopidae|LC|2016||S||
+Peucetia striata||Oxyopidae|LC|2016||S||
+Peucetia transvaalica||Oxyopidae|LC|2016||S||
+Peucetia viridis||Oxyopidae|LC|2016||S||
+Phaenopoma nigropunctatum||Thomisidae|LC|2016|e|S||
+Phalanta eurytis||Nymphalidae|LC|2016||S||
+@common-leopard|Phalanta phalantha|LC|2016||S||
+Phanotea cavata||Zoropsidae|LC|2016|e|S||
+Phanotea ceratogyna||Zoropsidae|Rare|2016|e|S||
+Phanotea digitata||Zoropsidae|LC|2016|e|S||
+Phanotea knysna||Zoropsidae|DD|2016|e|S||
+Phanotea lata||Zoropsidae|DD|2016|e|S||
+Phanotea latebricola||Zoropsidae|DD|2016|e|S||
+Phanotea margarita||Zoropsidae|DD|2016|e|S||
+Phanotea natalensis||Zoropsidae|DD|2016|e|S||
+Phanotea orestria||Zoropsidae|DD|2016|e|S||
+Phanotea peringueyi||Zoropsidae|Rare|2016|e|S||
+Phanotea sathegyna||Zoropsidae|DD|2016|e|S||
+Phanotea simoni||Zoropsidae|DD|2016|e|S||
+Phanotea xhosa||Zoropsidae|LC|2016|e|S||
+@glistening-demoiselle|Phaon iridipennis|LC|2018||S||
+Phasis braueri||Lycaenidae|LC|2016|e|S||
+Phasis clavum||Lycaenidae|LC|2016||S||
+Phasis pringlei||Lycaenidae|LC|2016|e|S||
+Phasis thero||Lycaenidae|LC|2016|e|S||
+Pherecydes carinae||Thomisidae|LC|2016|e|S||
+Pherecydes ionae||Thomisidae|LC|2016||S||
+Pherecydes lucinae||Thomisidae|LC|2016|e|S||
+Pherecydes nicolaasi||Thomisidae|LC|2016|e|S||
+Pherecydes tuberculatus||Thomisidae|LC|2016||S||
+Pherecydes zebra||Thomisidae|LC|2016||S||
+Philodromus bigibbus||Philodromidae|LC|2016|e|S||
+Philodromus brachycephalus||Philodromidae|LC|2016||S||
+Philodromus browningi||Philodromidae|LC|2016||S||
+Philodromus epigynatus||Philodromidae|DD|2016|e|S||
+Philodromus grosi||Philodromidae|LC|2016||S||
+Philodromus guineensis||Philodromidae|LC|2016||S||
+Philodromus partitus||Philodromidae|LC|2016||S||
+Philodromus thanatellus||Philodromidae|DD|2016|e|S||
+Philodromus vulpio||Philodromidae|DD|2016|e|S||
+Philoponella angolensis||Uloboridae|LC|2016||S||
+Philoponella operosa||Uloboridae|DD|2016|e|S||
+Philyra globus||Leucosiidae||||L||
+Philyra platycheir||Leucosiidae||||L||
+Phintella aequipes||Salticidae|LC|2016||S||
+Phintella australis||Salticidae|LC|2016|e|S||
+Phintella lajuma||Salticidae|LC|2016|e|S||
+Phlegra albostriata||Salticidae|LC|2016||S||
+Phlegra arborea||Salticidae|DD|2016|e|S||
+Phlegra bairstowi||Salticidae|DD|2016|e|S||
+Phlegra bresnieri||Salticidae|LC|2016||S||
+Phlegra certa||Salticidae|LC|2016||S||
+Phlegra etosha||Salticidae|LC|2016||S||
+Phlegra imperiosa||Salticidae|LC|2016|e|S||
+Phlegra karoo||Salticidae|LC|2016||S||
+Phlegra nuda||Salticidae|LC|2016||S||
+Phlegra pusilla||Salticidae|LC|2016||S||
+Phlegra simplex||Salticidae|LC|2016||S||
+Phlegra varia||Salticidae|LC|2016||S||
+Phoroncidia capensis||Theridiidae|DD|2016|e|S||
+Phoroncidia eburnea||Theridiidae|LC|2016|e|S||
+Phoroncidia truncatula||Theridiidae|DD|2016|e|S||
+Phrynarachne melloleitaoi||Thomisidae|LC|2016||S||
+Phrynarachne rugosa||Thomisidae|LC|2016||S||
+Phycosoma martinae||Theridiidae|LC|2016||S||
+Phycosoma spundana||Theridiidae|LC|2016||S||
+Phylladiorhynchus integrirostris||Galatheidae||||L||
+Phyllogomphus selysi|Bold Leaftail|Gomphidae|LC|2018||S||
+Phyllomacromia contumax|Two-banded Cruiser|Macromiidae|LC|2018||S||
+Phyllomacromia monoceros|Black Cruiser|Macromiidae|NT|2018||S||
+Phyllomacromia picta|Darting Cruiser|Macromiidae|LC|2018||S||
+Phymodius monticulosus||Xanthidae||||L||
+Physcaeneura panda||Nymphalidae|LC|2016||S||
+Phyxelida makapanensis||Phyxelididae|LC|2016|e|S||
+Pignus pongola||Salticidae|LC|2016||S||
+Pignus simoni||Salticidae|LC|2016||S||
+Pilumnopeus convexus||Pilumnidae||||L||
+Pilumnus longicornis||Pilumnidae||||L||
+Pinacopteryx eriphia||Pieridae|LC|2016||S||
+Pinheyschna subpupillata|Stream Hawker|Aeshnidae|LC|2018||S||
+Pinnotheres dofleini||Pinnotheridae||||L||
+Pionothele capensis||Pycnothelidae|DD|2016|e|S||
+Pionothele straminea||Pycnothelidae|VU|2016|e|S||
+Pirata africana||Lycosidae|LC|2016||S||
+Pisenor arcturus||Barychelidae|LC|2016||S||
+Pisenor notius||Barychelidae|LC|2016||S||
+Pisidia dehaanii||Porcellanidae||||L||
+Plagusia squamosa|tuberculated light-foot crab|Plagusiidae||||L||
+Planochelas haddadi||Trachelidae|NE|2016|e|S||
+Planochelas neethling||Trachelidae|NE|2016|e|S||
+Platnickina mneon||Theridiidae|LC|2016||S||
+@dancing-jewel|Platycypha caligata|LC|2018||S||
+Platycypha fitzsimonsi|Boulder Jewel|Chlorocyphidae|LC|2018||S||
+Platylesches ayresii||Hesperiidae|LC|2016||S||
+Platylesches dolomitica||Hesperiidae|LC|2016|e|S||
+Platylesches galesa||Hesperiidae|LC|2016||S||
+Platylesches moritili||Hesperiidae|LC|2016||S||
+Platylesches neba||Hesperiidae|LC|2016||S||
+Platylesches picanini||Hesperiidae|LC|2016||S||
+Platylesches robustus||Hesperiidae|LC|2016||S||
+Platylesches tina||Hesperiidae|LC|2016||S||
+Platyoides alpha||Trochanteriidae|LC|2016||S||
+Platyoides costeri||Trochanteriidae|DD|2016|e|S||
+Platyoides leppanae||Trochanteriidae|LC|2016||S||
+Platyoides pictus||Trochanteriidae|DD|2016|e|S||
+Platyoides pirie||Trochanteriidae|LC|2016|e|S||
+Platyoides pusillus||Trochanteriidae|LC|2016||S||
+Platyoides quinquedentatus||Trochanteriidae|DD|2016|e|S||
+Platyoides rossi||Trochanteriidae|DD|2016|e|S||
+Platyoides walteri||Trochanteriidae|LC|2016||S||
+Platysympus camelus||Lampropidae||||L||
+Platysympus compressus||Lampropidae||||L||
+Platysympus depressus||Lampropidae||||L||
+Platysympus phylloides||Lampropidae||||L||
+Platythomisus deserticola||Thomisidae|LC|2016||S||
+Platythomisus jubbi||Thomisidae|LC|2016|e|S||
+Platythomisus sibayius||Thomisidae|DD|2016|e|S||
+Pleistacantha ori||Inachidae||||L||
+Plesionika acanthonotus|lesser striped shrimp|Pandalidae||||L||
+Plesionika heterocarpus|arrow shrimp|Pandalidae||||L||
+Plesionika kensleyi||Pandalidae||||L||
+Plesionika martia|golden shrimp|Pandalidae||||L||
+Plexippus rubrogularis||Salticidae|DD|2016|e|S||
+Plexippus tsholotsho||Salticidae|LC|2016||S||
+Poachelas montanus||Trachelidae|LC|2016|e|S||
+Poachelas refugus||Trachelidae|DD|2016|e|S||
+Poachelas striatus||Trachelidae|LC|2016|e|S||
+Poecilochroa anomala||Gnaphosidae|LC|2016||S||
+Poecilochroa capensis||Gnaphosidae|LC|2016|e|S||
+Poecilochroa involuta||Gnaphosidae|LC|2016|e|S||
+Poecilomigas abrahami||Migidae|LC|2016||S||
+Poecilomigas elegans||Migidae|DD|2016|e|S||
+Pokennips dentipes||Cyatholipidae|DD|2016|e|S||
+Poltys furcifer||Araneidae|LC|2016||S||
+Pongolania chrysionaria||Phyxelididae|LC|2016|e|S||
+Pongolania pongola||Phyxelididae|DD|2016|e|S||
+@meadow-white|Pontia helice|LC|2016||S||
+Portia schultzi||Salticidae|LC|2016||S||
+Portunus sanguinolentus|threespot swimming crab|Portunidae||||L||
+Portunus segnis||Portunidae||||L||
+Potamonautes barbarai||Potamonautidae|LC|2022|e|S||
+Potamonautes barnardi||Potamonautidae|LC|2022|e|S||
+Potamonautes baziya||Potamonautidae|Rare|2022|e|S||
+Potamonautes brincki||Potamonautidae|LC|2022|e|S||
+Potamonautes clarus||Potamonautidae|LC|2022||S||
+Potamonautes danielsi||Potamonautidae|LC|2022|e|S||
+Potamonautes dentatus||Potamonautidae|LC|2022|e|S||
+Potamonautes depressus||Potamonautidae|LC|2022||S||
+Potamonautes flavusjo||Potamonautidae|LC|2022|e|S||
+Potamonautes granularis||Potamonautidae|LC|2022|e|S||
+Potamonautes isimangaliso||Potamonautidae|LC|2022|e|S||
+Potamonautes lividus||Potamonautidae|LC|2022|e|S||
+Potamonautes mariepskoppie||Potamonautidae|LC|2022|e|S||
+Potamonautes mhlophe||Potamonautidae|VU|2022|e|S||
+Potamonautes ngoyensis||Potamonautidae|VU|2022|e|S||
+Potamonautes ntendekaensis||Potamonautidae|VU|2022|e|S||
+Potamonautes parvicorpus||Potamonautidae|LC|2022|e|S||
+Potamonautes parvispina||Potamonautidae|LC|2022|e|S||
+Potamonautes perlatus||Potamonautidae|LC|2022|e|S||
+Potamonautes sidneyi||Potamonautidae|LC|2022||S||
+Potamonautes tuerkayi||Potamonautidae|LC|2022|e|S||
+Potamonautes unispinus||Potamonautidae|LC|2022||S||
+Potamonautes warreni||Potamonautidae|LC|2022||S||
+Prasonica albolimbata||Araneidae|LC|2016||S||
+Prasonica nigrotaeniata||Araneidae|LC|2016||S||
+Prasonica seriata||Araneidae|LC|2016||S||
+Precis antilope||Nymphalidae|LC|2016||S||
+Precis archesia||Nymphalidae|LC|2016||S||
+Precis ceryne||Nymphalidae|LC|2016||S||
+Precis octavia||Nymphalidae|LC|2016||S||
+Precis tugela||Nymphalidae|LC|2016||S||
+Prinerigone vagans||Linyphiidae|LC|2016||S||
+Procampylaspis tridentata||Nannastacidae||||L||
+Processa compacta||Processidae||||L||
+Processa sulcata||Processidae||||L||
+Procydrela limacola||Zodariidae|DD|2016|e|S||
+Procydrela precursor||Zodariidae|EN|2016|e|S||
+Procyphocaris indurata||Cyphocarididae||||L||
+Prodidomus capensis||Gnaphosidae|LC|2016|e|S||
+Prodidomus flavipes||Gnaphosidae|DD|2016|e|S||
+Prodidomus purpurascens||Gnaphosidae|LC|2016|e|S||
+Prodidomus simoni||Gnaphosidae|DD|2016|e|S||
+Proelauna humicola||Linyphiidae|LC|2016||S||
+Proevippa albiventris||Lycosidae|LC|2016||S||
+Proevippa biampliata||Lycosidae|LC|2016||S||
+Proevippa bruneipes||Lycosidae|LC|2016||S||
+Proevippa dregei||Lycosidae|LC|2016|e|S||
+Proevippa fascicularis||Lycosidae|LC|2016||S||
+Proevippa hirsuta||Lycosidae|LC|2016||S||
+Proevippa lightfooti||Lycosidae|LC|2016|e|S||
+Proevippa schreineri||Lycosidae|LC|2016||S||
+Proevippa wanlessi||Lycosidae|LC|2016|e|S||
+Progebiophilus kensleyi||Bopyridae||||L||
+Proischnura polychromatica|Mauve Bluet|Coenagrionidae|EN|2018|e|S||
+Proischnura rotundipennis|Round-winged Bluet|Coenagrionidae|LC|2007|e|S||
+Projasus parkeri|Cape Jagged Lobster|Palinuridae|LC|2025||S||
+Pronophaea natalica||Corinnidae|LC|2016|e|S||
+Pronophaea proxima||Corinnidae|LC|2016|e|S||
+Pronophaea vidua||Corinnidae|DD|2016|e|S||
+Propallene crassimanus||Callipallenidae||||L||
+Propallene similis||Callipallenidae||||L||
+Protogoniomorpha anacardii||Nymphalidae|LC|2016||S||
+Protogoniomorpha parhassus||Nymphalidae|LC|2016||S||
+Psammoduon arenicola||Zodariidae|VU|2016|e|S||
+Psammoduon canosum||Zodariidae|LC|2016||S||
+Psammoduon deserticola||Zodariidae|LC|2016||S||
+Psammorygma aculeatum||Zodariidae|LC|2016|e|S||
+Psammorygma rutilans||Zodariidae|DD|2016|e|S||
+Psaumis cavipes||Xanthidae||||L||
+Psenuc dependens||Salticidae|LC|2016|e|S||
+Psenuc solitarius||Salticidae|LC|2016||S||
+Pseudacraea boisduvalii||Nymphalidae|LC|2016||S||
+Pseudacraea eurytus||Nymphalidae|LC|2016|e|S||
+Pseudacraea lucretia||Nymphalidae|LC|2016||S||
+Pseudagrion acaciae|Acacia Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion assegaii|Spearhead Sprite|Coenagrionidae|VU|2018||S||
+Pseudagrion caffrum|Springwater Sprite|Coenagrionidae|LC|2007|e|S||
+Pseudagrion citricola|Yellow-faced Sprite|Coenagrionidae|LC|2007|e|S||
+Pseudagrion coelestis|Catshead Sprite|Coenagrionidae|LC|2009||S||
+Pseudagrion commoniae|Black Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion draconis|Mountain Sprite|Coenagrionidae|LC|2006|e|S||
+Pseudagrion furcigerum|Palmiet Sprite|Coenagrionidae|LC|2007|e|S||
+Pseudagrion gamblesi|Great Sprite|Coenagrionidae|LC|2018||S||
+@painted-sprite|Pseudagrion hageni|LC|2018||S||
+Pseudagrion hamoni|Swarthy Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion inopinatum|Balinsky's Sprite|Coenagrionidae|NT|2018|e|S||
+@kerstens-sprite|Pseudagrion kersteni|LC|2018||S||
+Pseudagrion makabusiense|Green-striped Sprite|Coenagrionidae|NT|2018||S||
+Pseudagrion massaicum|Masai Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion newtoni|Harlequin Sprite|Coenagrionidae|VU|2007|e|S||
+Pseudagrion salisburyense|Slate Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion sjoestedti|Variable Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion spernatum|Upland Sprite|Coenagrionidae|LC|2018||S||
+@riffle-sprite|Pseudagrion sublacteum|LC|2018||S||
+Pseudagrion sudanicum|Blue-sided Sprite|Coenagrionidae|LC|2018||S||
+Pseudagrion vaalense|Vaal Sprite|Coenagrionidae|LC|2008||S||
+Pseudaristeus sibogae||Aristeidae||||L||
+Pseudauximus annulatus||Amaurobiidae|DD|2016|e|S||
+Pseudauximus pallidus||Amaurobiidae|LC|2016|e|S||
+Pseudauximus reticulatus||Amaurobiidae|DD|2016|e|S||
+Pseudicius adustus||Salticidae|LC|2016||S||
+Pseudicius africanus||Salticidae|LC|2016||S||
+Pseudicius dentatus||Salticidae|LC|2016|e|S||
+Pseudicius femineus||Salticidae|DD|2016|e|S||
+Pseudicius flabellus||Salticidae|DD|2016|e|S||
+Pseudicius gracilis||Salticidae|LC|2016|e|S||
+Pseudicius maculatus||Salticidae|LC|2016||S||
+Pseudicius marshi||Salticidae|LC|2016|e|S||
+Pseudicius matabelensis||Salticidae|LC|2016||S||
+Pseudicius musculus||Salticidae|LC|2016||S||
+Pseudicius procerus||Salticidae|DD|2016|e|S||
+Pseudicius squamatus||Salticidae|DD|2016|e|S||
+Pseudicius zebra||Salticidae|DD|2016|e|S||
+Pseudocuma longicorne||Pseudocumatidae||||L||
+Pseudojanira meganesus||Pseudojaniridae||||L||
+Pseudojanira stenetrioides||Pseudojaniridae||||L||
+Pseudomicrommata longipes||Sparassidae|LC|2016||S||
+Pseudomicrommata vittigera||Sparassidae|LC|2016||S||
+Pseudonacaduba sichela||Lycaenidae|LC|2016||S||
+Pseudonympha gaika||Nymphalidae|LC|2016|e|S||
+Pseudonympha hippia||Nymphalidae|LC|2016|e|S||
+Pseudonympha machacha||Nymphalidae|LC|2016|e|S||
+Pseudonympha magoides||Nymphalidae|LC|2016|e|S||
+Pseudonympha magus||Nymphalidae|LC|2016|e|S||
+Pseudonympha paludis||Nymphalidae|LC|2016|e|S||
+Pseudonympha paragaika||Nymphalidae|VU|2016|e|S||
+Pseudonympha penningtoni||Nymphalidae|LC|2016|e|S||
+Pseudonympha poetula||Nymphalidae|LC|2016|e|S||
+Pseudonympha southeyi||Nymphalidae||2016|e|S||kamiesbergensis Rare, southeyi Critically Rare, wykehami LC
+Pseudonympha swanepoeli||Nymphalidae|EN|2016|e|S||
+Pseudonympha trimenii||Nymphalidae|LC|2016|e|S||
+Pseudonympha varii||Nymphalidae|LC|2025|e|S||
+Pseudopallene gilchristi||Callipallenidae||||L||
+Pseudoscaphiella parasita||Oonopidae|DD|2016|e|S||
+Pseudosympodomma africanum||Bodotriidae||||L||
+Pseudozius caystrus||Goneplacidae||||L||
+Pterartoria arbuscula||Lycosidae|LC|2016|e|S||
+Pterartoria caldaria||Lycosidae|LC|2016|e|S||
+Pterartoria cederbergensis||Lycosidae|Critically Rare|2016|e|S||
+Pterartoria confusa||Lycosidae|LC|2016|e|S||
+Pterartoria fissivittata||Lycosidae|DD|2016|e|S||
+Pterartoria flavolimbata||Lycosidae|DD|2016|e|S||
+Pterartoria lativittata||Lycosidae|LC|2016||S||
+Pterartoria polysticta||Lycosidae|DD|2016|e|S||
+Pterartoria sagae||Lycosidae|DD|2016|e|S||
+Pterartoria subcrucifera||Lycosidae|LC|2016|e|S||
+Pterinochilus lapalala||Theraphosidae|Rare|2016|e|S||
+Pterinochilus lugardi||Theraphosidae|LC|2016||S||
+Pterotricha auris||Gnaphosidae|LC|2016||S||
+Puerulus angulatus|banded whip lobster|Palinuridae||||L||
+Puerulus carinatus|red whip lobster|Palinuridae||||L||
+Pumilibranchipus deserti||Branchipodidae|LC|2025||S||
+Purcelliana cederbergensis||Gnaphosidae|NE|2016|e|S||
+Purcelliana problematica||Gnaphosidae|DD|2016|e|S||
+Pycnacantha tribulus||Araneidae|LC|2016||S||
+Pycnogonum angulirostrum||Pycnogonidae||||L||
+Pycnogonum cataphractum||Pycnogonidae||||L||
+Pycnogonum forte||Pycnogonidae||||L||
+Pycnogonum microps||Pycnogonidae||||L||
+Pycnogonum nodulosum||Pycnogonidae||||L||
+Pycnogonum portus||Pycnogonidae||||L||
+Pylopaguropsis zebra||Paguridae||||L||
+Pyrrhiades anchises||Hesperiidae|LC|2016||S||
+Quamtana bonamanzi||Pholcidae|LC|2016|e|S||
+Quamtana ciliata||Pholcidae|Rare|2016|e|S||
+Quamtana embuleni||Pholcidae|Rare|2016|e|S||
+Quamtana entabeni||Pholcidae|Rare|2016|e|S||
+Quamtana filmeri||Pholcidae|EN|2016|e|S||
+Quamtana hectori||Pholcidae|LC|2016|e|S||
+Quamtana knysna||Pholcidae|EN|2016|e|S||
+Quamtana lajuma||Pholcidae|VU|2016|e|S||
+Quamtana leleupi||Pholcidae|DD|2016|e|S||
+Quamtana leptopholcica||Pholcidae|Critically Rare|2016|e|S||
+Quamtana lotzi||Pholcidae|DD|2016|e|S||
+Quamtana mabusai||Pholcidae|LC|2016||S||
+Quamtana mbaba||Pholcidae|Critically Rare|2016|e|S||
+Quamtana merwei||Pholcidae|Critically Rare|2016|e|S||
+Quamtana meyeri||Pholcidae|Critically Rare|2016|e|S||
+Quamtana nandi||Pholcidae|Critically Rare|2016|e|S||
+Quamtana nylsvley||Pholcidae|Critically Rare|2016|e|S||
+Quamtana tsui||Pholcidae|DD|2016|e|S||
+Quamtana umzinto||Pholcidae|Critically Rare|2016|e|S||
+Quamtana vidal||Pholcidae|LC|2016|e|S||
+Queubus jamesanus||Callipallenidae||||L||
+Racilius compressus||Alpheidae||||L||
+Ranops caprivi||Zodariidae|LC|2016||S||
+Rastellus deserticola||Ammoxenidae|LC|2016||S||
+Rastellus florisbad||Ammoxenidae|DD|2016|e|S||
+Rastellus kariba||Ammoxenidae|LC|2016||S||
+Rhaeboctesis denotatus||Liocranidae|LC|2016||S||
+Rhaeboctesis equestris||Liocranidae|DD|2016|e|S||
+Rhaeboctesis exilis||Liocranidae|LC|2016|e|S||
+Rhaeboctesis matroosbergensis||Liocranidae|LC|2016|e|S||
+Rhaeboctesis secundus||Liocranidae|LC|2016||S||
+Rhaeboctesis transvaalensis||Liocranidae|LC|2016|e|S||
+Rhaeboctesis trinotatus||Liocranidae|LC|2016||S||
+Rhene amanzi||Salticidae|DD|2016|e|S||
+Rhene banksi||Salticidae|DD|2016|e|S||
+Rhene biguttata||Salticidae|DD|2016|e|S||
+Rhene capensis||Salticidae|DD|2016|e|S||
+Rhene cooperi||Salticidae|DD|2016|e|S||
+Rhene facilis||Salticidae|LC|2016||S||
+Rhene foai||Salticidae|DD|2016|e|S||
+Rhene konradi||Salticidae|LC|2016|e|S||
+Rhene legitima||Salticidae|DD|2016|e|S||
+Rhene lingularis||Salticidae|LC|2016|e|S||
+Rhene machadoi||Salticidae|LC|2016||S||
+Rhene pinguis||Salticidae|DD|2016|e|S||
+Rhene punctatus||Salticidae|DD|2016|e|S||
+Rhene timidus||Salticidae|LC|2016|e|S||
+Rhinobranchipus martensi||Branchipodidae|CR (PE)|2025|e|S||
+Rhomphaea affinis||Theridiidae|LC|2016||S||
+Rhomphaea nasica||Theridiidae|LC|2016||S||
+Rhynchocinetes durbanensis|hingebeak shrimp|Rhynchocinetidae||||L||
+Rhynchocinetes typus|rabbitnose shrimp|Rhynchocinetidae||||L||
+Rhyothemis semihyalina|Phantom Flutterer|Libellulidae|LC|2018||S||
+Rothus aethiopicus||Pisauridae|LC|2016||S||
+Rothus auratus||Pisauridae|LC|2016|e|S||
+Rothus vittatus||Pisauridae|LC|2016|e|S||
+Rotundrela orbiculata||Zodariidae|Rare|2016|e|S||
+Rotundrela rotunda||Zodariidae|EN|2016|e|S||
+Rumburak bellus||Salticidae|DD|2016|e|S||
+Rumburak hilaris||Salticidae|LC|2016|e|S||
+Rumburak lateripunctatus||Salticidae|Rare|2016|e|S||
+Rumburak laxa||Salticidae|LC|2016|e|S||
+Rumburak mirabilis||Salticidae|Rare|2016|e|S||
+Rumburak tuberatus||Salticidae|DD|2016|e|S||
+Rumburak virilis||Salticidae|DD|2016|e|S||
+Runcinia aethiops||Thomisidae|LC|2016||S||
+Runcinia depressa||Thomisidae|LC|2016||S||
+Runcinia erythrina||Thomisidae|LC|2016||S||
+Runcinia flavida||Thomisidae|LC|2016||S||
+Runcinia grammica||Thomisidae|LC|2016||S||
+Runcinia insecta||Thomisidae|LC|2016||S||
+Runcinia johnstoni||Thomisidae|LC|2016||S||
+Runcinia tropica||Thomisidae|LC|2016||S||
+Safropallene longimana||Callipallenidae||||L||
+Salticus annulatus||Salticidae|DD|2016|e|S||
+Sarangesa motozi||Hesperiidae|LC|2016||S||
+Sarangesa phidyle||Hesperiidae|LC|2016||S||
+Sarangesa ruona||Hesperiidae|LC|2016||S||
+Sarangesa seineri||Hesperiidae|LC|2016||S||
+Schenkelia modesta||Salticidae|LC|2016||S||
+Schizocosa darlingi||Lycosidae|LC|2016||S||
+Schizocuma calmani||Nannastacidae||||L||
+Schizophrys aspera|common decorator crab|Majidae||||L||
+Scotophaeus marleyi||Gnaphosidae|LC|2016|e|S||
+Scotophaeus natalensis||Gnaphosidae|LC|2016||S||
+Scotophaeus purcelli||Gnaphosidae|LC|2016|e|S||
+Scotophaeus relegates||Gnaphosidae|LC|2016||S||
+Scylla serrata|Indo-Pacific swamp crab|Portunidae||||L||
+Scyllarides elisabethae|Cape slipper lobster|Scyllaridae||||L||
+Scytodes arenacea||Scytodidae|LC|2016||S||
+Scytodes broomi||Scytodidae|DD|2016|e|S||
+Scytodes caffra||Scytodidae|LC|2016||S||
+Scytodes cedri||Scytodidae|LC|2016|e|S||
+Scytodes clavata||Scytodidae|LC|2016||S||
+Scytodes constellata||Scytodidae|LC|2016|e|S||
+Scytodes drakensbergensis||Scytodidae|LC|2016|e|S||
+Scytodes elizabethae||Scytodidae|LC|2016|e|S||
+Scytodes flagellata||Scytodidae|LC|2016|e|S||
+Scytodes fusca||Scytodidae|LC|2016||S||
+Scytodes gooldi||Scytodidae|VU|2016|e|S||
+Scytodes karrooica||Scytodidae|DD|2016|e|S||
+Scytodes lanceolata||Scytodidae|DD|2016|e|S||
+Scytodes lawrencei||Scytodidae|LC|2016||S||
+Scytodes leipoldti||Scytodidae|DD|2016|e|S||
+Scytodes lycosella||Scytodidae|DD|2016|e|S||
+Scytodes lyriformis||Scytodidae|DD|2016|e|S||
+Scytodes maritima||Scytodidae|LC|2016|e|S||
+Scytodes marshalli||Scytodidae|DD|2016|e|S||
+Scytodes montana||Scytodidae|Rare|2016|e|S||
+Scytodes quinqua||Scytodidae|LC|2016||S||
+Scytodes rubra||Scytodidae|LC|2016|e|S||
+Scytodes schultzei||Scytodidae|DD|2016|e|S||
+Scytodes silvatica||Scytodidae|LC|2016|e|S||
+Scytodes subulata||Scytodidae|DD|2016|e|S||
+Scytodes symmetrica||Scytodidae|DD|2016|e|S||
+Scytodes testudo||Scytodidae|LC|2016|e|S||
+Scytodes thoracica||Scytodidae|LC|2016||S||
+Scytodes triangulifera||Scytodidae|DD|2016|e|S||
+Scytodes trifoliata||Scytodidae|LC|2016|e|S||
+Segregara abrahami||Idiopidae|DD|2016|e|S||
+Segregara paucispinulosus||Idiopidae|LC|2016|e|S||
+Segregara transvaalensis||Idiopidae|LC|2016|e|S||
+Selenops ansieae||Selenopidae|DD|2016|e|S||
+Selenops brachycephalus||Selenopidae|LC|2016||S||
+Selenops dilon||Selenopidae|DD|2016|e|S||
+Selenops feron||Selenopidae|LC|2016||S||
+Selenops ilcuria||Selenopidae|LC|2016||S||
+Selenops intricatus||Selenopidae|LC|2016||S||
+Selenops kruegeri||Selenopidae|LC|2016||S||
+Selenops lesnei||Selenopidae|LC|2016||S||
+Selenops ovambicus||Selenopidae|LC|2016||S||
+Selenops radiatus||Selenopidae|LC|2016||S||
+Selenops tenebrosus||Selenopidae|LC|2016||S||
+Selenops tonteldoos||Selenopidae|DD|2016|e|S||
+Selenops zuluanus||Selenopidae|LC|2016||S||
+Seothyra fasciata||Eresidae|LC|2016||S||
+Seothyra longipedata||Eresidae|LC|2016||S||
+Seothyra perelegans||Eresidae|DD|2016|e|S||
+Seothyra schreineri||Eresidae|LC|2016||S||
+Seothyra semicoccinea||Eresidae|DD|2016|e|S||
+Sergestes atlanticus||Sergestidae||||L||
+Sergia gardineri||Sergestidae||||L||
+Sergia inequalis||Sergestidae||||L||
+Sergia prehensilis||Sergestidae||||L||
+Serradinga bowkeri||Nymphalidae|LC|2016|e|S||
+Serradinga clarki||Nymphalidae||2016|e|S||amissivallis VU, clarki LC, dracomontana LC, ocra LC
+Serradinga kammanassiensis||Nymphalidae|Rare|2016|e|S||
+Sesarma leptosama||Sesarmidae||||L||
+Setaphis browni||Gnaphosidae|LC|2016||S||
+Setaphis makalali||Gnaphosidae|DD|2016|e|S||
+Setaphis sexmaculata||Gnaphosidae|DD|2016|e|S||
+Setaphis subtilis||Gnaphosidae|LC|2016||S||
+Sevenia boisduvali||Nymphalidae|LC|2016||S||
+Sevenia morantii||Nymphalidae|LC|2016||S||
+Sevenia natalensis||Nymphalidae|LC|2016||S||
+Sevenia rosa||Nymphalidae|LC|2016||S||
+Shango capicola||Dictynidae|DD|2016|e|S||
+Sibianor kenyaensis||Salticidae|LC|2016||S||
+Sibianor victoriae||Salticidae|LC|2016||S||
+Sicyonia longicauda||Sicyoniidae||||L||
+Simorcus capensis||Thomisidae|LC|2016||S||
+Simorcus cotti||Thomisidae|LC|2016||S||
+Simorcus haddadi||Thomisidae|NT|2016|e|S||
+Simorcus lotzi||Thomisidae|LC|2016||S||
+Singa albodorsata||Araneidae|LC|2016|e|S||
+Singa lawrencei||Araneidae|LC|2016||S||
+Singafrotypa mandela||Araneidae|LC|2016|e|S||
+Sipalolasma humicola||Barychelidae|LC|2016||S||
+Sitticus designatus||Salticidae|DD|2016|e|S||
+Smeringopus atomarius||Pholcidae|LC|2016||S||
+Smeringopus badplaas||Pholcidae|LC|2016|e|S||
+Smeringopus blyde||Pholcidae|Critically Rare|2016|e|S||
+Smeringopus dehoop||Pholcidae|EN|2016|e|S||
+Smeringopus florisbad||Pholcidae|LC|2016|e|S||
+Smeringopus hanglip||Pholcidae|Rare|2016|e|S||
+Smeringopus hypocrita||Pholcidae|LC|2016||S||
+Smeringopus koppies||Pholcidae|LC|2016||S||
+Smeringopus lesnei||Pholcidae|LC|2016||S||
+Smeringopus lotzi||Pholcidae|LC|2016|e|S||
+Smeringopus lydenberg||Pholcidae|Critically Rare|2016|e|S||
+Smeringopus mlilwane||Pholcidae|Rare|2016||S||
+Smeringopus natalensis||Pholcidae|LC|2016||S||
+Smeringopus ndumo||Pholcidae|Rare|2016|e|S||
+Smeringopus sederberg||Pholcidae|LC|2016|e|S||
+Smeringopus ubicki||Pholcidae|LC|2016|e|S||
+Smionia capensis||Gnaphosidae|DD|2016|e|S||
+Smionia lineatipes||Gnaphosidae|LC|2016||S||
+Smodicinus coroniger||Thomisidae|LC|2016||S||
+Solenocera africana|African mud shrimp|Solenoceridae||||L||
+Solenocera algoensis||Solenoceridae||||L||
+Solenocera choprai|ridgeback shrimp|Solenoceridae||||L||
+Solenocera comata||Solenoceridae||||L||
+Solenocera membranacea|Altlantic mud shrimp|Solenoceridae||||L||
+Sonoita lightfooti||Salticidae|LC|2016||S||
+Spermophora gordimerae||Pholcidae|Rare|2016|e|S||
+Spermophora pembai||Pholcidae|DD|2016|e|S||
+Spermophora peninsulae||Pholcidae|Rare|2016|e|S||
+Spermophora schoemanae||Pholcidae|Critically Rare|2016|e|S||
+Spermophora suurbraak||Pholcidae|DD|2016|e|S||
+Spesbona angusta|Ceres Featherlegs|Platycnemididae|VU|2018|e|S||
+Spialia agylla||Hesperiidae|LC|2016||S||
+Spialia asterodia||Hesperiidae|LC|2016||S||
+Spialia colotes||Hesperiidae|LC|2016||S||
+Spialia confusa||Hesperiidae|LC|2016||S||
+Spialia delagoae||Hesperiidae|LC|2016||S||
+Spialia depauperata||Hesperiidae|LC|2016||S||
+Spialia dromus||Hesperiidae|LC|2016||S||
+Spialia ferax||Hesperiidae|LC|2016||S||
+Spialia mafa||Hesperiidae|LC|2016||S||
+Spialia nanus||Hesperiidae|LC|2016||S||
+Spialia paula||Hesperiidae|LC|2016||S||
+Spialia sataspes||Hesperiidae|LC|2016|e|S||
+Spialia secessus||Hesperiidae|LC|2016||S||
+Spialia spio||Hesperiidae|LC|2016||S||
+Spinotrachelas capensis||Trachelidae|LC|2016|e|S||
+Spinotrachelas confinis||Trachelidae|DD|2016|e|S||
+Spinotrachelas montanus||Trachelidae|VU|2016|e|S||
+Spinotrachelas namaquensis||Trachelidae|DD|2016|e|S||
+Spinotrachelas similis||Trachelidae|NE|2016||S||
+Spiroctenus armatus||Bemmeridae|DD|2016|e|S||
+Spiroctenus broomi||Bemmeridae|DD|2016|e|S||
+Spiroctenus cambierae||Bemmeridae|DD|2016|e|S||
+Spiroctenus coeruleus||Bemmeridae|DD|2016|e|S||
+Spiroctenus collinus||Bemmeridae|DD|2016|e|S||
+Spiroctenus curvipes||Bemmeridae|DD|2016|e|S||
+Spiroctenus exilis||Bemmeridae|DD|2016|e|S||
+Spiroctenus flavopunctatus||Bemmeridae|DD|2016|e|S||
+Spiroctenus fossorius||Bemmeridae|DD|2016|e|S||
+Spiroctenus fuliginosus||Bemmeridae|DD|2016|e|S||
+Spiroctenus gooldi||Bemmeridae|DD|2016|e|S||
+Spiroctenus inermis||Bemmeridae|DD|2016|e|S||
+Spiroctenus latus||Bemmeridae|DD|2016|e|S||
+Spiroctenus lightfooti||Bemmeridae|DD|2016|e|S||
+Spiroctenus lignicolus||Bemmeridae|DD|2016|e|S||
+Spiroctenus londinensis||Bemmeridae|DD|2016|e|S||
+Spiroctenus marleyi||Bemmeridae|DD|2016|e|S||
+Spiroctenus minor||Bemmeridae|DD|2016|e|S||
+Spiroctenus pallidipes||Bemmeridae|DD|2016|e|S||
+Spiroctenus pardalina||Bemmeridae|DD|2016|e|S||
+Spiroctenus pectiniger||Bemmeridae|DD|2016|e|S||
+Spiroctenus pilosus||Bemmeridae|DD|2016|e|S||
+Spiroctenus punctatus||Bemmeridae|DD|2016|e|S||
+Spiroctenus purcelli||Bemmeridae|DD|2016|e|S||
+Spiroctenus sagittarius||Bemmeridae|DD|2016|e|S||
+Spiroctenus schreineri||Bemmeridae|DD|2016|e|S||
+Spiroctenus tricalcaratus||Bemmeridae|DD|2016|e|S||
+Spiroctenus validus||Bemmeridae|DD|2016|e|S||
+Stasimopus artifex||Stasimopidae|DD|2016|e|S||
+Stasimopus astutus||Stasimopidae|DD|2016|e|S||
+Stasimopus bimaculatus||Stasimopidae|LC|2016|e|S||
+Stasimopus brevipalpis||Stasimopidae|DD|2016|e|S||
+Stasimopus caffrus||Stasimopidae|DD|2016|e|S||
+Stasimopus castaneus||Stasimopidae|DD|2016|e|S||
+Stasimopus coronatus||Stasimopidae|DD|2016|e|S||
+Stasimopus dreyeri||Stasimopidae|DD|2016|e|S||
+Stasimopus erythrognathus||Stasimopidae|DD|2016|e|S||
+Stasimopus filmeri||Stasimopidae|EN|2016|e|S||
+Stasimopus fordi||Stasimopidae|DD|2016||S||
+Stasimopus gigas||Stasimopidae|DD|2016|e|S||
+Stasimopus griswoldi||Stasimopidae|EN|2016|e|S||
+Stasimopus hewitti||Stasimopidae|VU|2016|e|S||
+Stasimopus insculptus||Stasimopidae|DD|2016|e|S||
+Stasimopus kentanicus||Stasimopidae|DD|2016|e|S||
+Stasimopus kolbei||Stasimopidae|DD|2016|e|S||
+Stasimopus leipoldti||Stasimopidae|DD|2016|e|S||
+Stasimopus longipalpis||Stasimopidae|DD|2016|e|S||
+Stasimopus mandelai||Stasimopidae|Critically Rare|2016|e|S||
+Stasimopus maraisi||Stasimopidae|DD|2016|e|S||
+Stasimopus meyeri||Stasimopidae|DD|2016|e|S||
+Stasimopus minor||Stasimopidae|DD|2016|e|S||
+Stasimopus nanus||Stasimopidae|DD|2016|e|S||
+Stasimopus nigellus||Stasimopidae|DD|2016|e|S||
+Stasimopus obscurus||Stasimopidae|DD|2016|e|S||
+Stasimopus oculatus||Stasimopidae|LC|2016|e|S||
+Stasimopus palpiger||Stasimopidae|DD|2016|e|S||
+Stasimopus patersonae||Stasimopidae|DD|2016|e|S||
+Stasimopus poweri||Stasimopidae|DD|2016|e|S||
+Stasimopus purcelli||Stasimopidae|DD|2016|e|S||
+Stasimopus quadratimaculatus||Stasimopidae|DD|2016|e|S||
+Stasimopus qumbu||Stasimopidae|DD|2016|e|S||
+Stasimopus robertsi||Stasimopidae|NT|2016|e|S||
+Stasimopus rufidens||Stasimopidae|DD|2016|e|S||
+Stasimopus schoenlandi||Stasimopidae|DD|2016|e|S||
+Stasimopus schreineri||Stasimopidae|DD|2016|e|S||
+Stasimopus schultzei||Stasimopidae|DD|2016|e|S||
+Stasimopus spinipes||Stasimopidae|DD|2016|e|S||
+Stasimopus spinosus||Stasimopidae|DD|2016|e|S||
+Stasimopus steynburgensis||Stasimopidae|DD|2016|e|S||
+Stasimopus suffuscus||Stasimopidae|DD|2016|e|S||
+Stasimopus tysoni||Stasimopidae|DD|2016|e|S||
+Stasimopus umtaticus||Stasimopidae|DD|2016|e|S||
+Stasimopus unispinosus||Stasimopidae|DD|2016|e|S||
+Steatoda bradyi||Theridiidae|DD|2016|e|S||
+Steatoda capensis||Theridiidae|LC|2016||S||
+Steatoda connexa||Theridiidae|DD|2016|e|S||
+Steatoda erigoniformis||Theridiidae|LC|2016||S||
+Steatoda fagei||Theridiidae|DD|2016|e|S||
+Steatoda foravae||Theridiidae|LC|2016|e|S||
+Steatoda grossa||Theridiidae|LC|2016||S||
+Steatoda lawrencei||Theridiidae|DD|2016|e|S||
+Steatoda lenzi||Theridiidae|DD|2016|e|S||
+Steatoda marmorata||Theridiidae|LC|2016|e|S||
+Steatoda triangulosa||Theridiidae|LC|2016||S||
+Stegodyphus africanus||Eresidae|LC|2016||S||
+Stegodyphus bicolor||Eresidae|LC|2016||S||
+Stegodyphus dumicola||Eresidae|LC|2016||S||
+Stegodyphus mimosarum||Eresidae|LC|2016||S||
+Stegodyphus sabulosus||Eresidae|LC|2016||S||
+Stegodyphus tentoriicola||Eresidae|LC|2016||S||
+Stenaelurillus guttatus||Salticidae|LC|2016||S||
+Stenaelurillus guttiger||Salticidae|LC|2016||S||
+Stenaelurillus modestus||Salticidae|DD|2016|e|S||
+Stenaelurillus termitophagus||Salticidae|LC|2016||S||
+Stenetrium bartholomei||Stenetriidae||||L||
+Stenobermuda syzygus||Stenetriidae||||L||
+Stenopus hispidus|banded coral shrimp|Stenopodidae||||L||
+Stenopus tenuirostris|blue boxer shrimp|Stenopodidae||||L||
+Stenotyphlops spinulosus||Lampropidae||||L||
+Stereomastis suhmi|deepsea blind lobster|Polychelidae||||L||
+Stiphropella gracilis||Thomisidae|LC|2016|e|S||
+Stiphropus affinis||Thomisidae|LC|2016||S||
+Stiphropus bisigillatus||Thomisidae|LC|2016||S||
+Stiphropus drassiformis||Thomisidae|DD|2016|e|S||
+Stiphropus intermedius||Thomisidae|LC|2016||S||
+Streptocephalus bidentatus||Streptocephalidae|LC|2025||S||
+Streptocephalus bourquinii||Streptocephalidae|LC|2025||S||
+Streptocephalus cafer||Streptocephalidae|LC|2025||S||
+Streptocephalus cladophorus||Streptocephalidae|LC|2025||S||
+Streptocephalus dendrophorus||Streptocephalidae|EN|2025|e|S||
+Streptocephalus dendyi||Streptocephalidae|NT|2025|e|S||
+Streptocephalus dregei||Streptocephalidae|LC|2025|e|S||
+Streptocephalus gracilis||Streptocephalidae|CR (PE)|2025|e|S||
+Streptocephalus indistinctus||Streptocephalidae|LC|2025||S||
+Streptocephalus macrourus||Streptocephalidae|LC|2025||S||
+Streptocephalus namibiensis||Streptocephalidae|LC|2025||S||
+Streptocephalus ovamboensis||Streptocephalidae|LC|2025||S||
+Streptocephalus papillatus||Streptocephalidae|LC|2025||S||
+Streptocephalus purcelli||Streptocephalidae|LC|2025|e|S||
+Streptocephalus spinicaudatus||Streptocephalidae|VU|2025|e|S||
+Streptocephalus valkyrie||Streptocephalidae|VU|2025|e|S||
+Streptocephalus vitreus||Streptocephalidae|LC|2025||S||
+Streptocephalus zuluensis||Streptocephalidae|LC|2025||S||
+Striatobalanus tenuis||Archaeobalanidae||||L||
+Stugeta bowkeri||Lycaenidae|LC|2016||S||
+Stugeta subinfuscata||Lycaenidae|LC|2016||S||
+Stygionympha curlei||Nymphalidae|LC|2016|e|S||
+Stygionympha dicksoni||Nymphalidae|CR (PE)|2016|e|S||
+Stygionympha geraldi||Nymphalidae|LC|2016|e|S||
+Stygionympha irrorata||Nymphalidae|LC|2016||S||
+Stygionympha robertsoni||Nymphalidae|LC|2016||S||
+Stygionympha scotina||Nymphalidae|LC|2016|e|S||
+Stygionympha vansoni||Nymphalidae|LC|2016|e|S||
+Stygionympha vigilans||Nymphalidae|LC|2016|e|S||
+Stygionympha wichgrafi||Nymphalidae|LC|2016|e|S||
+Stylocheiron robustum||Euphausiidae||||L||
+Stylopandalus richardi||Pandalidae||||L||
+Suemus punctatus||Philodromidae|LC|2016||S||
+Sylligma ndumi||Thomisidae|LC|2016||S||
+Sympagurus dimorphus||Parapaguridae||||L||
+Sympagurus trispinosus||Parapaguridae||||L||
+Sympetrum fonscolombii|Red-veined Darter|Libellulidae|LC|2010||S||
+Symphytognatha imbulunga||Symphytognathidae|DD|2016|e|S||
+Synalpheus charon|red-coral pistol shrimp|Alpheidae||||L||
+Synalpheus streptodactylus|Cymbidium gentle touch orchid|Alpheidae||||L||
+Synalpheus tumidomanus||Alpheidae||||L||
+Syncordulia gracilis|Yellow Presba|Corduliidae|VU|2007|e|S||
+Syncordulia legator|Guilded Presba|Corduliidae|VU|2017|e|S||
+Syncordulia serendipator|Rustic Presba|Corduliidae|EN|2017|e|S||
+Syncordulia venator|Mahogany Presba|Corduliidae|VU|2008|e|S||
+Synema decens||Thomisidae|LC|2016||S||
+Synema diana||Thomisidae|LC|2016||S||
+Synema imitatrix||Thomisidae|LC|2016||S||
+Synema langheldi||Thomisidae|LC|2016||S||
+Synema mandibulare||Thomisidae|LC|2016||S||
+Synema marlothi||Thomisidae|LC|2016||S||
+Synema nigrotibiale||Thomisidae|LC|2016||S||
+Synema riflense||Thomisidae|LC|2016|e|S||
+Synema simoneae||Thomisidae|LC|2016||S||
+Synema vallotoni||Thomisidae|LC|2016||S||
+Synidotea setifer||Idoteidae||||L||
+Systellaspis debilis||Oplophoridae||||L||
+Systenoplacis fagei||Zodariidae|LC|2016|e|S||
+Systenoplacis vandami||Zodariidae|LC|2016|e|S||
+Tagiades flesus||Hesperiidae|LC|2016||S||
+Tagulis granulosus||Thomisidae|LC|2016||S||
+Talaus limbatus||Thomisidae|DD|2016|e|S||
+Tanystylum brevipes|compact sea spider|Ammotheidae||||L||
+Tanystylum ornatum||Ammotheidae||||L||
+Tanystylum thermophilum||Ammotheidae||||L||
+Tanzania meridionalis||Salticidae|DD|2016|e|S||
+Tanzania minutus||Salticidae|LC|2016||S||
+Tanzania mkomaziensis||Salticidae|LC|2016||S||
+Tanzania parvulus||Salticidae|LC|2016|e|S||
+Tanzania striatus||Salticidae|Rare|2016|e|S||
+Tapinothelella laboriosa||Pisauridae|DD|2016|e|S||
+Tarsocera cassina||Nymphalidae|LC|2016|e|S||
+Tarsocera cassus||Nymphalidae|LC|2016|e|S||
+Tarsocera dicksoni||Nymphalidae|LC|2016|e|S||
+Tarsocera fulvina||Nymphalidae|LC|2016|e|S||
+Tarsocera imitator||Nymphalidae|LC|2016|e|S||
+Tarsocera namaquensis||Nymphalidae|LC|2016|e|S||
+Tarsocera southeyae||Nymphalidae|LC|2016|e|S||
+Tarucus bowkeri||Lycaenidae|LC|2016|e|S||
+Tarucus sybaris||Lycaenidae|LC|2016||S||
+Tarucus thespis||Lycaenidae|LC|2016|e|S||
+Tegenaria domestica||Agelenidae|LC|2016||S||
+Tegenaria pagana||Agelenidae|LC|2016||S||
+Tegenaria parietina||Agelenidae|LC|2016||S||
+Telchinia alalonga||Nymphalidae|LC|2016|e|S||
+Telchinia anacreon||Nymphalidae|LC|2016||S||
+Telchinia burni||Nymphalidae|LC|2016||S||
+Telchinia cabira||Nymphalidae|LC|2016||S||
+Telchinia cerasa||Nymphalidae|LC|2016||S||
+Telchinia encedon||Nymphalidae|LC|2016||S||
+@dusky-acraea|Telchinia esebria|LC|2016||S||
+Telchinia igola||Nymphalidae|LC|2016||S||
+Telchinia induna||Nymphalidae|EN|2016|e|S||
+Telchinia rahira||Nymphalidae|LC|2016||S||
+@dancing-acraea|Telchinia serena|LC|2016||S||
+Telchius transvaalicus||Oonopidae|DD|2016|e|S||
+Teniorhinus harona||Hesperiidae|LC|2016||S||
+Teracolus agoye||Pieridae|LC|2016||S||
+Teracolus eris||Pieridae|LC|2016||S||
+Teracolus subfasciatus||Pieridae|LC|2016||S||
+Teriomima zuluana||Lycaenidae|VU|2016||S||
+Tetraclita rosea||Tetraclitidae||||L||
+Tetragnatha bogotensis||Tetragnathidae|LC|2016||S||
+Tetragnatha caffra||Tetragnathidae|DD|2016|e|S||
+Tetragnatha ceylonica||Tetragnathidae|LC|2016||S||
+Tetragnatha demissa||Tetragnathidae|LC|2016||S||
+Tetragnatha isidis||Tetragnathidae|LC|2016||S||
+Tetragnatha jaculator||Tetragnathidae|LC|2016||S||
+Tetragnatha keyserlingi||Tetragnathidae|LC|2016||S||
+Tetragnatha nitens||Tetragnathidae|LC|2016||S||
+Tetragnatha subsquamata||Tetragnathidae|LC|2016||S||
+Tetragnatha taylori||Tetragnathidae|DD|2016|e|S||
+Tetragnatha unicornis||Tetragnathidae|LC|2016||S||
+Tetragnatha vermiformis||Tetragnathidae|LC|2016||S||
+Tetrathemis polleni|Black-splashed Elf|Libellulidae|LC|2018||S||
+Thalamita admete||Portunidae||||L||
+Thalamita bouvieri||Portunidae||||L||
+Thalamita crenata|wide front swimcrab|Portunidae||||L||
+Thalamita integra||Portunidae||||L||
+Thalamita picta||Portunidae||||L||
+Thalamita poisonii||Portunidae||||L||
+Thalamita prymna||Portunidae||||L||
+Thanatus africanus||Philodromidae|LC|2016||S||
+Thanatus atlanticus||Philodromidae|LC|2016||S||
+Thanatus dorsilineatus||Philodromidae|LC|2016||S||
+Thanatus fabricii||Philodromidae|LC|2016||S||
+Thanatus lamottei||Philodromidae|LC|2016||S||
+Thanatus namaquensis||Philodromidae|DD|2016|e|S||
+Thanatus vulgaris||Philodromidae|LC|2016||S||
+Thaumastochilus martini||Zodariidae|DD|2016|e|S||
+Thaumastochilus termitomimus||Zodariidae|DD|2016|e|S||
+Thelechoris striatipes||Ischnothelidae|LC|2016||S||
+Themacrys cavernicola||Phyxelididae|LC|2016||S||
+Themacrys irrorata||Phyxelididae|LC|2016|e|S||
+Themacrys monticola||Phyxelididae|LC|2016|e|S||
+Themacrys silvicola||Phyxelididae|VU|2016|e|S||
+Themacrys ukhahlamba||Phyxelididae|DD|2016|e|S||
+Thenus orientalis|flathead lobster|Scyllaridae||||L||
+Theridion albidorsum||Theridiidae|DD|2016|e|S||
+Theridion auberti||Theridiidae|DD|2016|e|S||
+Theridion bradyanum||Theridiidae|DD|2016|e|S||
+Theridion caplandense||Theridiidae|DD|2016|e|S||
+Theridion dedux||Theridiidae|DD|2016|e|S||
+Theridion delicatum||Theridiidae|LC|2016|e|S||
+Theridion durbanicum||Theridiidae|DD|2016|e|S||
+Theridion lenzianum||Theridiidae|DD|2016|e|S||
+Theridion octoferum||Theridiidae|DD|2016|e|S||
+Theridion pictum||Theridiidae|LC|2016||S||
+Theridion piliphilum||Theridiidae|LC|2016|e|S||
+Theridion proximum||Theridiidae|DD|2016|e|S||
+Theridion purcelli||Theridiidae|LC|2016|e|S||
+Theridion retreatense||Theridiidae|DD|2016|e|S||
+Theridion vanhoeffeni||Theridiidae|DD|2016|e|S||
+Thestor barbatus||Lycaenidae|CR|2016|e|S||
+Thestor basutus||Lycaenidae|LC|2016||S||
+Thestor brachycerus||Lycaenidae||2016|e|S||brachycerus CR, dukei LC
+Thestor braunsi||Lycaenidae|LC|2016|e|S||
+Thestor calviniae||Lycaenidae|Rare|2016|e|S||
+Thestor camdeboo||Lycaenidae|Rare|2016|e|S||
+Thestor claassensi||Lycaenidae|EN|2016|e|S||
+Thestor compassbergae||Lycaenidae|Rare|2016|e|S||
+Thestor dicksoni||Lycaenidae||2016|e|S||dicksoni LC, malagas VU, warreni CR
+Thestor dryburghi||Lycaenidae|LC|2016|e|S||
+Thestor holmesi||Lycaenidae|LC|2016|e|S||
+Thestor kaplani||Lycaenidae|CR|2016|e|S||
+Thestor montanus||Lycaenidae|LC|2016|e|S||
+Thestor murrayi||Lycaenidae|LC|2016|e|S||
+Thestor overbergensis||Lycaenidae|LC|2016|e|S||
+Thestor penningtoni||Lycaenidae|LC|2016|e|S||
+Thestor petra||Lycaenidae||2016|e|S||petra LC, tempe Critically Rare
+Thestor pictus||Lycaenidae|Rare|2016|e|S||
+Thestor pringlei||Lycaenidae|LC|2016|e|S||
+Thestor protumnus||Lycaenidae||2016||S||aridus LC, protumnus LC, terblanchei VU
+Thestor rileyi||Lycaenidae|LC|2016|e|S||
+Thestor rooibergensis||Lycaenidae|Rare|2016|e|S||
+Thestor rossouwi||Lycaenidae|LC|2016|e|S||
+Thestor stepheni||Lycaenidae|LC|2016|e|S||
+Thestor strutti||Lycaenidae|CR|2016|e|S||
+Thestor vansoni||Lycaenidae|LC|2016|e|S||
+Thestor yildizae||Lycaenidae|Rare|2016|e|S||
+Theuma ababensis||Gnaphosidae|LC|2016||S||
+Theuma aprica||Gnaphosidae|DD|2016|e|S||
+Theuma capensis||Gnaphosidae|LC|2016||S||
+Theuma cedri||Gnaphosidae|LC|2016|e|S||
+Theuma elucubata||Gnaphosidae|LC|2016|e|S||
+Theuma foveolata||Gnaphosidae|LC|2016||S||
+Theuma fusca||Gnaphosidae|LC|2016||S||
+Theuma maculata||Gnaphosidae|LC|2016||S||
+Theuma mutica||Gnaphosidae|DD|2016|e|S||
+Theuma parva||Gnaphosidae|LC|2016||S||
+Theuma purcelli||Gnaphosidae|LC|2016|e|S||
+Theuma pusilla||Gnaphosidae|DD|2016||S||
+Theuma schreineri||Gnaphosidae|LC|2016||S||
+Theuma schultzei||Gnaphosidae|LC|2016|e|S||
+Theuma tragardhi||Gnaphosidae|LC|2016|e|S||
+Theuma zuluensis||Gnaphosidae|DD|2016|e|S||
+Tholymis tillarga|Evening Skimmer|Libellulidae|LC|2018||S||
+Thomisops bullatus||Thomisidae|LC|2016||S||
+Thomisops granulatus||Thomisidae|LC|2016||S||
+Thomisops lesserti||Thomisidae|LC|2016||S||
+Thomisops melanopes||Thomisidae|LC|2016|e|S||
+Thomisops pupa||Thomisidae|LC|2016||S||
+Thomisops senegalensis||Thomisidae|LC|2016||S||
+Thomisops sulcatus||Thomisidae|LC|2016||S||
+Thomisus australis||Thomisidae|LC|2016||S||
+Thomisus blandus||Thomisidae|LC|2016||S||
+Thomisus citrinellus||Thomisidae|LC|2016||S||
+Thomisus congoensis||Thomisidae|LC|2016||S||
+Thomisus dalmasi||Thomisidae|LC|2016||S||
+Thomisus daradioides||Thomisidae|LC|2016||S||
+Thomisus granulatus||Thomisidae|LC|2016||S||
+Thomisus kalaharinus||Thomisidae|LC|2016||S||
+Thomisus machadoi||Thomisidae|LC|2016||S||
+Thomisus natalensis||Thomisidae|LC|2016||S||
+Thomisus schultzei||Thomisidae|LC|2016||S||
+Thomisus scrupeus||Thomisidae|LC|2016||S||
+Thomisus spiculosus||Thomisidae|LC|2016||S||
+Thomisus stenningi||Thomisidae|LC|2016||S||
+Thomisus zuluanus||Thomisidae|DD|2016|e|S||
+Thor amboinensis|squat anemone shrimp|Hippolytidae||||L||
+Thyene aperta||Salticidae|LC|2016||S||
+Thyene australis||Salticidae|LC|2016||S||
+Thyene bilineata||Salticidae|LC|2016||S||
+Thyene bucculenta||Salticidae|LC|2016||S||
+Thyene coccineovittata||Salticidae|LC|2016||S||
+Thyene coronata||Salticidae|DD|2016|e|S||
+Thyene dakarensis||Salticidae|LC|2016||S||
+Thyene imperialis||Salticidae|LC|2016||S||
+Thyene inflata||Salticidae|LC|2016||S||
+Thyene leighi||Salticidae|LC|2016||S||
+Thyene natalii||Salticidae|LC|2016||S||
+Thyene ogdeni||Salticidae|LC|2016||S||
+Thyene semiargentea||Salticidae|LC|2016||S||
+Thyene thyenioides||Salticidae|LC|2016||S||
+Thyenula alotama||Salticidae|LC|2016|e|S||
+Thyenula armata||Salticidae|LC|2016||S||
+Thyenula aurantiaca||Salticidae|LC|2016||S||
+Thyenula cheliceroides||Salticidae|LC|2016|e|S||
+Thyenula clarosignata||Salticidae|EN|2016|e|S||
+Thyenula dentatidens||Salticidae|DD|2016|e|S||
+Thyenula fidelis||Salticidae|LC|2016||S||
+Thyenula haddadi||Salticidae|LC|2016|e|S||
+Thyenula juvenca||Salticidae|LC|2016|e|S||
+Thyenula leighi||Salticidae|LC|2016|e|S||
+Thyenula magna||Salticidae|LC|2016|e|S||
+Thyenula montana||Salticidae|DD|2016||S||
+Thyenula natalica||Salticidae|LC|2016|e|S||
+Thyenula oranjensis||Salticidae|LC|2016|e|S||
+Thyenula rufa||Salticidae|EN|2016|e|S||
+Thyenula sempiterna||Salticidae|LC|2016||S||
+Thyenula splendens||Salticidae|DD|2016|e|S||
+Thyenula tenebrica||Salticidae|DD|2016|e|S||
+Thyenula virgulata||Salticidae|LC|2016|e|S||
+Thyenula vulnifica||Salticidae|DD|2016|e|S||
+Thyenula wesolowskae||Salticidae|LC|2016|e|S||
+Thylacoplethus africanus||Thompsoniidae||||L||
+Thysanina absolva||Trachelidae|LC|2016|e|S||
+Thysanina capensis||Trachelidae|LC|2016|e|S||
+Thysanina gracilis||Trachelidae|LC|2016||S||
+Thysanina serica||Trachelidae|LC|2016||S||
+Thysanina transversa||Trachelidae|LC|2016|e|S||
+Thysanopoda acutifrons||Euphausiidae||||L||
+Tibellus armatus||Philodromidae|LC|2016||S||
+Tibellus australis||Philodromidae|LC|2016||S||
+Tibellus bruneitarsis||Philodromidae|LC|2016||S||
+Tibellus cobusi||Philodromidae|LC|2016||S||
+Tibellus demangei||Philodromidae|LC|2016||S||
+Tibellus flavipes||Philodromidae|LC|2016||S||
+Tibellus gerhardi||Philodromidae|LC|2016||S||
+Tibellus hollidayi||Philodromidae|LC|2016||S||
+Tibellus kibonotensis||Philodromidae|LC|2016||S||
+Tibellus minor||Philodromidae|LC|2016||S||
+Tibellus seriepunctatus||Philodromidae|LC|2016||S||
+Tibellus sunetae||Philodromidae|LC|2016||S||
+Tibellus vossioni||Philodromidae|LC|2016||S||
+Tidarren cuneolatum||Theridiidae|LC|2016||S||
+Tidarren scenicum||Theridiidae|LC|2016||S||
+Tidarren ubickorum||Theridiidae|DD|2016||S||
+Tirumala petiverana||Nymphalidae|LC|2016||S||
+Tmarus africanus||Thomisidae|LC|2016||S||
+Tmarus cameliformis||Thomisidae|LC|2016||S||
+Tmarus cancellatus||Thomisidae|LC|2016||S||
+Tmarus comellinii||Thomisidae|LC|2016||S||
+Tmarus foliatus||Thomisidae|LC|2016||S||
+Tmarus guineensis||Thomisidae|LC|2016||S||
+Tmarus longicaudatus||Thomisidae|LC|2016||S||
+Tmarus natalensis||Thomisidae|LC|2016|e|S||
+Tmarus planetarius||Thomisidae|LC|2016||S||
+Tomomingi szutsi||Salticidae|DD|2016|e|S||
+Torynesis hawequas||Nymphalidae|LC|2016|e|S||
+Torynesis magna||Nymphalidae|LC|2016|e|S||
+Torynesis mintha||Nymphalidae||2016|e|S||mintha LC, piquetbergensis VU
+Torynesis orangica||Nymphalidae|Rare|2016|e|S||
+Torynesis pringlei||Nymphalidae|LC|2016|e|S||
+Toschia minuta||Linyphiidae|DD|2016|e|S||
+Tozeuma armatum|saw blade shrimp|Hippolytidae||||L||
+Trabea heteroculata||Lycosidae|LC|2016||S||
+Trabea natalensis||Lycosidae|LC|2016||S||
+Trabea nigriceps||Lycosidae|LC|2016|e|S||
+Trabea ornatipalpis||Lycosidae|LC|2016|e|S||
+Trabea purcelli||Lycosidae|LC|2016||S||
+Trabea rubriceps||Lycosidae|LC|2016||S||
+Trabea unicolor||Lycosidae|VU|2016|e|S||
+Trabea varia||Lycosidae|LC|2016|e|S||
+Trachelas pusillus||Trachelidae|LC|2016||S||
+Trachelas scopulifer||Trachelidae|DD|2016|e|S||
+Trachysalambria curvirostris|southern rough shrimp|Penaeidae||||L||
+Trachyzelotes jaxartensis||Gnaphosidae|LC|2016||S||
+Tramea basilaris|Keyhole Glider|Libellulidae|LC|2018||S||
+Tramea limbata|Voyaging Glider|Libellulidae|LC|2018||S||
+Trapezia cymodoce|lilac coral crab|Trapeziidae||||L||
+Trephopoda aplanita||Gnaphosidae|LC|2016|e|S||
+Trephopoda biamenta||Gnaphosidae|DD|2016|e|S||
+Trephopoda hanoveria||Gnaphosidae|DD|2016|e|S||
+Trephopoda kannemeyeri||Gnaphosidae|LC|2016|e|S||
+Trephopoda parvipalpa||Gnaphosidae|LC|2016||S||
+Tricassa deserticola||Lycosidae|LC|2016||S||
+Trichognathella schoenlandi||Theraphosidae|LC|2016||S||
+Trichonephila fenestrata||Araneidae|LC|2016||S||
+Trichonephila inaurata||Araneidae|LC|2016||S||
+Trichonephila komaci||Araneidae|LC|2016||S||
+@banded-legged-nephila|Trichonephila senegalensis|LC|2016||S||
+Trichopagis manicata||Thomisidae|LC|2016||S||
+Trichothyse africana||Gnaphosidae|LC|2016||S||
+Trichothyse hortensis||Gnaphosidae|LC|2016||S||
+Trimenia argyroplaga||Lycaenidae|LC|2016||S||
+Trimenia macmasteri||Lycaenidae|LC|2016|e|S||
+Trimenia malagrida||Lycaenidae||2016|e|S||cedrusmontana LC, malagrida CR (PE), maryae EN, paarlensis CR (PE)
+Trimenia wallengrenii||Lycaenidae||2016|e|S||gonnemoi EN, wallengrenii CR
+Trimenia wykehami||Lycaenidae|LC|2016|e|S||
+Trithemis aconita|Halfshade Dropwing|Libellulidae|LC|2018||S||
+@violet-dropwing|Trithemis annulata|LC|2018||S||
+@red-veined-dropwing|Trithemis arteriosa|LC|2018||S||
+Trithemis donaldsoni|Twig Dropwing|Libellulidae|LC|2018||S||
+Trithemis dorsalis|Lake Dropwing|Libellulidae|LC|2018||S||
+Trithemis furva|Navy Dropwing|Libellulidae|LC|2018||S||
+Trithemis hecate|Silhouette Dropwing|Libellulidae|LC|2018||S||
+Trithemis kirbyi|Kirby's Dropwing|Libellulidae|LC|2018||S||
+Trithemis pluvialis|Russet Dropwing|Libellulidae|LC|2018||S||
+@jaunty-dropwing|Trithemis stictica|LC|2018||S||
+Trithemis werneri|Elegant Dropwing|Libellulidae|NT|2018||S||
+Trochosa albipilosa||Lycosidae|DD|2016|e|S||
+Trochosippa modesta||Lycosidae|DD|2016|e|S||
+Trochosippa nigerrima||Lycosidae|DD|2016|e|S||
+Tsitana dicksoni||Hesperiidae|Rare|2016|e|S||
+Tsitana tsita||Hesperiidae|LC|2016||S||
+Tsitana tulbagha||Hesperiidae|LC|2016|e|S||
+Tsitana uitenhaga||Hesperiidae|LC|2016|e|S||
+Tumidodromia dormia|common sponge crab|Dromiidae||||L||
+Tusitala barbata||Salticidae|LC|2016||S||
+Tusitala hirsuta||Salticidae|LC|2016||S||
+Tusitala lyrata||Salticidae|LC|2016||S||
+Tuxentius calice||Lycaenidae|LC|2016||S||
+Tuxentius hesperis||Lycaenidae|LC|2016||S||
+Tuxentius melaena||Lycaenidae|LC|2016||S||
+Tybaertiella krugeri||Linyphiidae|LC|2016||S||
+Tylopaedia sardonyx||Lycaenidae|LC|2016||S||
+Tylos capensis|Cape Calloused Beach Pillbug|Tylidae|EN|2025|e|S||
+Tylos granulatus|Granulated Calloused Beach Pillbug|Tylidae|EN|2025||S||
+Typhistes gloriosus||Linyphiidae|LC|2016|e|S||
+Tyrotama abyssus||Hersiliidae|LC|2016||S||
+Tyrotama arida||Hersiliidae|LC|2016|e|S||
+Tyrotama australis||Hersiliidae|LC|2016||S||
+Tyrotama bicava||Hersiliidae|LC|2016||S||
+Tyrotama incerta||Hersiliidae|LC|2016||S||
+Tyrotama soutpansbergensis||Hersiliidae|VU|2016|e|S||
+Tyrotama taris||Hersiliidae|DD|2016|e|S||
+Ubacisi capensis||Cyatholipidae|LC|2016|e|S||
+Uca annulipes|porcelain fiddler crab|Ocypodidae||||L||
+Uca chlorophthalmus||Ocypodidae||||L||
+Uca inversa||Ocypodidae||||L||
+Uca tetragonon|fiddler crab|Ocypodidae||||L||
+Uca urvillei||Ocypodidae||||L||
+Uca vocans|orange fiddler crab|Ocypodidae||||L||
+Uloborus planipedius||Uloboridae|LC|2016|e|S||
+Uloborus plumipes||Uloboridae|LC|2016||S||
+Uloborus walckenaerius||Uloboridae|LC|2016||S||
+Ulwembua denticulata||Cyatholipidae|LC|2016|e|S||
+Ulwembua outeniqua||Cyatholipidae|LC|2016|e|S||
+Ulwembua pulchra||Cyatholipidae|LC|2016|e|S||
+Upogebia africana||Upogebiidae||||L||
+Upogebia capensis|Cape mud shrimp|Upogebiidae||||L||
+Upogebia savignyi||Upogebiidae||||L||
+Upselaspis caparti||Bodotriidae||||L||
+Uranothauma nubifer||Lycaenidae|LC|2016||S||
+Ureta quadrispinosa||Salticidae|LC|2016|e|S||
+Uroctea quinquenotata||Oecobiidae|LC|2016|e|S||
+Uroctea schinzi||Oecobiidae|LC|2016||S||
+Uroctea septemnotata||Oecobiidae|LC|2016||S||
+Uroecobius ecribellatus||Oecobiidae|LC|2016|e|S||
+Uroptychus remotispinatus||Chirostylidae||||L||
+Uroptychus simiae||Chirostylidae||||L||
+Urothemis assignata|Red Basker|Libellulidae|LC|2018||S||
+Urothemis edwardsii|Blue Basker|Libellulidae|LC|2018||S||
+Urothemis luciana|St Lucia Basker|Libellulidae|NT|2018||S||
+Urozelotes rusticus||Gnaphosidae|LC|2016||S||
+Ursa turbinata||Araneidae|LC|2016|e|S||
+Vanessa cardui||Nymphalidae|LC|2016||S||
+Vanessa dimorphica||Nymphalidae|LC|2016||S||
+Vanessa hippomene||Nymphalidae|LC|2016|e|S||
+Varuna litterata|peregrine crab|Grapsidae||||L||
+Vaunthompsonia cristata||Bodotriidae||||L||
+Vaunthompsonia natalensis||Bodotriidae||||L||
+Veissella durbani||Salticidae|LC|2016|e|S||
+Vemakylindrus stebbingi||Diastylidae||||L||
+Vendaphaea lajuma||Corinnidae|DD|2016|e|S||
+Venitus latreillei|Latreille's sentinel crab|Macrophthalmidae||||L||
+Viciria alba||Salticidae|LC|2016||S||
+Viciria flavipes||Salticidae|DD|2016|e|S||
+Vidole capensis||Phyxelididae|LC|2016|e|S||
+Vidole helicigyna||Phyxelididae|VU|2016|e|S||
+Vidole lyra||Phyxelididae|LC|2016|e|S||
+Vidole schreineri||Phyxelididae|LC|2016|e|S||
+Vidole sothoana||Phyxelididae|LC|2016||S||
+Voraptus affinis||Miturgidae|DD|2016|e|S||
+Wadicosa oncka||Lycosidae|LC|2016||S||
+Walrencea globosa||Pisauridae|DD|2016|e|S||
+Willemoesia leptodactyla||Polychelidae||||L||
+Xanthias lamarcki||Xanthidae||||L||
+Xerophaeus ahenus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus anthropoides||Gnaphosidae|LC|2016|e|S||
+Xerophaeus appendiculatus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus aridus||Gnaphosidae|LC|2016||S||
+Xerophaeus aurariarum||Gnaphosidae|LC|2016||S||
+Xerophaeus bicavus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus biplagiatus||Gnaphosidae|LC|2016||S||
+Xerophaeus capensis||Gnaphosidae|LC|2016|e|S||
+Xerophaeus communis||Gnaphosidae|LC|2016|e|S||
+Xerophaeus coruscus||Gnaphosidae|LC|2016||S||
+Xerophaeus crusculus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus crustosus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus exiguus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus flammeus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus flavescens||Gnaphosidae|DD|2016|e|S||
+Xerophaeus hottentottus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus lightfooti||Gnaphosidae|LC|2016|e|S||
+Xerophaeus longispinus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus lunulifer||Gnaphosidae|LC|2016|e|S||
+Xerophaeus maritimus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus matroosbergensis||Gnaphosidae|LC|2016|e|S||
+Xerophaeus pallidus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus patricki||Gnaphosidae|LC|2016||S||
+Xerophaeus phaseolus||Gnaphosidae|DD|2016|e|S||
+Xerophaeus rostratus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus rubeus||Gnaphosidae|LC|2016||S||
+Xerophaeus silvaticus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus spiralifer||Gnaphosidae|LC|2016|e|S||
+Xerophaeus spoliator||Gnaphosidae|LC|2016||S||
+Xerophaeus tenebrosus||Gnaphosidae|LC|2016|e|S||
+Xerophaeus vickermani||Gnaphosidae|LC|2016|e|S||
+Xerophaeus zuluensis||Gnaphosidae|LC|2016|e|S||
+Xevioso amica||Phyxelididae|LC|2016|e|S||
+Xevioso aululata||Phyxelididae|LC|2016|e|S||
+Xevioso colobata||Phyxelididae|LC|2016|e|S||
+Xevioso kulufa||Phyxelididae|LC|2016|e|S||
+Xevioso lichmadina||Phyxelididae|VU|2016|e|S||
+Xevioso orthomeles||Phyxelididae|LC|2016||S||
+Xevioso tuberculata||Phyxelididae|LC|2016|e|S||
+Xevioso zuluana||Phyxelididae|DD|2016|e|S||
+Xuriella prima||Salticidae|LC|2016||S||
+Xysticus fagei||Thomisidae|LC|2016||S||
+Xysticus havilandi||Thomisidae|LC|2016|e|S||
+Xysticus lucifugus||Thomisidae|LC|2016|e|S||
+Xysticus mulleri||Thomisidae|LC|2016||S||
+Xysticus namaquensis||Thomisidae|DD|2016|e|S||
+Xysticus natalensis||Thomisidae|LC|2016||S||
+Xysticus sagittifer||Thomisidae|LC|2016||S||
+Xysticus simonstownensis||Thomisidae|DD|2016|e|S||
+Xysticus tugelanus||Thomisidae|LC|2016||S||
+Xysticus urbensis||Thomisidae|LC|2016||S||
+Yimbulunga foordi||Salticidae|DD|2016|e|S||
+Ypthima antennata||Nymphalidae|LC|2016||S||
+Ypthima asterope||Nymphalidae|LC|2016||S||
+Ypthima condamini||Nymphalidae|LC|2016||S||
+Ypthima granulosa||Nymphalidae|LC|2016||S||
+Ypthima impura||Nymphalidae|LC|2016||S||
+Zelotes aestus||Gnaphosidae|LC|2016||S||
+Zelotes albanicus||Gnaphosidae|LC|2016|e|S||
+Zelotes aridus||Gnaphosidae|LC|2016||S||
+Zelotes bastardi||Gnaphosidae|LC|2016||S||
+Zelotes broomi||Gnaphosidae|LC|2016|e|S||
+Zelotes caldarius||Gnaphosidae|LC|2016||S||
+Zelotes capensis||Gnaphosidae|LC|2016|e|S||
+Zelotes capsula||Gnaphosidae|LC|2016|e|S||
+Zelotes chinguli||Gnaphosidae|LC|2016||S||
+Zelotes corrugatus||Gnaphosidae|LC|2016||S||
+Zelotes doddieburni||Gnaphosidae|LC|2016||S||
+Zelotes flavitarsis||Gnaphosidae|DD|2016|e|S||
+Zelotes florisbad||Gnaphosidae|LC|2016|e|S||
+Zelotes frenchi||Gnaphosidae|LC|2016||S||
+Zelotes fuligineus||Gnaphosidae|LC|2016||S||
+Zelotes gooldi||Gnaphosidae|LC|2016||S||
+Zelotes haplodrassoides||Gnaphosidae|LC|2016||S||
+Zelotes humilis||Gnaphosidae|LC|2016||S||
+Zelotes invidus||Gnaphosidae|LC|2016||S||
+Zelotes kuncinyanus||Gnaphosidae|DD|2016|e|S||
+Zelotes lavus||Gnaphosidae|LC|2016||S||
+Zelotes lightfooti||Gnaphosidae|LC|2016|e|S||
+Zelotes lotzi||Gnaphosidae|LC|2016|e|S||
+Zelotes mashonus||Gnaphosidae|LC|2016||S||
+Zelotes muizenbergensis||Gnaphosidae|DD|2016|e|S||
+Zelotes namaquus||Gnaphosidae|LC|2016|e|S||
+Zelotes namibensis||Gnaphosidae|LC|2016||S||
+Zelotes natalensis||Gnaphosidae|LC|2016||S||
+Zelotes ngomensis||Gnaphosidae|LC|2016|e|S||
+Zelotes otavi||Gnaphosidae|LC|2016||S||
+Zelotes ovambensis||Gnaphosidae|LC|2016||S||
+Zelotes pallidipes||Gnaphosidae|LC|2016||S||
+Zelotes pulchripes||Gnaphosidae|DD|2016|e|S||
+Zelotes qwabergensis||Gnaphosidae|DD|2016|e|S||
+Zelotes radiatus||Gnaphosidae|LC|2016||S||
+Zelotes reduncus||Gnaphosidae|LC|2016||S||
+Zelotes resolution||Gnaphosidae|LC|2016|e|S||
+Zelotes sclateri||Gnaphosidae|LC|2016||S||
+Zelotes scrutatus||Gnaphosidae|LC|2016||S||
+Zelotes songus||Gnaphosidae|DD|2016|e|S||
+Zelotes tuckeri||Gnaphosidae|LC|2016||S||
+Zelotes uquathus||Gnaphosidae|LC|2016|e|S||
+Zelotes zonognathus||Gnaphosidae|LC|2016||S||
+Zenonia zeno||Hesperiidae|LC|2016||S||
+Zenonina albocaudata||Lycosidae|LC|2016|e|S||
+Zenonina mystacina||Lycosidae|LC|2016||S||
+Zintha hintza||Lycaenidae|LC|2016||S||
+Zizeeria knysna||Lycaenidae|LC|2016||S||
+Zizina otis||Lycaenidae|LC|2016||S||
+Zizula hylax||Lycaenidae|LC|2016||S||
+Zophopetes dysmephila||Hesperiidae|LC|2016||S||
+Zosimus aeneus|devil crab|Xanthidae||||L||
+Zosis geniculata||Uloboridae|LC|2016||S||
+Zosteraeschna minuscula|Friendly Hawker|Aeshnidae|LC|2018||S||
+Zosteraeschna usambarica|Southern Highland Hawker|Aeshnidae|LC|2018||S||
+Zozymodes xanthoides||Xanthidae||||L||
+Zulunigma incognita||Salticidae|DD|2016|e|S||
+Zygonoides fuelleborni|Southern Riverking|Libellulidae|LC|2018||S||
+Zygonyx natalensis|Blue Cascader|Libellulidae|LC|2018||S||
+Zygonyx torridus|Ringed Cascader|Libellulidae|LC|2018||S||
+Zyxomma atlanticum|Clear-winged Dusk-darter|Libellulidae|LC|2009||S||

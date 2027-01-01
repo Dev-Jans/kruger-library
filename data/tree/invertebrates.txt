@@ -1,0 +1,87 @@
+Metazoa|Animals without a backbone|kingdom
+ Porifera|Sponges|phylum
+  Calcarea|Calcareous sponges|class
+  Demospongiae|Common sponges|class
+ Ctenophora|Comb jellies|phylum
+ Cnidaria|Corals, anemones and jellyfishes|phylum
+  Anthozoa|Corals, anemones and sea fans|class
+   Actiniaria|Sea anemones|order
+   Scleractinia|Stony corals|order
+   Antipatharia|Black corals|order
+   Alcyonacea|Soft corals|order
+  Hydrozoa|Hydroids and hydrocorals|class
+   Anthoathecata|Hydrocorals and naked hydroids|order
+   Leptothecata|Sheathed hydroids|order
+   Limnomedusae|Limnomedusae|order
+   Narcomedusae|Narcomedusae|order
+   Trachymedusae|Trachymedusae|order
+  Scyphozoa|True jellyfishes|class
+   Coronatae|Crown jellyfishes|order
+   Rhizostomeae|Root-mouthed jellyfishes|order
+   Semaeostomeae|Flag-mouthed jellyfishes|order
+  Staurozoa|Stalked jellyfishes|class
+  Cubozoa|Box jellyfishes|class
+ Bilateria|Worms, shells, starfishes and sea squirts|clade
+  Chaetognatha|Arrow worms|phylum
+  Ecdysozoa|Moulting animals (arthropods have their own page)|clade
+   Priapulida|Priapulid worms|phylum
+   Kinorhyncha|Mud dragons|phylum
+  Spiralia|Molluscs, segmented worms and relatives|clade
+   Mollusca|Molluscs|phylum
+    Polyplacophora|Chitons|class
+    Aplacophora|Worm-molluscs|class
+    Cephalopoda|Octopuses, squids and cuttlefishes|class
+     Octopoda|Octopuses|order
+     Vampyromorphida|Vampire squid|order
+     Sepiida|Cuttlefishes|order
+     Sepiolida|Bobtail squids|order
+     Spirulida|Ram's horn squid|order
+     Myopsida|Inshore squids|order
+     Oegopsida|Open-ocean squids|order
+    Scaphopoda|Tusk shells|class
+    Bivalvia|Mussels, clams, oysters and scallops|class
+     Arcida|Ark clams|order
+     Cardiida|Cockles, tellins and white mussels|order
+     Carditida|Cardita clams|order
+     Limida|File shells|order
+     Lucinida|Lucina clams|order
+     Myida|Shipworms and relatives|order
+     Mytilida|Mussels|order
+     Ostreida|Oysters, pen shells and pearl oysters|order
+     Pectinida|Scallops and thorny oysters|order
+     Venerida|Venus and trough clams|order
+    Gastropoda|Snails, limpets, sea slugs and abalones|class
+     Neogastropoda|Whelks, cones, murexes and margin shells|order
+     Littorinimorpha|Cowries, periwinkles, tritons and moon snails|order
+     Nudibranchia|Nudibranchs (sea slugs)|order
+     Cephalaspidea|Bubble shells and headshield slugs|order
+     Anaspidea|Sea hares|order
+     Sacoglossa|Sap-sucking sea slugs|order
+   Annelida|Segmented worms and peanut worms|phylum
+    Polychaeta|Bristle worms|class
+    Sipuncula|Peanut worms|clade
+   Brachiopoda|Lamp shells|phylum
+    Terebratulida|Terebratulid lamp shells|order
+    Rhynchonellida|Rhynchonellid lamp shells|order
+   Phoronida|Horseshoe worms|phylum
+   Bryozoa|Moss animals (lace corals)|phylum
+   Entoprocta|Goblet worms|phylum
+   Nemertea|Ribbon worms|phylum
+   Platyhelminthes|Flatworms and flukes|phylum
+   Acanthocephala|Thorny-headed worms|phylum
+  Deuterostomia|Starfishes, acorn worms and sea squirts|clade
+   Echinodermata|Starfishes, urchins and sea cucumbers|phylum
+    Crinoidea|Feather stars|class
+    Asteroidea|Starfishes|class
+    Ophiuroidea|Brittle stars and basket stars|class
+    Echinoidea|Sea urchins|class
+    Holothuroidea|Sea cucumbers|class
+   Hemichordata|Acorn worms and pterobranchs|phylum
+   Chordata|Sea squirts and lancelets (fishes and land vertebrates have their own pages)|phylum
+    Cephalochordata|Lancelets|subphylum
+    Tunicata|Sea squirts and salps|subphylum
+     Thaliacea|Salps|class
+     Ascidiacea|Sea squirts|class
+      Aplousobranchia|Colonial sea squirts|order
+      Phlebobranchia|Smooth-gutted sea squirts|order
+      Stolidobranchia|Red bait and other fold-gutted sea squirts|order

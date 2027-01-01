@@ -1,0 +1,896 @@
++ Phoenicopteridae|Flamingos|family|Mirandornithes
++ Gruidae|Cranes|family|Gruiformes
++ Haematopodidae|Oystercatchers|family|Charadriiformes
++ Recurvirostridae|Stilts and avocets|family|Charadriiformes
++ Chionidae|Sheathbills|family|Charadriiformes
++ Dromadidae|Crab-plover|family|Charadriiformes
++ Stercorariidae|Skuas|family|Charadriiformes
++ Laridae|Gulls, terns and skimmers|family|Charadriiformes
++ Phaethontidae|Tropicbirds|family|Elementaves
++ Sphenisciformes|Penguins|order|Aequornithes
++ Spheniscidae|Penguins|family|Sphenisciformes
++ Procellariiformes|Albatrosses, petrels and storm petrels|order|Aequornithes
++ Diomedeidae|Albatrosses|family|Procellariiformes
++ Oceanitidae|Southern storm petrels|family|Procellariiformes
++ Hydrobatidae|Northern storm petrels|family|Procellariiformes
++ Procellariidae|Petrels, prions and shearwaters|family|Procellariiformes
++ Fregatidae|Frigatebirds|family|Suliformes
++ Sulidae|Gannets and boobies|family|Suliformes
++ Pelecanidae|Pelicans|family|Pelecaniformes
++ Psittaculidae|Old World parrots and lovebirds|family|Psittaciformes
++ Tyranni|Broadbills and pittas|suborder|Passeriformes
++ Calyptomenidae|African broadbill|family|Tyranni
++ Pittidae|Pittas|family|Tyranni
++ Chaetopidae|Rockjumpers|family|Passerides
++ Hyliotidae|Hyliotas|family|Sylviida
++ Erythrocercidae|Yellow flycatchers|family|Sylviida
++ Stenostiridae|Fairy flycatchers|family|Sylviida
++ Salpornithidae|Spotted creepers|family|Muscicapida
++ Promeropidae|Sugarbirds|family|Passerida
+@ovambo-sparrowhawk|Accipiter ovampensis|LC|2025||S||
+Accipiter rufiventris|Rufous-breasted Sparrowhawk|Accipitrinae|LC|2025||S||
+@great-reed-warbler|Acrocephalus arundinaceus|LC|2025||S||
+@african-reed-warbler|Acrocephalus baeticatus|LC|2025||S||
+@lesser-swamp-warbler|Acrocephalus gracilirostris|LC|2025||S||
+Acrocephalus griseldis|Basra Reed Warbler|Acrocephalidae|NE|2025|v|S||
+Acrocephalus palustris|Marsh Warbler|Acrocephalidae|LC|2025||S||
+Acrocephalus schoenobaenus|Sedge Warbler|Acrocephalidae|LC|2025||S||
+@common-sandpiper|Actitis hypoleucos|LC|2025||S||
+@african-jacana|Actophilornis africanus|LC|2025||S||
+Aenigmatolimnas marginalis|Striped Crake|Rallidae|LC|2025||S||
+@african-goshawk|Aerospiza tachiro|LC|2025||S|Accipiter tachiro|
+Afrotis afra|Southern Black Korhaan|Otididae|VU|2025|e|S||
+Afrotis afraoides|Northern Black Korhaan|Otididae|LC|2025||S||
+Agapornis roseicollis|Rosy-faced Lovebird|Psittaculidae|LC|2025||S||
+Agricola infuscatus|Chat Flycatcher|Muscicapidae|LC|2025||S||
+@pale-flycatcher|Agricola pallidus|LC|2025||S||
+@half-collared-kingfisher|Alcedo semitorquata|VU|2025||S||
+@egyptian-goose|Alopochen aegyptiaca|LC|2025||S||
+Amadina erythrocephala|Red-headed Finch|Estrildidae|LC|2025||S||
+@cut-throat-finch|Amadina fasciata|LC|2025||S||
+@orange-breasted-waxbill|Amandava subflava|LC|2025||S||
+@thick-billed-weaver|Amblyospiza albifrons|LC|2025||S||
+@flappet-lark|Amirafra rufocinnamomea|LC|2025||S|Mirafra rufocinnamomea|
+@red-headed-weaver|Anaplectes rubriceps|LC|2025||S||
+Anarhynchus asiaticus|Caspian Plover|Charadriidae|LC|2025||S||
+Anarhynchus leschenaultii|Greater Sand Plover|Charadriidae|LC|2025||S||
+Anarhynchus marginatus|White-fronted Plover|Charadriidae|LC|2025||S||
+Anarhynchus mongolus|Lesser Sand Plover|Charadriidae|LC|2025||S||
+Anarhynchus pallidus|Chestnut-banded Plover|Charadriidae|VU|2025||S||
+@kittlitzs-plover|Anarhynchus pecuarius|NT|2025||S||
+Anas acuta|Northern Pintail|Anatidae|NE|2025|v|S||
+Anas capensis|Cape Teal|Anatidae|LC|2025||S||
+Anas eatoni|Eaton's Pintail|Anatidae|LC|2025|e|S||
+@red-billed-teal|Anas erythrorhyncha|NT|2025||S||
+@african-black-duck|Anas sparsa|LC|2025||S||
+@yellow-billed-duck|Anas undulata|NT|2025||S||
+@african-openbill|Anastomus lamelligerus|NE|2025||S||
+@sombre-greenbul|Andropadus importunus|LC|2025||S||
+@african-darter|Anhinga rufa|NT|2025||S||
+Anomalospiza imberbis|Cuckoo Finch|Viduidae|LC|2025||S||
+Anous stolidus|Brown Noddy|Laridae|NE|2025|v|S||
+Anous tenuirostris|Lesser Noddy|Laridae|NE|2025|v|S||
+Anthobaphes violacea|Orange-breasted Sunbird|Nectariniidae|LC|2025|e|S||
+@grey-penduline-tit|Anthoscopus caroli|LC|2025||S||
+Anthoscopus minutus|Cape Penduline-tit|Remizidae|LC|2025||S||
+Anthreptes reichenowi|Plain-backed Sunbird|Nectariniidae|LC|2025||S||
+Anthus brachyurus|Short-tailed Pipit|Motacillidae|VU|2025||S||
+@bushveld-pipit|Anthus caffer|LC|2025||S||
+Anthus cervinus|Red-throated Pipit|Motacillidae|NE|2025|v|S||
+@african-pipit|Anthus cinnamomeus|LC|2025||S||
+Anthus crenatus|African Rock Pipit|Motacillidae|LC|2025||S||
+Anthus hoeschi|Mountain Pipit|Motacillidae|NT|2025||S||
+@plain-backed-pipit|Anthus leucophrys|LC|2025||S||
+Anthus lineiventris|Striped Pipit|Motacillidae|LC|2025||S||
+@long-billed-pipit|Anthus nicholsoni|LC|2025||S||
+Anthus trivialis|Tree Pipit|Motacillidae|LC|2025||S||
+Anthus vaalensis|Buffy Pipit|Motacillidae|LC|2025||S||
+@yellow-breasted-apalis|Apalis flavida|LC|2025||S||
+Apalis ruddi|Rudd's Apalis|Cisticolidae|LC|2025||S||
+Apalis thoracica|Bar-throated Apalis|Cisticolidae|LC|2025||S||
+@narina-trogon|Apaloderma narina|LC|2025||S||
+Aphrodroma brevirostris|Kerguelen Petrel|Procellariidae|VU|2025||S|Lugensa brevirostris|
+Aplopelia larvata|Lemon Dove|Columbidae|LC|2025||S|Columba larvata|
+Aptenodytes patagonicus|King Penguin|Spheniscidae|NT|2025||S||
+@little-swift|Apus affinis|LC|2025||S||
+Apus apus|Common Swift|Apodidae|LC|2025||S||
+@african-black-swift|Apus barbatus|LC|2025||S||
+Apus bradfieldi|Bradfield's Swift|Apodidae|LC|2025||S||
+@white-rumped-swift|Apus caffer|LC|2025||S||
+Apus horus|Horus Swift|Apodidae|LC|2025||S||
+@steppe-eagle|Aquila nipalensis|EN|2025||S||
+@tawny-eagle|Aquila rapax|EN|2025||S||
+@african-hawk-eagle|Aquila spilogaster|LC|2025||S||
+Aquila verreauxii|Verreaux's Eagle|Aquilinae|VU|2025||S||
+@great-egret|Ardea alba|NT|2025||S||
+@yellow-billed-egret|Ardea brachyrhyncha|NT|2025||S||
+@grey-heron|Ardea cinerea|LC|2025||S||
+@goliath-heron|Ardea goliath|LC|2025||S||
+@cattle-egret|Ardea ibis|LC|2025||S|Bubulcus ibis|
+@black-headed-heron|Ardea melanocephala|LC|2025||S||
+@purple-heron|Ardea purpurea|LC|2025||S||
+Ardenna carneipes|Flesh-footed Shearwater|Procellariidae|NT|2025||S||
+Ardenna gravis|Great Shearwater|Procellariidae|LC|2025||S||
+Ardenna grisea|Sooty Shearwater|Procellariidae|NT|2025||S||
+Ardenna pacifica|Wedge-tailed Shearwater|Procellariidae|NE|2025|v|S||
+Ardeola idae|Malagasy Pond Heron|Ardeidae|NE|2025|v|S||
+@squacco-heron|Ardeola ralloides|LC|2025||S||
+Ardeola rufiventris|Rufous-bellied Heron|Ardeidae|LC|2025||S||
+@kori-bustard|Ardeotis kori|NT|2025||S||
+Arenaria interpres|Ruddy Turnstone|Scolopacidae|NT|2025||S||
+@marsh-owl|Asio capensis|NT|2025||S||
+@black-sparrowhawk|Astur melanoleucus|LC|2025||S|Accipiter melanoleucus|
+@african-cuckoo-hawk|Aviceda cuculoides|LC|2025||S||
+Balearica regulorum|Grey Crowned Crane|Gruidae|VU|2025||S||
+Batis capensis|Cape Batis|Platysteiridae|LC|2025||S||
+Batis fratrum|Woodward's Batis|Platysteiridae|LC|2025||S||
+@chinspot-batis|Batis molitor|LC|2025||S||
+Batis pririt|Pririt Batis|Platysteiridae|LC|2025||S||
+Bias musicus|Black-and-white (Vanga) Flycatcher|Vangidae|NE|2025|v|S||
+@hadeda-ibis|Bostrychia hagedash|LC|2025||S||
+@little-bittern|Botaurus minutus|LC|2025||S|Ixobrychus minutus|
+Botaurus stellaris|Eurasian Bittern|Ardeidae|NE|2025||S||
+@dwarf-bittern|Botaurus sturmii|LC|2025||S|Ixobrychus sturmii|
+Bradornis mariquensis|Marico Flycatcher|Muscicapidae|LC|2025||S||
+@little-rush-warbler|Bradypterus baboecala|LC|2025||S||
+Bradypterus barratti|Barratt's Warbler|Locustellidae|LC|2025||S||
+Bradypterus sylvaticus|Knysna Warbler|Locustellidae|NT|2025|e|S||
+Brunhilda erythronotos|Black-faced Waxbill|Estrildidae|LC|2025||S||
+@red-billed-buffalo-weaver|Bubalornis niger|LC|2025||S||
+@spotted-eagle-owl|Bubo africanus|LC|2025||S||
+Bubo capensis|Cape Eagle-Owl|Strigidae|LC|2025||S||
+@southern-ground-hornbill|Bucorvus leadbeateri|EN|2025||S||
+@yellow-billed-oxpecker|Buphagus africanus|NE|2025||S||
+@red-billed-oxpecker|Buphagus erythroryncha|LC|2025||S|Buphagus erythrorynchus|
+@spotted-thick-knee|Burhinus capensis|LC|2025||S||
+@water-thick-knee|Burhinus vermiculatus|LC|2025||S||
+Buteo auguralis|Red-necked Buzzard|Buteoninae|NE|2025|v|S||
+@steppe-buzzard|Buteo buteo|LC|2025||S||
+Buteo rufofuscus|Jackal Buzzard|Buteoninae|LC|2025||S||
+Buteo trizonatus|Forest Buzzard|Buteoninae|NT|2025|e|S||
+@green-backed-heron|Butorides striata|LC|2025||S||
+@trumpeter-hornbill|Bycanistes bucinator|LC|2025||S||
+Calamonastes fasciolatus|Barred Wren-Warbler|Cisticolidae|LC|2025||S||
+@stierlings-wren-warbler|Calamonastes stierlingi|LC|2025||S||
+@red-capped-lark|Calandrella cinerea|LC|2025||S||
+Calendulauda africanoides|Fawn-coloured Lark|Alaudidae|LC|2025||S||
+Calendulauda albescens|Karoo Lark|Alaudidae|LC|2025|e|S||
+Calendulauda burra|Red Lark|Alaudidae|VU|2025|e|S||
+Calendulauda erythrochlamys|Dune Lark|Alaudidae|LC|2025||S||
+@sabota-lark|Calendulauda sabota|LC|2025||S||
+Calherodius leuconotus|White-backed Night Heron|Ardeidae|VU|2025||S||
+Calidris alba|Sanderling|Scolopacidae|NT|2025||S||
+Calidris alpina|Dunlin|Scolopacidae|NE|2025|v|S||
+Calidris bairdii|Baird's Sandpiper|Scolopacidae|NE|2025|v|S||
+Calidris canutus|Red Knot|Scolopacidae|NT|2025||S||
+Calidris falcinellus|Broad-billed Sandpiper|Scolopacidae|NE|2025|v|S||
+Calidris ferruginea|Curlew Sandpiper|Scolopacidae|VU|2025||S||
+Calidris fuscicollis|White-rumped Sandpiper|Scolopacidae|NE|2025|v|S||
+Calidris melanotos|Pectoral Sandpiper|Scolopacidae|LC|2025||S||
+@little-stint|Calidris minuta|LC|2025||S||
+@ruff|Calidris pugnax|LC|2025||S||
+Calidris ruficollis|Red-necked Stint|Scolopacidae|NE|2025|v|S||
+Calidris subminuta|Long-toed Stint|Scolopacidae|NE|2025|v|S||
+Calidris subruficollis|Buff-breasted Sandpiper|Scolopacidae|NE|2025|v|S||
+Calidris temminckii|Temminck's Stint|Scolopacidae|NE|2025|v|S||
+Calidris tenuirostris|Great Knot|Scolopacidae|NE|2025|v|S||
+Calonectris borealis|Cory's Shearwater|Procellariidae|LC|2025||S||
+Calonectris leucomelas|Streaked Shearwater|Procellariidae|NE|2025|v|S||
+@green-backed-camaroptera|Camaroptera brachyura|LC|2025||S||
+Camaroptera brevicaudata|Grey-backed Camaroptera|Cisticolidae|LC|2025||S||
+@black-cuckooshrike|Campephaga flava|LC|2025||S||
+@golden-tailed-woodpecker|Campethera abingoni|LC|2025||S||
+@bennetts-woodpecker|Campethera bennettii|LC|2025||S||
+Campethera notata|Knysna Woodpecker|Picidae|LC|2025|e|S||
+Campicoloides bifasciatus|Buff-streaked Chat|Muscicapidae|LC|2025||S||
+@coqui-francolin|Campocolinus coqui|LC|2025||S||
+@european-nightjar|Caprimulgus europaeus|LC|2025||S||
+@square-tailed-nightjar|Caprimulgus fossii|LC|2025||S||
+Caprimulgus natalensis|Swamp Nightjar|Caprimulgidae|VU|2025||S||
+@fiery-necked-nightjar|Caprimulgus pectoralis|LC|2025||S||
+Caprimulgus rufigena|Rufous-cheeked Nightjar|Caprimulgidae|LC|2025||S||
+@freckled-nightjar|Caprimulgus tristigma|LC|2025||S||
+@pennant-winged-nightjar|Caprimulgus vexillarius|LC|2025||S||
+Catriscus brevirostris|Broad-tailed Warbler (Fan-tailed Grassbird)|Locustellidae|LC|2025||S||
+Ceblepyris caesius|Grey Cuckooshrike|Campephagidae|LC|2025||S||
+@white-breasted-cuckooshrike|Ceblepyris pectoralis|LC|2025||S||
+@lesser-striped-swallow|Cecropis abyssinica|LC|2025||S||
+Cecropis cucullata|Greater Striped Swallow|Hirundinidae|LC|2025||S||
+Cecropis daurica|Red-Rumped Swallow|Hirundinidae|NE|2025|v|S||
+@red-breasted-swallow|Cecropis semirufa|LC|2025||S||
+@mosque-swallow|Cecropis senegalensis|LC|2025||S||
+@burchells-coucal|Centropus burchellii|LC|2025||S||
+Centropus grillii|Black Coucal|Cuculidae|NE|2025||S||
+Centropus senegalensis|Senegal Coucal|Cuculidae|LC|2025||S||
+Cercococcyx montanus|Barred Long-tailed Cuckoo|Cuculidae|NE|2025|v|S||
+Cercotrichas galactotes|Rufous-tailed Scrub Robin|Muscicapidae|NE|2025|v|S||
+@white-browed-scrub-robin|Cercotrichas leucophrys|LC|2025||S||
+Cercotrichas paena|Kalahari Scrub Robin|Muscicapidae|LC|2025||S||
+Certhilauda brevirostris|Agulhas Long-billed Lark|Alaudidae|NT|2025|e|S||
+Certhilauda chuana|Short-clawed Lark|Alaudidae|NT|2025||S||
+Certhilauda curvirostris|Cape Long-billed Lark|Alaudidae|LC|2025||S||
+Certhilauda semitorquata|Eastern Long-billed Lark|Alaudidae|LC|2025||S||
+Certhilauda subcoronata|Karoo Long-billed Lark|Alaudidae|LC|2025||S||
+@pied-kingfisher|Ceryle rudis|LC|2025||S||
+Ceuthmochares australis|Green Malkoha|Cuculidae|LC|2025||S||
+Chaetops aurantius|Drakensberg Rockjumper|Chaetopidae|LC|2025||S||
+Chaetops frenatus|Cape Rockjumper|Chaetopidae|NT|2025|e|S||
+@amethyst-sunbird|Chalcomitra amethystina|LC|2025||S||
+@scarlet-chested-sunbird|Chalcomitra senegalensis|LC|2025||S||
+Charadrius hiaticula|Common Ringed Plover|Charadriidae|LC|2025||S||
+Chersomanes albofasciata|Spike-heeled Lark|Alaudidae|LC|2025||S||
+Chionis albus|Snowy (Greater) Sheathbill|Chionidae|NE|2025|v|S||
+Chionis minor|Lesser (Black-faced) Sheathbill|Chionidae|VU|2025||S||
+Chlidonias hybrida|Whiskered Tern|Laridae|LC|2025||S||
+Chlidonias leucopterus|White-winged Tern|Laridae|LC|2025||S||
+Chlidonias niger|Black Tern|Laridae|LC|2025||S||
+@yellow-bellied-greenbul|Chlorocichla flaviventris|LC|2025||S||
+Chlorophoneus nigrifrons|Black-fronted Bush-shrike|Malaconotidae|LC|2025||S||
+Chlorophoneus olivaceus|Olive Bush-Shrike|Malaconotidae|LC|2025||S||
+@orange-breasted-bush-shrike|Chlorophoneus sulfureopectus|LC|2025||S||
+@bearded-woodpecker|Chloropicus namaquus|LC|2025||S||
+Chroicocephalus cirrocephalus|Grey-headed Gull|Laridae|LC|2025||S||
+Chroicocephalus genei|Slender-billed Gull|Laridae|NE|2025|v|S||
+Chroicocephalus hartlaubii|Hartlaub's Gull|Laridae|VU|2025||S||
+Chroicocephalus ridibundus|(Common) Black-headed Gull|Laridae|NE|2025|v|S||
+@diderick-cuckoo|Chrysococcyx caprius|LC|2025||S||
+Chrysococcyx cupreus|African Emerald Cuckoo|Cuculidae|LC|2025||S||
+@klaas-cuckoo|Chrysococcyx klaas|LC|2025||S||
+Cichladusa arquata|Collared Palm Thrush|Muscicapidae|LC|2025||S||
+@abdims-stork|Ciconia abdimii|LC|2025||S||
+@white-stork|Ciconia ciconia|LC|2025||S||
+@woolly-necked-stork|Ciconia episcopus|LC|2025||S||
+@black-stork|Ciconia nigra|EN|2025||S||
+@violet-backed-starling|Cinnyricinclus leucogaster|LC|2025||S||
+Cinnyris afer|Greater Double-collared Sunbird|Nectariniidae|LC|2025||S||
+Cinnyris bifasciatus|Purple-banded Sunbird|Nectariniidae|LC|2025||S||
+Cinnyris chalybeus|Southern Double-collared Sunbird|Nectariniidae|LC|2025||S||
+Cinnyris fuscus|Dusky Sunbird|Nectariniidae|LC|2025||S||
+@marico-sunbird|Cinnyris mariquensis|LC|2025||S||
+Cinnyris neergaardi|Neergaard's Sunbird|Nectariniidae|VU|2025||S||
+@white-bellied-sunbird|Cinnyris talatala|LC|2025||S||
+Cinnyris venustus|Variable Sunbird|Nectariniidae|NE|2025|v|S||
+@brown-snake-eagle|Circaetus cinereus|LC|2025||S||
+Circaetus fasciolatus|Southern Banded Snake Eagle|Circaetinae|CR|2025||S||
+@black-chested-snake-eagle|Circaetus pectoralis|LC|2025||S||
+Circus aeruginosus|Western Marsh Harrier|Accipitrinae|LC|2025||S||
+Circus macrourus|Pallid Harrier|Accipitrinae|NE|2025||S||
+Circus maurus|Black Harrier|Accipitrinae|EN|2025||S||
+Circus pygargus|Montagu's Harrier|Accipitrinae|LC|2025||S||
+Circus ranivorus|African Marsh Harrier|Accipitrinae|VU|2025||S||
+@lazy-cisticola|Cisticola aberrans|LC|2025||S||
+Cisticola aridulus|Desert Cisticola|Cisticolidae|LC|2025||S||
+Cisticola ayresii|Wing-snapping Cisticola|Cisticolidae|LC|2025||S||
+@rattling-cisticola|Cisticola chiniana|LC|2025||S||
+Cisticola cinnamomeus|Pale-crowned Cisticola|Cisticolidae|LC|2025||S||
+@red-faced-cisticola|Cisticola erythrops|LC|2025||S||
+@neddicky|Cisticola fulvicapilla|LC|2025||S||
+Cisticola galactotes|Rufous-winged Cisticola|Cisticolidae|LC|2025||S||
+@zitting-cisticola|Cisticola juncidis|LC|2025||S||
+Cisticola lais|Wailing Cisticola|Cisticolidae|LC|2025||S||
+@croaking-cisticola|Cisticola natalensis|LC|2025||S||
+Cisticola rufilatus|Tinkling Cisticola|Cisticolidae|LC|2025||S||
+Cisticola subruficapilla|Grey-backed Cisticola|Cisticolidae|LC|2025||S||
+@cloud-cisticola|Cisticola textrix|LC|2025||S||
+Cisticola tinniens|Levaillant's Cisticola|Cisticolidae|LC|2025||S||
+@great-spotted-cuckoo|Clamator glandarius|LC|2025||S||
+@jacobin-cuckoo|Clamator jacobinus|LC|2025||S||
+@levaillants-cuckoo|Clamator levaillantii|LC|2025||S||
+@lesser-spotted-eagle|Clanga pomarina|LC|2025||S||
+Coccopygia melanotis|Swee Waxbill|Estrildidae|LC|2025||S||
+Colius colius|White-backed Mousebird|Coliidae|LC|2025||S||
+@speckled-mousebird|Colius striatus|LC|2025||S||
+Columba arquatrix|African Olive Pigeon|Columbidae|LC|2025||S||
+Columba delegorguei|Eastern Bronze-naped Pigeon|Columbidae|EN|2025||S||
+Columba guinea|Speckled Pigeon|Columbidae|LC|2025||S||
+@rock-dove|Columba livia|LC|2025||S||
+@lilac-breasted-roller|Coracias caudatus|LC|2025||S||
+@european-roller|Coracias garrulus|NT|2025||S||
+@purple-roller|Coracias naevius|LC|2025||S||
+Coracias spatulatus|Racket-tailed Roller|Coraciidae|LC|2025||S||
+Corvus albicollis|White-necked Raven|Corvidae|LC|2025||S||
+@pied-crow|Corvus albus|LC|2025||S||
+Corvus capensis|Cape Crow|Corvidae|LC|2025||S||
+@rufous-naped-lark|Corypha africana|LC|2025||S|Mirafra africana|
+Corypha apiata|Cape Clapper Lark|Alaudidae|LC|2025||S|Mirafra apiata|
+Corypha fasciolata|Eastern Clapper Lark|Alaudidae|LC|2025||S|Mirafra fasciolata|
+@malachite-kingfisher|Corythornis cristatus|LC|2025||S||
+Cossypha dichroa|Chorister Robin-chat|Muscicapidae|LC|2025||S||
+@white-browed-robin-chat|Cossypha heuglini|LC|2025||S||
+@red-capped-robin-chat|Cossypha natalensis|LC|2025||S||
+@common-quail|Coturnix coturnix|LC|2025||S||
+@harlequin-quail|Coturnix delegorguei|LC|2025||S||
+@wattled-starling|Creatophora cinerea|LC|2025||S||
+@african-crake|Crecopsis egregia|LC|2025||S||
+@corn-crake|Crex crex|NE|2025||S||
+@grey-go-away-bird|Crinifer concolor|LC|2025||S||
+Crithagra albogularis|White-throated Canary|Fringillidae|LC|2025||S||
+Crithagra atrogularis|Black-throated Canary|Fringillidae|LC|2025||S||
+Crithagra citrinipectus|Lemon-breasted Canary|Fringillidae|NT|2025||S||
+Crithagra flaviventris|Yellow Canary|Fringillidae|LC|2025||S||
+@streaky-headed-seedeater|Crithagra gularis|LC|2025||S||
+Crithagra leucoptera|Protea Canary (Seedeater)|Fringillidae|NT|2025|e|S||
+@yellow-fronted-canary|Crithagra mozambica|LC|2025||S||
+Crithagra scotops|Forest Canary|Fringillidae|LC|2025||S||
+Crithagra sulphurata|Brimstone Canary|Fringillidae|LC|2025||S||
+Crithagra symonsi|Drakensberg Siskin|Fringillidae|LC|2025||S||
+Crithagra totta|Cape Siskin|Fringillidae|LC|2025|e|S||
+Cryptillas victorini|Victorin's Warbler|Macrosphenidae|LC|2025|e|S||
+Cryptolybia olivacea|Green Barbet|Lybiidae|EN|2025||S||
+@common-cuckoo|Cuculus canorus|LC|2025||S||
+@black-cuckoo|Cuculus clamosus|LC|2025||S||
+@african-cuckoo|Cuculus gularis|LC|2025||S||
+Cuculus poliocephalus|Lesser Cuckoo|Cuculidae|NE|2025|v|S||
+Cuculus rochii|Madagascan Cuckoo|Cuculidae|NE|2025|v|S||
+@red-chested-cuckoo|Cuculus solitarius|LC|2025||S||
+Curruca communis|Common Whitethroat|Sylviidae|LC|2025||S||
+Curruca curruca|Lesser Whitethroat|Sylviidae|NE|2025|v|S||
+Curruca layardi|Layard's Tit-Babbler (Warbler)|Sylviidae|LC|2025||S||
+Curruca subcoerulea|Chestnut-vented Tit-Babbler (Warbler)|Sylviidae|LC|2025||S||
+Cursorius rufus|Burchell's Courser|Glareolidae|VU|2025||S||
+@temmincks-courser|Cursorius temminckii|LC|2025||S||
+Cyanomitra olivacea|Olive Sunbird|Nectariniidae|LC|2025||S||
+Cyanomitra veroxii|Grey Sunbird|Nectariniidae|LC|2025||S||
+@african-palm-swift|Cypsiurus parvus|LC|2025||S||
+Daption capense|Pintado (Cape) Petrel|Procellariidae|LC|2025||S||
+@common-house-martin|Delichon urbicum|LC|2025||S||
+Dendrocygna bicolor|Fulvous Whistling Duck|Anatidae|NT|2025||S||
+@white-faced-whistling-duck|Dendrocygna viduata|LC|2025||S||
+@cardinal-woodpecker|Dendropicos fuscescens|LC|2025||S||
+Dendropicos griseocephalus|Olive Woodpecker|Picidae|LC|2025||S||
+Dessonornis caffer|Cape Robin-chat|Muscicapidae|LC|2025||S||
+@white-throated-robin-chat|Dessonornis humeralis|LC|2025||S||
+@fork-tailed-drongo|Dicrurus adsimilis|LC|2025||S||
+Dicrurus ludwigii|Common Square-tailed Drongo|Dicruridae|LC|2025||S||
+Diomedea amsterdamensis|Amsterdam Albatross|Diomedeidae|NE|2025|v|S||
+Diomedea dabbenena|Tristan Albatross|Diomedeidae|CR|2025|e|S||
+Diomedea epomophora|Southern Royal Albatross|Diomedeidae|VU|2025|e|S||
+Diomedea exulans|Wandering Albatross|Diomedeidae|VU|2025||S||
+Diomedea sanfordi|Northern Royal Albatross|Diomedeidae|EN|2025|e|S||
+Dromas ardeola|Crab-Plover|Dromadidae|NE|2025|v|S||
+@black-backed-puffback|Dryoscopus cubla|LC|2025||S||
+@black-heron|Egretta ardesiaca|LC|2025||S||
+Egretta caerulea|Little Blue Heron|Ardeidae|NE|2025|v|S||
+@little-egret|Egretta garzetta|LC|2025||S||
+Egretta thula|Snowy Egret|Ardeidae|NE|2025|v|S||
+Egretta vinaceigula|Slaty Egret|Ardeidae|NE|2025|v|S||
+@black-shouldered-kite|Elanus caeruleus|NT|2025||S||
+Emarginata schlegelii|Karoo Chat|Muscicapidae|LC|2025||S||
+Emarginata sinuata|Sickle-winged Chat|Muscicapidae|LC|2025||S||
+Emarginata tractrac|Tractrac Chat|Muscicapidae|LC|2025||S||
+Emberiza capensis|Cape Bunting|Emberizidae|LC|2025||S||
+@golden-breasted-bunting|Emberiza flaviventris|LC|2025||S||
+Emberiza impetuani|Lark-like Bunting|Emberizidae|LC|2025||S||
+@cinnamon-breasted-bunting|Emberiza tahapisi|LC|2025||S||
+@saddle-billed-stork|Ephippiorhynchus senegalensis|EN|2025||S||
+Eremomela gregalis|Karoo Eremomela|Cisticolidae|LC|2025||S||
+@yellow-bellied-eremomela|Eremomela icteropygialis|LC|2025||S||
+Eremomela scotops|Green-capped Eremomela|Cisticolidae|LC|2025||S||
+@burnt-necked-eremomela|Eremomela usticollis|LC|2025||S||
+Eremopterix australis|Black-eared Sparrow-Lark|Alaudidae|LC|2025||S||
+@chestnut-backed-sparrow-lark|Eremopterix leucotis|LC|2025||S||
+Eremopterix verticalis|Grey-backed Sparrow-lark|Alaudidae|LC|2025||S||
+Erythrocercus livingstonei|Livingstone's Flycatcher|Erythrocercidae|NE|2025|v|S||
+@common-waxbill|Estrilda astrild|LC|2025||S||
+Eudyptes chrysocome|Southern Rockhopper Penguin|Spheniscidae|EN|2025||S||
+Eudyptes chrysolophus|Macaroni Penguin|Spheniscidae|VU|2025||S||
+Eudyptes moseleyi|Northern Rockhopper Penguin|Spheniscidae|NE|2025|v|S||
+Euplectes afer|Yellow-crowned Bishop|Ploceidae|LC|2025||S||
+@white-winged-widowbird|Euplectes albonotatus|LC|2025||S||
+Euplectes ardens|Red-collared Widowbird|Ploceidae|LC|2025||S||
+Euplectes axillaris|Fan-tailed Widowbird|Ploceidae|LC|2025||S||
+Euplectes capensis|Yellow Bishop|Ploceidae|LC|2025||S||
+@southern-red-bishop|Euplectes orix|LC|2025||S||
+Euplectes progne|Long-tailed Widowbird|Ploceidae|LC|2025||S||
+Eupodotis caerulescens|Blue Korhaan|Otididae|VU|2025||S||
+Eupodotis senegalensis|White-bellied Korhaan (Bustard)|Otididae|VU|2025||S||
+@southern-white-crowned-shrike|Eurocephalus anguitimens|LC|2025||S||
+Euryptila subcinnamomea|Cinnamon-breasted Warbler|Cisticolidae|LC|2025||S||
+@broad-billed-roller|Eurystomus glaucurus|LC|2025||S||
+@amur-falcon|Falco amurensis|LC|2025||S||
+@lanner-falcon|Falco biarmicus|NT|2025||S||
+Falco chicquera|Red-necked Falcon|Falconidae|LC|2025||S||
+Falco concolor|Sooty Falcon|Falconidae|LC|2025||S||
+Falco cuvierii|African Hobby|Falconidae|NE|2025|v|S||
+Falco dickinsoni|Dickinson's Kestrel|Falconidae|LC|2025||S||
+Falco eleonorae|Eleonora's Falcon|Falconidae|NE|2025|v|S||
+Falco fasciinucha|Taita Falcon|Falconidae|CR|2025||S||
+@lesser-kestrel|Falco naumanni|VU|2025||S||
+Falco peregrinus|Peregrine Falcon|Falconidae|LC|2025||S||
+Falco rupicoloides|Greater Kestrel|Falconidae|LC|2025||S||
+@rock-kestrel|Falco rupicolus|LC|2025||S||
+@eurasian-hobby|Falco subbuteo|LC|2025||S||
+Falco vespertinus|Red-footed Falcon|Falconidae|VU|2025||S||
+Ficedula albicollis|Collared Flycatcher|Muscicapidae|NE|2025|v|S||
+Ficedula hypoleuca|European Pied Flycatcher|Muscicapidae|NE|2025|v|S||
+@ashy-flycatcher|Fraseria caerulescens|LC|2025||S||
+@grey-tit-flycatcher|Fraseria plumbea|LC|2025||S|Myioparus plumbeus|
+Fregata ariel|Lesser Frigatebird|Fregatidae|NE|2025|v|S||
+Fregata minor|Great Frigatebird|Fregatidae|NE|2025|v|S||
+Fregetta grallaria|White-bellied Storm Petrel|Oceanitidae|NE|2025|v|S||
+Fregetta tropica|Black-bellied Storm Petrel|Oceanitidae|NT|2025||S||
+@red-knobbed-coot|Fulica cristata|LC|2025||S||
+Fulmarus glacialoides|Southern Fulmar|Procellariidae|LC|2025||S||
+Galerida magnirostris|Large-billed Lark|Alaudidae|LC|2025||S||
+Gallinago media|Great Snipe|Scolopacidae|NE|2025|v|S||
+@african-snipe|Gallinago nigripennis|LC|2025||S||
+Gallinula chloropus|Common Moorhen|Rallidae|LC|2025||S||
+@purple-crested-turaco|Gallirex porphyreolophus|LC|2025||S||
+Garrodia nereis|Grey-backed Storm Petrel|Oceanitidae|NT|2025||S||
+Gelochelidon nilotica|Gull-billed Tern|Laridae|NE|2025|v|S||
+Geocolaptes olivaceus|Ground Woodpecker|Picidae|NT|2025||S||
+Geokichla gurneyi|Orange Ground Thrush|Turdidae|VU|2025||S||
+Geokichla guttata|Spotted Ground Thrush|Turdidae|EN|2025||S||
+Geronticus calvus|Southern Bald Ibis|Threskiornithidae|NT|2025||S||
+Glareola nordmanni|Black-winged Pratincole|Glareolidae|LC|2025||S||
+Glareola nuchalis|Rock Pratincole|Glareolidae|NE|2025|v|S||
+Glareola ocularis|Madagascan Pratincole|Glareolidae|NE|2025|v|S||
+Glareola pratincola|Collared Pratincole|Glareolidae|NE|2025||S||
+Glaucestrilda perreini|Grey Waxbill|Estrildidae|LC|2025||S||
+@african-barred-owlet|Glaucidium capense|LC|2025||S||
+@pearl-spotted-owlet|Glaucidium perlatum|LC|2025||S||
+@violet-eared-waxbill|Granatina granatina|LC|2025||S||
+Grus carunculata|Wattled Crane|Gruidae|EN|2025||S||
+Grus paradisea|Blue Crane|Gruidae|VU|2025||S||
+@crested-guineafowl|Guttera edouardi|LC|2025||S||
+Gygis alba|White Tern|Laridae|NE|2025|v|S||
+@yellow-throated-petronia|Gymnoris superciliaris|LC|2025||S||
+Gypaetus barbatus|Bearded Vulture|Gypaetinae|CR|2025||S||
+Gypohierax angolensis|Palm-nut Vulture|Gypaetinae|LC|2025||S||
+@white-backed-vulture|Gyps africanus|CR|2025||S||
+@cape-vulture|Gyps coprotheres|VU|2025||S||
+Gyps rueppelli|Rüppell's Vulture|Aegypiinae|NE|2025|v|S||
+Haematopus moquini|African (Black) Oystercatcher|Haematopodidae|LC|2025||S||
+Haematopus ostralegus|Eurasian Oystercatcher|Haematopodidae|NE|2025|v|S||
+@brown-hooded-kingfisher|Halcyon albiventris|LC|2025||S||
+@striped-kingfisher|Halcyon chelicuti|LC|2025||S||
+@grey-headed-kingfisher|Halcyon leucocephala|LC|2025||S||
+@woodland-kingfisher|Halcyon senegalensis|LC|2025||S||
+Halcyon senegaloides|Mangrove Kingfisher|Alcedinidae|EN|2025||S||
+Halobaena caerulea|Blue Petrel|Procellariidae|VU|2025||S||
+@collared-sunbird|Hedydipna collaris|LC|2025||S||
+Hemimacronyx chloris|Yellow-breasted Pipit|Motacillidae|VU|2025||S|Anthus chloris|
+Heteromirafra ruddi|Rudd's Lark|Alaudidae|EN|2025|e|S||
+Heterotetrax vigorsii|Karoo Korhaan|Otididae|NT|2025||S||
+Hieraaetus ayresii|Ayres's Hawk Eagle|Aquilinae|NE|2025||S||
+@booted-eagle|Hieraaetus pennatus|LC|2025||S||
+@wahlbergs-eagle|Hieraaetus wahlbergi|LC|2025||S||
+Himantopus himantopus|Black-winged Stilt|Recurvirostridae|LC|2025||S||
+@icterine-warbler|Hippolais icterina|LC|2025||S||
+Hippolais languida|Upcher's Warbler|Acrocephalidae|NE|2025|v|S||
+Hippolais olivetorum|Olive-tree Warbler|Acrocephalidae|LC|2025||S||
+Hirundo albigularis|White-throated Swallow|Hirundinidae|LC|2025||S||
+Hirundo atrocaerulea|Blue Swallow|Hirundinidae|CR|2025||S||
+@pearl-breasted-swallow|Hirundo dimidiata|LC|2025||S||
+@barn-swallow|Hirundo rustica|LC|2025||S||
+@wire-tailed-swallow|Hirundo smithii|LC|2025||S||
+Hydrobates leucorhous|Leach's Storm Petrel|Hydrobatidae|CR|2025||S||
+Hydrobates matsudairae|Matsudaira's Storm Petrel|Hydrobatidae|NE|2025|v|S|Oceanodroma matsudairae|
+Hydrobates pelagicus|European Storm Petrel|Hydrobatidae|LC|2025||S||
+Hydroprogne caspia|Caspian Tern|Laridae|VU|2025||S||
+Hyliota australis|Southern Hyliota|Hyliotidae|LC|2025||S||
+Hypargos margaritatus|Pink-throated Twinspot|Estrildidae|LC|2025||S||
+Hypargos niveoguttatus|Red-throated Twinspot|Estrildidae|LC|2025||S||
+Ichthyaetus hemprichii|Sooty Gull|Laridae|NE|2025|v|S||
+@african-fish-eagle|Icthyophaga vocifer|LC|2025||S||
+Iduna natalensis|Dark-capped (African) Yellow Warbler|Acrocephalidae|LC|2025||S||
+@greater-honeyguide|Indicator indicator|LC|2025||S||
+@lesser-honeyguide|Indicator minor|LC|2025||S||
+@scaly-throated-honeyguide|Indicator variegatus|LC|2025||S||
+Irania gutturalis|White-throated Robin|Muscicapidae|NE|2025|v|S||
+@african-pygmy-kingfisher|Ispidina picta|LC|2025||S||
+Jynx ruficollis|Red-throated Wryneck|Picidae|LC|2025||S||
+@lizard-buzzard|Kaupifalco monogrammicus|LC|2025||S||
+@verreauxs-eagle-owl|Ketupa lactea|LC|2025||S|Bubo lacteus|
+@jamesons-firefinch|Lagonosticta rhodopareia|LC|2025||S||
+@african-firefinch|Lagonosticta rubricata|LC|2025||S||
+@red-billed-firefinch|Lagonosticta senegala|LC|2025||S||
+@burchells-starling|Lamprotornis australis|LC|2025||S||
+Lamprotornis bicolor|Pied Starling|Sturnidae|LC|2025||S||
+@greater-blue-eared-starling|Lamprotornis chalybaeus|LC|2025||S||
+Lamprotornis elisabeth|Miombo Blue-eared Starling|Sturnidae|NE|2025|v|S||
+Lamprotornis mevesii|Meves's Starling|Sturnidae|LC|2025||S||
+@cape-glossy-starling|Lamprotornis nitens|LC|2025||S||
+Laniarius atrococcineus|Crimson-breasted Shrike|Malaconotidae|LC|2025||S||
+@southern-boubou|Laniarius ferrugineus|LC|2025||S||
+Laniarius major|Tropical Boubou|Malaconotidae|LC|2025||S||
+@common-fiscal|Lanius collaris|LC|2025||S||
+@red-backed-shrike|Lanius collurio|LC|2025||S||
+@lesser-grey-shrike|Lanius minor|LC|2025||S||
+Larus dominicanus|Kelp Gull|Laridae|LC|2025||S||
+Larus fuscus|Lesser Black-backed Gull|Laridae|NE|2025|v|S||
+@marabou-stork|Leptoptilos crumenifer|NT|2025||S||
+Leucocarbo melanogenis|Crozet Shag|Phalacrocoracidae|EN|2025||S||
+Leucophaeus pipixcan|Franklin's Gull|Laridae|NE|2025|v|S||
+Limnodromus semipalmatus|Asiatic Dowitcher|Scolopacidae|NE|2025|v|S||
+Limosa haemastica|Hudsonian Godwit|Scolopacidae|NE|2025|v|S||
+Limosa lapponica|Bar-tailed Godwit|Scolopacidae|LC|2025||S||
+Limosa limosa|Black-tailed Godwit|Scolopacidae|NE|2025|v|S||
+@black-bellied-bustard|Lissotis melanogaster|LC|2025||S||
+Locustella fluviatilis|River Warbler|Locustellidae|LC|2025||S||
+@long-crested-eagle|Lophaetus occipitalis|LC|2025||S||
+@crowned-hornbill|Lophoceros alboterminatus|LC|2025||S||
+@african-grey-hornbill|Lophoceros nasutus|LC|2025||S||
+@red-crested-korhaan|Lophotis ruficrista|LC|2025||S||
+Luscinia luscinia|Thrush Nightingale|Muscicapidae|LC|2025||S||
+@black-collared-barbet|Lybius torquatus|LC|2025||S||
+@bat-hawk|Macheiramphus alcinus|EN|2025||S||
+Macronectes giganteus|Southern Giant Petrel|Procellariidae|NT|2025||S||
+Macronectes halli|Northern Giant Petrel|Procellariidae|NT|2025||S||
+Macronyx ameliae|Rosy-throated Longclaw|Motacillidae|EN|2025||S||
+Macronyx capensis|Cape Longclaw|Motacillidae|LC|2025||S||
+@yellow-throated-longclaw|Macronyx croceus|LC|2025||S||
+@grey-headed-bush-shrike|Malaconotus blanchoti|LC|2025||S||
+Malcorus pectoralis|Rufous-eared Warbler|Cisticolidae|LC|2025||S||
+@green-twinspot|Mandingoa nitidula|LC|2025||S||
+@giant-kingfisher|Megaceryle maxima|LC|2025||S||
+@southern-black-flycatcher|Melaenornis pammelaina|LC|2025||S||
+Melaniparus afer|Grey Tit|Paridae|LC|2025||S||
+Melaniparus cinerascens|Ashy Tit|Paridae|LC|2025||S||
+@southern-black-tit|Melaniparus niger|LC|2025||S||
+Melierax canorus|Pale Chanting Goshawk|Accipitrinae|LC|2025||S||
+@dark-chanting-goshawk|Melierax metabates|LC|2025||S||
+Merops albicollis|White-throated Bee-eater|Meropidae|NE|2025|v|S||
+@european-bee-eater|Merops apiaster|LC|2025||S||
+@white-fronted-bee-eater|Merops bullockoides|LC|2025||S||
+Merops hirundineus|Swallow-tailed Bee-eater|Meropidae|LC|2025||S||
+@southern-carmine-bee-eater|Merops nubicoides|LC|2025||S||
+@blue-cheeked-bee-eater|Merops persicus|LC|2025||S||
+@little-bee-eater|Merops pusillus|LC|2025||S||
+Merops superciliosus|Olive Bee-eater|Meropidae|NE|2025|v|S||
+@reed-cormorant|Microcarbo africanus|LC|2025||S||
+Microcarbo coronatus|Crowned Cormorant|Phalacrocoracidae|VU|2025||S||
+@gabar-goshawk|Micronisus gabar|LC|2025||S||
+Microparra capensis|Lesser Jacana|Jacanidae|NE|2025||S||
+@yellow-billed-kite|Milvus aegyptius|LC|2025||S||
+@black-kite|Milvus migrans|LC|2025||S||
+Mirafra cheniana|Melodious Lark|Alaudidae|NT|2025||S||
+@monotonous-lark|Mirafra passerina|LC|2025||S||
+Monticola brevipes|Short-toed Rock Thrush|Muscicapidae|LC|2025||S||
+Monticola explorator|Sentinel Rock Thrush|Muscicapidae|LC|2025||S||
+Monticola rupestris|Cape Rock Thrush|Muscicapidae|LC|2025||S||
+Morus capensis|Cape Gannet|Sulidae|VU|2025||S||
+Morus serrator|Australasian Gannet|Sulidae|NE|2025|v|S||
+@african-pied-wagtail|Motacilla aguimp|LC|2025||S||
+Motacilla alba|White Wagtail|Motacillidae|NE|2025|v|S||
+@cape-wagtail|Motacilla capensis|LC|2025||S||
+Motacilla cinerea|Grey Wagtail|Motacillidae|NE|2025|v|S||
+Motacilla citreola|Citrine Wagtail|Motacillidae|NE|2025|v|S||
+Motacilla clara|Mountain Wagtail|Motacillidae|LC|2025||S||
+Motacilla flava|Western Yellow Wagtail|Motacillidae|LC|2025||S||
+@african-dusky-flycatcher|Muscicapa adusta|LC|2025||S||
+@spotted-flycatcher|Muscicapa striata|LC|2025||S||
+@yellow-billed-stork|Mycteria ibis|VU|2025||S||
+Myrmecocichla arnotti|Arnot's Chat|Muscicapidae|LC|2025||S||
+Myrmecocichla formicivora|Ant-eating Chat|Muscicapidae|LC|2025||S||
+Myrmecocichla monticola|Mountain Wheatear|Muscicapidae|LC|2025||S||
+Neafrapus boehmi|Böhm's Spinetail|Apodidae|LC|2025||S||
+@hooded-vulture|Necrosyrtes monachus|CR|2025||S||
+Nectarinia famosa|Malachite Sunbird|Nectariniidae|LC|2025||S||
+Neophedina cincta|Banded Martin|Hirundinidae|LC|2025||S||
+Neophron percnopterus|Egyptian Vulture|Gypaetinae|RE|2025|v|S||
+Neotis denhami|Denham's Bustard|Otididae|VU|2025||S||
+Neotis ludwigii|Ludwig's Bustard|Otididae|EN|2025||S||
+Netta erythrophthalma|Southern Pochard|Anatidae|NT|2025||S||
+Nettapus auritus|African Pygmy Goose|Anatidae|NT|2025||S||
+@eastern-nicator|Nicator gularis|LC|2025||S||
+@brubru|Nilaus afer|LC|2025||S||
+Notopholia corusca|Black-bellied Starling|Sturnidae|LC|2025||S||
+Numenius arquata|Eurasian Curlew|Scolopacidae|NE|2025||S||
+Numenius phaeopus|Common Whimbrel|Scolopacidae|LC|2025||S||
+@helmeted-guineafowl|Numida meleagris|LC|2025||S||
+@black-crowned-night-heron|Nycticorax nycticorax|NT|2025||S||
+Oceanites oceanicus|Wilson's Storm Petrel|Oceanitidae|LC|2025||S||
+@namaqua-dove|Oena capensis|LC|2025||S||
+@familiar-chat|Oenanthe familiaris|LC|2025||S||
+Oenanthe oenanthe|Northern Wheatear|Muscicapidae|NE|2025|v|S||
+Oenanthe pileata|Capped Wheatear|Muscicapidae|LC|2025||S||
+Oenanthe pleschanka|Pied Wheatear|Muscicapidae|NE|2025|v|S||
+@red-winged-starling|Onychognathus morio|LC|2025||S||
+Onychognathus nabouroup|Pale-winged Starling|Sturnidae|LC|2025||S||
+Onychoprion anaethetus|Bridled Tern|Laridae|NE|2025|v|S||
+Onychoprion fuscatus|Sooty Tern|Laridae|LC|2025||S||
+Oriolus auratus|African Golden Oriole|Oriolidae|LC|2025||S||
+@black-headed-oriole|Oriolus larvatus|LC|2025||S||
+@eurasian-golden-oriole|Oriolus oriolus|LC|2025||S||
+@crested-francolin|Ortygornis sephaena|LC|2025||S||
+@african-quail-finch|Ortygospiza atricollis|LC|2025||S||
+@african-scops-owl|Otus senegalensis|LC|2025||S||
+Oxyura maccoa|Maccoa Duck|Anatidae|VU|2025||S||
+@thick-billed-cuckoo|Pachycoccyx audeberti|LC|2025||S||
+Pachyptila belcheri|Slender-billed Prion|Procellariidae|NE|2025|v|S||
+Pachyptila desolata|Antarctic Prion|Procellariidae|LC|2025||S||
+Pachyptila salvini|Salvin's Prion|Procellariidae|NT|2025||S||
+Pachyptila turtur|Fairy Prion|Procellariidae|NT|2025||S||
+Pachyptila vittata|Broad-billed Prion|Procellariidae|NE|2025|v|S||
+@western-osprey|Pandion haliaetus|LC|2025||S||
+Paragallinula angulata|Lesser Moorhen|Rallidae|LC|2025||S||
+@southern-grey-headed-sparrow|Passer diffusus|LC|2025||S||
+Passer melanurus|Cape Sparrow|Passeridae|LC|2025||S||
+Passer motitensis|Great Sparrow|Passeridae|LC|2025||S||
+Pastor roseus|Rosy Starling|Sturnidae|NE|2025|v|S||
+Pelagodroma marina|White-faced Storm Petrel|Oceanitidae|NE|2025|v|S||
+Pelecanoides georgicus|South Georgian Diving Petrel|Procellariidae|NT|2025||S||
+Pelecanoides urinatrix|Common Diving Petrel|Procellariidae|LC|2025||S||
+Pelecanus onocrotalus|Great White Pelican|Pelecanidae|VU|2025||S||
+Pelecanus rufescens|Pink-backed Pelican|Pelecanidae|VU|2025||S||
+Pernis apivorus|European Honey Buzzard|Perninae|LC|2025||S||
+Pernis ptilorhynchus|Crested Honey Buzzard|Perninae|NE|2025|v|S||
+Petrochelidon spilodera|South African Cliff Swallow|Hirundinidae|LC|2025||S||
+Phaethon aethereus|Red-billed Tropicbird|Phaethontidae|NE|2025|v|S||
+Phaethon lepturus|White-tailed Tropicbird|Phaethontidae|NE|2025|v|S||
+Phaethon rubricauda|Red-tailed Tropicbird|Phaethontidae|NE|2025|v|S||
+Phalacrocorax capensis|Cape Cormorant|Phalacrocoracidae|EN|2025||S||
+@white-breasted-cormorant|Phalacrocorax lucidus|LC|2025||S||
+Phalacrocorax neglectus|Bank Cormorant|Phalacrocoracidae|EN|2025||S||
+Phalaropus fulicarius|Red Phalarope|Scolopacidae|LC|2025||S||
+Phalaropus lobatus|Red-necked Phalarope|Scolopacidae|LC|2025||S||
+Phalaropus tricolor|Wilson's Phalarope|Scolopacidae|NE|2025|v|S||
+Philetairus socius|Sociable Weaver|Ploceidae|LC|2025||S||
+Phoebastria immutabilis|Laysan Albatross|Diomedeidae|NE|2025|v|S||
+Phoebetria fusca|Sooty Albatross|Diomedeidae|EN|2025||S||
+Phoebetria palpebrata|Light-mantled Albatross|Diomedeidae|VU|2025||S||
+Phoeniconaias minor|Lesser Flamingo|Phoenicopteridae|VU|2025||S||
+Phoenicopterus roseus|Greater Flamingo|Phoenicopteridae|NT|2025||S||
+@green-wood-hoopoe|Phoeniculus purpureus|LC|2025||S||
+Phoenicurus phoenicurus|Common Redstart|Muscicapidae|NE|2025|v|S||
+Phragmacia substriata|Namaqua Warbler|Cisticolidae|LC|2025||S||
+@yellow-streaked-greenbul|Phyllastrephus flavostriatus|LC|2025||S||
+@terrestrial-brownbul|Phyllastrephus terrestris|LC|2025||S||
+Phylloscopus ruficapilla|Yellow-throated Woodland Warbler|Phylloscopidae|LC|2025||S||
+@willow-warbler|Phylloscopus trochilus|LC|2025||S||
+@dusky-lark|Pinarocorys nigricans|LC|2025||S||
+Pinarornis plumosus|Boulder Chat|Turdidae|NE|2025|v|S||
+Pitta angolensis|African Pitta|Pittidae|NE|2025|v|S||
+@african-spoonbill|Platalea alba|LC|2025||S||
+Platysteira peltata|Black-throated Wattle-eye|Platysteiridae|NE|2025||S||
+@spur-winged-goose|Plectropterus gambensis|LC|2025||S||
+Plegadis falcinellus|Glossy Ibis|Threskiornithidae|LC|2025||S||
+Plocepasser mahali|White-browed Sparrow-Weaver|Ploceidae|LC|2025||S||
+Ploceus bicolor|Dark-backed Weaver|Ploceidae|LC|2025||S||
+Ploceus capensis|Cape Weaver|Ploceidae|LC|2025||S||
+@village-weaver|Ploceus cucullatus|LC|2025||S||
+@lesser-masked-weaver|Ploceus intermedius|LC|2025||S||
+@spectacled-weaver|Ploceus ocularis|LC|2025||S||
+Ploceus rubiginosus|Chestnut Weaver|Ploceidae|NE|2025|v|S||
+Ploceus subaureus|Yellow (Eastern Golden) Weaver|Ploceidae|LC|2025||S||
+@southern-masked-weaver|Ploceus velatus|LC|2025||S||
+Ploceus xanthops|African (Holub's) Golden Weaver|Ploceidae|LC|2025||S||
+Ploceus xanthopterus|Southern Brown-throated Weaver|Ploceidae|LC|2025||S||
+Pluvialis dominica|American Golden Plover|Charadriidae|NE|2025|v|S||
+Pluvialis fulva|Pacific Golden Plover|Charadriidae|NE|2025|v|S||
+Pluvialis squatarola|Grey Plover|Charadriidae|NT|2025||S||
+@african-finfoot|Podica senegalensis|VU|2025||S||
+Podiceps cristatus|Great Crested Grebe|Podicipedidae|VU|2025||S||
+Podiceps nigricollis|Black-necked Grebe|Podicipedidae|LC|2025||S||
+Pogoniulus bilineatus|Yellow-rumped Tinkerbird|Lybiidae|LC|2025||S||
+@yellow-fronted-tinkerbird|Pogoniulus chrysoconus|LC|2025||S||
+Pogoniulus pusillus|Red-fronted Tinkerbird|Lybiidae|LC|2025||S||
+Pogonocichla stellata|White-starred Robin|Muscicapidae|LC|2025||S||
+@brown-headed-parrot|Poicephalus cryptoxanthus|LC|2025||S||
+Poicephalus fuscicollis|Grey-headed (Brown-necked) Parrot|Psittacidae|LC|2025||S||
+Poicephalus meyeri|Meyer's Parrot|Psittacidae|LC|2025||S||
+Poicephalus robustus|Cape Parrot|Psittacidae|VU|2025|e|S||
+@martial-eagle|Polemaetus bellicosus|EN|2025||S||
+Polihierax semitorquatus|Pygmy Falcon|Falconidae|LC|2025||S||
+@african-harrier-hawk|Polyboroides typus|LC|2025||S||
+Porphyrio alleni|Allen's Gallinule|Rallidae|NE|2025||S||
+Porphyrio madagascariensis|African Swamphen|Rallidae|LC|2025||S||
+Porphyrio martinica|(American) Purple Gallinule|Rallidae|NE|2025|v|S||
+Porzana porzana|Spotted Crake|Rallidae|LC|2025||S||
+Prinia flavicans|Black-chested Prinia|Cisticolidae|LC|2025||S||
+Prinia hypoxantha|Drakensberg Prinia|Cisticolidae|LC|2025||S||
+Prinia maculosa|Karoo Prinia|Cisticolidae|LC|2025||S||
+@tawny-flanked-prinia|Prinia subflava|LC|2025||S||
+@white-crested-helmet-shrike|Prionops plumatus|LC|2025||S||
+@retzs-helmet-shrike|Prionops retzii|LC|2025||S||
+Prionops scopifrons|Chestnut-fronted Helmet-Shrike|Vangidae|NE|2025|v|S||
+Procellaria aequinoctialis|White-chinned Petrel|Procellariidae|VU|2025||S||
+Procellaria cinerea|Grey Petrel|Procellariidae|EN|2025||S||
+Procellaria conspicillata|Spectacled Petrel|Procellariidae|NT|2025|e|S||
+@brown-backed-honeybird|Prodotiscus regulus|LC|2025||S||
+Promerops cafer|Cape Sugarbird|Promeropidae|LC|2025|e|S||
+Promerops gurneyi|Gurney's Sugarbird|Promeropidae|LC|2025||S||
+Psalidoprocne pristoptera|Black Saw-wing|Hirundinidae|LC|2025||S||
+Pseudhirundo griseopyga|Grey-rumped Swallow|Hirundinidae|LC|2025||S||
+Pseudobulweria rostrata|Tahiti Petrel|Procellariidae|NE|2025|v|S||
+Pternistis adspersus|Red-billed Spurfowl|Phasianidae|LC|2025||S||
+Pternistis afer|Red-necked Spurfowl|Phasianidae|LC|2025||S||
+Pternistis capensis|Cape Spurfowl|Phasianidae|LC|2025||S||
+@natal-spurfowl|Pternistis natalensis|LC|2025||S||
+@swainsons-spurfowl|Pternistis swainsonii|LC|2025||S||
+@double-banded-sandgrouse|Pterocles bicinctus|LC|2025||S||
+Pterocles burchelli|Burchell's Sandgrouse|Pteroclidae|LC|2025||S||
+Pterocles gutturalis|Yellow-throated Sandgrouse|Pteroclidae|NT|2025||S||
+Pterocles namaqua|Namaqua Sandgrouse|Pteroclidae|LC|2025||S||
+Pterodroma baraui|Barau's Petrel|Procellariidae|NE|2025|v|S||
+Pterodroma incerta|Atlantic Petrel|Procellariidae|NE|2025|v|S||
+Pterodroma lessonii|White-headed Petrel|Procellariidae|NE|2025|v|S||
+Pterodroma macroptera|Great-winged Petrel|Procellariidae|NT|2025||S||
+Pterodroma mollis|Soft-plumaged Petrel|Procellariidae|NT|2025||S||
+@southern-white-faced-owl|Ptilopsis granti|LC|2025||S||
+Ptyonoprogne fuligula|Rock Martin|Hirundinidae|LC|2025||S||
+Puffinus assimilis|Little Shearwater|Procellariidae|NE|2025|v|S||
+Puffinus bailloni|Tropical Shearwater|Procellariidae|NE|2025|v|S||
+Puffinus elegans|Subantarctic Shearwater|Procellariidae|NE|2025|v|S||
+Puffinus puffinus|Manx Shearwater|Procellariidae|LC|2025||S||
+Pycnonotus capensis|Cape Bulbul|Pycnonotidae|LC|2025|e|S||
+Pycnonotus nigricans|African Red-eyed Bulbul|Pycnonotidae|LC|2025||S||
+@dark-capped-bulbul|Pycnonotus tricolor|LC|2025||S||
+Pygoscelis antarcticus|Chinstrap Penguin|Spheniscidae|NE|2025|v|S||
+Pygoscelis papua|Gentoo Penguin|Spheniscidae|NE|2025||S||
+Pytilia afra|Orange-winged Pytilia|Estrildidae|LC|2025||S||
+@green-winged-pytilia|Pytilia melba|LC|2025||S||
+Quelea erythrops|Red-headed Quelea|Ploceidae|LC|2025||S||
+@red-billed-quelea|Quelea quelea|LC|2025||S||
+Rallus caerulescens|African Rail|Rallidae|LC|2025||S||
+Recurvirostra avosetta|Pied Avocet|Recurvirostridae|LC|2025||S||
+@common-scimitarbill|Rhinopomastus cyanomelas|LC|2025||S||
+@bronze-winged-courser|Rhinoptilus chalcopterus|LC|2025||S||
+Rhinoptilus cinctus|Three-banded Courser|Glareolidae|LC|2025||S||
+@brown-throated-martin|Riparia paludicola|LC|2025||S||
+Riparia riparia|Sand Martin|Hirundinidae|LC|2025||S||
+Rissa tridactyla|Black-legged Kittiwake|Laridae|LC|2025||S||
+@greater-painted-snipe|Rostratula benghalensis|LC|2025||S||
+Rynchops flavirostris|African Skimmer|Laridae|NE|2025||S||
+Rynchops niger|Black Skimmer|Laridae|NE|2025|v|S||
+@secretarybird|Sagittarius serpentarius|VU|2025||S||
+Salpornis salvadori|African Spotted Creeper|Salpornithidae|NE|2025|v|S||
+@comb-duck|Sarkidiornis melanotos|NT|2025||S||
+Sarothrura affinis|Striped Flufftail|Sarothruridae|VU|2025||S||
+Sarothrura ayresi|White-winged Flufftail|Sarothruridae|EN|2025||S||
+Sarothrura boehmi|Streaky-breasted Flufftail|Sarothruridae|NE|2025|v|S||
+Sarothrura elegans|Buff-spotted Flufftail|Sarothruridae|LC|2025||S||
+@red-chested-flufftail|Sarothrura rufa|LC|2025||S||
+Saxicola rubetra|Whinchat|Muscicapidae|NE|2025|v|S||
+@african-stone-chat|Saxicola torquatus|LC|2025||S||
+Scleroptila afra|Grey-winged Francolin|Phasianidae|LC|2025||S||
+Scleroptila gutturalis|Orange River Francolin|Phasianidae|LC|2025||S||
+Scleroptila levaillantii|Red-winged Francolin|Phasianidae|LC|2025||S||
+@shelleys-francolin|Scleroptila shelleyi|LC|2025||S||
+@hamerkop|Scopus umbretta|NT|2025||S||
+@pels-fishing-owl|Scotopelia peli|NE|2025||S||
+Serinus alario|Black-headed Canary|Fringillidae|LC|2025||S||
+Serinus canicollis|Cape Canary|Fringillidae|LC|2025||S||
+Sigelus silens|Fiscal Flycatcher|Muscicapidae|LC|2025||S||
+Smithornis capensis|African Broadbill|Calyptomenidae|VU|2025||S||
+Smutsornis africanus|Double-banded Courser|Glareolidae|LC|2025||S|Rhinoptilus africanus|
+Spatula hottentota|Blue-billed Teal|Anatidae|LC|2025||S||
+Spatula querquedula|Garganey|Anatidae|NE|2025|v|S||
+Spatula smithii|Cape Shoveler|Anatidae|NT|2025||S||
+@bronze-mannikin|Spermestes cucullata|LC|2025||S||
+Spermestes fringilloides|Magpie Mannikin|Estrildidae|LC|2025||S||
+@red-backed-mannikin|Spermestes nigriceps|LC|2025||S||
+Spheniscus demersus|African Penguin|Spheniscidae|EN|2025||S||
+Sphenoeacus afer|Cape Grassbird|Macrosphenidae|LC|2025||S||
+@laughing-dove|Spilopelia senegalensis|LC|2025||S||
+Spizocorys conirostris|Pink-billed Lark|Alaudidae|LC|2025||S||
+Spizocorys fringillaris|Botha's Lark|Alaudidae|CR|2025|e|S||
+Spizocorys sclateri|Sclater's Lark|Alaudidae|NT|2025||S||
+Spizocorys starki|Stark's Lark|Alaudidae|LC|2025||S||
+Sporopipes squamifrons|Scaly-feathered Finch (Weaver)|Ploceidae|LC|2025||S||
+Stactolaema leucotis|White-eared Barbet|Lybiidae|LC|2025||S||
+Stenostira scita|Fairy Flycatcher|Stenostiridae|LC|2025||S||
+Stephanoaetus coronatus|Crowned Eagle|Aquilinae|VU|2025||S||
+Stercorarius antarcticus|Subantarctic (Brown) Skua|Stercorariidae|EN|2025||S||
+Stercorarius longicaudus|Long-tailed Jaeger|Stercorariidae|LC|2025||S||
+Stercorarius maccormicki|South Polar Skua|Stercorariidae|NE|2025|v|S||
+Stercorarius parasiticus|Parasitic Jaeger|Stercorariidae|LC|2025||S||
+Stercorarius pomarinus|Pomarine Jaeger|Stercorariidae|LC|2025||S||
+Sterna dougallii|Roseate Tern|Laridae|VU|2025||S||
+Sterna hirundo|Common Tern|Laridae|LC|2025||S||
+Sterna paradisaea|Arctic Tern|Laridae|LC|2025||S||
+Sterna repressa|White-cheeked Tern|Laridae|NE|2025|v|S||
+Sterna sumatrana|Black-naped Tern|Laridae|NE|2025|v|S||
+Sterna virgata|Kerguelen Tern|Laridae|EN|2025||S||
+Sterna vittata|Antarctic Tern|Laridae|LC|2025||S||
+Sternula albifrons|Little Tern|Laridae|LC|2025||S||
+Sternula balaenarum|Damara Tern|Laridae|EN|2025||S||
+@cape-turtle-dove|Streptopelia capicola|LC|2025||S||
+@african-mourning-dove|Streptopelia decipiens|LC|2025||S||
+@red-eyed-dove|Streptopelia semitorquata|LC|2025||S||
+Streptopelia turtur|European Turtle Dove|Columbidae|NE|2025|v|S||
+@african-wood-owl|Strix woodfordii|LC|2025||S||
+@common-ostrich|Struthio camelus|LC|2025||S||
+Sula dactylatra|Masked Booby|Sulidae|NE|2025|v|S||
+Sula leucogaster|Brown Booby|Sulidae|NE|2025|v|S||
+Sula sula|Red-footed Booby|Sulidae|NE|2025|v|S||
+Sylvia atricapilla|Eurasian Blackcap|Sylviidae|NE|2025|v|S||
+@garden-warbler|Sylvia borin|LC|2025||S||
+Sylvia nigricapillus|Bush Blackcap|Sylviidae|VU|2025||S||
+@long-billed-crombec|Sylvietta rufescens|LC|2025||S||
+Synoicus adansonii|Blue Quail|Phasianidae|NE|2025|v|S||
+@little-grebe|Tachybaptus ruficollis|LC|2025||S||
+@alpine-swift|Tachymarptis melba|LC|2025||S||
+@shikra|Tachyspiza badia|LC|2025||S|Accipiter badius|
+@little-sparrowhawk|Tachyspiza minulla|LC|2025||S|Accipiter minullus|
+@little-sparrow-hawk|Tachyspiza minulla|LC|2025||S|Accipiter minullus|
+Tadorna cana|South African Shelduck|Anatidae|LC|2025||S||
+Tauraco corythaix|Knysna Turaco|Musophagidae|LC|2025||S||
+Tauraco livingstonii|Livingstone's Turaco|Musophagidae|LC|2025||S||
+@brown-crowned-tchagra|Tchagra australis|LC|2025||S||
+@black-crowned-tchagra|Tchagra senegalus|LC|2025||S||
+Tchagra tchagra|Southern Tchagra|Malaconotidae|LC|2025||S||
+Telacanthura ussheri|Mottled Spinetail|Apodidae|LC|2025||S||
+@gorgeous-bush-shrike|Telophorus viridis|LC|2025||S||
+Telophorus zeylonus|Bokmakierie|Malaconotidae|LC|2025||S||
+@bateleur|Terathopius ecaudatus|EN|2025||S||
+@african-paradise-flycatcher|Terpsiphone viridis|LC|2025||S||
+Thalassarche bulleri|Buller's Albatross|Diomedeidae|NE|2025|v|S||
+Thalassarche carteri|Indian Yellow-nosed Albatross|Diomedeidae|EN|2025||S||
+Thalassarche cauta|Shy Albatross|Diomedeidae|NT|2025|e|S||
+Thalassarche chlororhynchos|Atlantic Yellow-nosed Albatross|Diomedeidae|EN|2025|e|S||
+Thalassarche chrysostoma|Grey-headed Albatross|Diomedeidae|EN|2025||S||
+Thalassarche eremita|Chatham Albatross|Diomedeidae|NE|2025|v|S||
+Thalassarche melanophris|Black-browed Albatross|Diomedeidae|LC|2025||S||
+Thalassarche salvini|Salvin's Albatross|Diomedeidae|NE|2025|v|S||
+Thalasseus bengalensis|Lesser Crested Tern|Laridae|LC|2025||S||
+Thalasseus bergii|Swift (Greater Crested) Tern|Laridae|LC|2025||S||
+Thalasseus elegans|Elegant Tern|Laridae|NE|2025|v|S||
+Thalasseus sandvicensis|Sandwich Tern|Laridae|LC|2025||S||
+Thalassoica antarctica|Antarctic Petrel|Procellariidae|NE|2025|v|S||
+Thalassornis leuconotus|White-backed Duck|Anatidae|NT|2025||S||
+@mocking-cliff-chat|Thamnolaea cinnamomeiventris|LC|2025||S||
+Thinornis dubius|Little Ringed Plover|Charadriidae|NE|2025|v|S|Charadrius dubius|
+@three-banded-plover|Thinornis tricollaris|LC|2025||S|Charadrius tricollaris|
+@african-sacred-ibis|Threskiornis aethiopicus|LC|2025||S||
+Tmetothylacus tenellus|Golden Pipit|Motacillidae|NE|2025|v|S||
+@southern-yellow-billed-hornbill|Tockus leucomelas|LC|2025||S||
+@red-billed-hornbill|Tockus rufirostris|LC|2025||S||
+@lappet-faced-vulture|Torgos tracheliotos|CR|2025||S||
+@crested-barbet|Trachyphonus vaillantii|LC|2025||S||
+@african-green-pigeon|Treron calvus|LC|2025||S||
+@acacia-pied-barbet|Tricholaema leucomelas|LC|2025||S||
+@white-headed-vulture|Trigonoceps occipitalis|CR|2025||S||
+Tringa erythropus|Spotted Redshank|Scolopacidae|NE|2025|v|S||
+Tringa flavipes|Lesser Yellowlegs|Scolopacidae|NE|2025|v|S||
+@wood-sandpiper|Tringa glareola|LC|2025||S||
+@common-greenshank|Tringa nebularia|LC|2025||S||
+@green-sandpiper|Tringa ochropus|LC|2025||S||
+@marsh-sandpiper|Tringa stagnatilis|LC|2025||S||
+Tringa totanus|Common Redshank|Scolopacidae|LC|2025||S||
+Trochocercus cyanomelas|Blue-mantled Crested Flycatcher|Monarchidae|LC|2025|e|S||
+Turdoides bicolor|Southern Pied Babbler|Leiothrichidae|LC|2025||S||
+@arrow-marked-babbler|Turdoides jardineii|LC|2025||S||
+@kurrichane-thrush|Turdus libonyana|LC|2025||S||
+@groundscraper-thrush|Turdus litsitsirupa|LC|2025||S||
+Turdus olivaceus|Olive Thrush|Turdidae|LC|2025||S||
+Turdus smithi|Karoo Thrush|Turdidae|LC|2025||S||
+Turnix hottentottus|Fynbos Buttonquail|Turnicidae|NT|2025|e|S||
+Turnix nanus|Black-rumped Buttonquail|Turnicidae|EN|2025||S||
+@kurrichane-buttonquail|Turnix sylvaticus|LC|2025||S||
+Turtur afer|Blue-spotted Wood Dove|Columbidae|LC|2025||S||
+@emerald-spotted-wood-dove|Turtur chalcospilos|LC|2025||S||
+@tambourine-dove|Turtur tympanistria|LC|2025||S||
+Tychaedon coryphoeus|Karoo Scrub Robin|Muscicapidae|LC|2025||S|Cercotrichas coryphoeus|
+@bearded-scrub-robin|Tychaedon quadrivirgata|LC|2025||S|Cercotrichas quadrivirgata|
+Tychaedon signata|Brown Scrub Robin|Muscicapidae|LC|2025||S|Cercotrichas signata|
+@western-barn-owl|Tyto alba|LC|2025||S||
+@african-grass-owl|Tyto capensis|VU|2025||S||
+@african-hoopoe|Upupa africana|LC|2025||S||
+@blue-waxbill|Uraeginthus angolensis|LC|2025||S||
+@red-faced-mousebird|Urocolius indicus|LC|2025||S||
+@magpie-shrike|Urolestes melanoleucus|LC|2025||S|Lanius melanoleucus|
+@white-crowned-lapwing|Vanellus albiceps|LC|2025||S||
+@blacksmith-lapwing|Vanellus armatus|LC|2025||S||
+@crowned-lapwing|Vanellus coronatus|LC|2025||S||
+Vanellus crassirostris|Long-toed Lapwing|Charadriidae|NE|2025|v|S||
+@senegal-lapwing|Vanellus lugubris|LC|2025||S||
+Vanellus melanopterus|Black-winged Lapwing|Charadriidae|LC|2025||S||
+@african-wattled-lapwing|Vanellus senegallus|LC|2025||S||
+Vanellus spinosus|Spur-winged Lapwing|Charadriidae|NE|2025|v|S||
+@village-indigobird|Vidua chalybeata|LC|2025||S||
+@dusky-indigobird|Vidua funerea|LC|2025||S||
+@pin-tailed-whydah|Vidua macroura|LC|2025||S||
+Vidua obtusa|Broad-tailed Paradise Whydah|Viduidae|NE|2025|v|S||
+@long-tailed-paradise-whydah|Vidua paradisaea|LC|2025||S||
+Vidua purpurascens|Purple Indigobird|Viduidae|LC|2025||S||
+@shaft-tailed-whydah|Vidua regia|LC|2025||S||
+Xema sabini|Sabine's Gull|Laridae|LC|2025||S||
+Xenus cinereus|Terek Sandpiper|Scolopacidae|LC|2025||S||
+@black-crake|Zapornia flavirostra|LC|2025||S||
+Zapornia parva|Little Crake|Rallidae|NE|2025|v|S||
+Zapornia pusilla|Baillon's Crake|Rallidae|NT|2025||S||
+Zosterops pallidus|Orange River White-eye|Zosteropidae|LC|2025||S||
+Zosterops senegalensis|Souhtern Yellow White-eye|Zosteropidae|NE|2025||S||
+@cape-white-eye|Zosterops virens|LC|2025||S||

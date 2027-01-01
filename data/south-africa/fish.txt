@@ -1,0 +1,2500 @@
++ Myxini|Hagfishes|class|Vertebrata
++ Myxiniformes|Hagfishes|order|Myxini
++ Chondrichthyes|Sharks, rays and chimaeras|class|Vertebrata
++ Holocephali|Chimaeras|subclass|Chondrichthyes
++ Chimaeriformes|Chimaeras and St Joseph shark|order|Holocephali
++ Elasmobranchii|Sharks and rays|subclass|Chondrichthyes
++ Galeomorphii|Typical sharks|superorder|Elasmobranchii
++ Heterodontiformes|Horn sharks|order|Galeomorphii
++ Orectolobiformes|Whale shark, nurse and zebra sharks|order|Galeomorphii
++ Lamniformes|Mackerel sharks|order|Galeomorphii
++ Carcharhiniformes|Ground sharks, catsharks and hammerheads|order|Galeomorphii
++ Squalomorphii|Dogfishes, cow sharks, angel sharks and sawsharks|superorder|Elasmobranchii
++ Hexanchiformes|Cow sharks and frilled shark|order|Squalomorphii
++ Echinorhiniformes|Bramble sharks|order|Squalomorphii
++ Squaliformes|Dogfishes|order|Squalomorphii
++ Squatiniformes|Angel sharks|order|Squalomorphii
++ Pristiophoriformes|Sawsharks|order|Squalomorphii
++ Batoidea|Rays, skates and guitarfishes|superorder|Elasmobranchii
++ Rajiformes|Skates|order|Batoidea
++ Torpediniformes|Electric rays|order|Batoidea
++ Rhinopristiformes|Guitarfishes, wedgefishes and sawfishes|order|Batoidea
++ Myliobatiformes|Stingrays, eagle rays and mantas|order|Batoidea
++ Sarcopterygii|Lobe-finned fishes|clade|Osteichthyes
++ Coelacanthiformes|Coelacanths|order|Sarcopterygii
++ Ceratodontiformes|Lungfishes|order|Sarcopterygii
++ Elopomorpha|Eels, tarpons and bonefishes|clade|Teleostei
++ Elopiformes|Tarpons and ladyfishes|order|Elopomorpha
++ Albuliformes|Bonefishes|order|Elopomorpha
++ Notacanthiformes|Spiny eels and halosaurs|order|Elopomorpha
++ Anguilliformes|Eels|order|Elopomorpha
++ Osteoglossomorpha|Bony-tongued fishes|clade|Teleostei
++ Osteoglossiformes|Stonebashers, churchills and bulldogs|order|Osteoglossomorpha
++ Clupeiformes|Sardines, herrings and anchovies|order|Otocephala
++ Alepocephaliformes|Slickheads|order|Otocephala
++ Gonorynchiformes|Milkfish, beaked sandfish and kneriids|order|Ostariophysi
++ Characiformes|Tigerfish and robbers|order|Ostariophysi
++ Argentiniformes|Argentines and barreleyes|order|Euteleostei
++ Galaxiiformes|Galaxias|order|Euteleostei
++ Stomiiformes|Dragonfishes, lightfishes and hatchetfishes|order|Euteleostei
++ Ateleopodiformes|Jellynose fishes|order|Euteleostei
++ Aulopiformes|Lizardfishes and relatives|order|Euteleostei
++ Myctophiformes|Lanternfishes|order|Euteleostei
++ Lampriformes|Opah, oarfish-like fishes and ribbonfishes|order|Acanthomorpha
++ Polymixiiformes|Beardfishes|order|Acanthomorpha
++ Zeiformes|Dories|order|Acanthomorpha
++ Stylephoriformes|Tube-eye|order|Acanthomorpha
++ Gadiformes|Hakes, cods and grenadiers|order|Acanthomorpha
++ Trachichthyiformes|Roughies, fangtooths and pineconefishes|order|Acanthomorpha
++ Beryciformes|Alfonsinos, whalefishes and bigscales|order|Acanthomorpha
++ Holocentriformes|Soldierfishes and squirrelfishes|order|Acanthomorpha
++ Ophidiiformes|Cusk-eels, kingklip and pearlfishes|order|Percomorpha
++ Batrachoidiformes|Toadfishes|order|Percomorpha
++ Scombriformes|Tunas, mackerels, elf and snoek relatives|order|Percomorpha
++ Syngnatharia|Seahorses, goatfishes, dragonets and flying gurnards|clade|Percomorpha
++ Syngnathiformes|Pipefishes, seahorses and trumpetfishes|order|Syngnatharia
++ Dactylopteriformes|Flying gurnards and seamoths|order|Syngnatharia
++ Callionymiformes|Dragonets|order|Syngnatharia
++ Mulliformes|Goatfishes|order|Syngnatharia
++ Gobiaria|Gobies and cardinalfishes|clade|Percomorpha
++ Kurtiformes|Cardinalfishes|order|Gobiaria
++ Gobiiformes|Gobies and sleepers|order|Gobiaria
++ Anabantiformes|Labyrinth fishes (Ctenopoma and Sandelia)|order|Percomorpha
++ Carangaria|Kingfishes, billfishes, flatfishes and barracudas|clade|Percomorpha
++ Carangiformes|Kingfishes, billfishes, dorado and remoras|order|Carangaria
++ Pleuronectiformes|Flatfishes and soles|order|Carangaria
++ Atheriniformes|Silversides|order|Ovalentaria
++ Beloniformes|Needlefishes, halfbeaks and flyingfishes|order|Ovalentaria
++ Cyprinodontiformes|Killifishes, topminnows and live-bearers|order|Ovalentaria
++ Mugiliformes|Mullets|order|Ovalentaria
++ Blenniiformes|Blennies and klipfishes|order|Ovalentaria
++ Gobiesociformes|Clingfishes|order|Ovalentaria
++ Perciformes|Rockcods, scorpionfishes, gurnards and relatives|order|Eupercaria
++ Serranoidei|Rockcods and seabasses|suborder|Perciformes
++ Scorpaenoidei|Scorpionfishes, flatheads and gurnards|suborder|Perciformes
++ Uranoscopoidei|Sandperches, sand lances and stargazers|suborder|Perciformes
++ Cottoidei|Snailfishes and fathead sculpins|suborder|Perciformes
++ Zoarcoidei|Eelpouts|suborder|Perciformes
++ Bembropoidei|Duckbill flatheads|suborder|Perciformes
++ Percoidei|Perches|suborder|Perciformes
++ Acropomatiformes|Lanternbellies, sweepers and wreckfishes|order|Eupercaria
++ Acanthuriformes|Surgeonfishes, butterflyfishes and angelfishes|order|Eupercaria
++ Lophiiformes|Anglerfishes, monkfishes and frogfishes|order|Eupercaria
++ Tetraodontiformes|Puffers, triggerfishes and sunfishes|order|Eupercaria
++ Balistidae|Triggerfishes|family|Tetraodontiformes
++ Tetrarogidae|Wasp fishes|family|Scorpaenoidei
++ Belonidae|Needlefishes|family|Beloniformes
++ Pomacentridae|Damselfishes|family|Ovalentaria
++ Tripterygiidae|Triplefin blennies|family|Blenniiformes
++ Serranidae|Rockcods and seabasses|family|Serranoidei
++ Cepolidae|Bandfishes|family|Eupercaria
++ Stephanoberycidae|Pricklefishes|family|Beryciformes
++ Scombridae|Mackerels, tunas, bonitos|family|Scombriformes
++ Sparidae|Seabreams (musselcracker, roman, dageraad and others)|family|Eupercaria
++ Plesiopidae|Roundheads|family|Ovalentaria
++ Ostraciidae|Boxfishes|family|Tetraodontiformes
++ Acanthuridae|Surgeonfishes, tangs, unicornfishes|family|Acanthuriformes
++ Gobiidae|Gobies|family|Gobiiformes
++ Acropomatidae|Lanternbellies, temperate ocean-basses|family|Acropomatiformes
++ Rhinobatidae|Guitarfishes|family|Rhinopristiformes
++ Centriscidae|Snipefishes and shrimpfishes|family|Syngnathiformes
++ Soleidae|Soles|family|Pleuronectiformes
++ Aetobatidae|Pacific eagle rays|family|Myliobatiformes
++ Myliobatidae|Eagle and manta rays|family|Myliobatiformes
++ Notosudidae|Waryfishes|family|Aulopiformes
++ Albulidae|Bonefishes|family|Albuliformes
++ Halosauridae|Halosaurs|family|Notacanthiformes
++ Carangidae|Kingfishes, queenfishes and scads|family|Carangiformes
++ Alepisauridae|Lancetfishes|family|Aulopiformes
++ Alepocephalidae|Slickheads|family|Alepocephaliformes
++ Blenniidae|Combtooth blennies|family|Blenniiformes
++ Oreosomatidae|Oreos|family|Zeiformes
++ Alopiidae|Thresher sharks|family|Lamniformes
++ Monacanthidae|Filefishes|family|Tetraodontiformes
++ Ambassidae|Asiatic glassfishes|family|Ovalentaria
++ Cirrhitidae|Hawkfishes|family|Centrarchiformes
++ Rajidae|Skates|family|Rajiformes
++ Tetraodontidae|Puffers|family|Tetraodontiformes
++ Ammodytidae|Sand lances|family|Uranoscopoidei
++ Amphiliidae|Loach catfishes|family|Siluriformes
++ Anacanthobatidae|Smooth skates|family|Rajiformes
++ Labridae|Wrasses|family|Eupercaria
++ Muraenidae|Moray eels|family|Anguilliformes
++ Anguillidae|Freshwater eels|family|Anguilliformes
++ Aracanidae|Deepwater boxfishes|family|Tetraodontiformes
++ Anoplogastridae|Fangtooths|family|Trachichthyiformes
++ Paralepididae|Barracudinas|family|Aulopiformes
++ Antennariidae|Frogfishes|family|Lophiiformes
++ Antigoniidae|Deepbody boarfishes|family|Acanthuriformes
++ Moridae|Morid cods|family|Gadiformes
++ Lutjanidae|Snappers|family|Eupercaria
++ Bythitidae|Livebearing brotulas|family|Ophidiiformes
++ Apistidae|Wasp scorpionfishes|family|Scorpaenoidei
++ Gobiesocidae|Clingfishes and singleslits|family|Gobiesociformes
++ Creediidae|Sandburrowers|family|Acropomatiformes
++ Apogonidae|Cardinalfishes|family|Kurtiformes
++ Pomacanthidae|Angelfishes|family|Acanthuriformes
++ Pentanchidae|Deepwater catsharks and shysharks|family|Carcharhiniformes
++ Ophichthidae|Snake eels|family|Anguilliformes
++ Argentinidae|Argentines or herring smelts|family|Argentiniformes
++ Sternoptychidae|Marine hatchetfishes|family|Stomiiformes
++ Sciaenidae|Kobs|family|Eupercaria
++ Ariommatidae|Ariommatids|family|Scombriformes
++ Congridae|Conger and garden eels|family|Anguilliformes
++ Bothidae|Lefteye flounders|family|Pleuronectiformes
++ Stomiidae|Barbeled dragonfishes|family|Stomiiformes
++ Ateleopodidae|Jellynose fishes|family|Ateleopodiformes
++ Atherinidae|Silversides|family|Atheriniformes
++ Atherionidae|Pricklenose silversides|family|Atheriniformes
++ Aulostomidae|Trumpetfishes|family|Syngnathiformes
++ Batrachoididae|Toadfishes|family|Batrachoidiformes
++ Austroglanididae|Austroglanids|family|Siluriformes
++ Nemichthyidae|Snipe eels|family|Anguilliformes
++ Ophidiidae|Cusk-eels|family|Ophidiiformes
++ Bathygadidae|Bathygadid rattails|family|Gadiformes
++ Bathylagidae|Deep-sea smelts|family|Argentiniformes
++ Ipnopidae|Deep-sea tripod fishes|family|Aulopiformes
++ Arhynchobatidae|Softnose skates|family|Rajiformes
++ Bathysauridae|Deepsea lizardfishes|family|Aulopiformes
++ Dasyatidae|Stingrays|family|Myliobatiformes
++ Bembropidae|Duckbill flatheads|family|Bembropoidei
++ Scopelarchidae|Pearleyes|family|Aulopiformes
++ Trichiuridae|Cutlassfishes|family|Scombriformes
++ Myctophidae|Lanternfishes|family|Myctophiformes
++ Berycidae|Alfonsinos|family|Beryciformes
++ Clinidae|Klipfishes|family|Blenniiformes
++ Bramidae|Pomfrets|family|Scombriformes
++ Latilidae|Deepwater tilefishes|family|Eupercaria
++ Bregmacerotidae|Codlets|family|Gadiformes
++ Alestidae|Tigerfish and robbers|family|Characiformes
++ Butidae|Marine gudgeons|family|Gobiiformes
++ Caesionidae|Fusiliers|family|Eupercaria
++ Callanthiidae|Splendid perches|family|Eupercaria
++ Callionymidae|Dragonets|family|Callionymiformes
++ Callorhinchidae|St Joseph shark|family|Chimaeriformes
++ Scaridae|Parrotfishes|family|Eupercaria
++ Scorpaenidae|Scorpionfishes or rockfishes|family|Scorpaenoidei
++ Carapidae|Pearlfishes|family|Ophidiiformes
++ Carcharhinidae|Requiem sharks|family|Carcharhiniformes
++ Odontaspididae|Sand tiger sharks|family|Lamniformes
++ Lamnidae|Mackerel sharks or white shark|family|Lamniformes
++ Liparidae|Snailfishes|family|Cottoidei
++ Caristiidae|Manefishes|family|Scombriformes
++ Centrolophidae|Medusafishes|family|Scombriformes
++ Centrophoridae|Gulper sharks|family|Squaliformes
++ Etmopteridae|Lantern sharks|family|Squaliformes
++ Somniosidae|Sleeper sharks|family|Squaliformes
++ Scyliorhinidae|Cat sharks|family|Carcharhiniformes
++ Ceratiidae|Warty Seadevils|family|Lophiiformes
++ Cetomimidae|Flabby whalefishes|family|Beryciformes
++ Macrouridae|Grenadiers or rattails|family|Gadiformes
++ Cetorhinidae|Basking sharks|family|Lamniformes
++ Oneirodidae|Dreamers|family|Lophiiformes
++ Chaetodontidae|Butterflyfishes|family|Acanthuriformes
++ Champsodontidae|Crocodile toothfishes|family|Acropomatiformes
++ Chanidae|Milkfish|family|Gonorynchiformes
++ Chaunacidae|Sea toads|family|Lophiiformes
++ Cheilodactylidae|Morwongs|family|Centrarchiformes
++ Exocoetidae|Flyingfishes|family|Beloniformes
++ Triglidae|Gurnards|family|Scorpaenoidei
++ Mugilidae|Mullets|family|Mugiliformes
++ Mochokidae|Squeakers or upside-down catfishes|family|Siluriformes
++ Diodontidae|Porcupinefishes (burrfishes)|family|Tetraodontiformes
++ Chimaeridae|Chimaeras|family|Chimaeriformes
++ Chirocentridae|Wolf herring|family|Clupeiformes
++ Latridae|Trumpeters|family|Centrarchiformes
++ Chlamydoselachidae|Frilled sharks|family|Hexanchiformes
++ Pseudochromidae|Dottybacks|family|Ovalentaria
++ Chlorophthalmidae|Greeneyes|family|Aulopiformes
++ Syngnathidae|Pipefishes and seahorses|family|Syngnathiformes
++ Synanceiidae|Stonefishes|family|Scorpaenoidei
++ Squalidae|Dogfish sharks|family|Squaliformes
++ Citharidae|Citharids|family|Pleuronectiformes
++ Evermannellidae|Sabertooth fishes|family|Aulopiformes
++ Platycephalidae|Flatheads|family|Scorpaenoidei
++ Aploactinidae|Velvetfishes|family|Scorpaenoidei
++ Ogcocephalidae|Batfishes|family|Lophiiformes
++ Colocongridae|Short-tail eels|family|Anguilliformes
++ Congiopodidae|Racehorses or pigfishes|family|Scorpaenoidei
++ Priacanthidae|Bigeyes or catalufas|family|Eupercaria
++ Coryphaenidae|Dorado (dolphinfish)|family|Carangiformes
++ Psychrolutidae|Fatheads|family|Cottoidei
++ Gurgesiellidae|Pygmy skates|family|Rajiformes
++ Xenocyprididae|East Asian minnows|family|Cypriniformes
++ Anabantidae|Labyrinth fishes|family|Anabantiformes
++ Nomeidae|Driftfishes|family|Scombriformes
++ Gonostomatidae|Bristlemouths|family|Stomiiformes
++ Cyematidae|Snipe eels|family|Anguilliformes
++ Cynoglossidae|Tonguefishes|family|Pleuronectiformes
++ Parazenidae|Parazen|family|Zeiformes
++ Cyttidae|Lookdown dories|family|Zeiformes
++ Dactylopteridae|Flying gurnards|family|Dactylopteriformes
++ Dalatiidae|Sleeper sharks|family|Squaliformes
++ Derichthyidae|Longneck eels|family|Anguilliformes
++ Dinematichthyidae|Viviparous brotula|family|Ophidiiformes
++ Trachipteridae|Ribbonfishes|family|Lampriformes
++ Leiognathidae|Slimys, slipmouths, or ponyfishes|family|Acanthuriformes
++ Haemulidae|Grunters and rubberlips|family|Eupercaria
++ Synaphobranchidae|Cutthroat eels|family|Anguilliformes
++ Dichistiidae|Galjoen|family|Centrarchiformes
++ Dinopercidae|Cavebasses|family|Eupercaria
++ Diretmidae|Spinyfins|family|Trachichthyiformes
++ Opisthoproctidae|Barreleyes or spookfishes|family|Argentiniformes
++ Drepaneidae|Sicklefishes|family|Acanthuriformes
++ Echeneidae|Remoras|family|Carangiformes
++ Echinorhinidae|Bramble sharks|family|Echinorhiniformes
++ Narkidae|Sleeper rays|family|Torpediniformes
++ Eleotridae|Bully sleepers|family|Gobiiformes
++ Elopidae|Tenpounders|family|Elopiformes
++ Emmelichthyidae|Rovers|family|Eupercaria
++ Engraulidae|Anchovies|family|Clupeiformes
++ Epigonidae|Deepwater cardinalfishes|family|Acropomatiformes
++ Myxinidae|Hagfishes|family|Myxiniformes
++ Proscylliidae|Finback catsharks|family|Carcharhiniformes
++ Dussumieriidae|Round herrings|family|Clupeiformes
++ Hemiramphidae|Halfbeaks|family|Beloniformes
++ Lophotidae|Crestfishes|family|Lampriformes
++ Pegasidae|Seamoths|family|Dactylopteriformes
++ Fistulariidae|Cornetfishes|family|Syngnathiformes
++ Gaidropsaridae|Rocklings|family|Gadiformes
++ Galaxiidae|Galaxiids|family|Galaxiiformes
++ Ariidae|Sea catfishes|family|Siluriformes
++ Triakidae|Houndsharks|family|Carcharhiniformes
++ Poeciliidae|Poeciliids|family|Cyprinodontiformes
++ Gempylidae|Snoek and snake mackerels|family|Scombriformes
++ Trachichthyidae|Slimeheads|family|Trachichthyiformes
++ Gerreidae|Mojarras|family|Eupercaria
++ Gigantactinidae|Whipnose anglers|family|Lophiiformes
++ Clupeidae|Herrings, shads, sardines, menhadens|family|Clupeiformes
++ Lethrinidae|Emperors or scavengers|family|Eupercaria
++ Gonorynchidae|Beaked salmons|family|Gonorynchiformes
++ Grammicolepididae|Grammicolepidids|family|Zeiformes
++ Gymnuridae|Butterfly rays|family|Myliobatiformes
++ Rhinochimaeridae|Longnose chimaeras|family|Chimaeriformes
++ Sebastidae|Rockfishes (including jacopever)|family|Scorpaenoidei
++ Hemigaleidae|Weasel sharks|family|Carcharhiniformes
++ Hexanchidae|Cow sharks|family|Hexanchiformes
++ Heterodontidae|Bullhead, horn, or Port Jackson sharks|family|Heterodontiformes
++ Hexatrygonidae|Sixgill stingrays|family|Myliobatiformes
++ Himantolophidae|Footballfishes|family|Lophiiformes
++ Pentacerotidae|Armourheads|family|Acropomatiformes
++ Platytroctidae|Tubeshoulders|family|Alepocephaliformes
++ Hoplichthyidae|Ghost flatheads|family|Scorpaenoidei
++ Malacanthidae|Tilefishes|family|Eupercaria
++ Howellidae|Oceanic basslets|family|Acropomatiformes
++ Isonidae|Isonids|family|Atheriniformes
++ Istiophoridae|Billfishes|family|Carangiformes
++ Chiasmodontidae|Snaketooth fishes|family|Scombriformes
++ Chlopsidae|False morays|family|Anguilliformes
++ Kneriidae|Shellears|family|Gonorynchiformes
++ Kuhliidae|Aholeholes|family|Centrarchiformes
++ Kyphosidae|Sea chubs|family|Centrarchiformes
++ Lampridae|Opahs|family|Lampriformes
++ Thaumatichthyidae|Wolftrap anglers|family|Lophiiformes
++ Latimeriidae|Coelacanths|family|Coelacanthiformes
++ Lestidiidae|Naked barracudinas|family|Aulopiformes
++ Linophrynidae|Leftvents|family|Lophiiformes
++ Lobotidae|Tripletails|family|Acanthuriformes
++ Lophiidae|Monkfishes|family|Lophiiformes
++ Luvaridae|Louvar|family|Acanthuriformes
++ Zoarcidae|Eelpouts|family|Zoarcoidei
++ Merlucciidae|Hakes|family|Gadiformes
++ Triacanthodidae|Spikefishes|family|Tetraodontiformes
++ Macruronidae|Blue grenadiers|family|Gadiformes
++ Mormyridae|Stonebashers, churchills and bulldogs|family|Osteoglossiformes
++ Poecilopsettidae|Bigeye flounders|family|Pleuronectiformes
++ Molidae|Molas or Ocean Sunfishes|family|Tetraodontiformes
++ Megachasmidae|Megamouth shark|family|Lamniformes
++ Megalopidae|Tarpons|family|Elopiformes
++ Melamphaidae|Bigscale fishes or ridgeheads|family|Beryciformes
++ Melanocetidae|Black Seadevils|family|Lophiiformes
++ Melanonidae|Melanonids|family|Gadiformes
++ Menidae|Moonfish|family|Carangaria
++ Mitsukurinidae|Goblin shark|family|Lamniformes
++ Mobulidae|Devilrays|family|Myliobatiformes
++ Monocentridae|Pinecone fishes|family|Trachichthyiformes
++ Monodactylidae|Moonyfishes or fingerfishes|family|Eupercaria
++ Moringuidae|Worm or spaghetti eels|family|Anguilliformes
++ Moronidae|Temperate basses|family|Eupercaria
++ Mullidae|Goatfishes|family|Mulliformes
++ Muraenesocidae|Pike congers|family|Anguilliformes
++ Muraenolepididae|Eel cods|family|Gadiformes
++ Holocentridae|Squirrelfishes, soldierfishes|family|Holocentriformes
++ Microstomatidae|Pencil smelts|family|Argentiniformes
++ Ginglymostomatidae|Nurse sharks|family|Orectolobiformes
++ Nemipteridae|Threadfin breams, Whiptail breams|family|Eupercaria
++ Achiropsettidae|Southern flounders|family|Pleuronectiformes
++ Bathyclupeidae|Deepsea herring|family|Acropomatiformes
++ Neocyematidae|Bobtail snipe eels|family|Anguilliformes
++ Neoscopelidae|Blackchins|family|Myctophiformes
++ Nettastomatidae|Duckbill eels|family|Anguilliformes
++ Notacanthidae|Deep-sea spiny eels|family|Notacanthiformes
++ Nothobranchiidae|African rivulines|family|Cyprinodontiformes
++ Opistognathidae|Jawfishes|family|Ovalentaria
++ Oplegnathidae|Knifejaws|family|Centrarchiformes
++ Oxynotidae|Rough sharks|family|Squaliformes
++ Bembridae|Deepwater flatheads|family|Scorpaenoidei
++ Paralichthodidae|Peppered flounders|family|Pleuronectiformes
++ Pinguipedidae|Sandperches|family|Uranoscopoidei
++ Pempheridae|Sweepers|family|Acropomatiformes
++ Parascorpididae|Jutjaws|family|Centrarchiformes
++ Terapontidae|Grunters or tigerperches|family|Centrarchiformes
++ Pristigasteridae|Pristigasterids|family|Clupeiformes
++ Percidae|Perches|family|Percoidei
++ Oxudercidae|Mudskippers|family|Gobiiformes
++ Peristediidae|Armoured gurnards|family|Scorpaenoidei
++ Phosichthyidae|Lightfishes|family|Stomiiformes
++ Ephippidae|Spadefishes, batfishes and scats|family|Acanthuriformes
++ Plesiobatidae|Deepwater stingrays|family|Myliobatiformes
++ Uranoscopidae|Stargazers|family|Uranoscopoidei
++ Pristiophoridae|Saw sharks|family|Pristiophoriformes
++ Plotosidae|Eel catfishes|family|Siluriformes
++ Polynemidae|Threadfins|family|Carangaria
++ Polymixiidae|Beardfishes|family|Polymixiiformes
++ Polyprionidae|Wreckfishes|family|Acropomatiformes
++ Pomatomidae|Elf (shad)|family|Scombriformes
++ Pristidae|Sawfishes|family|Rhinopristiformes
++ Protopteridae|African lungfishes|family|Ceratodontiformes
++ Psettodidae|Psettodids|family|Pleuronectiformes
++ Pseudocarchariidae|Crocodile sharks|family|Lamniformes
++ Paralichthyidae|Large-tooth flounders|family|Pleuronectiformes
++ Hemerocoetidae|Indo-Pacific duckbills|family|Acropomatiformes
++ Rachycentridae|Cobia|family|Carangiformes
++ Radiicephalidae|Tapertails|family|Lampriformes
++ Rhinidae|Wedgefishes|family|Rhinopristiformes
++ Rhincodontidae|Whale shark|family|Orectolobiformes
++ Rhinopteridae|Cownose rays|family|Myliobatiformes
++ Saccopharyngidae|Swallowers|family|Anguilliformes
++ Samaridae|Crested flounders|family|Pleuronectiformes
++ Synodontidae|Lizardfishes|family|Aulopiformes
++ Scatophagidae|Scats|family|Acanthuriformes
++ Schilbeidae|Schilbid catfishes|family|Siluriformes
++ Scomberesocidae|Sauries|family|Beloniformes
++ Scombropidae|Gnomefishes|family|Acropomatiformes
++ Serrivomeridae|Sawtooth eels|family|Anguilliformes
++ Setarchidae|Deep-sea bristly scorpionfishes|family|Scorpaenoidei
++ Siganidae|Rabbitfishes|family|Acanthuriformes
++ Sillaginidae|Smelt-whitings|family|Eupercaria
++ Solenostomidae|Ghost pipefishes|family|Syngnathiformes
++ Sphyraenidae|Barracudas|family|Carangaria
++ Sphyrnidae|Hammerhead, bonnethead, or scoophead sharks|family|Carcharhiniformes
++ Spratelloididae|Small round herrings|family|Clupeiformes
++ Squatinidae|Angel sharks|family|Squatiniformes
++ Stegostomatidae|Zebra sharks|family|Orectolobiformes
++ Stromateidae|Butterfishes|family|Scombriformes
++ Stylephoridae|Tube-eyes or thread-tails|family|Stylephoriformes
++ Synagropidae|Splitfin ocean-basses|family|Acropomatiformes
++ Tetragonuridae|Squaretails|family|Scombriformes
++ Torpedinidae|Electric rays|family|Torpediniformes
++ Tincidae|Tenches|family|Cypriniformes
++ Trichonotidae|Sanddivers|family|Gobiiformes
++ Malakichthyidae|Temperate ocean-basses|family|Acropomatiformes
++ Xiphiidae|Swordfish|family|Carangiformes
++ Zanclidae|Moorish idol|family|Acanthuriformes
++ Zeniontidae|Armoreye dories|family|Zeiformes
++ Zeidae|Dories|family|Zeiformes
+Abalistes stellaris|Starry triggerfish|Balistidae||||F||
+Abalistes stellatus||Balistidae||||F||
+Ablabys binotatus|Redskinfish|Tetrarogidae||||F||
+Ablennes hians|Flat needlefish|Belonidae||||F||
+Abudefduf natalensis|Natal sergeant|Pomacentridae||||F||
+Abudefduf notatus|Yellowtail sergeant|Pomacentridae||||F||
+Abudefduf septemfasciatus|Banded sergeant|Pomacentridae||||F||
+Abudefduf sordidus|Blackspot sergeant|Pomacentridae||||F||
+Abudefduf sparoides|False-eye sergeant|Pomacentridae||||F||
+Abudefduf vaigiensis|Indo-Pacific sergeant|Pomacentridae||||F||
+Acanthanectes hystrix||Tripterygiidae||||F||
+Acanthanectes rufus||Tripterygiidae||||F||
+Acanthistius joanae|Scalyjaw koester|Serranidae||||F||
+Acanthistius sebastoides|Koester|Serranidae||||F||
+Acanthocepola indica||Cepolidae||||F||
+Acanthochaenus luetkenii|Pricklefish|Stephanoberycidae||||F||
+Acanthocybium solandri|Wahoo|Scombridae||||F||
+Acanthopagrus berda|Picnic Seabream|Sparidae|LC|2025||S||
+Acanthopagrus catenula|Bridled Seabream|Sparidae|DD|2025||S||
+Acanthopagrus vagus|River Bream|Sparidae|VU|2025||S||
+Acanthoplesiops indicus|Scottie|Plesiopidae||||F||
+Acanthostracion quadricornis|Scrawled cowfish|Ostraciidae||||F||
+Acanthurus blochii|Ringtail surgeonfish|Acanthuridae||||F||
+Acanthurus dussumieri|Eyestripe surgeonfish|Acanthuridae||||F||
+Acanthurus leucosternon|Powderblue surgeonfish|Acanthuridae||||F||
+Acanthurus lineatus|Lined surgeonfish|Acanthuridae||||F||
+Acanthurus mata|Elongate surgeonfish|Acanthuridae||||F||
+Acanthurus nigricauda|Epaulette surgeonfish|Acanthuridae||||F||
+Acanthurus nigrofuscus|Brown surgeonfish|Acanthuridae||||F||
+Acanthurus tennentii|Doubleband surgeonfish|Acanthuridae||||F||
+Acanthurus thompsoni|Thompson's surgeonfish|Acanthuridae||||F||
+Acanthurus triostegus|Convict surgeonfish|Acanthuridae||||F||
+Acanthurus xanthopterus|Yellowfin surgeonfish|Acanthuridae||||F||
+Acentrogobius audax|Mangrove goby|Gobiidae||||F||
+Acentrogobius nebulosus|Shadow goby|Gobiidae||||F||
+Acentrogobius viridipunctatus|Spotted green goby|Gobiidae||||F||
+Acropoma japonicum|Glowbelly|Acropomatidae||||F||
+Acroteriobatus annulatus|Lesser Guitarfish|Rhinobatidae|VU|2020||S||
+Acroteriobatus blochii|Bluntnose Guitarfish|Rhinobatidae|LC|2020||S||
+Acroteriobatus leucospilus|Greyspot Guitarfish|Rhinobatidae|EN|2020||S||
+Acroteriobatus ocellatus|Speckled Guitarfish|Rhinobatidae|DD|2020||S||
+Aeoliscus punctulatus|Speckled shrimpfish|Centriscidae||||F||
+Aesopia cornuta|Unicorn sole|Soleidae||||F||
+Aethaloperca rogaa|Redmouth grouper|Serranidae||||F||
+Aetobatus ocellatus|Spotted Eagle Ray|Aetobatidae|EN|2020||S||
+Aetomylaeus bovinus|Duckbill Eagle Ray|Myliobatidae|VU|2020||S||
+Aetomylaeus vespertilio|Ornate Eagle Ray|Myliobatidae|CR|2020||S||
+Ahliesaurus berryi||Notosudidae||||F||
+Albula oligolepis|Smallscale bonefish|Albulidae||||F||
+Albula vulpes|Bonefish|Albulidae||||F||
+Aldrovandia affinis|Gilbert's halosaurid fish|Halosauridae||||F||
+Aldrovandia phalacra|Hawaiian halosaurid fish|Halosauridae||||F||
+Alectis ciliaris|African pompano|Carangidae||||F||
+Alectis indica|Indian threadfish|Carangidae||||F||
+Alepes djedaba|Shrimp scad|Carangidae||||F||
+Alepisaurus brevirostris|Short snouted lancetfish|Alepisauridae||||F||
+Alepisaurus ferox|Long snouted lancetfish|Alepisauridae||||F||
+Alepocephalus australis|Small scaled brown slickhead|Alepocephalidae||||F||
+Alloblennius parvus|Dwarf blenny|Blenniidae||||F||
+Allocyttus verrucosus|Warty dory|Oreosomatidae||||F||
+Allothunnus fallai|Slender tuna|Scombridae||||F||
+Alopias pelagicus|Pelagic Thresher|Alopiidae|EN|2020||S||
+Alopias superciliosus|Bigeye Thresher|Alopiidae|VU|2020||S||
+Alopias vulpinus|Common Thresher|Alopiidae|VU|2020||S||
+Aluterus monoceros|Unicorn leatherjacket filefish|Monacanthidae||||F||
+Aluterus scriptus|Scribbled leatherjacket filefish|Monacanthidae||||F||
+Ambassis ambassis|Commerson's glassy|Ambassidae||||F||
+Ambassis dussumieri|Malabar glassy perchlet|Ambassidae||||F||
+Ambassis gymnocephalus|Bald glassy|Ambassidae||||F||
+Ambassis natalensis|Slender glassy|Ambassidae||||F||
+Ambassis urotaenia|Banded-tail glassy perchlet|Ambassidae||||F||
+Amblycirrhitus bimacula|Twospot hawkfish|Cirrhitidae||||F||
+Amblyeleotris aurora|Pinkbar goby|Gobiidae||||F||
+Amblyeleotris wheeleri|Gorgeous prawn-goby|Gobiidae||||F||
+Amblygobius albimaculatus|Butterfly goby|Gobiidae||||F||
+Amblyraja hyperborea|Arctic Skate|Rajidae|LC|2020||S||
+Amblyraja taaf|Whiteleg Skate|Rajidae|DD|2020||S||
+Amblyrhynchotes honckenii|Evileye blaasop|Tetraodontidae||||F||
+Ammodytoides renniei|Scaly sandlance|Ammodytidae||||F||
+Amphilius natalensis|Natal mountain catfish|Amphiliidae|LC|2017||S||
+Amphilius uranoscopus|Stargazer mountain catfish|Amphiliidae|LC|2017||S||
+Amphiprion akallopisos|Skunk clownfish|Pomacentridae||||F||
+Amphiprion allardi|Twobar anemonefish|Pomacentridae||||F||
+Anacanthobatis marmorata|Spotted Legskate|Anacanthobatidae|NT|2020||S||
+Anampses caeruleopunctatus|Bluespotted wrasse|Labridae||||F||
+Anampses lineatus|Lined wrasse|Labridae||||F||
+Anampses meleagrides|Spotted wrasse|Labridae||||F||
+Anarchias seychellensis|Seychelles moray|Muraenidae||||F||
+Anchichoerops natalensis|Natal wrasse|Labridae||||F||
+Anguilla bicolor|Indonesian shortfin eel|Anguillidae||||F||
+Anguilla labiata|African mottled eel|Anguillidae||||F||
+Anguilla marmorata|Giant mottled eel|Anguillidae||||F||
+Anguilla mossambica|African longfin eel|Anguillidae||||F||
+Anoplocapros inermis|Eastern smooth boxfish|Aracanidae||||F||
+Anoplogaster cornuta|Common fangtooth|Anoplogastridae||||F||
+Anotopterus vorax|Southern ocean daggertooth|Paralepididae||||F||
+Antennablennius australis|Moustached rockskipper|Blenniidae||||F||
+Antennablennius bifilum|Horned rockskipper|Blenniidae||||F||
+Antennablennius sexfasciatus||Blenniidae||||F||
+Antennarius commerson|Commerson's frogfish|Antennariidae||||F||
+Antennarius hispidus|Shaggy angler|Antennariidae||||F||
+Antennarius pictus|Painted frogfish|Antennariidae||||F||
+Antennarius striatus|Striated frogfish|Antennariidae||||F||
+Antennatus coccineus|Scarlet frogfish|Antennariidae||||F||
+Antennatus linearis|Pygmy anglerfish|Antennariidae||||F||
+Antennatus nummifer|Spotfin frogfish|Antennariidae||||F||
+Antennatus tuberosus|Tuberculated frogfish|Antennariidae||||F||
+Antigonia capros|Deepbody boarfish|Antigoniidae||||F||
+Antigonia indica||Antigoniidae||||F||
+Antimora rostrata|Blue antimora|Moridae||||F||
+Aphareus furca|Small toothed jobfish|Lutjanidae||||F||
+Aphareus rutilans|Rusty jobfish|Lutjanidae||||F||
+Aphyonus brevidorsalis||Bythitidae||||F||
+Aphyonus gelatinosus|Gelatinous blindfish|Bythitidae||||F||
+Apistus carinatus|Ocellated waspfish|Apistidae||||F||
+Apletodon pellegrini|Chubby clingfish|Gobiesocidae||||F||
+Apodocreedia vanderhorsti|Longfin burrower|Creediidae||||F||
+Apogon coccineus|Ruby cardinalfish|Apogonidae||||F||
+Apogon semiornatus|Oblique-banded cardinalfish|Apogonidae||||F||
+Apogonichthyoides pharaonis|Pharaoh cardinalfish|Apogonidae||||F||
+Apogonichthyoides timorensis|Timor cardinalfish|Apogonidae||||F||
+Apogonichthys ocellatus|Ocellated cardinalfish|Apogonidae||||F||
+Apogonichthys perdix|Perdix cardinalfish|Apogonidae||||F||
+Apolemichthys kingi|Tiger angelfish|Pomacanthidae||||F||
+Apolemichthys trimaculatus|Threespot angelfish|Pomacanthidae||||F||
+Aporops bilinearis|Blotched podge|Serranidae||||F||
+Aprion virescens|Green jobfish|Lutjanidae||||F||
+Apristurus manis|Ghost Catshark|Pentanchidae|LC|2020||S||
+Apristurus microps|Smalleye Catshark|Pentanchidae|LC|2020||S||
+Apristurus saldanha|Saldanha Catshark|Pentanchidae|LC|2020||S||
+Apterichtus klazingai|Sharpsnout snake eel|Ophichthidae||||F||
+Archamia bleekeri|Gon's cardinalfish|Apogonidae||||F||
+Arctozenus risso|Spotted barracudina|Paralepididae||||F||
+Argentina euchus||Argentinidae||||F||
+Argyropelecus aculeatus|Lovely hatchetfish|Sternoptychidae||||F||
+Argyropelecus affinis|Pacific hatchet fish|Sternoptychidae||||F||
+Argyropelecus gigas|Hatchetfish|Sternoptychidae||||F||
+Argyropelecus hemigymnus|Half-naked hatchetfish|Sternoptychidae||||F||
+Argyropelecus olfersii||Sternoptychidae||||F||
+Argyrops filamentosus|Soldierbream|Sparidae|LC|2025||S||
+Argyrops spinifer|King Soldier Bream|Sparidae|LC|2025||S||
+Argyrosomus beccus||Sciaenidae|||e|F||
+Argyrosomus coronus|Dusky kob|Sciaenidae|DD|2025||S||
+Argyrosomus inodorus|Mild meagre|Sciaenidae|VU|2025||S||
+Argyrosomus japonicus|Japanese meagre|Sciaenidae|CR|2025||S||
+Argyrosomus thorpei|Squaretail kob|Sciaenidae|EN|2025||S||
+Argyrozona argyrozona|Carpenter Seabream|Sparidae|LC|2025|e|S||
+Ariomma indicum|Indian driftfish|Ariommatidae||||F||
+Ariosoma mauritianum|Blunt-tooth conger|Congridae||||F||
+Ariosoma scheelei|Tropical conger|Congridae||||F||
+Arnoglossus capensis|Cape scaldfish|Bothidae||||F||
+Arnoglossus dalgleishi|East coast flounder|Bothidae||||F||
+Arothron firmamentum|Starry toado|Tetraodontidae||||F||
+Arothron hispidus|White-spotted puffer|Tetraodontidae||||F||
+Arothron immaculatus|Immaculate puffer|Tetraodontidae||||F||
+Arothron inconditus|Bellystriped blaasop|Tetraodontidae|||e|F||
+Arothron mappa|Map puffer|Tetraodontidae||||F||
+Arothron meleagris|Guineafowl puffer|Tetraodontidae||||F||
+Arothron nigropunctatus|Blackspotted puffer|Tetraodontidae||||F||
+Arothron stellatus|Stellate puffer|Tetraodontidae||||F||
+Aseraggodes diringeri||Soleidae||||F||
+Aseraggodes heemstrai||Soleidae||||F||
+Aseraggodes xenicus|Dwarf sole|Soleidae||||F||
+Aspidontus dussumieri|Lance blenny|Blenniidae||||F||
+Aspidontus tractus||Blenniidae||||F||
+Asterorhombus filifer|Longlure flounder|Bothidae||||F||
+Asterropteryx semipunctata|Starry goby|Gobiidae||||F||
+Astronesthes bilobatus|Twinlobe snaggletooth|Stomiidae||||F||
+Astronesthes boulengeri|Boulenger's snaggletooth|Stomiidae||||F||
+Astronesthes indicus|Black snaggletooth|Stomiidae||||F||
+Astronesthes martensii||Stomiidae||||F||
+Astronesthes niger||Stomiidae||||F||
+Ateleopus natalensis|Jelly-head fish|Ateleopodidae||||F||
+Atherina breviceps|Cape silverside|Atherinidae||||F||
+Atherinomorus lacunosus|Wide-banded hardyhead silverside|Atherinidae||||F||
+Atherinomorus pinguis|Narrow-banded hardyhead silverside|Atherinidae||||F||
+Atherion africanum|Pricklenose silverside|Atherionidae||||F||
+Atractoscion aequidens|Geelbeck croaker|Sciaenidae||||F||
+Atrobucca marleyi|African blackmouth croaker|Sciaenidae||||F||
+Atrobucca nibe|Blackmouth croaker|Sciaenidae||||F||
+Atule mate|Yellowtail scad|Carangidae||||F||
+Aulacocephalus temminckii|Goldribbon soapfish|Serranidae||||F||
+Aulostomus chinensis|Chinese trumpetfish|Aulostomidae||||F||
+Austrobatrachus foedus|Puzzled toadfish|Batrachoididae||||F||
+Austrobatrachus iselesele|Zulu toadfish|Batrachoididae||||F||
+Austroglanis barnardi|Barnard's rock-catfish|Austroglanididae|EN|2017|e|S||
+Austroglanis gilli|Clanwilliam catfish|Austroglanididae|NT|2017|e|S||
+Austroglanis sclateri|Rock-catfish|Austroglanididae|LC|2017||S||
+Austroglossus microlepis|West coast sole|Soleidae||||F||
+Austroglossus pectoralis|Mud sole|Soleidae||||F||
+Auxis rochei|Bullet tuna|Scombridae||||F||
+Auxis thazard|Frigate tuna|Scombridae||||F||
+Avocettina acuticeps|Southern fintail snipe eel|Nemichthyidae||||F||
+Avocettina paucipora||Nemichthyidae||||F||
+Awaous aeneofuscus|Freshwater goby|Gobiidae||||F||
+Balistapus undulatus|Orange-lined triggerfish|Balistidae||||F||
+Balistoides conspicillum|Clown triggerfish|Balistidae||||F||
+Barbuligobius boehlkei|Cryptic bearded goby|Gobiidae||||F||
+Barnardichthys fulvomarginata||Soleidae|||e|F||
+Bascanichthys kirkii|Longtailed sand-eel|Ophichthidae||||F||
+Bassanago albescens|Hairy conger|Congridae||||F||
+Bassogigas gillii||Ophidiidae||||F||
+Bassozetus robustus|Robust assfish|Ophidiidae||||F||
+Bathophilus ater|Winged dragonfish|Stomiidae||||F||
+Bathophilus digitatus||Stomiidae||||F||
+Bathophilus indicus||Stomiidae||||F||
+Bathophilus irregularis||Stomiidae||||F||
+Bathophilus longipinnis||Stomiidae||||F||
+Bathophilus nigerrimus|Scaleless dragonfish|Stomiidae||||F||
+Bathycongrus wallacei|Longnose conger|Congridae||||F||
+Bathygadus cottoides|Codheaded rattail|Bathygadidae||||F||
+Bathygadus favosus||Bathygadidae||||F||
+Bathygadus melanobranchus|Vaillant's grenadier|Bathygadidae||||F||
+Bathygobius coalitus|Whitespotted frillgoby|Gobiidae||||F||
+Bathygobius cocosensis|Cocos frill-goby|Gobiidae||||F||
+Bathygobius cotticeps|Cheekscaled frill-goby|Gobiidae||||F||
+Bathygobius cyclopterus|Spotted frillgoby|Gobiidae||||F||
+Bathygobius laddi|Brownboy goby|Gobiidae||||F||
+Bathygobius meggitti|Meggitt's goby|Gobiidae||||F||
+Bathygobius niger|Black minigoby|Gobiidae||||F||
+Bathygobius smithi||Gobiidae||||F||
+Bathylagichthys longipinnis||Bathylagidae||||F||
+Bathymicrops regis||Ipnopidae||||F||
+Bathypterois filiferus||Ipnopidae||||F||
+Bathypterois guentheri|Tribute spiderfish|Ipnopidae||||F||
+Bathypterois phenax|Blackfin spiderfish|Ipnopidae||||F||
+Bathyraja smithii|Softnose Skate|Arhynchobatidae|LC|2020||S||
+Bathysauropsis gracilis|Black lizardfish|Ipnopidae||||F||
+Bathysaurus ferox|Deep-sea lizardfish|Bathysauridae||||F||
+Bathytoshia brevicaudata|Smooth Stingray|Dasyatidae|LC|2020||S||
+Bathytoshia lata|Brown Stingray|Dasyatidae|VU|2020||S||
+Bathytyphlops marionae|Marion's spiderfish|Ipnopidae||||F||
+Bathyuroconger vicinus|Large-toothed conger|Congridae||||F||
+Batrichthys albofasciatus|White-ribbed toadfish|Batrachoididae||||F||
+Batrichthys apiatus|Snakehead toadfish|Batrachoididae|||e|F||
+Belonoperca chabanaudi|Arrowhead soapfish|Serranidae||||F||
+Bembrops platyrhynchus|Natal duckbill|Bembropidae||||F||
+Benthalbella infans|Zugmayer's pearleye|Scopelarchidae||||F||
+Benthodesmus elongatus|Elongate frostfish|Trichiuridae||||F||
+Benthodesmus tenuis|Slender frostfish|Trichiuridae||||F||
+Benthodesmus tuckeri|Tucker's frostfish|Trichiuridae||||F||
+Benthosema fibulatum|Spinycheek lanternfish|Myctophidae||||F||
+Benthosema suborbitale|Smallfin lanternfish|Myctophidae||||F||
+Beryx decadactylus|Alfonsino|Berycidae||||F||
+Beryx splendens|Splendid alfonsino|Berycidae||||F||
+Bidenichthys capensis|Freetail brotula|Bythitidae|||e|F||
+Blenniella gibbifrons|Hump-headed blenny|Blenniidae||||F||
+Blenniella periophthalmus|Blue-dashed rockskipper|Blenniidae||||F||
+Blennioclinus brachycephalus|Lace klipfish|Clinidae||||F||
+Blennioclinus stella|Silverbubble klipfish|Clinidae||||F||
+Blennophis anguillaris|Snaky klipfish|Clinidae||||F||
+Blennophis striatus|Striped klipfish|Clinidae||||F||
+Bodianus anthioides|Lyretail hogfish|Labridae||||F||
+Bodianus atrolumbus|Palebar hogfish|Labridae||||F||
+Bodianus axillaris|Axilspot hogfish|Labridae||||F||
+Bodianus bilunulatus|Tarry hogfish|Labridae||||F||
+Bodianus bimaculatus|Twospot hogfish|Labridae||||F||
+Bodianus diana|Diana's hogfish|Labridae||||F||
+Bodianus leucosticticus|Lined hogfish|Labridae||||F||
+Bodianus perditio|Golden-spot hogfish|Labridae||||F||
+Bodianus trilineatus|Fourline hogfish|Labridae||||F||
+Bolinichthys indicus|Lanternfish|Myctophidae||||F||
+Bolinichthys supralateralis|Stubby lanternfish|Myctophidae||||F||
+Boopsoidea inornata|Fransmadam|Sparidae|LC|2025|e|S||
+Bothus mancus|Flowery flounder|Bothidae||||F||
+Bothus pantherinus|Leopard flounder|Bothidae||||F||
+Brachysomophis cirrocheilos|Stargazer snake eel|Ophichthidae||||F||
+Brachysomophis crocodilinus|Crocodile snake eel|Ophichthidae||||F||
+Brama brama|Atlantic pomfret|Bramidae||||F||
+Brama orcini|Bigtooth pomfret|Bramidae||||F||
+Branchiostegus doliatus|Ribbed tilefish|Latilidae||||F||
+Branchiostegus sawakinensis|Freckled tilefish|Latilidae||||F||
+Bregmaceros atlanticus|Antenna codlet|Bregmacerotidae||||F||
+Bregmaceros nectabanus|Smallscale codlet|Bregmacerotidae||||F||
+Brotula multibarbata|Goatsbeard brotula|Ophidiidae||||F||
+Brotulotaenia crassa|Violet cuskeel|Ophidiidae||||F||
+Bryaninops amplus|Large whip goby|Gobiidae||||F||
+Brycinus imberi|Spot-tail|Alestidae|LC|2017||S||
+Brycinus lateralis|Stripped robber|Alestidae|NT|2017||S||
+Butis butis|Duckbill sleeper|Butidae||||F||
+Butis melanostigma|Black-spotted gudgeon|Butidae||||F||
+Cabillus lacertops|Lizard cabillus|Gobiidae||||F||
+Caesio caerulaurea|Blue and gold fusilier|Caesionidae||||F||
+Caesio lunaris|Lunar fusilier|Caesionidae||||F||
+Caesio teres|Yellow and blueback fusilier|Caesionidae||||F||
+Caesio varilineata|Variable-lined fusilier|Caesionidae||||F||
+Caesio xanthalytos|Goldsash fusilier|Caesionidae||||F||
+Caesio xanthonota|Yellowback fusilier|Caesionidae||||F||
+Caffrogobius agulhensis|Agulhas goby|Gobiidae||||F||
+Caffrogobius caffer||Gobiidae||||F||
+Caffrogobius gilchristi|Prison goby|Gobiidae||||F||
+Caffrogobius natalensis|Baldy|Gobiidae||||F||
+Caffrogobius nudiceps|Barehead goby|Gobiidae||||F||
+Caffrogobius saldanha|Commafin goby|Gobiidae||||F||
+Callanthias legras|Goldie|Callanthiidae||||F||
+Callechelys marmorata|Marbled snake eel|Ophichthidae||||F||
+Callionymus gardineri|Longtail dragonet|Callionymidae||||F||
+Callionymus marleyi|Sand dragonet|Callionymidae||||F||
+Callogobius plumatus|Feather goby|Gobiidae||||F||
+Callogobius sclateri|Pacific goby|Gobiidae||||F||
+Callorhinchus capensis|St. Joseph|Callorhinchidae|LC|2020||S||
+Calotomus carolinus|Carolines parrotfish|Scaridae||||F||
+Calotomus spinidens|Spinytooth parrotfish|Scaridae||||F||
+Cancelloxus burrelli|Slender platanna-klipfish|Clinidae||||F||
+Cancelloxus elongatus|Whiteblotched klipfish|Clinidae||||F||
+Cancelloxus longior||Clinidae||||F||
+Cantherhines dumerilii|Whitespotted filefish|Monacanthidae||||F||
+Cantherhines fronticinctus|Spectacled filefish|Monacanthidae||||F||
+Cantherhines pardalis|Honeycomb filefish|Monacanthidae||||F||
+Canthidermis maculata|Rough triggerfish|Balistidae||||F||
+Canthigaster amboinensis|Spider-eye puffer|Tetraodontidae||||F||
+Canthigaster bennetti|Bennett's sharpnose puffer|Tetraodontidae||||F||
+Canthigaster cyanospilota|Blue-spotted toby|Tetraodontidae||||F||
+Canthigaster janthinoptera|Honeycomb toby|Tetraodontidae||||F||
+Canthigaster natalensis|Natal toby|Tetraodontidae||||F||
+Canthigaster rivulata|Brown-lined puffer|Tetraodontidae||||F||
+Canthigaster smithae|Bicolored toby|Tetraodontidae||||F||
+Canthigaster solandri|Spotted sharpnose|Tetraodontidae||||F||
+Canthigaster valentini|Valentin's sharpnose puffer|Tetraodontidae||||F||
+Caracanthus madagascariensis|Spotted croucher|Scorpaenidae||||F||
+Caracanthus unipinna|Pygmy coral croucher|Scorpaenidae||||F||
+Carangoides armatus|Longfin trevally|Carangidae||||F||
+Carangoides chrysophrys|Longnose trevally|Carangidae||||F||
+Carangoides coeruleopinnatus|Coastal trevally|Carangidae||||F||
+Carangoides dinema|Shadow trevally|Carangidae||||F||
+Carangoides equula|Whitefin trevally|Carangidae||||F||
+Carangoides ferdau|Blue trevally|Carangidae||||F||
+Carangoides fulvoguttatus|Yellowspotted trevally|Carangidae||||F||
+Carangoides gymnostethus|Bludger|Carangidae||||F||
+Carangoides hedlandensis|Bumpnose trevally|Carangidae||||F||
+Carangoides malabaricus|Malabar trevally|Carangidae||||F||
+Carangoides oblongus|Coachwhip trevally|Carangidae||||F||
+Carangoides plagiotaenia|Barcheek trevally|Carangidae||||F||
+Caranx heberi|Blacktip trevally|Carangidae||||F||
+Caranx ignobilis|Giant trevally|Carangidae||||F||
+Caranx lugubris|Black jack|Carangidae||||F||
+Caranx melampygus|Bluefin trevally|Carangidae||||F||
+Caranx papuensis|Brassy trevally|Carangidae||||F||
+Caranx sexfasciatus|Bigeye trevally|Carangidae||||F||
+Caranx tille|Tille trevally|Carangidae||||F||
+Carapus mourlani|Star pearlfish|Carapidae||||F||
+Carassius auratus|Goldfish|Cyprinidae|||i|F||
+Carcharhinus albimarginatus|Silvertip Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus altimus|Bignose Shark|Carcharhinidae|NT|2020||S||
+Carcharhinus amblyrhynchos|Grey Reef Shark|Carcharhinidae|EN|2020||S||
+Carcharhinus amboinensis|Pigeye Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus brachyurus|Copper Shark|Carcharhinidae|LC|2020||S||
+Carcharhinus brevipinna|Spinner Shark|Carcharhinidae|LC|2020||S||
+Carcharhinus falciformis|Silky Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus humani|Human's Whaler Shark|Carcharhinidae|DD|2020||S||
+Carcharhinus leucas|Bull Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus limbatus|Blacktip Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus longimanus|Oceanic Whitetip Shark|Carcharhinidae|CR|2020||S||
+Carcharhinus melanopterus|Blacktip Reef Shark|Carcharhinidae|VU|2020||S||
+Carcharhinus obscurus|Dusky Shark|Carcharhinidae|EN|2020||S||
+Carcharhinus plumbeus|Sandbar Shark|Carcharhinidae|EN|2020||S||
+Carcharhinus sorrah|Spottail Shark|Carcharhinidae|NT|2020||S||
+Carcharias taurus|Sand Tiger Shark|Odontaspididae|VU|2020||S||
+Carcharodon carcharias|White Shark|Lamnidae|VU|2020||S||
+Careproctus albescens||Liparidae||||F||
+Caristius digitus||Caristiidae||||F||
+Caristius fasciatus|Greenland manefish|Caristiidae||||F||
+Cataetyx chthamalorhynchus||Bythitidae||||F||
+Cataetyx laticeps||Bythitidae||||F||
+Centriscops humerosus|Banded yellowfish|Centriscidae||||F||
+Centroberyx spinosus|Short alfonsino|Berycidae||||F||
+Centrolophus niger|Rudderfish|Centrolophidae||||F||
+Centrophorus granulosus|Gulper Shark|Centrophoridae|EN|2020||S||
+Centrophorus moluccensis|Endeavour Dogfish|Centrophoridae|VU|2020||S||
+Centrophorus squamosus|Leafscale Gulper Shark|Centrophoridae|EN|2020||S||
+Centrophorus uyato|Little Gulper Shark|Centrophoridae|EN|2020||S||
+Centropyge acanthops|Orangeback angelfish|Pomacanthidae||||F||
+Centropyge bicolor|Bicolor angelfish|Pomacanthidae||||F||
+Centropyge bispinosa|Twospined angelfish|Pomacanthidae||||F||
+Centropyge multispinis|Dusky angelfish|Pomacanthidae||||F||
+Centroscyllium fabricii|Black Dogfish|Etmopteridae|LC|2020||S||
+Centroscymnus coelolepis|Portuguese Dogfish|Somniosidae|NT|2020||S||
+Centroscymnus owstonii|Roughskin Dogfish|Somniosidae|VU|2020||S||
+Centroselachus crepidater|Longnose Velvet Dogfish|Somniosidae|NT|2020||S||
+Cephalopholis argus|Peacock hind|Serranidae||||F||
+Cephalopholis aurantia|Golden hind|Serranidae||||F||
+Cephalopholis miniata|Coral hind|Serranidae||||F||
+Cephalopholis nigripinnis|Blackfin grouper|Serranidae||||F||
+Cephalopholis sexmaculata|Sixblotch hind|Serranidae||||F||
+Cephalopholis sonnerati|Tomato hind|Serranidae||||F||
+Cephalopholis urodeta|Darkfin hind|Serranidae||||F||
+Cephaloscyllium sufflans|Balloon Shark|Scyliorhinidae|NT|2020||S||
+Ceratias holboelli|Kroyer's deep-sea angler fish|Ceratiidae||||F||
+Ceratias tentaculatus|Southern seadevil|Ceratiidae||||F||
+Ceratias uranoscopus|Stargazing seadevil|Ceratiidae||||F||
+Ceratoscopelus townsendi|Dogtooth lampfish|Myctophidae||||F||
+Ceratoscopelus warmingii|Warming's lantern fish|Myctophidae||||F||
+Cetichthys indagator||Cetomimidae||||F||
+Cetomimus picklei||Cetomimidae||||F||
+Cetonurus globiceps|Globehead grenadier|Macrouridae||||F||
+Cetorhinus maximus|Basking Shark|Cetorhinidae|EN|2020||S||
+Cetoscarus ocellatus|Spotted parrotfish|Scaridae||||F||
+Chaenophryne draco|Smooth dreamer|Oneirodidae||||F||
+Chaetodon auriga|Threadfin butterflyfish|Chaetodontidae||||F||
+Chaetodon bennetti|Bluelashed butterflyfish|Chaetodontidae||||F||
+Chaetodon blackburnii|Brownburnie|Chaetodontidae||||F||
+Chaetodon dolosus|African butterflyfish|Chaetodontidae||||F||
+Chaetodon guttatissimus|Peppered butterflyfish|Chaetodontidae||||F||
+Chaetodon kleinii|Sunburst butterflyfish|Chaetodontidae||||F||
+Chaetodon lineolatus|Lined butterflyfish|Chaetodontidae||||F||
+Chaetodon lunula|Raccoon butterflyfish|Chaetodontidae||||F||
+Chaetodon madagaskariensis|Seychelles butterflyfish|Chaetodontidae||||F||
+Chaetodon marleyi|Doublesash butterflyfish|Chaetodontidae||||F||
+Chaetodon melannotus|Blackback butterflyfish|Chaetodontidae||||F||
+Chaetodon meyeri|Scrawled butterflyfish|Chaetodontidae||||F||
+Chaetodon trifascialis|Chevron butterflyfish|Chaetodontidae||||F||
+Chaetodon trifasciatus|Melon butterflyfish|Chaetodontidae||||F||
+Chaetodon unimaculatus|Teardrop butterflyfish|Chaetodontidae||||F||
+Chaetodon vagabundus|Vagabond butterflyfish|Chaetodontidae||||F||
+Chaetodon xanthocephalus|Yellowhead butterflyfish|Chaetodontidae||||F||
+Chaetodon zanzibarensis|Zanzibar butterflyfish|Chaetodontidae||||F||
+Chalaroderma capito|Looseskin blenny|Blenniidae|||e|F||
+Chalaroderma ocellata|Two-eyed blenny|Blenniidae|||e|F||
+Champsodon capensis|Gaper|Champsodontidae||||F||
+Chanos chanos|Milkfish|Chanidae||||F||
+Chascanopsetta lugubris|Pelican flounder|Bothidae||||F||
+Chatrabus felinus|Pleated toadfish|Batrachoididae||||F||
+Chatrabus hendersoni|Chocolate toadfish|Batrachoididae|||e|F||
+Chatrabus melanurus|Pony toadfish|Batrachoididae||||F||
+Chauliodus sloani|Sloane's viperfish|Stomiidae||||F||
+Chaunax penicillatus|Pencil coffinfish|Chaunacidae||||F||
+Chaunax pictus|Pink frogmouth|Chaunacidae||||F||
+Cheilinus chlorourus|Floral wrasse|Labridae||||F||
+Cheilinus oxycephalus|Snooty wrasse|Labridae||||F||
+Cheilinus trilobatus|Tripletail wrasse|Labridae||||F||
+Cheilio inermis|Cigar wrasse|Labridae||||F||
+Cheilodactylus fasciatus|Redfingers|Cheilodactylidae||||F||
+Cheilodactylus pixi|Barred fingerfin|Cheilodactylidae||||F||
+Cheilodipterus macrodon|Large toothed cardinalfish|Apogonidae||||F||
+Cheilopogon altipennis|Smallhead flyingfish|Exocoetidae||||F||
+Cheilopogon cyanopterus|Margined flyingfish|Exocoetidae||||F||
+Cheilopogon furcatus|Spotfin flyingfish|Exocoetidae||||F||
+Cheilopogon nigricans|Blacksail flyingfish|Exocoetidae||||F||
+Cheimerius nufar|Santer Seabream|Sparidae|LC|2025||S||
+Chelidonichthys capensis|Cape gurnard|Triglidae||||F||
+Chelidonichthys kumu|Bluefin gurnard|Triglidae||||F||
+Chelidonichthys lastoviza|Streaked gurnard|Triglidae||||F||
+Chelidonichthys queketti|Lesser gurnard|Triglidae||||F||
+Chelon dumerili|Grooved mullet|Mugilidae||||F||
+Chelon richardsonii|South African mullet|Mugilidae||||F||
+Chelon tricuspidens|Striped mullet|Mugilidae||||F||
+Chelonodon laticeps|Bluespotted blaasop|Tetraodontidae||||F||
+Chelonodon patoca|Milkspotted puffer|Tetraodontidae||||F||
+Chelonodon pleurospilus|Blaasop beauty|Tetraodontidae||||F||
+Chetia brevis|Orange-fringed largemouth|Cichlidae|EN|2017|e|S||
+Chetia flaviventris|Canary kurper|Cichlidae|LC|2017||S||
+Chiloglanis anoterus|Pennant-tailed suckermouth|Mochokidae|LC|2017|e|S||
+Chiloglanis bifurcus|Incomati suckermouth|Mochokidae|CR|2017|e|S||
+Chiloglanis emarginatus|Phongolo suckermouth|Mochokidae|VU|2017|e|S||
+Chiloglanis paratus|Sawfin suckermouth|Mochokidae|LC|2017||S||
+Chiloglanis pretoriae|Shortspine suckermouth|Mochokidae|LC|2017||S||
+Chiloglanis swierstrai|Lowveld suckermouth|Mochokidae|LC|2017||S||
+Chilomycterus antennatus|Bridled burrfish|Diodontidae||||F||
+Chilomycterus reticulatus|Spotfin burrfish|Diodontidae||||F||
+Chimaera notafricana|Cape Chimaera|Chimaeridae|LC|2020||S||
+Chirocentrus dorab|Dorab wolf-herring|Chirocentridae||||F||
+Chirocentrus nudus|Whitefin wolf-herring|Chirocentridae||||F||
+Chirodactylus brachydactylus|Two-tone fingerfin|Latridae||||F||
+Chirodactylus grandis|Bank steenbras|Latridae||||F||
+Chirodactylus jessicalenorum|Natal fingerfin|Latridae|||e|F||
+Chlamydoselachus africana|Southern African Frilled Shark|Chlamydoselachidae|LC|2020||S||
+Chlidichthys pembae||Pseudochromidae||||F||
+Chlorophthalmus punctatus|Spotted greeneye|Chlorophthalmidae||||F||
+Chlorurus atrilunula|Bluemoon parrotfish|Scaridae||||F||
+Chlorurus cyanescens|Blue humphead parrotfish|Scaridae||||F||
+Chlorurus sordidus|Daisy parrotfish|Scaridae||||F||
+Choeroichthys smithi||Syngnathidae||||F||
+Choridactylus natalensis|Threestick stingfish|Synanceiidae||||F||
+Chorisochismus dentex|Rocksucker|Gobiesocidae||||F||
+Chromis dasygenys|Blue-spotted chromis|Pomacentridae||||F||
+Chromis fieldi|Two-tone Chromis|Pomacentridae||||F||
+Chromis lepidolepis|Scaly chromis|Pomacentridae||||F||
+Chromis nigrura|Blacktail chromis|Pomacentridae||||F||
+Chromis opercularis|Doublebar chromis|Pomacentridae||||F||
+Chromis weberi|Weber's chromis|Pomacentridae||||F||
+Chromis woodsi|Wood's chromis|Pomacentridae||||F||
+Chrysiptera annulata|Footballer demoiselle|Pomacentridae||||F||
+Chrysiptera brownriggii|Surge damselfish|Pomacentridae||||F||
+Chrysiptera glauca|Grey demoiselle|Pomacentridae||||F||
+Chrysiptera unimaculata|Onespot demoiselle|Pomacentridae||||F||
+Chrysoblephus anglicus|Englishman Seabream|Sparidae|NT|2025||S||
+Chrysoblephus cristiceps|Dageraad|Sparidae|CR|2025|e|S||
+Chrysoblephus gibbiceps|Red Stumpnose Seabream|Sparidae|EN|2025|e|S||
+Chrysoblephus laticeps|Roman Seabream|Sparidae|LC|2025|e|S||
+Chrysoblephus lophus|False Red Stumpnose|Sparidae|LC|2025||S||
+Chrysoblephus puniceus|Slinger Seabream|Sparidae|LC|2025||S||
+Cirrhibarbis capensis|Barbelled klipfish|Clinidae||||F||
+Cirrhigaleus asper|Roughskin Spurdog|Squalidae|DD|2020||S||
+Cirrhilabrus africanus|African longfin fairy wrasse|Labridae||||F||
+Cirrhilabrus exquisitus|Exquisite wrasse|Labridae||||F||
+Cirrhimuraena playfairii||Ophichthidae||||F||
+Cirrhitichthys aprinus|Spotted hawkfish|Cirrhitidae||||F||
+Cirrhitichthys guichenoti|Cave hawkfish|Cirrhitidae||||F||
+Cirrhitichthys oxycephalus|Coral hawkfish|Cirrhitidae||||F||
+Cirrhitus pinnulatus|Stocky hawkfish|Cirrhitidae||||F||
+Cirripectes auritus|Blackflap blenny|Blenniidae||||F||
+Cirripectes castaneus|Chestnut eyelash-blenny|Blenniidae||||F||
+Cirripectes gilberti|Gilbert's blenny|Blenniidae||||F||
+Cirripectes heemstraorum|Yellowtail blenny|Blenniidae||||F||
+Cirripectes polyzona||Blenniidae||||F||
+Cirripectes quagga|Squiggly blenny|Blenniidae||||F||
+Citharoides macrolepis|Twospot largescale flounder|Citharidae||||F||
+@sharptooth-catfish|Clarias gariepinus|LC|2017||S||
+Clarias ngamensis|Blunt-toothed African catfish|Clariidae|LC|2017||S||
+Clarias theodorae|Snake catfish|Clariidae|LC|2017||S||
+Climacoporus navalis|Fleet klipfish|Clinidae||||F||
+Clinoporus biporosus|Ladder klipfish|Clinidae||||F||
+Clinus acuminatus|Sad klipfish|Clinidae||||F||
+Clinus agilis|Agile klipfish|Clinidae||||F||
+Clinus arborescens||Clinidae||||F||
+Clinus berrisfordi|Onrust klipfish|Clinidae||||F||
+Clinus brevicristatus|Cape klipfish|Clinidae||||F||
+Clinus cottoides|Bluntnose klipfish|Clinidae||||F||
+Clinus exasperatus||Clinidae||||F||
+Clinus helenae|Helen's klipfish|Clinidae||||F||
+Clinus heterodon|Westcoast klipfish|Clinidae||||F||
+Clinus latipennis|False Bay klipfish|Clinidae||||F||
+Clinus musaicus||Clinidae||||F||
+Clinus nematopterus|Chinese klipfish|Clinidae||||F||
+Clinus ornatus||Clinidae||||F||
+Clinus robustus|Robust klipfish|Clinidae||||F||
+Clinus rotundifrons|Kelp klipfish|Clinidae||||F||
+Clinus spatulatus|Bot River klipfish|Clinidae|||e|F||
+Clinus superciliosus||Clinidae||||F||
+Clinus taurus|Bull klipfish|Clinidae||||F||
+Clinus venustris|Speckled klipfish|Clinidae||||F||
+Clinus woodi|Oldman klipfish|Clinidae||||F||
+Coccorella atlantica|Atlantic sabretooth|Evermannellidae||||F||
+Coccotropsis gymnoderma|Smooth-skin scorpionfish|Tetrarogidae||||F||
+Cociella crocodilus|Crocodile flathead|Platycephalidae||||F||
+Cociella punctata|Spotted flathead|Platycephalidae||||F||
+Cocotropus monacanthus|Roughskin scorpionfish|Aploactinidae||||F||
+Cocotropus roseomaculatus||Aploactinidae||||F||
+Coelophrys micropus||Ogcocephalidae||||F||
+Coelorinchus acanthiger|Surgeon grenadier|Macrouridae||||F||
+Coelorinchus braueri|Shovelnose grenadier|Macrouridae||||F||
+Coelorinchus denticulatus|Filesnout grenadier|Macrouridae||||F||
+Coelorinchus fasciatus|Banded whiptail|Macrouridae||||F||
+Coelorinchus flabellispinis||Macrouridae||||F||
+Coelorinchus kaiyomaru|Campbell whiptail|Macrouridae||||F||
+Coelorinchus karrerae|Karrer's whiptail|Macrouridae||||F||
+Coelorinchus matamua|Mahia whiptail|Macrouridae||||F||
+Coelorinchus simorhynchus||Macrouridae||||F||
+Coelorinchus trunovi||Macrouridae||||F||
+Coloconger eximia||Colocongridae||||F||
+Coloconger scholesi|Indo-Pacific shorttail conger|Colocongridae||||F||
+Conger cinereus|Longfin African conger|Congridae||||F||
+Conger wilsoni|Cape conger|Congridae||||F||
+Congiopodus spinifer|Spinenose horsefish|Congiopodidae||||F||
+Congiopodus torvus|Smooth horsefish|Congiopodidae||||F||
+Cookeolus japonicus|Longfinned bullseye|Priacanthidae||||F||
+@red-breasted-tilapia|Coptodon rendalli|LC|2017||S||
+Coris aygula|Clown coris|Labridae||||F||
+Coris caudimacula|Spottail coris|Labridae||||F||
+Coris cuvieri||Labridae||||F||
+Coris formosa|Queen coris|Labridae||||F||
+Coryogalops bretti||Gobiidae||||F||
+Coryogalops william|Kaalpens goby|Gobiidae||||F||
+Coryphaena hippurus|Common dolphinfish|Coryphaenidae||||F||
+Coryphaenoides armatus|Abyssal grenadier|Macrouridae||||F||
+Coryphaenoides carapinus|Carapine grenadier|Macrouridae||||F||
+Coryphaenoides grahami|Graham's whiptail|Macrouridae||||F||
+Coryphaenoides mcmillani|McMillan's whiptail|Macrouridae||||F||
+Coryphaenoides striaturus|Striate whiptail|Macrouridae||||F||
+Coryphaenoides subserrulatus|Longrayed whiptail|Macrouridae||||F||
+Cosmocampus banneri|Roughridge pipefish|Syngnathidae||||F||
+Cottunculus spinosus||Psychrolutidae||||F||
+Cremnochorites capensis|Cape triplefin|Tripterygiidae||||F||
+Crenidens crenidens|Karenteen Seabream|Sparidae|LC|2025||S||
+Crenimugil buchanani|Bluetail mullet|Mugilidae||||F||
+Crenimugil crenilabis|Fringelip mullet|Mugilidae||||F||
+Crenimugil pedaraki|Longfin mullet|Mugilidae||||F||
+Crenimugil seheli|Bluespot mullet|Mugilidae||||F||
+Cristacirrhitus punctatus|Blackspotted hawkfish|Cirrhitidae||||F||
+Croilia mossambica|Burrowing goby|Gobiidae||||F||
+Crossorhombus valderostratus|Broadbrow flounder|Bothidae||||F||
+Cruriraja durbanensis|Smoothnose Pygmy Skate|Gurgesiellidae|DD|2020|e|S||
+Cruriraja hulleyi|Roughnose Legskate|Gurgesiellidae|LC|2020||S||
+Cruriraja parcomaculata|Triangular Legskate|Gurgesiellidae|LC|2020||S||
+Cryptocentrus cryptocentrus|Ninebar prawn-goby|Gobiidae||||F||
+Cryptopsaras couesii|Triplewart seadevil|Ceratiidae||||F||
+Ctenochaetus binotatus|Twospot surgeonfish|Acanthuridae||||F||
+Ctenochaetus striatus|Striated surgeonfish|Acanthuridae||||F||
+Ctenochaetus truncatus|Indian gold-ring bristle-tooth|Acanthuridae||||F||
+Ctenopharyngodon idella|Grass carp|Xenocyprididae|||i|F||
+Ctenopoma multispine|Manyspined ctenopoma|Anabantidae|VU|2017||S||
+Ctenoscopelus phengodes|Bright lanternfish|Myctophidae||||F||
+Cubiceps baxteri|Black fathead|Nomeidae||||F||
+Cubiceps capensis|Cape fathead|Nomeidae||||F||
+Cubiceps whiteleggii|Shadow driftfish|Nomeidae||||F||
+Cyclichthys orbicularis|Birdbeak burrfish|Diodontidae||||F||
+Cyclichthys spilostylus|Spotbase burrfish|Diodontidae||||F||
+Cyclothone acclinidens|Benttooth bristlemouth|Gonostomatidae||||F||
+Cyclothone alba|Bristlemouth|Gonostomatidae||||F||
+Cyclothone microdon|Veiled anglemouth|Gonostomatidae||||F||
+Cyclothone pseudopallida|Slender bristlemouth|Gonostomatidae||||F||
+Cyema atrum|Bobtail eel|Cyematidae||||F||
+Cymatoceps nasutus|Black Musselcracker|Sparidae|VU|2025||S||
+Cymolutes praetextatus|Knife razorfish|Labridae||||F||
+Cynoglossus acaudatus|Natal tongue-fish|Cynoglossidae||||F||
+Cynoglossus attenuatus|Fourline tonguesole|Cynoglossidae||||F||
+Cynoglossus capensis|Sand tonguefish|Cynoglossidae||||F||
+Cynoglossus durbanensis|Durban tonguesole|Cynoglossidae||||F||
+Cynoglossus gilchristi|Ripplefin tonguesole|Cynoglossidae||||F||
+Cynoglossus lida|Roughscale tonguesole|Cynoglossidae||||F||
+Cynoglossus marleyi|Threeline tonguesole|Cynoglossidae||||F||
+Cynoglossus zanzibarensis|Zanzibar tonguesole|Cynoglossidae||||F||
+Cyprinocirrhites polyactis|Swallowtail hawkfish|Cirrhitidae||||F||
+@carp|Cyprinus carpio|||i|F||
+Cyttopsis rosea|Rosy dory|Parazenidae||||F||
+Cyttus traversi|King dory|Cyttidae||||F||
+Dactyloptena orientalis|Oriental flying gurnard|Dactylopteridae||||F||
+Dactyloptena peterseni|Starry flying gurnard|Dactylopteridae||||F||
+Dalatias licha|Kitefin Shark|Dalatiidae|VU|2020||S||
+Dascyllus aruanus|Whitetail dascyllus|Pomacentridae||||F||
+Dascyllus carneus|Cloudy dascyllus|Pomacentridae||||F||
+Dascyllus trimaculatus|Threespot dascyllus|Pomacentridae||||F||
+Dasyatis chrysonota|Blue Stingray|Dasyatidae|VU|2020||S||
+Dasyscopelus asper|Prickly lanternfish|Myctophidae||||F||
+Dasyscopelus selenops|Wisner's lantern fish|Myctophidae||||F||
+Dasyscopelus spinosus|Spiny lantern fish|Myctophidae||||F||
+Deania calceus|Birdbeak Dogfish|Centrophoridae|NT|2020||S||
+Deania profundorum|Arrowhead Dogfish|Centrophoridae|NT|2020||S||
+Deania quadrispinosa|Longsnout Dogfish|Centrophoridae|VU|2020||S||
+Decapterus macarellus|Mackerel scad|Carangidae||||F||
+Decapterus macrosoma|Shortfin scad|Carangidae||||F||
+Decapterus punctatus|Round scad|Carangidae||||F||
+Decapterus russelli|Indian scad|Carangidae||||F||
+Decapterus tabl|Roughear scad|Carangidae||||F||
+Dendrochirus hemprichi|Red Sea dwarf lionfish|Scorpaenidae||||F||
+Dendrochirus zebra|Zebra turkeyfish|Scorpaenidae||||F||
+Derichthys serpentinus|Narrownecked oceanic eel|Derichthyidae||||F||
+Dermatolepis striolata|Smooth grouper|Serranidae||||F||
+Dermatopsoides andersoni|Anderson's mudbrotula|Dinematichthyidae||||F||
+Dermatopsoides kasougae|Orange brotula|Dinematichthyidae|||e|F||
+Dermatopsoides talboti|Lesser orange brotula|Dinematichthyidae|||e|F||
+Desmodema polystictum|Polka-dot ribbonfish|Trachipteridae||||F||
+Deveximentum insidiator|Pugnose ponyfish|Leiognathidae||||F||
+Diagramma pictum|Painted sweetlips|Haemulidae||||F||
+Diaphus aliciae||Myctophidae||||F||
+Diaphus brachycephalus|Short-headed lantern fish|Myctophidae||||F||
+Diaphus diadematus|Crown lanternfish|Myctophidae||||F||
+Diaphus effulgens|Headlight fish|Myctophidae||||F||
+Diaphus fragilis|Fragile lantern fish|Myctophidae||||F||
+Diaphus hudsoni|Hudson's lanternfish|Myctophidae||||F||
+Diaphus jenseni|Jensen's lanternfish|Myctophidae||||F||
+Diaphus lucidus|Spotlight lanternfish|Myctophidae||||F||
+Diaphus luetkeni|Luetken's lanternfish|Myctophidae||||F||
+Diaphus meadi|Mead's lanternfish|Myctophidae||||F||
+Diaphus metopoclampus|Spothead lantern fish|Myctophidae||||F||
+Diaphus mollis|Soft lanternfish|Myctophidae||||F||
+Diaphus nielseni||Myctophidae||||F||
+Diaphus ostenfeldi|Ostenfeld's lanternfish|Myctophidae||||F||
+Diaphus parri|Parr's lanternfish|Myctophidae||||F||
+Diaphus perspicillatus|Transparent lantern fish|Myctophidae||||F||
+Diaphus problematicus|Problematic lanternfish|Myctophidae||||F||
+Diaphus richardsoni||Myctophidae||||F||
+Diaphus splendidus|Horned lanternfish|Myctophidae||||F||
+Diaphus watasei|Watases lanternfish|Myctophidae||||F||
+Diastobranchus capensis|Basketwork eel|Synaphobranchidae||||F||
+Dichistius capensis|Galjoen|Dichistiidae||||F||
+Dichistius multifasciatus|Banded galjoen|Dichistiidae||||F||
+Dicologlossa cuneata|Wedge sole|Soleidae||||F||
+Dicrolene multifilis|Slender brotula|Ophidiidae||||F||
+Dinoperca petersi|Lampfish|Dinopercidae||||F||
+Diodon eydouxii|Pelagic porcupinefish|Diodontidae||||F||
+Diodon holocanthus|Longspined porcupinefish|Diodontidae||||F||
+Diodon hystrix|Spot-fin porcupinefish|Diodontidae||||F||
+Diodon liturosus|Black-blotched porcupinefish|Diodontidae||||F||
+Diogenichthys atlanticus|Longfin lanternfish|Myctophidae||||F||
+Diogenichthys panurgus||Myctophidae||||F||
+Diplacanthopoma nigripinnis||Bythitidae||||F||
+Diplecogaster megalops|Bigeye clingfish|Gobiesocidae|||e|F||
+Diplodus capensis|Blacktail|Sparidae|LC|2025||S||
+Diplodus cervinus|Zebra seabream|Sparidae||||F||
+Diplodus hottentotus|Zebra|Sparidae|LC|2025||S||
+Diplodus puntazzo|Sharpsnout seabream|Sparidae||||F||
+Diplodus sargus|White seabream|Sparidae||||F||
+Diplodus vulgaris|Common two-banded seabream|Sparidae||||F||
+Diplophos rebainsi|Rebains' portholefish|Gonostomatidae||||F||
+Diplophos taenia|Pacific portholefish|Gonostomatidae||||F||
+Dipturus campbelli|Blackspot Skate|Rajidae|NT|2020||S||
+Dipturus doutrei|Javelin Skate|Rajidae|LC|2020||S||
+Dipturus lanceorostratus|Rattail Skate|Rajidae|DD|2020||S||
+Dipturus nidarosiensis|Norwegian Skate|Rajidae|EN|2020||S||
+Dipturus pullopunctatus|Slime Skate|Rajidae|LC|2020||S||
+Dipturus springeri|Roughbelly Skate|Rajidae|LC|2020||S||
+Dipturus stenorhynchus|Prownose Skate|Rajidae|DD|2020||S||
+Diretmichthys parini|Parin's spinyfish|Diretmidae||||F||
+Diretmus argenteus|Silver spinyfin|Diretmidae||||F||
+Dolichopteroides binocularis||Opisthoproctidae||||F||
+Doryrhamphus bicarinatus|Narrowstripe pipefish|Syngnathidae||||F||
+Doryrhamphus excisus|Bluestripe pipefish|Syngnathidae||||F||
+Draculo celetus|Dainty dragonet|Callionymidae||||F||
+Drepane longimana|Concertina fish|Drepaneidae||||F||
+Dunckerocampus dactyliophorus|Ringed pipefish|Syngnathidae||||F||
+Dunckerocampus multiannulatus|Many-banded pipefish|Syngnathidae||||F||
+Dysomma anguillare|Shortbelly eel|Synaphobranchidae||||F||
+Ebinania costaecanariae||Psychrolutidae||||F||
+Ebosia vespertina|Western falcate lionfish|Scorpaenidae||||F||
+Echeneis naucrates|Live sharksucker|Echeneidae||||F||
+Echidna leucotaenia|Whiteface moray|Muraenidae||||F||
+Echidna nebulosa|Starry moray|Muraenidae||||F||
+Echidna polyzona|Barred moray|Muraenidae||||F||
+Echinorhinus brucus|Bramble Shark|Echinorhinidae|EN|2020||S||
+Echiostoma barbatum|Threadfin dragonfish|Stomiidae||||F||
+Eckloniaichthys scylliorhiniceps|Weedsucker|Gobiesocidae||||F||
+Ecsenius midas|Persian blenny|Blenniidae||||F||
+Ecsenius nalolo|Nalolo|Blenniidae||||F||
+Elagatis bipinnulata|Rainbow runner|Carangidae||||F||
+Electrolux addisoni|Ornate Sleeper Ray|Narkidae|LC|2020|e|S||
+Electrona antarctica||Myctophidae||||F||
+Electrona risso|Electric lantern fish|Myctophidae||||F||
+Eleotris fusca|Dusky sleeper|Eleotridae||||F||
+Eleotris mauritiana|Widehead sleeper|Eleotridae||||F||
+Eleotris melanosoma|Broadhead sleeper|Eleotridae||||F||
+Ellochelon vaigiensis|Squaretail mullet|Mugilidae||||F||
+Elops machnata|Tenpounder|Elopidae||||F||
+Emmelichthys nitidus nitidus|Cape bonnetmouth|Emmelichthyidae||||F||
+Encheliophis gracilis|Graceful pearlfish|Carapidae||||F||
+Encheliophis vermiops|Pygmy pearlfish|Carapidae||||F||
+Enchelycore nycturanus||Muraenidae||||F||
+Encrasicholina intermedia|Shiner anchovy|Engraulidae||||F||
+Encrasicholina punctifer|Buccaneer anchovy|Engraulidae||||F||
+Engraulicypris brevianalis|River sardine|Cyprinidae|LC|2017||S||
+Engraulicypris gariepinus||Cyprinidae|LC|2017||S||
+Engraulis capensis|Southern African anchovy|Engraulidae||||F||
+Engraulis encrasicolus|European anchovy|Engraulidae||||F||
+Engyprosopon grandisquama|Largescale flounder|Bothidae||||F||
+Engyprosopon natalensis|Natal flounder|Bothidae||||F||
+Enneapterygius abeli|Yellow triplefin|Tripterygiidae||||F||
+Enneapterygius clarkae|Barred triplefin|Tripterygiidae||||F||
+Enneapterygius kosiensis||Tripterygiidae||||F||
+Enneapterygius pusillus|Highcrest triplefin|Tripterygiidae||||F||
+Enneapterygius ventermaculus|Blotched triplefin|Tripterygiidae||||F||
+Enteromius afrohamiltoni|Hamilton's barb|Cyprinidae|LC|2017||S||
+Enteromius amatolicus|Amatola barb|Cyprinidae|DD|2017|e|S||
+Enteromius annectens|Broadstriped barb|Cyprinidae|LC|2017||S||
+Enteromius anoplus|Chubbyhead barb|Cyprinidae|LC|2017|e|S||
+Enteromius bifrenatus|Hyphen barb|Cyprinidae|LC|2017||S||
+Enteromius brevipinnis|Shortfin barb|Cyprinidae|NT|2017||S||
+Enteromius crocodilensis||Cyprinidae|LC|2017|e|S||
+Enteromius eutaenia|Orangefin barb|Cyprinidae|DD|2017||S||
+Enteromius gurneyi|Redtail barb|Cyprinidae|VU|2017|e|S||
+Enteromius hospes||Cyprinidae|LC|2017||S||
+Enteromius lineomaculatus|Line-spotted barb|Cyprinidae|NT|2017||S||
+Enteromius motebensis|Marico barb|Cyprinidae|NT|2017|e|S||
+Enteromius pallidus|Goldie barb|Cyprinidae|LC|2017|e|S||
+Enteromius paludinosus|Straightfin barb|Cyprinidae|LC|2017||S||
+Enteromius radiatus|Redeye barb|Cyprinidae|LC|2017||S||
+Enteromius rapax||Cyprinidae|LC|2017||S||
+Enteromius sp. nov. (Waterberg)||Cyprinidae|NT|2017|e|S||
+Enteromius sp. nov. (undescribed)||Cyprinidae|NT|2017|e|S||
+Enteromius toppini|East Coast barb|Cyprinidae|LC|2017||S||
+Enteromius treurensis|Treur barb|Cyprinidae|CR|2017|e|S||
+Enteromius trimaculatus|Threespot barb|Cyprinidae|LC|2017||S||
+Enteromius unitaeniatus|Slender barb|Cyprinidae|LC|2017||S||
+Enteromius viviparus|Bowstripe barb|Cyprinidae|LC|2017||S||
+Entomacrodus epalzeocheilos|Fringelip rockskipper|Blenniidae||||F||
+Entomacrodus striatus|Reef margin blenny|Blenniidae||||F||
+Epigonus denticulatus|Pencil cardinal|Epigonidae||||F||
+Epigonus macrops|Luminous deepsea cardinalfish|Epigonidae||||F||
+Epigonus pandionis|Bigeye|Epigonidae||||F||
+Epigonus robustus|Robust cardinalfish|Epigonidae||||F||
+Epigonus telescopus|Black cardinal fish|Epigonidae||||F||
+Epinephelus albomarginatus|White-edged grouper|Serranidae||||F||
+Epinephelus andersoni|Catface grouper|Serranidae||||F||
+Epinephelus areolatus|Areolate grouper|Serranidae||||F||
+Epinephelus chabaudi|Moustache grouper|Serranidae||||F||
+Epinephelus chlorostigma|Brownspotted grouper|Serranidae||||F||
+Epinephelus coeruleopunctatus|Whitespotted grouper|Serranidae||||F||
+Epinephelus coioides|Orange-spotted grouper|Serranidae||||F||
+Epinephelus epistictus|Dotted grouper|Serranidae||||F||
+Epinephelus fasciatus|Blacktip grouper|Serranidae||||F||
+Epinephelus flavocaeruleus|Blue-and-yellow grouper|Serranidae||||F||
+Epinephelus lanceolatus|Giant grouper|Serranidae||||F||
+Epinephelus longispinis|Longspine grouper|Serranidae||||F||
+Epinephelus macrospilos|Snubnose grouper|Serranidae||||F||
+Epinephelus magniscuttis|Speckled grouper|Serranidae||||F||
+Epinephelus malabaricus|Malabar grouper|Serranidae||||F||
+Epinephelus marginatus|Dusky grouper|Serranidae||||F||
+Epinephelus melanostigma|One-blotch grouper|Serranidae||||F||
+Epinephelus merra|Honeycomb grouper|Serranidae||||F||
+Epinephelus morrhua|Comet grouper|Serranidae||||F||
+Epinephelus multinotatus|White-blotched grouper|Serranidae||||F||
+Epinephelus poecilonotus|Dot-dash grouper|Serranidae||||F||
+Epinephelus posteli|Striped-fin grouper|Serranidae||||F||
+Epinephelus retouti|Red-tipped grouper|Serranidae||||F||
+Epinephelus rivulatus|Halfmoon grouper|Serranidae||||F||
+Epinephelus tauvina|Greasy grouper|Serranidae||||F||
+Epinephelus tukula|Potato grouper|Serranidae||||F||
+Eptatretus hexatrema|Sixgill hagfish|Myxinidae||||F||
+Eptatretus octatrema|Eightgill hagfish|Myxinidae||||F||
+Eptatretus profundus|Fivegill hagfish|Myxinidae||||F||
+Equulites lineolatus|Ornate ponyfish|Leiognathidae||||F||
+Eridacnis sinuans|African Ribbontail Catshark|Proscylliidae|LC|2020||S||
+Erythrocles schlegelii|Japanese rubyfish|Emmelichthyidae||||F||
+Etelis coruscans|Deepwater longtail red snapper|Lutjanidae||||F||
+Etmopterus bigelowi|Blurred Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus brosei|Barrie's Lanternshark|Etmopteridae|LC|2021||S||
+Etmopterus compagnoi|Brown Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus granulosus|Southern Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus pusillus|Smooth Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus sculptus|Sculpted Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus sentosus|Thorny Lanternshark|Etmopteridae|LC|2020||S||
+Etmopterus viator|Traveller Lanternshark|Etmopteridae|LC|2020||S||
+Etrumeus whiteheadi|Whitehead's round herring|Dussumieriidae||||F||
+Etrumeus wongratanai||Dussumieriidae||||F||
+Euleptorhamphus viridis|Ribbon halfbeak|Hemiramphidae||||F||
+Eumecichthys fiski|Unicorn crestfish|Lophotidae||||F||
+Euprotomicroides zantedeschia|Taillight Shark|Dalatiidae|LC|2020||S||
+Euprotomicrus bispinatus|Pygmy Shark|Dalatiidae|LC|2020||S||
+Eurypegasus draconis|Short dragonfish|Pegasidae||||F||
+Eurypleuron cinereum||Carapidae||||F||
+Eustomias bulbornatus|Grapevine dragonfish|Stomiidae||||F||
+Eustomias filifer||Stomiidae||||F||
+Eustomias grandibulbus||Stomiidae||||F||
+Eustomias lipochirus||Stomiidae||||F||
+Eustomias schmidti|Schmidt's dragonfish|Stomiidae||||F||
+Euthynnus affinis|Kawakawa|Scombridae||||F||
+Evermannella balbo|Balbo sabretooth|Evermannellidae||||F||
+Eviota sodwanaensis|Sodwana dwarfgoby|Gobiidae||||F||
+Exallias brevis|Leopard blenny|Blenniidae||||F||
+Exocoetus monocirrhus|Barbel flyingfish|Exocoetidae||||F||
+Favonigobius melanobranchus|Blackthroat goby|Gobiidae||||F||
+Favonigobius reichei|Indo-Pacific tropical sand goby|Gobiidae||||F||
+Fibramia thermalis|Half-barred cardinal|Apogonidae||||F||
+Fistularia commersonii|Bluespotted cornetfish|Fistulariidae||||F||
+Fistularia petimba|Red cornetfish|Fistulariidae||||F||
+Flagellostomias boureei|Longbarb dragonfish|Stomiidae||||F||
+Forcipiger flavissimus|Longnose butterfly fish|Chaetodontidae||||F||
+Fowleria aurita|Crosseyed cardinalfish|Apogonidae||||F||
+Fucomimus mus|Mousey klipfish|Clinidae||||F||
+Fusigobius duospilus|Barenape goby|Gobiidae||||F||
+Fusigobius longispinus|Orange-spotted sand-goby|Gobiidae||||F||
+Fusigobius neophytus|Common fusegoby|Gobiidae||||F||
+Gadomus capensis||Bathygadidae||||F||
+Gaidropsarus capensis|Cape rockling|Gaidropsaridae|||e|F||
+Gaidropsarus insularum|Comb rockling|Gaidropsaridae||||F||
+Galaxias sp. nov. (Breede)||Galaxiidae|EN|2017|e|S||
+Galaxias sp. nov. (Goukou)||Galaxiidae|VU|2017|e|S||
+Galaxias sp. nov. (Gourits)||Galaxiidae|VU|2017|e|S||
+Galaxias sp. nov. (Heuningnes)||Galaxiidae|EN|2017|e|S||
+Galaxias sp. nov. (Klein)||Galaxiidae|EN|2017|e|S||
+Galaxias sp. nov. (Riviersonderend)||Galaxiidae|VU|2017|e|S||
+Galaxias sp. nov. (Slender)||Galaxiidae|CR|2017|e|S||
+Galaxias sp. nov. (Verlorenvlei)||Galaxiidae|EN|2017|e|S||
+Galaxias zebratus|Cape galaxias|Galaxiidae|DD|2007|e|S||
+Galeichthys ater|Black seacatfish|Ariidae|||e|F||
+Galeichthys feliceps|White barbel|Ariidae||||F||
+Galeichthys trowi||Ariidae||||F||
+Galeocerdo cuvier|Tiger Shark|Carcharhinidae|NT|2020||S||
+Galeorhinus galeus|Tope|Triakidae|CR|2020||S||
+Galeus polli|African Sawtail Catshark|Pentanchidae|VU|2020||S||
+Gambusia affinis|Mosquitofish|Poeciliidae|||i|F||
+Gasterochisma melampus|Butterfly kingfish|Scombridae||||F||
+Gazza minuta|Toothpony|Leiognathidae||||F||
+Gempylus serpens|Snake mackerel|Gempylidae||||F||
+Genicanthus caudovittatus|Zebra angelfish|Pomacanthidae||||F||
+Genypterus capensis|Kingklip|Ophidiidae||||F||
+Gephyroberyx darwinii|Darwin's slimehead|Trachichthyidae||||F||
+Gerres filamentosus|Whipfin silver-biddy|Gerreidae||||F||
+Gerres longirostris|Strongspine silver-biddy|Gerreidae||||F||
+Gerres macracanthus|Longspine silverbiddy|Gerreidae||||F||
+Gerres methueni|Striped silver biddy|Gerreidae||||F||
+Gerres oblongus|Slender silver-biddy|Gerreidae||||F||
+Gerres oyena|Common silver-biddy|Gerreidae||||F||
+Gigantactis elsmani||Gigantactinidae||||F||
+Gigantactis kreffti||Gigantactinidae||||F||
+Gigantactis perlatus||Gigantactinidae||||F||
+Gigantactis vanhoeffeni||Gigantactinidae||||F||
+Gilchristella aestuaria|Gilchrist's round herring|Clupeidae||||F||
+Glossogobius callidus||Gobiidae|LC|2017||S||
+Glossogobius giuris|Tank goby|Gobiidae||||F||
+Glyptophidium longipes|Bigeye brotula|Ophidiidae||||F||
+Gnathanodon speciosus|Golden trevally|Carangidae||||F||
+Gnathodentex aureolineatus|Striped large-eye bream|Lethrinidae||||F||
+Gnatholepis cauerensis|Eyebar goby|Gobiidae||||F||
+Gnathophis capensis|Southern conger|Congridae||||F||
+Gnathophis habenatus|Little conger eel|Congridae||||F||
+Gobiodon fulvus||Gobiidae||||F||
+Gobiodon rivulatus|Rippled coralgoby|Gobiidae||||F||
+Gomphosus caeruleus|Green birdmouth wrasse|Labridae||||F||
+Gonichthys barnesi|Barne's lanternfish|Myctophidae||||F||
+Gonichthys cocco|Cocco’s lanternfish|Myctophidae||||F||
+Gonorynchus gonorynchus|Beaked salmon|Gonorynchidae||||F||
+Gonostoma atlanticum|Atlantic fangjaw|Gonostomatidae||||F||
+Gonostoma denudatum||Gonostomatidae||||F||
+Grammicolepis brachiusculus|Thorny tinselfish|Grammicolepididae||||F||
+Grammistes sexlineatus|Goldenstriped soapfish|Serranidae||||F||
+Grammonus opisthodon|Bighead brotula|Bythitidae|||e|F||
+Guentherus altivela|Jellynose|Ateleopodidae||||F||
+Guttigadus globiceps|Fat-headed cod|Moridae||||F||
+Gymnammodytes capensis|Cape sandlance|Ammodytidae||||F||
+Gymnocaesio gymnoptera|Slender fusilier|Caesionidae||||F||
+Gymnocranius grandoculis|Blue-lined large-eye bream|Lethrinidae||||F||
+Gymnocrotaphus curvidens|Janbruin|Sparidae|LC|2025|e|S||
+Gymnomuraena zebra|Zebra moray|Muraenidae||||F||
+Gymnosarda unicolor|Dogtooth tuna|Scombridae||||F||
+Gymnoscopelus piabilis|Southern blacktip lanternfish|Myctophidae||||F||
+Gymnothorax breedeni|Blackcheek moray|Muraenidae||||F||
+Gymnothorax buroensis|Vagrant moray|Muraenidae||||F||
+Gymnothorax chilospilus|Lipspot moray|Muraenidae||||F||
+Gymnothorax enigmaticus|Enigmatic moray|Muraenidae||||F||
+Gymnothorax eurostus|Abbott's moray eel|Muraenidae||||F||
+Gymnothorax favagineus|Laced moray|Muraenidae||||F||
+Gymnothorax flavimarginatus|Yellow-edged moray|Muraenidae||||F||
+Gymnothorax fuscomaculatus|Brown spotted moray|Muraenidae||||F||
+Gymnothorax griseus|Geometric moray|Muraenidae||||F||
+Gymnothorax javanicus|Giant moray|Muraenidae||||F||
+Gymnothorax johnsoni|Whitespotted moray|Muraenidae||||F||
+Gymnothorax margaritophorus|Blotch-necked moray|Muraenidae||||F||
+Gymnothorax melatremus|Dwarf moray|Muraenidae||||F||
+Gymnothorax meleagris|Turkey moray|Muraenidae||||F||
+Gymnothorax monochrous|Drab moray|Muraenidae||||F||
+Gymnothorax nudivomer|Yellowmouth moray|Muraenidae||||F||
+Gymnothorax pictus|Paintspotted moray|Muraenidae||||F||
+Gymnothorax undulatus|Undulated moray|Muraenidae||||F||
+Gymnothorax zonipectis|Barredfin moray|Muraenidae||||F||
+Gymnura natalensis|Diamond Ray|Gymnuridae|LC|2020||S||
+Gyrinomimus grahami|Flabby whalefish|Cetomimidae||||F||
+Halaelurus lineatus|Lined Catshark|Pentanchidae|LC|2020||S||
+Halaelurus natalensis|Tiger Catshark|Pentanchidae|VU|2020|e|S||
+Halicampus dunckeri|Duncker's pipefish|Syngnathidae||||F||
+Halicampus mataafae|Samoan pipefish|Syngnathidae||||F||
+Halichoeres cosmetus|Adorned wrasse|Labridae||||F||
+Halichoeres hortulanus|Checkerboard wrasse|Labridae||||F||
+Halichoeres iridis||Labridae||||F||
+Halichoeres lapillus|Jewelled wrasse|Labridae||||F||
+Halichoeres nebulosus|Nebulous wrasse|Labridae||||F||
+Halichoeres nigrescens|Bubblefin wrasse|Labridae||||F||
+Halichoeres pelicieri||Labridae||||F||
+Halichoeres scapularis|Zigzag wrasse|Labridae||||F||
+Halichoeres trispilus|Triplespot warsse|Labridae||||F||
+Halichoeres zulu||Labridae||||F||
+Halidesmus scapularis|Snakelet|Pseudochromidae||||F||
+Halieutaea coccinea|Scarlet seabat|Ogcocephalidae||||F||
+Halieutaea fitzsimonsi|Circular seabat|Ogcocephalidae||||F||
+Halieutaea fumosa|Smoky seabat|Ogcocephalidae||||F||
+Halieutaea hancocki|Hairy seabat|Ogcocephalidae||||F||
+Halieutaea indica|Indian handfish|Ogcocephalidae||||F||
+Halimuraena shakai|Zulu snakelet|Pseudochromidae||||F||
+Halosauropsis macrochir|Abyssal halosaur|Halosauridae||||F||
+Halosaurus ovenii||Halosauridae||||F||
+Haploblepharus edwardsii|Happy Eddie|Pentanchidae|EN|2020|e|S||
+Haploblepharus fuscus|Brown Shyshark|Pentanchidae|VU|2020|e|S||
+Haploblepharus kistnasamyi|Natal Shyshark|Pentanchidae|VU|2020|e|S||
+Haploblepharus pictus|Dark Shyshark|Pentanchidae|LC|2020||S||
+Haplomacrourus nudirostris|Naked snout rattail|Macrouridae||||F||
+Harriotta raleighana|Atlantic Narrow-nosed Spookfish|Rhinochimaeridae|LC|2020||S||
+Helcogramma fuscopinna|Blackfin triplefin|Tripterygiidae||||F||
+Helcogramma obtusirostris|Hotlips triplefin|Tripterygiidae||||F||
+Helcogramma rharhabe||Tripterygiidae||||F||
+Helicolenus dactylopterus|Blackbelly rosefish|Sebastidae||||F||
+Hemipristis elongata|Snaggletooth Shark|Hemigaleidae|EN|2020||S||
+Hemiramphus far|Black-barred halfbeak|Hemiramphidae||||F||
+Hemitaurichthys zoster|Brown-and-white butterflyfish|Chaetodontidae||||F||
+Heniochus acuminatus|Pennant coralfish|Chaetodontidae||||F||
+Heniochus diphreutes|False moorish idol|Chaetodontidae||||F||
+Heniochus monoceros|Masked bannerfish|Chaetodontidae||||F||
+Heptranchias perlo|Sharpnose Sevengill Shark|Hexanchidae|NT|2020||S||
+Herklotsichthys quadrimaculatus|Bluestripe herring|Clupeidae||||F||
+Hetereleotris apora|Poreless goby|Gobiidae||||F||
+Hetereleotris margaretae|Smooth-scale goby|Gobiidae||||F||
+Hetereleotris tentaculata|Locusthead|Gobiidae||||F||
+Hetereleotris zonata|Goggles|Gobiidae||||F||
+Heterodontus ramalheira|Whitespotted Bullhead Shark|Heterodontidae|DD|2020||S||
+Heteromycteris capensis|Cape sole|Soleidae||||F||
+Heteronarce garmani|Natal Sleeper Ray|Narkidae|NT|2020||S||
+Heteropriacanthus cruentatus|Glasseye|Priacanthidae||||F||
+Heteroscymnoides marleyi|Longnose Pygmy Shark|Dalatiidae|LC|2020||S||
+Hexanchus griseus|Bluntnose Sixgill Shark|Hexanchidae|NT|2020||S||
+Hexanchus nakamurai|Bigeyed Sixgill Shark|Hexanchidae|NT|2020||S||
+Hexatrygon bickelli|Sixgill Stingray|Hexatrygonidae|LC|2020||S||
+Hilsa kelee|Kelee shad|Clupeidae||||F||
+Himantolophus appelii|Prickly footballfish|Himantolophidae||||F||
+Himantolophus cornifer||Himantolophidae||||F||
+Himantolophus groenlandicus|Atlantic footballfish|Himantolophidae||||F||
+Himantolophus pseudalbinares||Himantolophidae||||F||
+Himantura leoparda|Leopard Whipray|Dasyatidae|LC|2020||S||
+Himantura uarnak|Coach Whipray|Dasyatidae|EN|2020||S||
+Hippichthys cyanospilos|Blue-spotted pipefish|Syngnathidae||||F||
+Hippichthys heptagonus|Belly pipefish|Syngnathidae||||F||
+Hippichthys spicifer|Bellybarred pipefish|Syngnathidae||||F||
+Hippocampus borboniensis|Réunion seahorse|Syngnathidae||||F||
+Hippocampus camelopardalis|Giraffe seahorse|Syngnathidae||||F||
+Hippocampus capensis|Knysna seahorse|Syngnathidae|||e|F||
+Hippocampus histrix|Thorny seahorse|Syngnathidae||||F||
+Hirculops cornifer|Highbrow rockskipper|Blenniidae||||F||
+Hirundichthys rondeletii|Black wing flyingfish|Exocoetidae||||F||
+Hirundichthys speculiger|Mirrorwing flyingfish|Exocoetidae||||F||
+Histiopterus typus|Sailfin armourhead|Pentacerotidae||||F||
+Histrio histrio|Sargassumfish|Antennariidae||||F||
+Hologymnosus annulatus|Ring wrasse|Labridae||||F||
+Hologymnosus doliatus|Pastel ringwrasse|Labridae||||F||
+Holohalaelurus favus|Honeycomb Izak Catshark|Pentanchidae|EN|2020||S||
+Holohalaelurus punctatus|African Spotted Catshark|Pentanchidae|EN|2020||S||
+Holohalaelurus regani|Izak Catshark|Pentanchidae|LC|2020||S||
+Holtbyrnia laticauda|Tusked tubeshoulder|Platytroctidae||||F||
+Holtbyrnia macrops|Bigeye searsid|Platytroctidae||||F||
+Hoplichthys acanthopleurus||Hoplichthyidae||||F||
+Hoplobrotula gnathopus|False kinglip|Ophidiidae||||F||
+Hoplolatilus fronticinctus|Pastel tilefish|Malacanthidae||||F||
+Hoplostethus atlanticus|Orange roughy|Trachichthyidae||||F||
+Hoplostethus cadenati|Black slimehead|Trachichthyidae||||F||
+Hoplostethus mediterraneus|Mediterranean slimehead|Trachichthyidae||||F||
+Hoplostethus melanopterus|Blackfin roughy|Trachichthyidae||||F||
+Hoplostethus melanopus|Smallscale slimehead|Trachichthyidae||||F||
+Hoplostethus mikhailini||Trachichthyidae||||F||
+Howella sherborni|Sherborn's pelagic bass|Howellidae||||F||
+Hydrocynus vittatus|Tiger fish|Alestidae|LC|2017||S||
+Hydrolagus affinis|Small-eyed Rabbitfish|Chimaeridae|LC|2020||S||
+Hydrolagus africanus|African Chimaera|Chimaeridae|LC|2020||S||
+Hydrolagus erithacus|Robin's Ghostshark|Chimaeridae|DD|2020||S||
+Hygophum hanseni|Hansen's lanternfish|Myctophidae||||F||
+Hygophum hygomii|Bermuda lantern fish|Myctophidae||||F||
+Hygophum proximum|Firefly lanternfish|Myctophidae||||F||
+Hymenocephalus italicus|Glasshead grenadier|Macrouridae||||F||
+Hyperoglyphe antarctica|Bluenose warehou|Centrolophidae||||F||
+Hyperoglyphe pringlei|Black butterfish|Centrolophidae||||F||
+Hypoatherina barnesi|Barnes' silverside|Atherinidae||||F||
+Hypogaleus hyugaensis|Pencil Shark|Triakidae|DD|2020||S||
+Hypophthalmichthys molitrix|Silver carp|Xenocyprididae|||i|F||
+Hyporhamphus affinis|Tropical halfbeak|Hemiramphidae||||F||
+Hyporhamphus capensis|Cape halfbeak|Hemiramphidae||||F||
+Hyporthodus octofasciatus|Eightbar grouper|Serranidae||||F||
+Hypseleotris cyprinoides|Tropical carp-gudgeon|Eleotridae||||F||
+Ichthyapus acuticeps|Sharpnose sand-eel|Ophichthidae||||F||
+Idiacanthus atlanticus|Black dragonfish|Stomiidae||||F||
+Idiacanthus fasciola|Ribbon sawtail fish|Stomiidae||||F||
+Ijimaia loppei|Loppe's tadpole fish|Ateleopodidae||||F||
+Ilyophis brunneus|Muddy arrowtooth eel|Synaphobranchidae||||F||
+Iniistius brevipinnis||Labridae||||F||
+Iniistius pavo|Peacock wrasse|Labridae||||F||
+Iniistius pentadactylus|Fivefinger wrasse|Labridae||||F||
+Iracundus signifer|Decoy scorpionfish|Scorpaenidae||||F||
+Isistius brasiliensis|Cookie-cutter Shark|Dalatiidae|LC|2020||S||
+Iso natalensis|Surf sprite|Isonidae||||F||
+Istiblennius bellus|Imspringer|Blenniidae||||F||
+Istiblennius dussumieri|Streaky rockskipper|Blenniidae||||F||
+Istiblennius edentulus|Rippled rockskipper|Blenniidae||||F||
+Istiblennius spilotus|Spotted rockskipper|Blenniidae||||F||
+Istigobius decoratus|Decorated goby|Gobiidae||||F||
+Istigobius spence|Pearl goby|Gobiidae||||F||
+Istiompax indica|Black marlin|Istiophoridae||||F||
+Istiophorus albicans|Atlantic sailfish|Istiophoridae||||F||
+Istiophorus platypterus|Indo-Pacific sailfish|Istiophoridae||||F||
+Isurus oxyrinchus|Shortfin Mako|Lamnidae|EN|2020||S||
+Isurus paucus|Longfin Mako|Lamnidae|EN|2020||S||
+Jaydia queketti|Spotfin cardinal|Apogonidae||||F||
+Johnius dorsalis|Small kob|Sciaenidae||||F||
+Johnius fuscolineatus|Bellfish|Sciaenidae||||F||
+Kajikia albida|Atlantic white marlin|Istiophoridae||||F||
+Kajikia audax|Striped marlin|Istiophoridae||||F||
+Kali indica||Chiasmodontidae||||F||
+Kali macrodon||Chiasmodontidae||||F||
+Kali parri||Chiasmodontidae||||F||
+Katsuwonus pelamis|Skipjack tuna|Scombridae||||F||
+Kaupichthys hyoproroides|False moray|Chlopsidae||||F||
+Kneria sp. nov. (undescribed)||Kneriidae|EN|2017|e|S||
+Kuhlia mugil|Barred flagtail|Kuhliidae||||F||
+Kuhlia rupestris|Rock flagtail|Kuhliidae||||F||
+Kuronezumia bubonis|Bulbous rattail|Macrouridae||||F||
+Kuronezumia leonis|Snubnose whiptail|Macrouridae||||F||
+Kyphosus bigibbus|Brown chub|Kyphosidae||||F||
+Kyphosus cinerascens|Blue sea chub|Kyphosidae||||F||
+Kyphosus vaigiensis|Brassy chub|Kyphosidae||||F||
+Labeo capensis|Orange river mudfish|Cyprinidae|LC|2017||S||
+Labeo congoro|Purple labeo|Cyprinidae|LC|2017||S||
+Labeo cylindricus|Redeye labeo|Cyprinidae|LC|2017||S||
+Labeo molybdinus|Leaden labeo|Cyprinidae|LC|2017||S||
+Labeo rosae||Cyprinidae|LC|2017||S||
+Labeo rubromaculatus|Tugela labeo|Cyprinidae|VU|2017|e|S||
+Labeo ruddi|Silver labeo|Cyprinidae|DD|2017||S||
+Labeo seeberi|Clanwilliam sandfish|Cyprinidae|EN|2017|e|S||
+Labeo umbratus|Moggel|Cyprinidae|LC|2017|e|S||
+Labeobarbus aeneus|Smallmouth yellowfish|Cyprinidae|LC|2017|e|S||
+Labeobarbus kimberleyensis|Largemouth yellowfish|Cyprinidae|NT|2017|e|S||
+Labeobarbus marequensis|Largescale yellowfish|Cyprinidae|LC|2017||S||
+Labeobarbus natalensis|Scaly|Cyprinidae|LC|2017||S||
+Labeobarbus nelspruitensis|Incomati chiselmouth|Cyprinidae|NT|2017||S||
+Labeobarbus polylepis|Smallscale yellowfish|Cyprinidae|LC|2017||S||
+Labeobarbus seeberi|Clanwilliam yellowfish|Cyprinidae|NT|2017|e|S||
+Labroides bicolor|Bicolor cleaner wrasse|Labridae||||F||
+Labroides dimidiatus|Bluestreak cleaner wrasse|Labridae||||F||
+Lactoria cornuta|Longhorn cowfish|Ostraciidae||||F||
+Lactoria diaphana|Roundbelly cowfish|Ostraciidae||||F||
+Lactoria fornasini|Thornback cowfish|Ostraciidae||||F||
+Laemonema compressicauda||Moridae||||F||
+Laeops natalensis|Khaki flounder|Bothidae|||e|F||
+Laeops nigromaculatus|Blackspotted flounder|Bothidae||||F||
+Laeops pectoralis|Longarm flounder|Bothidae||||F||
+Lagiacrusichthys macropinna||Scopelarchidae||||F||
+Lagocephalus inermis|Smooth blaasop|Tetraodontidae||||F||
+Lagocephalus lagocephalus|Oceanic puffer|Tetraodontidae||||F||
+Lagocephalus lunaris|Lunartail puffer|Tetraodontidae||||F||
+Lagocephalus sceleratus|Silver-cheeked toadfish|Tetraodontidae||||F||
+Lamna nasus|Porbeagle|Lamnidae|VU|2020||S||
+Lamnostoma orientale|Oriental worm-eel|Ophichthidae||||F||
+Lampadena chavesi|Chaves' lanternfish|Myctophidae||||F||
+Lampadena luminosa|Luminous lanternfish|Myctophidae||||F||
+Lampadena notialis|Notal lanternfish|Myctophidae||||F||
+Lampadena speculigera|Mirror lanternfish|Myctophidae||||F||
+Lampanyctodes hectoris|Hector's lanternfish|Myctophidae||||F||
+Lampanyctus achirus|Lantern fish|Myctophidae||||F||
+Lampanyctus alatus|Winged lanternfish|Myctophidae||||F||
+Lampanyctus ater|Dusky lanternfish|Myctophidae||||F||
+Lampanyctus australis|Southern lanternfish|Myctophidae||||F||
+Lampanyctus festivus|Festive lanternfish|Myctophidae||||F||
+Lampanyctus intricarius|Diamondcheek lanternfish|Myctophidae||||F||
+Lampanyctus lepidolychnus|Mermaid lanternfish|Myctophidae||||F||
+Lampanyctus lineatus||Myctophidae||||F||
+Lampanyctus macdonaldi|Rakery beaconlamp|Myctophidae||||F||
+Lampanyctus nobilis|Noble lampfish|Myctophidae||||F||
+Lampanyctus pusillus|Pygmy lanternfish|Myctophidae||||F||
+Lampanyctus turneri||Myctophidae||||F||
+Lampanyctus wisneri||Myctophidae||||F||
+Lampichthys procerus|Blackhead lanternfish|Myctophidae||||F||
+Lampris guttatus|Opah|Lampridae||||F||
+Lamprogrammus niger||Ophidiidae||||F||
+Lasiognathus intermedius||Thaumatichthyidae||||F||
+Latimeria chalumnae|Coelacanth|Latimeriidae||||F||
+Leiognathus equula|Common ponyfish|Leiognathidae||||F||
+Leiognathus mazavasaoka||Leiognathidae||||F||
+Leiognathus ruconius|Deep pugnose ponyfish|Leiognathidae||||F||
+Leiuranus semicinctus|Saddled snake-eel|Ophichthidae||||F||
+Lepadichthys caritus|Pale clingfish|Gobiesocidae||||F||
+Lepadichthys coccinotaenia|Eyestripe clingfish|Gobiesocidae||||F||
+Lepadichthys lineatus|Doubleline clingfish|Gobiesocidae||||F||
+Lepidamia natalensis||Apogonidae||||F||
+Lepidion capensis||Moridae||||F||
+Lepidion ensiferus|Patagonian codling|Moridae||||F||
+Lepidion natalensis||Moridae||||F||
+Lepidocybium flavobrunneum|Escolar|Gempylidae||||F||
+Lepidopus caudatus|Silver scabbardfish|Trichiuridae||||F||
+Lepidotrigla faurei|Scalybreast gurnard|Triglidae||||F||
+Lepidotrigla multispinosa|Indian Ocean spiny gurnard|Triglidae||||F||
+Lepidozygus tapeinosoma|Fusilier damselfish|Pomacentridae||||F||
+Lepomis cyanellus|Green sunfish|Centrarchidae|||i|F||
+Lepomis macrochirus|Bluegill|Centrarchidae|||i|F||
+Leptobrotula breviventralis||Ophidiidae||||F||
+Leptochilichthys pinguis|Vaillant's smooth-head|Alepocephalidae||||F||
+Leptoscarus vaigiensis|Marbled parrotfish|Scaridae||||F||
+Leptostomias gladiator||Stomiidae||||F||
+Leptostomias longibarba||Stomiidae||||F||
+Lestrolepis intermedia||Lestidiidae||||F||
+Lethrinus borbonicus|Snubnose emperor|Lethrinidae||||F||
+Lethrinus crocineus|Yellowtail emperor|Lethrinidae||||F||
+Lethrinus lentjan|Pink ear emperor|Lethrinidae||||F||
+Lethrinus nebulosus|Spangled emperor|Lethrinidae||||F||
+Lethrinus rubrioperculatus|Spotcheek emperor|Lethrinidae||||F||
+Leucoraja compagnoi|Tigertail Skate|Rajidae|DD|2020|e|S||
+Leucoraja wallacei|Yellowspotted Skate|Rajidae|VU|2020||S||
+Lichia amia|Leerfish|Carangidae||||F||
+Limnichthys nitidus|Sand submarine|Creediidae||||F||
+Linophryne densiramus|Thickbranch angler|Linophrynidae||||F||
+Linophryne lucifer||Linophrynidae||||F||
+Linophryne parini||Linophrynidae||||F||
+Lithognathus aureti|West Coast Steenbras|Sparidae|EN|2025||S||
+Lithognathus lithognathus|White Steenbras|Sparidae|EN|2025|e|S||
+Lithognathus mormyrus|Striped Seabream|Sparidae|LC|2025||S||
+Lobianchia dofleini|Dofleini's lantern fish|Myctophidae||||F||
+Lobianchia gemellarii|Cocco's lantern fish|Myctophidae||||F||
+Lobotes surinamensis|Tripletail|Lobotidae||||F||
+Lophiodes insidiator|Natal angler|Lophiidae||||F||
+Lophiodes mutilus|Smooth angler|Lophiidae||||F||
+Lophiomus setigerus|Blackmouth angler|Lophiidae||||F||
+Lophius vomerinus|Devil anglerfish|Lophiidae||||F||
+Lophodiodon calori|Four-bar porcupinefish|Diodontidae||||F||
+Lophotus lacepede|Crested oarfish|Lophotidae||||F||
+Loweina interrupta||Myctophidae||||F||
+Loxodon macrorhinus|Sliteye Shark|Carcharhinidae|NT|2020||S||
+Lucigadus ori|Bronze whiptail|Macrouridae||||F||
+Luciobrotula bartschi||Ophidiidae||||F||
+Luthulenchelys heemstraorum||Ophichthidae||||F||
+Lutjanus argentimaculatus|Mangrove red snapper|Lutjanidae||||F||
+Lutjanus bohar|Two-spot red snapper|Lutjanidae||||F||
+Lutjanus ehrenbergii|Blackspot snapper|Lutjanidae||||F||
+Lutjanus fulviflamma|Dory snapper|Lutjanidae||||F||
+Lutjanus fulvus|Blacktail snapper|Lutjanidae||||F||
+Lutjanus gibbus|Humpback red snapper|Lutjanidae||||F||
+Lutjanus johnii|John's snapper|Lutjanidae||||F||
+Lutjanus kasmira|Common bluestripe snapper|Lutjanidae||||F||
+Lutjanus lutjanus|Bigeye snapper|Lutjanidae||||F||
+Lutjanus notatus|Bluestriped snapper|Lutjanidae||||F||
+Lutjanus octolineatus|Whitebelly snapper|Lutjanidae||||F||
+Lutjanus rivulatus|Blubberlip snapper|Lutjanidae||||F||
+Lutjanus russellii|Russell's snapper|Lutjanidae||||F||
+Lutjanus sanguineus|Humphead snapper|Lutjanidae||||F||
+Lutjanus sebae|Emperor red snapper|Lutjanidae||||F||
+Luvarus imperialis|Luvar|Luvaridae||||F||
+Lycodes terraenovae||Zoarcidae||||F||
+Lycodonus vermiformis||Zoarcidae||||F||
+Lyconodes argenteus||Merlucciidae||||F||
+Macolor niger|Black and white snapper|Lutjanidae||||F||
+Macroparalepis macrogeneion|Longfin barracudina|Lestidiidae||||F||
+Macropharyngodon bipartitus|Rare wrasse|Labridae||||F||
+Macropharyngodon cyanoguttatus||Labridae||||F||
+Macropharyngodon vivienae|Madagascar wrasse|Labridae||||F||
+Macroramphosus scolopax|Longspine snipefish|Centriscidae||||F||
+Macrorhamphosodes uradoi|Trumpetsnout|Triacanthodidae||||F||
+Macrourus carinatus|Ridge scaled rattail|Macrouridae||||F||
+Macruronus capensis|Cape grenadier|Macruronidae|||e|F||
+Mahidolia mystacina|Flagfin prawn goby|Gobiidae||||F||
+Makaira mazara|Indo-Pacific blue marlin|Istiophoridae||||F||
+Makaira nigricans|Blue marlin|Istiophoridae||||F||
+Malacanthus brevirostris|Quakerfish|Malacanthidae||||F||
+Malacanthus latovittatus|Blue blanquillo|Malacanthidae||||F||
+Malacocephalus laevis|Softhead grenadier|Macrouridae||||F||
+Malacoraja spinacidermis|Prickle Skate|Rajidae|LC|2020||S||
+Malthopsis austrafricana|Southern African triangular batfish|Ogcocephalidae||||F||
+Malthopsis mitrigera|Twospine batfish|Ogcocephalidae||||F||
+Marcusenius caudisquamatus||Mormyridae|EN|2017|e|S||
+Marcusenius krameri||Mormyridae|LC|2017|e|S||
+Marcusenius pongolensis||Mormyridae|LC|2017||S||
+Marcusenius sp. nov. (Kosi)||Mormyridae|EN|2017|e|S||
+Margrethia obtusirostra|Bighead portholefish|Gonostomatidae||||F||
+Margrethia valentinae||Gonostomatidae||||F||
+Marleyella bicolorata|Comb flounder|Poecilopsettidae||||F||
+Mascarenichthys microphthalmus||Dinematichthyidae||||F||
+Masturus lanceolatus|Sharptail mola|Molidae||||F||
+Maulisia microlepis|Smallscale searsid|Platytroctidae||||F||
+Maurolicus muelleri|Silvery lightfish|Sternoptychidae||||F||
+Maurolicus walvisensis||Sternoptychidae||||F||
+Megacataetyx niki||Bythitidae||||F||
+Megachasma pelagios|Megamouth Shark|Megachasmidae|LC|2020||S||
+Megalaspis cordyla|Torpedo scad|Carangidae||||F||
+Megalops cyprinoides|Indo-Pacific tarpon|Megalopidae||||F||
+Meganthias natalensis|Gorgeous swallowtail|Serranidae||||F||
+Megatrygon microps|Smalleye Stingray|Dasyatidae|DD|2020||S||
+Melamphaes microps||Melamphaidae||||F||
+Melanocetus johnsonii|Humpback anglerfish|Melanocetidae||||F||
+Melanonus gracilis|Pelagic cod|Melanonidae||||F||
+Melanostigma gelatinosum|Limp eelpout|Zoarcidae||||F||
+Melanostomias bartonbeani|Scaleless black dragonfish|Stomiidae||||F||
+Melanostomias niger|Fangtooth dragonfish|Stomiidae||||F||
+Melanostomias valdiviae|Valdivia black dragon fish|Stomiidae||||F||
+Melichthys indicus|Indian triggerfish|Balistidae||||F||
+Melichthys niger|Black triggerfish|Balistidae||||F||
+Melichthys vidua|Pinktail triggerfish|Balistidae||||F||
+Mene maculata|Moonfish|Menidae||||F||
+Merluccius capensis|Shallow-water Cape hake|Merlucciidae||||F||
+Merluccius paradoxus|Deep-water Cape hake|Merlucciidae||||F||
+Mesovagus antipodum|Bathypelagic rattail|Macrouridae||||F||
+Metelectrona ventralis|Flaccid lanternfish|Myctophidae||||F||
+Micralestes acutidens|Sharptooth tetra|Alestidae|LC|2017||S||
+Microbrotula bentleyi|Many-ray cusk|Bythitidae||||F||
+Microchirus ocellatus|Foureyed sole|Soleidae||||F||
+Microctenopoma intermedium||Anabantidae|LC|2017||S||
+Micrognathus andersonii|Shortnose pipefish|Syngnathidae||||F||
+Micropanchax johnstoni|Johnston's topminnow|Poeciliidae|LC|2017||S||
+Micropanchax katangae||Poeciliidae|LC|2017||S||
+Micropanchax myaposae||Poeciliidae|NT|2017||S||
+Microphis brachyurus|Short-tailed pipefish|Syngnathidae||||F||
+Microphis fluviatilis|Freshwater pipefish|Syngnathidae||||F||
+Microphis millepunctatus|Shorttail pipefish|Syngnathidae||||F||
+Micropterus dolomieu|Smallmouth bass|Centrarchidae|||i|F||
+Micropterus punctulatus|Spotted bass|Centrarchidae|||i|F||
+Micropterus salmoides|Largemouth black bass|Centrarchidae|||i|F||
+Mimoblennius rusi|Rusi blenny|Blenniidae||||F||
+Minous coccineus|Onestick stingfish|Synanceiidae||||F||
+Minous monodactylus|Grey stingfish|Synanceiidae||||F||
+Mitsukurina owstoni|Goblin Shark|Mitsukurinidae|LC|2020||S||
+Mobula alfredi|Reef Manta Ray|Mobulidae|VU|2020||S||
+Mobula birostris|Oceanic Manta Ray|Mobulidae|EN|2020||S||
+Mobula eregoodoo|Longhorned Pygmy Devil Ray|Mobulidae|EN|2020||S||
+Mobula kuhlii|Shorthorned Pygmy Devil Ray|Mobulidae|EN|2020||S||
+Mobula mobular|Spinetail Devil Ray|Mobulidae|CR|2025||S||
+Mobula tarapacana|Sicklefin Devil Ray|Mobulidae|CR|2025||S||
+Mobula thurstoni|Bentfin Devil Ray|Mobulidae|CR|2025||S||
+Mola alexandrini|Bumphead sunfish|Molidae||||F||
+Mola mola|Ocean sunfish|Molidae||||F||
+Mola tecta|Hoodwinker ocean sunfish|Molidae||||F||
+Monocentris japonica|Pineconefish|Monocentridae||||F||
+Monodactylus argenteus|Silver moony|Monodactylidae||||F||
+Monodactylus falciformis|Full moony|Monodactylidae||||F||
+Monomitopus nigripinnis||Ophidiidae||||F||
+Monotaxis grandoculis|Humpnose big-eye bream|Lethrinidae||||F||
+Moringua microchir|Lesser thrush eel|Moringuidae||||F||
+Morone saxatilis|Striped bass|Moronidae|||i|F||
+Mugil cephalus|Flathead grey mullet|Mugilidae||||F||
+Mugilogobius durbanensis|Durban goby|Gobiidae||||F||
+Mugilogobius mertoni|Chequered mangrove goby|Gobiidae||||F||
+Mulloidichthys ayliffe|Indian mimic goatfish|Mullidae||||F||
+Mulloidichthys flavolineatus|Yellowstripe goatfish|Mullidae||||F||
+Mulloidichthys vanicolensis|Yellowfin goatfish|Mullidae||||F||
+Muraenesox bagio|Common pike conger|Muraenesocidae||||F||
+Muraenoclinus dorsalis|Nosestripe klipfish|Clinidae||||F||
+Muraenolepis andriashevi||Muraenolepididae||||F||
+Mustelus mosis|Arabian Smoothhound|Triakidae|NT|2020||S||
+Mustelus mustelus|Common Smoothhound|Triakidae|EN|2020||S||
+Mustelus palumbes|Whitespot Smoothhound|Triakidae|LC|2020||S||
+Myctophum aurolaternatum|Golden lanternfish|Myctophidae||||F||
+Myctophum nitidulum|Pearly lanternfish|Myctophidae||||F||
+Myersina pretoriusi|Pondoland sailfin goby|Gobiidae||||F||
+Myliobatis aquila|Common Eagle Ray|Myliobatidae|EN|2020||S||
+Myrichthys maculosus|Tiger snake eel|Ophichthidae||||F||
+Myripristis adusta|Shadowfin soldierfish|Holocentridae||||F||
+Myripristis berndti|Blotcheye soldierfish|Holocentridae||||F||
+Myripristis botche|Blacktip soldierfish|Holocentridae||||F||
+Myripristis chryseres|Yellowfin soldierfish|Holocentridae||||F||
+Myripristis kuntee|Shoulderbar soldierfish|Holocentridae||||F||
+Myripristis murdjan|Pinecone soldierfish|Holocentridae||||F||
+Myripristis violacea|Lattice soldierfish|Holocentridae||||F||
+Myxine capensis|Cape hagfish|Myxinidae||||F||
+Nannocampus elegans|Elegant pipefish|Syngnathidae||||F||
+Nannocampus pictus|Reef pipefish|Syngnathidae||||F||
+Nansenia ahlstromi||Microstomatidae||||F||
+Nansenia groenlandica|Greenland argentine|Microstomatidae||||F||
+Nansenia macrolepis||Microstomatidae||||F||
+Nansenia tenera||Microstomatidae||||F||
+Narke capensis|Cape Sleeper Ray|Narkidae|LC|2020|e|S||
+Naso annulatus|Whitemargin unicornfish|Acanthuridae||||F||
+Naso brachycentron|Humpback unicornfish|Acanthuridae||||F||
+Naso brevirostris|Spotted unicornfish|Acanthuridae||||F||
+Naso elegans|Elegant unicornfish|Acanthuridae||||F||
+Naso hexacanthus|Sleek unicornfish|Acanthuridae||||F||
+Naso mcdadei|Squarenose unicornfish|Acanthuridae||||F||
+Naso tonganus|Bulbnose unicornfish|Acanthuridae||||F||
+Naso unicornis|Bluespine unicornfish|Acanthuridae||||F||
+Naso vlamingii|Bignose unicornfish|Acanthuridae||||F||
+Natalichthys leptus|Pencil snakelet|Pseudochromidae||||F||
+Natalichthys ori|Natal snakelet|Pseudochromidae||||F||
+Natalichthys sam|Nail snakelet|Pseudochromidae||||F||
+Naucrates ductor|Pilotfish|Carangidae||||F||
+Nealotus tripes|Black snake mackerel|Gempylidae||||F||
+Nebrius ferrugineus|Tawny Nurse Shark|Ginglymostomatidae|VU|2020||S||
+Nectamia savayensis|Samoan cardinalfish|Apogonidae||||F||
+Negaprion acutidens|Sharptooth Lemon Shark|Carcharhinidae|EN|2020||S||
+Nemanthias carberryi|Threadfin anthias|Serranidae||||F||
+Nematalosa nasus|Bloch's gizzard shad|Clupeidae||||F||
+Nemateleotris magnifica|Fire goby|Gobiidae||||F||
+Nemichthys curvirostris|Pale threadtail snipe eel|Nemichthyidae||||F||
+Nemichthys scolopaceus|Slender snipe eel|Nemichthyidae||||F||
+Nemipterus randalli|Randall's threadfin bream|Nemipteridae||||F||
+Nemoossis belloci|Longfin bonefish|Albulidae||||F||
+Neoachiropsetta milfordi|Finless flounder|Achiropsettidae||||F||
+Neobathyclupea elongata|Slender (southern) deepsea herring|Bathyclupeidae||||F||
+Neobythites analis|Black-edged cusk-eel|Ophidiidae||||F||
+Neobythites natalensis||Ophidiidae||||F||
+Neocaristius heemstrai||Caristiidae||||F||
+Neocyema erythrosoma|Bobtail snipe eel|Neocyematidae|||e|F||
+Neocyttus rhomboidalis|Spiky oreo|Oreosomatidae||||F||
+Neoepinnula orientalis|Sackfish|Gempylidae||||F||
+Neolaeops microphthalmus|Crosseyed flounder|Bothidae||||F||
+Neonesthes capensis|Cape snaggletooth|Stomiidae||||F||
+Neoniphon sammara|Sammara squirrelfish|Holocentridae||||F||
+Neopomacentrus cyanomos|Regal demoiselle|Pomacentridae||||F||
+Neoraja stehmanni|South African Dwarf Skate|Rajidae|LC|2020|e|S||
+Neoscopelus macrolepidotus|Large-scaled lantern fish|Neoscopelidae||||F||
+Neoscopelus microchir|Shortfin neoscopelid|Neoscopelidae||||F||
+Neoscorpaena nielseni||Scorpaenidae||||F||
+Neoscorpis lithophilus|Stone-bream|Kyphosidae||||F||
+Neotrygon caeruleopunctata|Bluespotted Maskray|Dasyatidae|LC|2020||S||
+Nesiarchus nasutus|Black gemfish|Gempylidae||||F||
+Nessorhamphus ingolfianus|Duckbill oceanic eel|Derichthyidae||||F||
+Nettastoma parviceps|Duck-billed eel|Nettastomatidae||||F||
+Nezumia brevibarbata|Shortbeard grenadier|Macrouridae||||F||
+Nezumia micronychodon|Smalltooth grenadier|Macrouridae||||F||
+Nezumia propinqua|Aloha grenadier|Macrouridae||||F||
+Nezumia spinosa|Sawspine whiptail|Macrouridae||||F||
+Nezumia umbracincta||Macrouridae||||F||
+Nomeus gronovii|Man-of-war fish|Nomeidae||||F||
+Norfolkia brachylepis|Tropical scaly-headed triplefin|Tripterygiidae||||F||
+Notacanthus chemnitzii|Snubnosed spiny eel|Notacanthidae||||F||
+Notacanthus sexspinis|Spiny-back eel|Notacanthidae||||F||
+Nothobranchius orthonotus|Spotted killifish|Nothobranchiidae|LC|2017||S||
+Notolychnus valdiviae|Topside lampfish|Myctophidae||||F||
+Notopogon lilliei|Crested bellowfish|Centriscidae||||F||
+Notopogon macrosolen|Longsnout bellowfish|Centriscidae||||F||
+Notopogon xenosoma|Longspine bellowfish|Centriscidae||||F||
+Notorynchus cepedianus|Broadnose Sevengill Shark|Hexanchidae|VU|2020||S||
+Notoscopelus caudispinosus|Lobisomem|Myctophidae||||F||
+Notoscopelus resplendens|Patchwork lampfish|Myctophidae||||F||
+Novaculichthys taeniourus|Rockmover wrasse|Labridae||||F||
+Novaculoides macrolepidotus|Seagrass wrasse|Labridae||||F||
+Odontanthias borbonius|Checked swallowtail|Serranidae||||F||
+Odontanthias caudicinctus|Blackblotch swallowtail|Serranidae||||F||
+Odontaspis ferox|Smalltooth Sandtiger|Odontaspididae|EN|2020||S||
+Odontomacrurus murrayi|Roundhead grenadier|Macrouridae||||F||
+Odonus niger|Red-toothed triggerfish|Balistidae||||F||
+Oligolepis acutipennis|Sharptail goby|Gobiidae||||F||
+Omobranchus banditus|Bandit blenny|Blenniidae||||F||
+Omobranchus ferox|Gossamer blenny|Blenniidae||||F||
+Omobranchus punctatus|Muzzled blenny|Blenniidae||||F||
+Omobranchus woodi|Kappie blenny|Blenniidae|||e|F||
+Omosudis lowii|Omosudid|Alepisauridae||||F||
+Oncorhynchus mykiss|Rainbow trout|Salmonidae|||i|F||
+Oneirodes anisacanthus||Oneirodidae||||F||
+Onigocia oligolepis|Large-scale flathead|Platycephalidae||||F||
+Onigocia pedimacula|Broadband flathead|Platycephalidae||||F||
+Onuxodon fowleri|Fowler's pearlfish|Carapidae||||F||
+Onuxodon parvibrachium|Oyster pearlfish|Carapidae||||F||
+Ophichthus apicalis|Bluntnose snake-eel|Ophichthidae||||F||
+Ophichthus bonaparti|Napoleon snake eel|Ophichthidae||||F||
+Ophichthus erabo|Blotched snake-eel|Ophichthidae||||F||
+Ophichthus serpentinus||Ophichthidae||||F||
+Ophichthus unicolor|Plain snake-eel|Ophichthidae|||e|F||
+Ophidion smithi||Ophidiidae||||F||
+Ophiocara porocephala|Northern mud gudgeon|Butidae||||F||
+Ophisurus serpens|Serpent eel|Ophichthidae||||F||
+Opistognathus adelus|Obscure jawfish|Opistognathidae||||F||
+Opistognathus afer|African jawfish|Opistognathidae||||F||
+Opistognathus longinaris|Long nostril jawfish|Opistognathidae||||F||
+Opistognathus margaretae|Halfscaled jawfish|Opistognathidae||||F||
+Opistognathus muscatensis|Robust jawfish|Opistognathidae||||F||
+Opistognathus nigromarginatus|Birdled jawfish|Opistognathidae||||F||
+Oplegnathus conwayi|Cape knifejaw|Oplegnathidae||||F||
+Oplegnathus robinsoni|Natal knifejaw|Oplegnathidae||||F||
+Opsaridium peringueyi|Southern barred minnow|Cyprinidae|LC|2017||S||
+Oreochromis andersonii|Three spotted tilapia|Cichlidae|||i|F||
+Oreochromis aureus|Blue tilapia|Cichlidae|||i|F||
+@mozambique-tilapia|Oreochromis mossambicus|VU|2017||S||
+Oreochromis niloticus|Nile tilapia|Cichlidae|||i|F||
+Oreochromis placidus|Black tilapia|Cichlidae|LC|2017||S||
+Oreosoma atlanticum|Ox-eyed oreo|Oreosomatidae||||F||
+Osteomugil cunnesius|Longarm mullet|Mugilidae||||F||
+Osteomugil robustus|Robust mullet|Mugilidae||||F||
+Ostorhinchus angustatus|Broadstriped cardinalfish|Apogonidae||||F||
+Ostorhinchus apogonoides|Short-tooth cardinal|Apogonidae||||F||
+Ostorhinchus aureus|Ring-tailed cardinalfish|Apogonidae||||F||
+Ostorhinchus cookii|Cook's cardinalfish|Apogonidae||||F||
+Ostorhinchus fasciatus|Broadbanded cardinalfish|Apogonidae||||F||
+Ostorhinchus flagelliferus|Coachwhip cardinal|Apogonidae||||F||
+Ostorhinchus fleurieu|Flower cardinalfish|Apogonidae||||F||
+Ostorhinchus nigripes|Blackfoot cardinal|Apogonidae||||F||
+Ostorhinchus taeniophorus|Reef-flat cardinalfish|Apogonidae||||F||
+Ostracion cubicum|Yellow boxfish|Ostraciidae||||F||
+Ostracion meleagris|Whitespotted boxfish|Ostraciidae||||F||
+Otolithes ruber|Tigertooth croaker|Sciaenidae||||F||
+Owstonia weberi||Cepolidae||||F||
+Oxycheilinus bimaculatus|Two-spot wrasse|Labridae||||F||
+Oxycheilinus digramma|Cheeklined wrasse|Labridae||||F||
+Oxycirrhites typus|Longnose hawkfish|Cirrhitidae||||F||
+Oxynotus centrina|Angular Roughshark|Oxynotidae|EN|2020||S||
+Oxyporhamphus micropterus|Bigwing halfbeak|Hemiramphidae||||F||
+Oxyurichthys keiensis|Kei goby|Gobiidae||||F||
+Oxyurichthys microlepis|Maned goby|Gobiidae||||F||
+Oxyurichthys ophthalmonema|Eyebrow goby|Gobiidae||||F||
+Oxyurichthys papuensis|Frogface goby|Gobiidae||||F||
+Oxyurichthys tentacularis||Gobiidae||||F||
+Pachycara crassiceps||Zoarcidae||||F||
+Pachymetopon aeneum|Blue Hottentot|Sparidae|LC|2025|e|S||
+Pachymetopon blochii|Hottentot Seabream|Sparidae|LC|2025||S||
+Pachymetopon grande|Bronze Seabream|Sparidae|LC|2025|e|S||
+Pachystomias microdon|Smalltooth dragonfish|Stomiidae||||F||
+Pagellus natalensis|Natal Pandora|Sparidae|LC|2025||S||
+Pandaka silvana|Dwarfgoby|Gobiidae||||F||
+Papilloculiceps longiceps|Tentacled flathead|Platycephalidae||||F||
+Parabembras robinsoni|African deep-water flathead|Bembridae||||F||
+Parablennius cornutus||Blenniidae||||F||
+Parablennius pilicornis|Ringneck blenny|Blenniidae||||F||
+Parabrotula plagiophthalma|False cusk|Bythitidae||||F||
+Paracaesio sordida|Dirty ordure snapper|Lutjanidae||||F||
+Paracaesio xanthura|Yellowtail blue snapper|Lutjanidae||||F||
+Paracallionymus costatus|Ladder dragonet|Callionymidae||||F||
+Paracanthurus hepatus|Palette surgeonfish|Acanthuridae||||F||
+Parachaeturichthys polynema|Taileyed goby|Gobiidae||||F||
+Paracirrhites arcatus|Arc-eye hawkfish|Cirrhitidae||||F||
+Paracirrhites forsteri|Blackside hawkfish|Cirrhitidae||||F||
+Paradiplospinus gracilis|Slender escolar|Gempylidae||||F||
+Paragaleus leucolomatus|Whitetip Weasel Shark|Hemigaleidae|VU|2020||S||
+Paralichthodes algoensis|Peppered flounder|Paralichthodidae||||F||
+Paraliparis australis||Liparidae||||F||
+Paraliparis copei copei|Blacksnout seasnail|Liparidae||||F||
+Paraliparis copei wilsoni||Liparidae||||F||
+Paraluteres prionurus|False puffer|Monacanthidae||||F||
+Paramonacanthus frenatus|Wedgetail filefish|Monacanthidae||||F||
+Paramonacanthus pusillus|Faintstripe filefish|Monacanthidae||||F||
+Parapercis albiventer|Whitebelly sandperch|Pinguipedidae||||F||
+Parapercis hexophtalma|Speckled sandperch|Pinguipedidae||||F||
+Parapercis maritzi||Pinguipedidae|||e|F||
+Parapercis multifasciata|Gold-birdled sandsmelt|Pinguipedidae||||F||
+Parapercis punctulata|Spotted sandperch|Pinguipedidae||||F||
+Parapercis robinsoni|Smallscale grubfish|Pinguipedidae||||F||
+Parapercis schauinslandii|Redspotted sandperch|Pinguipedidae||||F||
+Parapercis xanthozona|Yellowbar sandperch|Pinguipedidae||||F||
+Paraplagusia bilineata|Doublelined tonguesole|Cynoglossidae||||F||
+Parapriacanthus argenteus||Pempheridae||||F||
+Parapriacanthus kwazulu||Pempheridae||||F||
+Parapriacanthus punctulatus||Pempheridae||||F||
+Parapterois heterura|Blackfoot firefish|Scorpaenidae||||F||
+Parascorpaena mcadamsi|McAdam's scorpionfish|Scorpaenidae||||F||
+Parascorpaena mossambica|Mozambique scorpionfish|Scorpaenidae||||F||
+Parascorpis typus|Jutjaw|Parascorpididae||||F||
+Parastromateus niger|Black pomfret|Carangidae||||F||
+Paratriacanthodes retrospinis|Sawspine spikefish|Triacanthodidae||||F||
+Paratrypauchen microcephalus|Comb goby|Gobiidae||||F||
+Parazen pacificus|Parazen|Parazenidae||||F||
+Pardachirus marmoratus|Finless sole|Soleidae||||F||
+Pardachirus morrowi|Persian carpet sole|Soleidae||||F||
+Parexocoetus brachypterus|Sailfin flyingfish|Exocoetidae||||F||
+Parexocoetus mento|African sailfin flyingfish|Exocoetidae||||F||
+Parupeneus barberinus|Dash-and-dot goatfish|Mullidae||||F||
+Parupeneus cyclostomus|Gold-saddle goatfish|Mullidae||||F||
+Parupeneus fraserorum||Mullidae||||F||
+Parupeneus heptacanthus|Cinnabar goatfish|Mullidae||||F||
+Parupeneus indicus|Indian goatfish|Mullidae||||F||
+Parupeneus macronemus|Long-barbel goatfish|Mullidae||||F||
+Parupeneus pleurostigma|Sidespot goatfish|Mullidae||||F||
+Parupeneus rubescens|Rosy goatfish|Mullidae||||F||
+Parupeneus trifasciatus|Doublebar goatfish|Mullidae||||F||
+Pastinachus ater|Broad Cowtail Ray|Dasyatidae|VU|2020||S||
+Pateobatis fai|Pink Whipray|Dasyatidae|VU|2020||S||
+Pateobatis jenkinsii|Jenkins' Whipray|Dasyatidae|EN|2020||S||
+Pavoclinus caeruleopunctatus||Clinidae||||F||
+Pavoclinus graminis|Grass klipfish|Clinidae||||F||
+Pavoclinus laurentii|Rippled klipfish|Clinidae||||F||
+Pavoclinus litorafontis|Slinky klipfish|Clinidae||||F||
+Pavoclinus mentalis|Bearded klipfish|Clinidae||||F||
+Pavoclinus myae|Mya's klipfish|Clinidae||||F||
+Pavoclinus pavo|Peacock klipfish|Clinidae||||F||
+Pavoclinus profundus|Deepwater klipfish|Clinidae||||F||
+Pavoclinus smalei|Deep-reef klipfish|Clinidae||||F||
+Pegasus volitans|Longtail seamouth|Pegasidae||||F||
+Pelagocephalus marki|Rippled blaasop|Tetraodontidae||||F||
+Pelates quadrilineatus|Fourlined terapon|Terapontidae||||F||
+Pellona ditchela|Indian pellona|Pristigasteridae||||F||
+Pempheris adusta|Dusky sweeper|Pempheridae||||F||
+Pempheris connelli|African sweeper|Pempheridae||||F||
+Pempheris eatoni|Durban sweeper|Pempheridae||||F||
+Pempheris nesogallica||Pempheridae||||F||
+Pempheris tominagai|African silver sweeper|Pempheridae||||F||
+Penopus microphthalmus||Ophidiidae||||F||
+Pentaceros capensis|Cape armourhead|Pentacerotidae||||F||
+Pentaceros richardsoni|Pelagic armourhead|Pentacerotidae||||F||
+Pentherichthys atratus||Oneirodidae||||F||
+Perca fluviatilis|European perch|Percidae|||i|F||
+Pereulixia kosiensis|Kosi rockskipper|Blenniidae||||F||
+Periophthalmus argentilineatus|Barred mudskipper|Oxudercidae||||F||
+Periophthalmus kalolo|Common mudskipper|Oxudercidae||||F||
+Peristedion weberi||Peristediidae||||F||
+Perulibatrachus kilburni||Batrachoididae||||F||
+Pervagor janthinosoma|Blackbar filefish|Monacanthidae||||F||
+Pervagor melanocephalus|Redtail filefish|Monacanthidae||||F||
+Petalichthys capensis|Cape needlefish|Belonidae|||e|F||
+Petrocephalus wesselsi|Southern Churchill|Mormyridae|LC|2017||S||
+Petroscirtes breviceps|Striped poison-fang blenny mimic|Blenniidae||||F||
+Petrus rupestris|Red Steenbras|Sparidae|CR|2025|e|S||
+Phenacoscorpius adenensis|Toothed no-line scorpionfish|Scorpaenidae||||F||
+Pherallodus smithi|Mini-clingfish|Gobiesocidae||||F||
+Phosichthys argenteus|Silver lightfish|Phosichthyidae||||F||
+Photonectes braueri|Brauer's dragonfish|Stomiidae||||F||
+Photonectes parvimanus|Fleshyfin dragonfish|Stomiidae||||F||
+Phoxocampus belcheri|Rock pipefish|Syngnathidae||||F||
+Physiculus capensis||Moridae||||F||
+Physiculus natalensis||Moridae||||F||
+Pisodonophis boro|Rice-paddy eel|Ophichthidae||||F||
+Pisodonophis cancrivorus|Longfin snake-eel|Ophichthidae||||F||
+Plagiogeneion rubiginosum|Rubyfish|Emmelichthyidae||||F||
+Plagiotremus rhinorhynchos|Bluestriped fangblenny|Blenniidae||||F||
+Plagiotremus tapeinosoma|Piano fangblenny|Blenniidae||||F||
+Planiliza alata|Diamond mullet|Mugilidae||||F||
+Planiliza macrolepis|Largescale mullet|Mugilidae||||F||
+Planiliza melinoptera|Otomebora mullet|Mugilidae||||F||
+Planiliza subviridis|Greenback mullet|Mugilidae||||F||
+Platax orbicularis|Orbicular batfish|Ephippidae||||F||
+Platax teira|Longfin batfish|Ephippidae||||F||
+Platyberyx andriashevi||Caristiidae||||F||
+Platycephalus indicus|Bartail flathead|Platycephalidae||||F||
+Plectorhinchus chubbi|Dusky rubberlip|Haemulidae||||F||
+Plectorhinchus flavomaculatus|Lemonfish|Haemulidae||||F||
+Plectorhinchus gaterinus|Blackspotted rubberlip|Haemulidae||||F||
+Plectorhinchus gibbosus|Harry hotlips|Haemulidae||||F||
+Plectorhinchus plagiodesmus|Barred rubberlip|Haemulidae||||F||
+Plectorhinchus playfairi|Whitebarred rubberlip|Haemulidae||||F||
+Plectorhinchus schotaf|Minstrel sweetlips|Haemulidae||||F||
+Plectorhinchus sordidus|Sordid rubberlip|Haemulidae||||F||
+Plectranthias elaine||Serranidae||||F||
+Plectranthias longimanus|Longfin perchlet|Serranidae||||F||
+Plectranthias morgansi|Flagfin|Serranidae||||F||
+Plectranthias pelicieri||Serranidae||||F||
+Plectranthias winniensis|Redblotch basslet|Serranidae||||F||
+Plectroglyphidodon dickii|Blackbar devil|Pomacentridae||||F||
+Plectroglyphidodon imparipennis|Brighteye damselfish|Pomacentridae||||F||
+Plectroglyphidodon johnstonianus|Johnston Island damsel|Pomacentridae||||F||
+Plectroglyphidodon lacrymatus|Whitespotted devil|Pomacentridae||||F||
+Plectroglyphidodon leucozonus|Singlebar devil|Pomacentridae||||F||
+Plectroglyphidodon phoenixensis|Phoenix devil|Pomacentridae||||F||
+Plectropomus punctatus|Marbled coralgrouper|Serranidae||||F||
+Plectrypops lima|Shy soldier|Holocentridae||||F||
+Plesiobatis daviesi|Giant Stingaree|Plesiobatidae|LC|2020||S||
+Plesiops multisquamata|Spotted longfin|Plesiopidae|||e|F||
+Pleuroscopus pseudodorsalis|Scaly stargazer|Uranoscopidae||||F||
+Pleurosicya annandalei|Scalynape goby|Gobiidae||||F||
+Pleurosicya boldinghi|Soft-coral goby|Gobiidae||||F||
+Pleurosicya fringilla|Staghorn ghostgoby|Gobiidae||||F||
+Pleurosicya mossambica|Toothy goby|Gobiidae||||F||
+Pliotrema warreni|Warren's Sixgill Sawshark|Pristiophoridae|LC|2020||S||
+Plotosus limbatus|Darkfin eel catfish|Plotosidae||||F||
+Plotosus lineatus|Striped eel catfish|Plotosidae||||F||
+Plotosus nkunga|Stinging eel catfish|Plotosidae||||F||
+Poecilia reticulata|Guppy|Poeciliidae|||i|F||
+Poecilopsetta natalensis|African righteye flounder|Poecilopsettidae||||F||
+Pogonoperca punctata||Serranidae||||F||
+Polyacanthonotus africanus||Notacanthidae||||F||
+Polyacanthonotus challengeri|Longnose tapirfish|Notacanthidae||||F||
+Polyacanthonotus rissoanus|Smallmouth spiny eel|Notacanthidae||||F||
+Polyamblyodon germanum|German Seabream|Sparidae|LC|2025||S||
+Polyamblyodon gibbosum|Knife-back Seabream|Sparidae|LC|2025||S||
+Polydactylus malagasyensis|African blackspot threadfin|Polynemidae||||F||
+Polydactylus plebeius|Striped threadfin|Polynemidae||||F||
+Polymetme corythaeola|Rendezvous fish|Phosichthyidae||||F||
+Polymixia berndti|Pacific beardfish|Polymixiidae||||F||
+Polyprion americanus|Wreckfish|Polyprionidae||||F||
+Polyprion oxygeneios|Hapuku wreckfish|Polyprionidae||||F||
+Polysteganus lineopunctatus|Bluespotted Seabream|Sparidae|LC|2025||S||
+Polysteganus praeorbitalis|Scotsman Seabream|Sparidae|VU|2025||S||
+Polysteganus undulosus|Seventy-four Seabream|Sparidae|EN|2025|e|S||
+Pomacanthus chrysurus|Goldtail angelfish|Pomacanthidae||||F||
+Pomacanthus imperator|Emperor angelfish|Pomacanthidae||||F||
+Pomacanthus maculosus|Yellowbar angelfish|Pomacanthidae||||F||
+Pomacanthus rhomboides|Old woman angelfish|Pomacanthidae||||F||
+Pomacanthus semicirculatus|Semicircle angelfish|Pomacanthidae||||F||
+Pomacentrus caeruleus|Caerulean damsel|Pomacentridae||||F||
+Pomacentrus pavo|Sapphire damsel|Pomacentridae||||F||
+Pomacentrus trichrourus|Paletail damsel|Pomacentridae||||F||
+Pomadasys commersonnii|Smallspotted grunter|Haemulidae||||F||
+Pomadasys furcatus|Banded grunter|Haemulidae||||F||
+Pomadasys kaakan|Javelin grunter|Haemulidae||||F||
+Pomadasys maculatus|Saddle grunt|Haemulidae||||F||
+Pomadasys multimaculatus|Cock grunter|Haemulidae||||F||
+Pomadasys olivaceus|Olive grunt|Haemulidae||||F||
+Pomadasys striatus|Striped grunter|Haemulidae||||F||
+Pomadasys stridens|Striped piggy|Haemulidae||||F||
+Pomatomus saltatrix|Bluefish|Pomatomidae||||F||
+Pontinus nigerimum|Blacklash scorpionfish|Scorpaenidae||||F||
+Porcostoma dentata|Dane Seabream|Sparidae|LC|2025||S||
+Poroderma africanum|Pyjama Shark|Scyliorhinidae|LC|2020|e|S||
+Poroderma pantherinum|Leopard Catshark|Scyliorhinidae|LC|2020|e|S||
+Porogadus miles|Slender cuskeel|Ophidiidae||||F||
+Poromitra coronata||Melamphaidae||||F||
+Poromitra macrophthalma||Melamphaidae||||F||
+Priacanthus hamrur|Moontail bullseye|Priacanthidae||||F||
+Priolepis cincta|Banded reef goby|Gobiidae||||F||
+Priolepis compita|Crossroads goby|Gobiidae||||F||
+Prionace glauca|Blue Shark|Carcharhinidae|LC|2020||S||
+Pristiapogon fraenatus|Bridled cardinalfish|Apogonidae||||F||
+Pristiapogon kallopterus|Iridescent cardinalfish|Apogonidae||||F||
+Pristigenys refulgens|Blackfringe Bigeye|Priacanthidae||||F||
+Pristipomoides filamentosus|Crimson jobfish|Lutjanidae||||F||
+Pristipomoides multidens|Goldbanded jobfish|Lutjanidae||||F||
+Pristipomoides sieboldii|Lavender jobfish|Lutjanidae||||F||
+Pristis pristis|Largetooth Sawfish|Pristidae|CR|2020||S||
+Pristis zijsron|Green Sawfish|Pristidae|CR|2020||S||
+Prognichthys brevipinnis|Shortfin flyingfish|Exocoetidae||||F||
+Prognichthys sealei|Sailor flyingfish|Exocoetidae||||F||
+Protomyctophum subparallelum|Subparallel lanternfish|Myctophidae||||F||
+Protopterus annectens|West African lungfish|Protopteridae|LC|2017||S||
+Psammogobius biocellatus|Sleepy goby|Gobiidae||||F||
+Psammogobius knysnaensis|Knysna sandgoby|Gobiidae||||F||
+Psednos micrurus|Barnard's dwarf snailfish|Liparidae||||F||
+Psenes cyanophrys|Freckled driftfish|Nomeidae||||F||
+Psenes pellucidus|Bluefin driftfish|Nomeidae||||F||
+Psettina brevirictis||Bothidae||||F||
+Psettodes erumei|Indian halibut|Psettodidae||||F||
+Pseudalutarius nasicornis|Rhinoceros leatherjacket|Monacanthidae||||F||
+Pseudamia gelatinosa|Gelatinous cardinalfish|Apogonidae||||F||
+Pseudamiops pellucidus|Limpid cardinal|Apogonidae||||F||
+Pseudanthias connelli|Harlequin goldie|Serranidae||||F||
+Pseudanthias cooperi|Red-bar anthias|Serranidae||||F||
+Pseudanthias squamipinnis|Sea goldie|Serranidae||||F||
+Pseudobalistes flavimarginatus|Yellowmargin triggerfish|Balistidae||||F||
+Pseudobalistes fuscus|Yellow-spotted triggerfish|Balistidae||||F||
+Pseudobarbus afer|Eastern Cape redfin|Cyprinidae|EN|2017|e|S||
+Pseudobarbus asper|Smallscale redfin|Cyprinidae|VU|2017|e|S||
+Pseudobarbus burchelli|Burchell's redfin|Cyprinidae|CR|2017|e|S||
+Pseudobarbus burgi|Berg redfin|Cyprinidae|EN|2017|e|S||
+Pseudobarbus calidus||Cyprinidae|NT|2017|e|S||
+Pseudobarbus capensis||Cyprinidae|EN|2017|e|S||
+Pseudobarbus erubescens||Cyprinidae|CR|2017|e|S||
+Pseudobarbus phlegethon|Fiery redfin|Cyprinidae|EN|2017|e|S||
+Pseudobarbus quathlambae||Cyprinidae|EN|2017|e|S||
+Pseudobarbus senticeps||Cyprinidae|CR|2017|e|S||
+Pseudobarbus serra||Cyprinidae|NT|2017|e|S||
+Pseudobarbus skeltoni|Giant redfin|Cyprinidae|EN|2017|e|S||
+Pseudobarbus sp. nov. (Breede)||Cyprinidae|VU|2017|e|S||
+Pseudobarbus sp. nov. (Doring)||Cyprinidae|CR|2017|e|S||
+Pseudobarbus sp. nov. (Forest)||Cyprinidae|NT|2017|e|S||
+Pseudobarbus sp. nov. (Heuningnes)||Cyprinidae|EN|2017|e|S||
+Pseudobarbus sp. nov. (Keiskamma)||Cyprinidae|EN|2017|e|S||
+Pseudobarbus sp. nov. (Keurbooms)||Cyprinidae|EN|2017|e|S||
+Pseudobarbus swartzi|Gamtoos redfin|Cyprinidae|VU|2017|e|S||
+Pseudobarbus tenuis|Slender redfin|Cyprinidae|NT|2017|e|S||
+Pseudobarbus trevelyani||Cyprinidae|EN|2017|e|S||
+Pseudobarbus verloreni|Verlorenvlei redfin|Cyprinidae|EN|2017|e|S||
+Pseudocaranx dentex|White trevally|Carangidae||||F||
+Pseudocarcharias kamoharai|Crocodile Shark|Pseudocarchariidae|LC|2020||S||
+Pseudocheilinus hexataenia|Sixline wrasse|Labridae||||F||
+Pseudocheilinus octotaenia|Eight-lined wrasse|Labridae||||F||
+Pseudochromis dutoiti|Dutoiti|Pseudochromidae||||F||
+Pseudochromis kristinae|Lipstick dottyback|Pseudochromidae||||F||
+Pseudochromis melas|Dark dottyback|Pseudochromidae||||F||
+Pseudochromis natalensis|Natal dottyback|Pseudochromidae||||F||
+Pseudochromis tauberae|Lightheaded dottyback|Pseudochromidae||||F||
+Pseudocrenilabrus philander|Southern mouthbrooder|Cichlidae|LC|2017||S||
+Pseudocyttus maculatus|Smooth oreo dory|Oreosomatidae||||F||
+Pseudodax moluccanus|Chiseltooth wrasse|Labridae||||F||
+Pseudoginglymostoma brevicaudatum|Shorttail Nurse Shark|Ginglymostomatidae|CR|2020||S||
+Pseudogramma polyacantha|Honeycomb podge|Serranidae||||F||
+Pseudojuloides polackorum|African pencil wrasse|Labridae||||F||
+Pseudomyxus capensis|Freshwater mullet|Mugilidae|||e|F||
+Pseudorhombus arsius|Largetooth flounder|Paralichthyidae||||F||
+Pseudorhombus elevatus|Deep flounder|Paralichthyidae||||F||
+Pseudorhombus natalensis|Natal flounders|Paralichthyidae||||F||
+Psychrolutes macrocephalus||Psychrolutidae||||F||
+Ptarmus jubatus|Crested scorpionfish|Aploactinidae||||F||
+Pteraclis velifera|Spotted fanfish|Bramidae||||F||
+Pteragogus flagellifer|Cocktail wrasse|Labridae||||F||
+Pteragogus pelycus|Sideburn wrasse|Labridae||||F||
+Pteragogus taeniops|Cheekbar wrasse|Labridae||||F||
+Ptereleotris evides|Blackfin dartfish|Gobiidae||||F||
+Ptereleotris heteroptera|Blacktail goby|Gobiidae||||F||
+Ptereleotris lineopinnis|Sad glider|Gobiidae||||F||
+Ptereleotris zebra|Chinese zebra goby|Gobiidae||||F||
+Pterocaesio marri|Marr's fusilier|Caesionidae||||F||
+Pterocaesio pisang|Banana fusilier|Caesionidae||||F||
+Pterocaesio tile|Dark-banded fusilier|Caesionidae||||F||
+Pterocaesio trilineata|Three-stripe fusilier|Caesionidae||||F||
+Pterogymnus laniarius|Panga Seabream|Sparidae|LC|2025|e|S||
+Pterois antennata|Broadbarred firefish|Scorpaenidae||||F||
+Pterois miles|Devil firefish|Scorpaenidae||||F||
+Pterois mombasae|Frillfin turkeyfish|Scorpaenidae||||F||
+Pterois radiata|Radial firefish|Scorpaenidae||||F||
+Pterois russelii|Plaintail turkeyfish|Scorpaenidae||||F||
+Pteroplatytrygon violacea|Pelagic Stingray|Dasyatidae|LC|2020||S||
+Pteropsaron heemstrai||Hemerocoetidae||||F||
+Pteropsaron natalensis||Hemerocoetidae||||F||
+Pterycombus petersii|Prickly fanfish|Bramidae||||F||
+Pygoplites diacanthus|Regal angelfish|Pomacanthidae||||F||
+Pyramodon punctatus|Dogtooth pearlfish|Carapidae||||F||
+Pyramodon ventralis|Pallid pearlfish|Carapidae||||F||
+Rachycentron canadum|Cobia|Rachycentridae||||F||
+Radiicephalus elongatus|Tapertail|Radiicephalidae||||F||
+Raja clavata|Thornback Skate|Rajidae|NT|2020||S||
+Raja ocellifera|Twineye Skate|Rajidae|EN|2020|e|S||
+Raja straeleni|Biscuit Skate|Rajidae|LC|2020||S||
+Rajella barnardi|Bigthorn Skate|Rajidae|LC|2020||S||
+Rajella caudaspinosa|Munchkin Skate|Rajidae|LC|2020||S||
+Rajella dissimilis|Ghost Skate|Rajidae|LC|2020||S||
+Rajella leoparda|Leopard Skate|Rajidae|LC|2020||S||
+Rajella ravidula|Smoothback Skate|Rajidae|LC|2020||S||
+Ranzania laevis|Slender sunfish|Molidae||||F||
+Rastrelliger kanagurta|Indian mackerel|Scombridae||||F||
+Redigobius bikolanus|Speckled goby|Gobiidae||||F||
+Redigobius dewaali|Checked goby|Gobiidae||||F||
+Remora albescens|White suckerfish|Echeneidae||||F||
+Remora australis|Whalesucker|Echeneidae||||F||
+Remora brachyptera|Spearfish remora|Echeneidae||||F||
+Remora remora|Shark sucker|Echeneidae||||F||
+Rhabdamia gracilis|Luminous cardinalfish|Apogonidae||||F||
+Rhabdosargus globiceps|White Stumpnose|Sparidae|VU|2025||S||
+Rhabdosargus holubi|Cape Stumpnose|Sparidae|LC|2025||S||
+Rhabdosargus sarba|Goldlined Seabream|Sparidae|LC|2025||S||
+Rhabdosargus thorpei|Bigeye Stumpnose|Sparidae|LC|2025||S||
+Rhina ancylostomus|Bowmouth Guitarfish|Rhinidae|CR|2020||S||
+Rhincodon typus|Whale Shark|Rhincodontidae|EN|2020||S||
+Rhinecanthus aculeatus|White-banded triggerfish|Balistidae||||F||
+Rhinecanthus rectangulus|Wedge-tail triggerfish|Balistidae||||F||
+Rhinobatos austini|Austin's Guitarfish|Rhinobatidae|DD|2020||S||
+Rhinobatos holcorhynchus|Slender Guitarfish|Rhinobatidae|DD|2020||S||
+Rhinochimaera africana|Paddlenose Spookfish|Rhinochimaeridae|LC|2020||S||
+Rhinochimaera atlantica|Atlantic Longnose Chimaera|Rhinochimaeridae|LC|2020||S||
+Rhinopias frondosa|Weedy scorpionfish|Scorpaenidae||||F||
+Rhinoptera jayakari|Oman Cownose Ray|Rhinopteridae|EN|2020||S||
+Rhizoprionodon acutus|Milk Shark|Carcharhinidae|LC|2020||S||
+Rhynchobatus djiddensis|Whitespotted Wedgefish|Rhinidae|EN|2020||S||
+Rhynchohyalus natalensis|Glasshead barreleye|Opisthoproctidae||||F||
+Riekertia ellisi|Broadbodied toadfish|Batrachoididae|||e|F||
+Rostroraja alba|White Skate|Rajidae|EN|2020||S||
+Rouleina maderensis|Madeiran smooth-head|Alepocephalidae||||F||
+Ruvettus pretiosus|Oilfish|Gempylidae||||F||
+Saccopharynx ramosus||Saccopharyngidae||||F||
+Salmo trutta|Sea trout|Salmonidae|||i|F||
+Samaris cristatus|Cockatoo righteye flounder|Samaridae||||F||
+Samaris macrolepis|Large-scale crested righteye flounder|Samaridae||||F||
+Samariscus nielseni|Nielsen's righteye flounder|Samaridae||||F||
+Samariscus triocellatus|Three-spot righteye flounder|Samaridae||||F||
+Sandelia bainsii|Rocky kurper|Anabantidae|EN|2017|e|S||
+Sandelia capensis|Cape kurper|Anabantidae|DD|2017|e|S||
+Sarda orientalis|Striped bonito|Scombridae||||F||
+Sarda sarda|Atlantic bonito|Scombridae||||F||
+Sardinella albella|White sardinella|Clupeidae||||F||
+Sardinella aurita|Round sardinella|Clupeidae||||F||
+Sardinella gibbosa|Goldstripe sardinella|Clupeidae||||F||
+Sardinops sagax|South American pilchard|Clupeidae||||F||
+Sargocentron caudimaculatum|Silverspot squirrelfish|Holocentridae||||F||
+Sargocentron diadema|Crown squirrelfish|Holocentridae||||F||
+Sargocentron ittodai|Samurai squirrelfish|Holocentridae||||F||
+Sargocentron microstoma|Smallmouth squirrelfish|Holocentridae||||F||
+Sargocentron punctatissimum|Speckled squirrelfish|Holocentridae||||F||
+Sargocentron spiniferum|Sabre squirrelfish|Holocentridae||||F||
+Sargocentron tiere|Blue lined squirrelfish|Holocentridae||||F||
+Sarpa salpa|Karanteen|Sparidae|LC|2025||S||
+Satyrichthys laticeps||Peristediidae||||F||
+Saurida gracilis|Gracile lizardfish|Synodontidae||||F||
+Saurida tumbil|Greater lizardfish|Synodontidae||||F||
+Scalicus investigatoris||Peristediidae||||F||
+Scartella cristata|Molly miller|Blenniidae||||F||
+Scartella emarginata|Maned blenny|Blenniidae||||F||
+Scarus caudofasciatus|Redbarred parrotfish|Scaridae||||F||
+Scarus festivus|Festive parrotfish|Scaridae||||F||
+Scarus ghobban|Blue-barred parrotfish|Scaridae||||F||
+Scarus globiceps|Globehead parrotfish|Scaridae||||F||
+Scarus niger|Dusky parrotfish|Scaridae||||F||
+Scarus psittacus|Common parrotfish|Scaridae||||F||
+Scarus rubroviolaceus|Ember parrotfish|Scaridae||||F||
+Scarus russelii|Eclipse parrotfish|Scaridae||||F||
+Scarus scaber|Fivesaddle parrotfish|Scaridae||||F||
+Scarus tricolor|Tricolour parrotfish|Scaridae||||F||
+Scatophagus tetracanthus|Scatty|Scatophagidae||||F||
+Schedophilus huttoni|New Zealand ruffe|Centrolophidae||||F||
+Schedophilus velaini|Violet warehou|Centrolophidae||||F||
+Schilbe intermedius|Silver catfish|Schilbeidae|LC|2017||S||
+Scolecenchelys gymnota|Indo-Pacific slender worm-eel|Ophichthidae||||F||
+Scolecenchelys iredalei|Coral worm eel|Ophichthidae||||F||
+Scolecenchelys laticaudata|Redfin worm-eel|Ophichthidae||||F||
+Scolecenchelys xorae|Orangehead worm-eel|Ophichthidae||||F||
+Scolopsis vosmeri|Whitecheek monocle bream|Nemipteridae||||F||
+Scomber japonicus|Chub mackerel|Scombridae||||F||
+Scomberesox scombroides|King gar|Scomberesocidae||||F||
+Scomberesox simulans|Dwarf saury|Scomberesocidae||||F||
+Scomberoides commersonnianus|Talang queenfish|Carangidae||||F||
+Scomberoides lysan|Doublespotted queenfish|Carangidae||||F||
+Scomberoides tol|Needlescaled queenfish|Carangidae||||F||
+Scomberomorus commerson|Narrow-barred Spanish mackerel|Scombridae||||F||
+Scomberomorus plurilineatus|Kanadi kingfish|Scombridae||||F||
+Scombrops boops|Gnomefish|Scombropidae||||F||
+Scopelarchus guentheri|Staring pearleye|Scopelarchidae||||F||
+Scopelarchus michaelsarsi|Bigfin pearleye|Scopelarchidae||||F||
+Scopelengys tristis|Pacific blackchin|Neoscopelidae||||F||
+Scopelopsis multipunctatus|Multispotted lanternfish|Myctophidae||||F||
+Scopelosaurus craddocki||Notosudidae||||F||
+Scorpaena scrofa|Red scorpionfish|Scorpaenidae||||F||
+Scorpaenodes evides|Cheekspot scorpionfish|Scorpaenidae||||F||
+Scorpaenodes guamensis|Guam scorpionfish|Scorpaenidae||||F||
+Scorpaenodes hirsutus|Hairy scorpionfish|Scorpaenidae||||F||
+Scorpaenodes kelloggi|Kellogg's scorpionfish|Scorpaenidae||||F||
+Scorpaenodes parvipinnis|Lowfin scorpionfish|Scorpaenidae||||F||
+Scorpaenodes varipinnis|Blotchfin scorpionfish|Scorpaenidae||||F||
+Scorpaenopsis diabolus|False stonefish|Scorpaenidae||||F||
+Scorpaenopsis gibbosa|Humpbacked scorpionfish|Scorpaenidae||||F||
+Scorpaenopsis gilchristi|Gilchrist's scorpionfish|Scorpaenidae||||F||
+Scorpaenopsis longispina||Scorpaenidae||||F||
+Scorpaenopsis oxycephala|Tassled scorpionfish|Scorpaenidae||||F||
+Scorpaenopsis venosa|Raggy scorpionfish|Scorpaenidae||||F||
+Scorpaenopsis vittapinna|Bandfin scorpionfish|Scorpaenidae||||F||
+Scuticaria tigrina|Tiger reef-eel|Muraenidae||||F||
+Scyliorhinus capensis|Yellowspotted Catshark|Scyliorhinidae|NT|2020||S||
+Scylliogaleus quecketti|Flapnose Houndshark|Triakidae|VU|2020|e|S||
+Scymnodon macracanthus|Largespine Velvet Shark|Somniosidae|DD|2020||S||
+Sebastapistes cyanostigma|Yellowspotted scorpionfish|Scorpaenidae||||F||
+Sebastapistes mauritiana|Spineblotch scorpionfish|Scorpaenidae||||F||
+Sebastapistes strongia|Barchin scorpionfish|Scorpaenidae||||F||
+Sebastapistes tinkhami|Darkspotted scorpionfish|Scorpaenidae||||F||
+Sebastes capensis|Cape redfish|Sebastidae||||F||
+Selachophidium guentheri|Barbed brotula|Ophidiidae||||F||
+Selar crumenophthalmus|Bigeye scad|Carangidae||||F||
+Selene dorsalis|African moonfish|Carangidae||||F||
+Seriola dumerili|Greater amberjack|Carangidae||||F||
+Seriola lalandi|Yellowtail amberjack|Carangidae||||F||
+Seriola rivoliana|Longfin yellowtail|Carangidae||||F||
+Seriolina nigrofasciata|Blackbanded trevally|Carangidae||||F||
+Serranochromis jallae|Nembwe|Cichlidae|||i|F||
+Serranochromis meridianus|Lowveld largemouth|Cichlidae|EN|2017||S||
+Serranus cabrilla|Comber|Serranidae||||F||
+Serrivomer beanii|Stout sawpalate|Serrivomeridae||||F||
+Setarches guentheri|Channeled rockfish|Setarchidae||||F||
+Siganus luridus|Dusky spinefoot|Siganidae||||F||
+Siganus rivulatus|Marbled spinefoot|Siganidae||||F||
+Siganus stellatus|Brown-spotted spinefoot|Siganidae||||F||
+Siganus sutor|Shoemaker spinefoot|Siganidae||||F||
+Sigmops bathyphilus|Spark anglemouth|Gonostomatidae||||F||
+Sigmops elongatus|Elongated bristlemouth fish|Gonostomatidae||||F||
+Silhouettea sibayi|Barebreast goby|Gobiidae|EN|2017||S||
+Sillaginopodys chondropus|Clubfoot sillago|Sillaginidae||||F||
+Sillago sihama|Silver sillago|Sillaginidae||||F||
+Simenchelys parasitica|Snubnosed eel|Synaphobranchidae||||F||
+Sio nordenskjoldii|Nordenskjold's bigscale|Melamphaidae||||F||
+Siphamia mossambica|Sea urchin cardinal|Apogonidae||||F||
+Smithichthys fucorum|Leafy klipfish|Clinidae||||F||
+Solea capensis||Soleidae||||F||
+Solea turbynei||Soleidae||||F||
+Solenostomus cyanopterus|Ghost pipefish|Solenostomidae||||F||
+Solocisquama stellulata||Ogcocephalidae||||F||
+Somniosus antarcticus|Southern Sleeper Shark|Somniosidae|LC|2020||S||
+Sorsogona portuguesa|South African thorny flathead|Platycephalidae||||F||
+Sparodon durbanensis|Musselcracker Seabream|Sparidae|NT|2025|e|S||
+Spectrunculus grandis|Pudgy cuskeel|Ophidiidae||||F||
+Sphagemacrurus richardi|Richard's whiptail|Macrouridae||||F||
+Sphoeroides pachygaster|Blunthead puffer|Tetraodontidae||||F||
+Sphyraena acutipinnis|Sharpfin barracuda|Sphyraenidae||||F||
+Sphyraena barracuda|Great barracuda|Sphyraenidae||||F||
+Sphyraena chrysotaenia|Yellowstripe barracuda|Sphyraenidae||||F||
+Sphyraena flavicauda|Yellowtail barracuda|Sphyraenidae||||F||
+Sphyraena jello|Pickhandle barracuda|Sphyraenidae||||F||
+Sphyraena obtusata|Obtuse barracuda|Sphyraenidae||||F||
+Sphyraena putnamae|Sawtooth barracuda|Sphyraenidae||||F||
+Sphyraena qenie|Blackfin barracuda|Sphyraenidae||||F||
+Sphyrna lewini|Scalloped Hammerhead|Sphyrnidae|CR|2020||S||
+Sphyrna mokarran|Great Hammerhead|Sphyrnidae|CR|2020||S||
+Sphyrna zygaena|Smooth Hammerhead|Sphyrnidae|LC|2020||S||
+Spicara australis|Picarel|Sparidae|LC|2025|e|S||
+Spicara axillaris||Sparidae|||e|F||
+Spondyliosoma emarginatum|Steentjie|Sparidae|LC|2025|e|S||
+Spratelloides delicatulus|Delicate round herring|Spratelloididae||||F||
+Squalus acanthias|Spiny Dogfish|Squalidae|VU|2020||S||
+Squalus acutipinnis|Bluntnose Spurdog|Squalidae|NT|2020||S||
+Squalus bassi|African Longnose Spurdog|Squalidae|LC|2020||S||
+Squalus mahia|Malagasy Skinny Spurdog|Squalidae|DD|2020||S||
+Squatina africana|African Angelshark|Squatinidae|NT|2020||S||
+Stegastes fasciolatus|Pacific gregory|Pomacentridae||||F||
+Stegostoma tigrinum|Indo-Pacific Leopard Shark|Stegostomatidae|EN|2020||S||
+Stemonosudis elegans|Tailspot barracudina|Paralepididae||||F||
+Stemonosudis gracilis||Paralepididae||||F||
+Stemonosudis macrura||Paralepididae||||F||
+Stenogobius kenyae|Africa rivergoby|Gobiidae||||F||
+Stephanolepis aurata|Porky|Monacanthidae||||F||
+Sternoptyx pseudobscura|Highlight hatchetfish|Sternoptychidae||||F||
+Stethojulis albovittata|Bluelined wrasse|Labridae||||F||
+Stethojulis interrupta|Cutribbon wrasse|Labridae||||F||
+Stethojulis strigiventer|Three-ribbon wrasse|Labridae||||F||
+Stolephorus commersonnii|Commerson's anchovy|Engraulidae||||F||
+Stolephorus holodon|Natal anchovy|Engraulidae||||F||
+Stolephorus indicus|Indian anchovy|Engraulidae||||F||
+Stomias boa boa|Boa dragonfish|Stomiidae||||F||
+Stomias longibarbatus|Longbarb scaly dragonfish|Stomiidae||||F||
+Stromateus fiatola|Blue butterfish|Stromateidae||||F||
+Strongylura leiura|Banded needlefish|Belonidae||||F||
+Strophidon sathete|Slender giant moray|Muraenidae||||F||
+Stylephorus chordatus|Tube-eye|Stylephoridae||||F||
+Sudis hyalina||Paralepididae||||F||
+Sufflamen bursa|Boomerang triggerfish|Balistidae||||F||
+Sufflamen chrysopterum|Halfmoon triggerfish|Balistidae||||F||
+Sufflamen fraenatum|Masked triggerfish|Balistidae||||F||
+Sufflogobius bibarbatus|Pelagic goby|Gobiidae||||F||
+Sunagocia arenicola|Broadhead flathead|Platycephalidae||||F||
+Sunagocia otaitensis|Fringelip flathead|Platycephalidae||||F||
+Symbolophorus barnardi|Barnards lanternfishes|Myctophidae||||F||
+Symbolophorus boops|Bogue lanternfish|Myctophidae||||F||
+Symbolophorus evermanni|Evermann's lantern fish|Myctophidae||||F||
+Symphurus monostigmus||Cynoglossidae||||F||
+Symphurus ocellatus|Double-spot tonguesole|Cynoglossidae||||F||
+Symphurus variegatus||Cynoglossidae|||e|F||
+Synagrops japonicus|Blackmouth splitfin|Synagropidae||||F||
+Synanceia verrucosa|Stonefish|Synanceiidae||||F||
+Synaphobranchus affinis|Grey cutthroat|Synaphobranchidae||||F||
+Synaphobranchus kaupii|Kaup's arrowtooth eel|Synaphobranchidae||||F||
+Synaptura marginata|White-margined sole|Soleidae||||F||
+Synapturichthys kleinii|Klein's sole|Soleidae||||F||
+Synchiropus monacanthus|Deep-water dragonet|Callionymidae||||F||
+Synchiropus postulus|Dwarf dragonet|Callionymidae||||F||
+Synchiropus stellatus|Starry dragonet|Callionymidae||||F||
+Syngnathoides biaculeatus|Alligator pipefish|Syngnathidae||||F||
+Syngnathus acus|Greater pipefish|Syngnathidae||||F||
+Syngnathus temminckii||Syngnathidae||||F||
+Syngnathus watermeyeri|River pipefish|Syngnathidae|||e|F||
+Synodontis zambezensis|Plain squeaker|Mochokidae|LC|2017||S||
+Synodus binotatus|Two-spot lizard fish|Synodontidae||||F||
+Synodus dermatogenys|Sand lizardfish|Synodontidae||||F||
+Synodus indicus|Indian lizardfish|Synodontidae||||F||
+Synodus jaculum|Lighthouse lizardfish|Synodontidae||||F||
+Synodus variegatus|Variegated lizardfish|Synodontidae||||F||
+Taaningichthys bathyphilus|Deepwater lanternfish|Myctophidae||||F||
+Taaningichthys minimus|Waistcoat lanternfish|Myctophidae||||F||
+Taeniamia flavofasciata||Apogonidae||||F||
+Taeniamia mozambiquensis|Mozambique cardinalfish|Apogonidae||||F||
+Taenianotus triacanthus|Leaf scorpionfish|Scorpaenidae||||F||
+Taenioides esquivel|Bulldog eelgoby|Gobiidae||||F||
+Taenioides jacksoni|Bearded eelgoby|Gobiidae|||e|F||
+Taenioides limicola||Gobiidae||||F||
+Taeniura lymma|Bluespotted Lagoon Ray|Dasyatidae|LC|2020||S||
+Taeniurops meyeni|Blotched Fantail Ray|Dasyatidae|VU|2020||S||
+Takifugu oblongus|Lattice blaasop|Tetraodontidae||||F||
+Taractes asper|Rough pomfret|Bramidae||||F||
+Terapon jarbua|Jarbua terapon|Terapontidae||||F||
+Terapon theraps|Largescaled terapon|Terapontidae||||F||
+Tetragonurus atlanticus|Bigeye squaretail|Tetragonuridae||||F||
+Tetragonurus cuvieri|Smalleye squaretail|Tetragonuridae||||F||
+Tetrapturus angustirostris|Shortbill spearfish|Istiophoridae||||F||
+Tetrapturus pfluegeri|Longbill spearfish|Istiophoridae||||F||
+Tetronarce cowleyi|South African Torpedo|Torpedinidae|LC|2020||S||
+Tetronarce nobiliana|Great Torpedo Ray|Torpedinidae|LC|2020||S||
+Tetrosomus concatenatus|Triangular boxfish|Ostraciidae||||F||
+Tetrosomus gibbosus|Humpback turretfish|Ostraciidae||||F||
+Thalassoma amblycephalum|Bluntheaded wrasse|Labridae||||F||
+Thalassoma genivittatum|Red-cheek wrasse|Labridae||||F||
+Thalassoma hardwicke|Sixbar wrasse|Labridae||||F||
+Thalassoma hebraicum|Goldbar wrasse|Labridae||||F||
+Thalassoma lunare|Moon wrasse|Labridae||||F||
+Thalassoma purpureum|Surge wrasse|Labridae||||F||
+Thalassoma quinquevittatum|Fivestripe wrasse|Labridae||||F||
+Thalassoma trilobatum|Christmas wrasse|Labridae||||F||
+Thamnaconus arenaceus|Sandy filefish|Monacanthidae||||F||
+Thamnaconus modestoides|Modest filefish|Monacanthidae||||F||
+Thamnaconus septentrionalis||Monacanthidae||||F||
+Thryssa setirostris|Longjaw thryssa|Engraulidae||||F||
+Thryssa vitrirostris|Orangemouth anchovy|Engraulidae||||F||
+Thunnus alalunga|Albacore|Scombridae||||F||
+Thunnus albacares|Yellowfin tuna|Scombridae||||F||
+Thunnus maccoyii|Southern bluefin tuna|Scombridae||||F||
+Thunnus obesus|Bigeye tuna|Scombridae||||F||
+Thunnus thynnus|Atlantic bluefin tuna|Scombridae||||F||
+Thyrsites atun|Snoek|Gempylidae||||F||
+Thyrsitoides marleyi|Black snoek|Gempylidae||||F||
+Thysanophrys celebica|Celebes flathead|Platycephalidae||||F||
+Thysanophrys chiltonae|Longsnout flathead|Platycephalidae||||F||
+@banded-tilapia|Tilapia sparrmanii|LC|2017||S||
+Tinca tinca|Tench|Tincidae|||i|F||
+Torpedo fuscomaculata|Blackspotted Torpedo|Torpedinidae|DD|2020||S||
+Torpedo sinuspersici|Gulf Torpedo|Torpedinidae|DD|2020||S||
+Torquigener balteus|Slender blaasop|Tetraodontidae||||F||
+Torquigener hypselogeneion|Orange-spotted toadfish|Tetraodontidae||||F||
+Torquigener marleyi||Tetraodontidae|||e|F||
+Tosarhombus smithi||Bothidae||||F||
+Trachinocephalus myops|Snakefish|Synodontidae||||F||
+Trachinotus africanus|Southern pompano|Carangidae||||F||
+Trachinotus baillonii|Small spotted dart|Carangidae||||F||
+Trachinotus blochii|Snubnose pompano|Carangidae||||F||
+Trachinotus botla|Largespotted dart|Carangidae||||F||
+Trachipterus jacksonensis|Blackflash ribbonfish|Trachipteridae||||F||
+Trachipterus trachypterus|Mediterranean dealfish|Trachipteridae||||F||
+Trachurus capensis|Cape horse mackerel|Carangidae||||F||
+Trachurus delagoa|African scad|Carangidae||||F||
+Trachyrhamphus bicoarctatus|Double-ended pipefish|Syngnathidae||||F||
+Trachyscorpia eschmeyeri|Cape rockfish|Sebastidae||||F||
+Triacanthodes ethiops|Shortsnout spikefish|Triacanthodidae||||F||
+Triaenodon obesus|Whitetip Reef Shark|Carcharhinidae|VU|2020||S||
+Triakis megalopterus|Spotted Gully Shark|Triakidae|LC|2020||S||
+Trichiurus lepturus|Largehead hairtail|Trichiuridae||||F||
+Trichonotus marleyi||Trichonotidae||||F||
+Trigonolampa miriceps|Threelight dragonfish|Stomiidae||||F||
+Trimma corallinum|Polkadot pygmygoby|Gobiidae||||F||
+Trimma macrophthalmus|Large-eyed pygmygoby|Gobiidae||||F||
+Triphoturus nigrescens|Highseas lampfish|Myctophidae||||F||
+Tripterodon orbis|African spadefish|Ephippidae||||F||
+Tripterophycis gilchristi|Grenadier cod|Moridae||||F||
+Trypauchen vagina||Gobiidae||||F||
+Trypauchenopsis intermedia|Bearded Eel Goby|Gobiidae||||F||
+Tubbia tasmanica|Tasmanian ruffe|Centrolophidae||||F||
+Tydemania navigatoris|Fleshy-lipped spikefish|Triacanthodidae||||F||
+Tylerius spinosissimus|Spiny blaasop|Tetraodontidae||||F||
+Tylosurus acus melanotus|Keel-jawed needle fish|Belonidae||||F||
+Tylosurus crocodilus|Hound needlefish|Belonidae||||F||
+Umbrina canariensis|Canary drum|Sciaenidae||||F||
+Umbrina ronchus|Fusca drum|Sciaenidae||||F||
+Upeneus floros|Floros goatfish|Mullidae||||F||
+Upeneus guttatus|Two-tone goatfish|Mullidae||||F||
+Upeneus heemstra|Heemstra goatfish|Mullidae||||F||
+Upeneus pori|Por's goatfish|Mullidae||||F||
+Upeneus suahelicus|Swahili goatfish|Mullidae||||F||
+Upeneus vittatus|Yellowstriped goatfish|Mullidae||||F||
+Uranoscopus archionema||Uranoscopidae||||F||
+Uraspis secunda|Cottonmouth jack|Carangidae||||F||
+Uroconger lepturus|Slender conger|Congridae||||F||
+Urogymnus asperrimus|Porcupine Ray|Dasyatidae|EN|2020||S||
+Uropterygius concolor|Unicolor snake moray|Muraenidae||||F||
+Uropterygius kamar|Barlip reef-eel|Muraenidae||||F||
+Uropterygius micropterus|Tidepool snake moray|Muraenidae||||F||
+Uropterygius xanthopterus|Freckleface reef-eel|Muraenidae||||F||
+Valenciennea helsdingenii|Twostripe goby|Gobiidae||||F||
+Valenciennea strigata|Blueband goby|Gobiidae||||F||
+Vanderhorstia ambanoro|Ambanoro prawn-goby|Gobiidae||||F||
+Vanderhorstia ornatissima|Ornate prawn-goby|Gobiidae||||F||
+Variola louti|Yellow-edged lyretail|Serranidae||||F||
+Venefica proboscidea|Whipsnout sorcerer|Nettastomatidae||||F||
+Ventrifossa divergens|Plainfin grenadier|Macrouridae||||F||
+Ventrifossa mystax||Macrouridae||||F||
+Ventrifossa nasuta|Conesnout grenadier|Macrouridae||||F||
+Verilus cynodon|Silver splitfin|Malakichthyidae||||F||
+Verulux cypselurus|Swallowtail cardinalfish|Apogonidae||||F||
+Vinciguerria attenuata|Slender lightfish|Phosichthyidae||||F||
+Vinciguerria nimbaria|Oceanic lightfish|Phosichthyidae||||F||
+Xanthichthys auromarginatus|Gilded triggerfish|Balistidae||||F||
+Xanthichthys caeruleolineatus|Outrigger triggerfish|Balistidae||||F||
+Xanthichthys lineopunctatus|Striped triggerfish|Balistidae||||F||
+Xenodermichthys copei|Bluntsnout smooth-head|Alepocephalidae||||F||
+Xenolepidichthys dalgleishi|Spotted tinselfish|Grammicolepididae||||F||
+Xenopoclinus kochi|Platanna klipfish|Clinidae||||F||
+Xenopoclinus leprosus|Leprous platanna-klipfish|Clinidae||||F||
+Xiphasia matsubarai|Japanese snake blenny|Blenniidae||||F||
+Xiphasia setifer|Hairtail blenny|Blenniidae||||F||
+Xiphias gladius|Swordfish|Xiphiidae||||F||
+Xiphophorus hellerii|Green swordtail|Poeciliidae|||i|F||
+Xyrias revulsus|Strict snake eel|Ophichthidae||||F||
+Yirrkala lumbricoides|Earthworm snake-eel|Ophichthidae||||F||
+Yirrkala ori||Ophichthidae||||F||
+Yirrkala tenuis|Thin sand-eel|Ophichthidae||||F||
+Zameus squamulosus|Velvet Dogfish|Somniosidae|LC|2020||S||
+Zanclus cornutus|Moorish idol|Zanclidae||||F||
+Zebrasoma desjardinii|Indian sail-fin surgeonfish|Acanthuridae||||F||
+Zebrasoma gemmatum|Spotted tang|Acanthuridae||||F||
+Zebrasoma scopas|Twotone tang|Acanthuridae||||F||
+Zebrias regani|South African zebra sole|Soleidae|||e|F||
+Zenion leptolepis|Elongate dory|Zeniontidae||||F||
+Zenopsis conchifer|Silvery John dory|Zeidae||||F||
+Zeus capensis|Cape dory|Zeidae||||F||
+Zeus faber|John dory|Zeidae||||F||
+Zu cristatus|Scalloped ribbonfish|Trachipteridae||||F||
+Zu elongatus|Taper-tail ribbonfish|Trachipteridae||||F||

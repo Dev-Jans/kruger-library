@@ -40,7 +40,7 @@
     h += '<ul>';
     SITE.cats.forEach(function (c) {
       var chref = ROOT + 'species/' + c.id + '/index.html', inside = location.pathname.indexOf('/species/' + c.id + '/') !== -1;
-      h += '<li><a class="cat' + (inside ? ' inside' : '') + '" href="' + chref + '"' + (same(chref) ? ' aria-current="page"' : '') + '>' + esc(c.name.split(':')[0]) + '<span class="count" title="articles published">' + c.done + '/' + c.n + '</span></a></li>';
+      h += '<li><a class="cat' + (inside ? ' inside' : '') + '" href="' + chref + '"' + (same(chref) ? ' aria-current="page"' : '') + '>' + esc(c.name.split(':')[0]) + '<span class="count" title="' + (c.n ? 'articles published' : 'entries on the tree') + '">' + (c.n ? c.done + '/' + c.n : c.sa) + '</span></a></li>';
     });
     host.innerHTML = h + '</ul></nav>';
   }
@@ -67,15 +67,24 @@
         else if (sci.indexOf(t) !== -1) sc = 5; else if (grp.indexOf(t) !== -1) sc = 3; else if (txt.indexOf(t) !== -1) sc = 1;
         if (!sc) return; score += sc;
       }
-      if (it[5]) score += 1.5; if (it[7] === 'qa') score += 0.5;
+      if (it[5]) score += 1.5; if (it[7] === 'sa') score -= 1; if (it[7] === 'qa') score += 0.5;
       out.push([score, it]);
     });
     out.sort(function (a, b) { return b[0] - a[0] || (a[1][0] < b[1][0] ? -1 : 1); });
     return out.slice(0, limit || 10).map(function (x) { return x[1]; });
   }
+  /* the other South African species: a bigger list, fetched the first time someone searches */
+  var saAsked = false;
+  function loadSA(done) {
+    if (saAsked || !SITE.sa || !window.fetch) return; saAsked = true;
+    fetch(ROOT + 'assets/data/sa-index.json?v=' + SITE.sa).then(function (r) { return r.ok ? r.json() : []; }).then(function (l) {
+      l.forEach(function (x) { var c = SITE.cats[x[2]]; SITE.idx.push([x[0] || x[1], 'species/record.html?id=' + c.id + '/' + x[3], c.name.split(':')[0], x[4], x[0] ? x[1] : '', 0, '', 'sa']); });
+      if (done) done();
+    }).catch(function () { });
+  }
   function resHTML(list, q) {
     var h = list.map(function (it, i) {
-      return '<a role="option" href="' + ROOT + it[1] + '" data-i="' + i + '"><span>' + esc(it[0]) + (it[4] ? ' <em class="small">' + esc(it[4]) + '</em>' : '') + '</span><span class="meta">' + esc(it[7] === 'qa' ? 'Q&A' : it[2]) + (it[5] ? '' : ' \u00b7 soon') + '</span></a>';
+      return '<a role="option" href="' + ROOT + it[1] + '" data-i="' + i + '"><span>' + esc(it[0]) + (it[4] ? ' <em class="small">' + esc(it[4]) + '</em>' : '') + '</span><span class="meta">' + esc(it[7] === 'qa' ? 'Q&A' : it[2]) + (it[5] ? '' : it[7] === 'sa' ? ' \u00b7 elsewhere in SA' : ' \u00b7 no article yet') + '</span></a>';
     }).join('');
     if (!list.length) h = '<div class="none">Nothing matches &ldquo;' + esc(q) + '&rdquo; yet.</div>';
     h += '<a href="#ask" class="ask-row" data-ask="' + esc(q) + '"><span><strong>Ask this as a research question</strong></span><span class="meta">sent to be researched</span></a>';
@@ -90,7 +99,7 @@
       box.innerHTML = resHTML(search(q, 8), q); box.classList.add('open'); sel = -1;
     }
     inp.addEventListener('input', run);
-    inp.addEventListener('focus', run);
+    inp.addEventListener('focus', function () { loadSA(function () { if (document.activeElement === inp) run(); }); run(); });
     inp.addEventListener('keydown', function (e) {
       var items = $$('a', box);
       if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(items.length - 1, sel + 1); }
@@ -114,10 +123,11 @@
     var host = $('#search-results'); if (!host) return;
     var q = new URLSearchParams(location.search).get('q') || '';
     var inp = $('#q'); if (inp) inp.value = q;
-    var list = search(q, 200);
-    host.innerHTML = '<p class="small">' + list.length + ' result' + (list.length === 1 ? '' : 's') + ' for &ldquo;' + esc(q) + '&rdquo;</p><ul class="splist">' + list.map(function (it) {
-      return '<li><a href="' + ROOT + it[1] + '"><span>' + esc(it[0]) + '<br><span class="small">' + esc(it[7] === 'qa' ? 'Q&A' : it[2] + ' \u00b7 ' + it[3]) + '</span></span><span class="dot' + (it[5] ? ' on' : '') + '" title="' + (it[5] ? 'article published' : 'article in preparation') + '"></span></a></li>';
-    }).join('') + '</ul><p><button class="btn primary" data-ask="' + esc(q) + '">Ask &ldquo;' + esc(q) + '&rdquo; as a research question</button></p>';
+    function show() { var list = search(q, 200);
+    host.innerHTML = '<p class="small">' + (list.length === 200 ? 'First 200' : list.length) + ' result' + (list.length === 1 ? '' : 's') + ' for &ldquo;' + esc(q) + '&rdquo;</p><ul class="splist">' + list.map(function (it) {
+      return '<li><a href="' + ROOT + it[1] + '"><span>' + esc(it[0]) + '<br><span class="small">' + (it[4] ? '<em>' + esc(it[4]) + '</em> \u00b7 ' : '') + esc(it[7] === 'qa' ? 'Q&A' : it[2] + (it[3] ? ' \u00b7 ' + it[3] : '')) + '</span></span><span class="dot' + (it[5] ? ' on' : '') + '" title="' + (it[5] ? 'article published' : 'no article yet') + '"></span></a></li>';
+    }).join('') + '</ul><p><button class="btn primary" data-ask="' + esc(q) + '">Ask &ldquo;' + esc(q) + '&rdquo; as a research question</button></p>'; }
+    show(); loadSA(show);
   }
 
   /* ---------- ask a question ---------- */
@@ -128,17 +138,17 @@
     if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'digests', 'sky', 'search', 'about', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
     return owner + '/' + seg;
   }
-  var mode = 'question', ref = '';
-  function openAsk(about, text, m, r0) {
-    var d = $('#ask-dlg'); if (!d) return; mode = m || 'question'; ref = r0 || '';
-    var fix = mode === 'correction', r = repo();
+  var mode = 'question', ref = '', sci = '';
+  function openAsk(about, text, m, r0, s0) {
+    var d = $('#ask-dlg'); if (!d) return; mode = m || 'question'; ref = r0 || ''; sci = s0 || '';
+    var fix = mode === 'correction', res = mode === 'research', r = repo();
     d.classList.toggle('fix', fix);
-    $('#ask-h').textContent = fix ? 'Query something in this article' : (ref ? 'Ask a follow-up question' : 'Ask a research question');
-    $('#ask-q-l').textContent = fix ? 'What do you think is wrong, and why?' : 'Your question';
-    $('#ask-q').placeholder = fix ? 'For example: the 2015 count looks too high, because\u2026' : 'For example: why do hippos make their distinct call, and how?';
+    $('#ask-h').textContent = fix ? 'Query something in this article' : res ? 'Request research' : (ref ? 'Ask a follow-up question' : 'Ask a research question');
+    $('#ask-q-l').textContent = fix ? 'What do you think is wrong, and why?' : res ? (ref ? 'Anything you especially want covered? (optional)' : 'What should be researched?') : 'Your question';
+    $('#ask-q').placeholder = fix ? 'For example: the 2015 count looks too high, because\u2026' : res ? (ref ? 'For example: how it finds food in the dry season' : 'For example: how scorpions glow under ultraviolet light') : 'For example: why do hippos make their distinct call, and how?';
     $('#ask-q').value = text || ''; $('#ask-src').value = ''; $('#ask-about').value = about || ''; $('#ask-about').readOnly = !!ref;
     $('#ask-copy').textContent = 'Copy text';
-    $('#ask-note').innerHTML = r ? (fix ? 'Your query opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then checks the claim against the sources and adds the result, with more detail, to this section.' : 'Your question opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' You need a free GitHub account to press the final button there.' :
+    $('#ask-note').innerHTML = r ? (fix ? 'Your query opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then checks the claim against the sources and adds the result, with more detail, to this section.' : res ? 'Your request opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it from published sources and ' + (ref ? 'writes or extends the article on its page.' : 'adds the result to the library.') : 'Your question opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' You need a free GitHub account to press the final button there.' :
       'This site is not connected to a GitHub repository here, so this cannot be sent. Use <em>Copy text</em> instead.';
     $('#ask-send').style.display = r ? '' : 'none';
     if (d.showModal) d.showModal(); else d.setAttribute('open', '');
@@ -151,21 +161,23 @@
     dl.innerHTML = names.map(function (n) { return '<option value="' + esc(n) + '">'; }).join('');
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-ask]'); if (!b || b.classList.contains('ask-row')) return;
-      e.preventDefault(); openAsk(b.getAttribute('data-about') || '', b.getAttribute('data-ask') || '', b.getAttribute('data-mode'), b.getAttribute('data-ref'));
+      e.preventDefault(); openAsk(b.getAttribute('data-about') || '', b.getAttribute('data-ask') || '', b.getAttribute('data-mode'), b.getAttribute('data-ref'), b.getAttribute('data-sci'));
     });
     $('#ask-cancel').addEventListener('click', function () { d.close ? d.close() : d.removeAttribute('open'); });
     $('#ask-copy').addEventListener('click', function () {
-      var t = (mode === 'correction' ? 'Query: ' : 'Question: ') + $('#ask-q').value + ($('#ask-src').value ? '\nSource: ' + $('#ask-src').value : '') + '\nAbout: ' + $('#ask-about').value + (ref ? '\nSection: ' + ref : '') + '\nPage: ' + location.href;
+      var t = (mode === 'correction' ? 'Query: ' : mode === 'research' ? 'Research: ' : 'Question: ') + $('#ask-q').value + ($('#ask-src').value ? '\nSource: ' + $('#ask-src').value : '') + '\nAbout: ' + $('#ask-about').value + (ref ? '\nSection: ' + ref : '') + '\nPage: ' + location.href;
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { $('#ask-copy').textContent = 'Copied'; }); else { $('#ask-q').select(); }
     });
     $('#ask-send').addEventListener('click', function () {
-      var q = $('#ask-q').value.trim(); if (q.length < 8) { $('#ask-q').focus(); return; }
+      var res = mode === 'research', q = $('#ask-q').value.trim(); if (q.length < 8 && !(res && ref)) { $('#ask-q').focus(); return; }
       var r = repo(); if (!r) return;
       var fix = mode === 'correction', ab = $('#ask-about').value, pg = location.href.split('#')[0] + (ref.split('#')[1] ? '#' + ref.split('#')[1] : '');
       var u = 'https://github.com/' + r + '/issues/new?template=' + (fix ? 'correction.yml' : encodeURIComponent(CFG.issueTemplate || 'question.yml')) +
         '&title=' + encodeURIComponent((fix ? 'Query: ' : 'Question: ') + (fix && ab ? ab.split(' \u203A ').slice(1).join(' \u203A ') || ab : q.slice(0, 80))) +
         (fix ? '&claim=' : '&question=') + encodeURIComponent(q.slice(0, 3000)) + (fix ? '&source=' + encodeURIComponent($('#ask-src').value) : '') +
         '&about=' + encodeURIComponent(ab) + '&ref=' + encodeURIComponent(ref) + '&page=' + encodeURIComponent(pg);
+      if (res) u = 'https://github.com/' + r + '/issues/new?template=research.yml&title=' + encodeURIComponent('Research: ' + (ref ? ab.split(' \u203A ').pop() + (sci && ab.indexOf(sci) === -1 ? ' (' + sci + ')' : '') : q.slice(0, 80))) +
+        '&about=' + encodeURIComponent(ab) + '&focus=' + encodeURIComponent(q.slice(0, 3000)) + '&ref=' + encodeURIComponent(ref) + '&page=' + encodeURIComponent(pg);
       window.open(u, '_blank', 'noopener');
     });
   }

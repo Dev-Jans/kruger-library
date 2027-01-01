@@ -4,7 +4,7 @@ A static field library for the Greater Kruger and Sabi Sand, served by GitHub Pa
 Live at https://dev-jans.github.io/kruger-library/. Run `python3 tools/build_site.py` after any change to
 `data/`, `content/` or `tools/`, then commit the generated pages too. Never edit generated pages by hand.
 
-## Answering the questions and article queries
+## Answering the questions, article queries and research requests
 
 1. Run `python3 tools/inbox.py`. It lists open GitHub issues.
 2. Work only on items with `"ready": true` (written by the repository owner, or labelled `approved` by him).
@@ -30,8 +30,13 @@ Live at https://dev-jans.github.io/kruger-library/. Run `python3 tools/build_sit
    wrong, also correct the text in `content/`, its references and figures, and change `updated` in the meta line.
    The appended entry says what was wrong and what changed. Go into more detail than the article did. Never delete a
    disputed statement silently, and never change a correct one only because someone objected.
-7. Build, check that the page reads well, commit, push. Then comment on the issue with a link to the answer and close it.
-8. If nothing reliable can be found, say so in the answer and keep the outcome `open`.
+7. For a **research request** (`"kind": "research"`, from a Research button): if `ref` names a species without an article, write the
+   article to the format below and save it as `content/<cat>/<slug>.html`. This also works for a species that is not on the
+   Sabi Sand list: the builder then gives it its own page. Cover anything asked for in `text`. If the article exists, go deeper
+   where asked and change `updated`. Without a `ref` it is a topic: answer it as a question in `data/qa.json`. One article per
+   species, however many people ask; work in the order the requests came in and do them one at a time.
+8. Build, check that the page reads well, commit, push. Then comment on the issue with a link to the answer and close it.
+9. If nothing reliable can be found, say so in the answer and keep the outcome `open`.
 
 ## Research and writing standards
 
@@ -59,3 +64,10 @@ sure the evidence is; then `<h2 id="references">`. Every `<h2>` automatically ge
 where rank is a formal rank, `clade` for a natural branch without one, or `group`, `informal group` or `unsettled`. Tips are
 `@slug|scientific name`, plus `|rank` when the entry stands for a group rather than one species; `@?slug` marks a placement still to be confirmed. The build stops if an entry is missing or listed twice,
 or if ranks do not nest. When an article is written, check its scientific name and placement and correct the tree.
+
+`data/south-africa/<category>.txt` holds the other South African animals, hung onto the same trees by the builder (the format is in the
+docstring of `full_tree` in `tools/build_site.py`). It was made on 2027-01-01 from SANBI's National Biodiversity Assessment 2025 species
+list (CC BY-NC-SA 4.0), FishBase and SeaLifeBase (CC BY-NC, 2021 releases), with bird genera from AviList 2025 and mammal names from
+the Mammal Diversity Database. Keep the credits on the category pages and the About page. A species moves to the list only if the
+owner adds it to `data/taxonomy.json`; then delete its line there and put it in `data/tree/`. These species have no page of their own until an
+article exists: `species/record.html?id=<category>/<slug>` shows them.

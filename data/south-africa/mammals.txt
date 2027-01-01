@@ -1,0 +1,344 @@
++ Afrosoricida|Golden moles|order|Afrotheria
++ Chrysochloridae|Golden moles|family|Afrosoricida
++ Macroscelidea|Elephant-shrews (sengis)|order|Afrotheria
++ Macroscelididae|Elephant-shrews (sengis)|family|Macroscelidea
++ Hyracoidea|Dassies (hyraxes)|order|Afrotheria
++ Procaviidae|Dassies (hyraxes)|family|Hyracoidea
++ Hominidae|Great apes, including people|family|Primates
++ Pedetidae|Springhares|family|Supramyomorpha
++ Petromuridae|Dassie rat|family|Hystricomorpha
++ Erinaceidae|Hedgehogs|family|Eulipotyphla
++ Rhinolophidae|Horseshoe bats|family|Yinpterochiroptera
++ Hipposideridae|Leaf-nosed bats|family|Yinpterochiroptera
++ Rhinonycteridae|Trident bats|family|Yinpterochiroptera
++ Cistugidae|Wing-gland bats|family|Vespertilionoidea
++ Pinnipedia|Seals|clade|Caniformia
++ Otariidae|Fur seals|family|Pinnipedia
++ Phocidae|True seals|family|Pinnipedia
++ Hippotragini|Roan, sable and gemsbok|tribe|Antilopinae
++ Nesotragini|Suni|tribe|Antilopinae
++ Cetacea|Whales and dolphins|infraorder|Whippomorpha
++ Mysticeti|Baleen whales|parvorder|Cetacea
++ Balaenidae|Right whales|family|Mysticeti
++ Neobalaenidae|Pygmy right whale|family|Mysticeti
++ Balaenopteridae|Rorquals and humpback whale|family|Mysticeti
++ Odontoceti|Toothed whales and dolphins|parvorder|Cetacea
++ Physeteridae|Sperm whale|family|Odontoceti
++ Kogiidae|Pygmy and dwarf sperm whales|family|Odontoceti
++ Ziphiidae|Beaked whales|family|Odontoceti
++ Delphinidae|Dolphins and pilot whales|family|Odontoceti
+@cheetah|Acinonyx jubatus|VU|2025||S||
+Acomys selousi|Spiny Mouse|Muridae|LC|2025||S||
+Acomys subspinosus|Cape Spiny Mouse|Muridae|LC|2025|e|S||
+@impala|Aepyceros melampus|LC|2025||S||
+Aethalodelphis obscurus|Dusky Dolphin|Delphinidae|LC|2025||S|Lagenorhynchus obscurus|
+Aethomys chrysophilus|Red Veld Rat|Muridae|LC|2025||S||
+Afronycteris nanus|Banana Bat|Vespertilionidae|LC|2025||S|Afronycteris nana|
+Alcelaphus buselaphus|Red Hartebeest|Alcelaphini|LC|2025||S||
+Amblysomus corriae|Fynbos Golden Mole|Chrysochloridae|NT|2025|e|S||
+Amblysomus hottentotus|Hottentot's Golden Mole|Chrysochloridae|LC|2025|e|S||
+Amblysomus marleyi|Marley's Golden Mole|Chrysochloridae|EN|2025|e|S||
+Amblysomus meesteri|Meester's Golden Mole|Chrysochloridae|VU|2025|e|S||
+Amblysomus robustus|Robust Golden Mole|Chrysochloridae|VU|2025|e|S||
+Amblysomus septentrionalis|Highveld Golden Mole|Chrysochloridae|NT|2025|e|S||
+Antidorcas marsupialis|Springbok|Antilopini|LC|2025||S||
+Arctocephalus gazella|Antarctic Fur Seal|Otariidae|LC|2025||S||
+Arctocephalus pusillus|Cape Fur Seal|Otariidae|LC|2025||S||
+Arctocephalus tropicalis|Subantarctic Fur Seal|Otariidae|LC|2025||S||
+Atelerix frontalis|South African Hedgehog|Erinaceidae|NT|2025||S||
+Atilax paludinosus|Water Mongoose|Herpestinae|LC|2025||S||
+Balaenoptera acutorostrata|Dwarf Minke Whale|Balaenopteridae|LC|2025||S||
+Balaenoptera bonaerensis|Antarctic Minke Whale|Balaenopteridae|LC|2025||S||
+Balaenoptera borealis|Sei Whale|Balaenopteridae|EN|2025||S||
+Balaenoptera edeni|Bryde's Whale - inshore form|Balaenopteridae|VU|2025||S||
+Balaenoptera musculus|Pygmy Blue Whale|Balaenopteridae||2025||S||brevicauda DD, intermedia CR
+Balaenoptera physalus|Southern Hemisphere Fin Whale|Balaenopteridae|EN|2025||S||
+Bathyergus janetta|Namaqua Dune Mole-rat|Bathyergidae|EN|2025||S||
+Bathyergus suillus|Cape Dune Mole-rat|Bathyergidae|LC|2025|e|S||
+Berardius arnuxii|Arnoux's Beaked Whale|Ziphiidae|DD|2025||S||
+Bunolagus monticularis|Riverine Rabbit|Leporidae|EN|2025|e|S||
+Calcochloris obtusirostris|Yellow Golden Mole|Chrysochloridae|NT|2025||S||
+Caperea marginata|Pygmy Right Whale|Neobalaenidae|LC|2025||S||
+@caracal|Caracal caracal|LC|2025||S||
+Cephalophorus natalensis|Natal Red Duiker|Cephalophini|NT|2025||S|Cephalophus natalensis|
+Cephalorhynchus cruciger|Hourglass Dolphin|Delphinidae|LC|2025||S|Lagenorhynchus cruciger|
+Cephalorhynchus heavisidii|Heaviside's Dolphin|Delphinidae|LC|2025||S||
+@white-rhino|Ceratotherium simum|NT|2025||S||
+Cercopithecus albogularis|Stairs's White-collared Monkey|Cercopithecidae||2025||S||erythrarchus NT, labiatus VU, schwarzi EN
+@vervet-monkey|Chlorocebus pygerythrus|LC|2025||S||
+Chlorotalpa duthieae|Duthie's Golden Mole|Chrysochloridae|VU|2025|e|S||
+Chlorotalpa sclateri|Sclater's Golden Mole|Chrysochloridae|LC|2025|e|S||
+Chrysochloris asiatica|Cape Golden Mole|Chrysochloridae|LC|2025|e|S||
+Chrysochloris visagiei|Visagie's Golden Mole|Chrysochloridae|DD|2025|e|S||
+Chrysospalax trevelyani|Giant Golden Mole|Chrysochloridae|EN|2025|e|S||
+Chrysospalax villosus|Rough-haired Golden Mole|Chrysochloridae|VU|2025|e|S||
+Cistugo lesueuri|Lesueur's Hairy Bat|Cistugidae|VU|2025|e|S||
+Cistugo seabrae|Angolan Hairy Bat|Cistugidae|VU|2025||S||
+@civet|Civettictis civetta|LC|2025||S||
+Cloeotis percivali|Short-eared Trident Bat|Rhinonycteridae|EN|2025||S||
+Cnephaeus hottentotus|Long-tailed Serotine Bat|Vespertilionidae|LC|2025||S||
+Connochaetes gnou|Black Wildebeest|Alcelaphini|LC|2025|e|S||
+@blue-wildebeest|Connochaetes taurinus|LC|2025||S||
+Cricetomys ansorgei|Giant Rat (Southern Giant Pouched Rat)|Nesomyidae|LC|2025||S||
+Crocidura cyanea|Reddish-grey Musk Shrew|Soricidae|LC|2025||S||
+Crocidura flavescens|Greater Musk Shrew|Soricidae|LC|2025||S||
+Crocidura fuscomurina|Tiny Musk Shrew|Soricidae|LC|2025||S||
+Crocidura hirta|Lesser Red Musk Shrew|Soricidae|LC|2025||S||
+Crocidura maquassiensis|Maquassie Musk Shrew|Soricidae|VU|2025||S||
+Crocidura mariquensis|Swamp Musk Shrew|Soricidae|NT|2025||S||
+Crocidura silacea|Lesser Grey-brown Musk Shrew|Soricidae|LC|2025||S||
+@spotted-hyena|Crocuta crocuta|NT|2025||S||
+Cryptochloris wintoni|De Winton's Golden Mole|Chrysochloridae|CR|2025|e|S||
+Cryptochloris zyli|Van Zyl's Golden Mole|Chrysochloridae|EN|2025|e|S||
+@common-molerat|Cryptomys hottentotus||2025||S||hottentotus LC, mahali LC, natalensis LC, nimrodi DD, pretoriae LC
+Cynictis penicillata|Yellow Mongoose|Herpestinae|LC|2025||S||
+@tsessebe|Damaliscus lunatus|VU|2025||S||
+Damaliscus pygargus|Blesbok|Alcelaphini||2025|e|S||phillipsi LC, pygargus VU
+Dasymys capensis|Cape Shaggy Rat|Muridae|VU|2025|e|S||
+Dasymys incomtus|African Shaggy Rat|Muridae|VU|2025|e|S||
+Dasymys robertsii|Roberts's Shaggy Rat|Muridae|VU|2025||S||
+Delphinus delphis|Short-beaked Common Dolphin|Delphinidae|LC|2025||S||
+Dendrohyrax arboreus|Tree Hyrax|Procaviidae|EN|2025||S||
+Dendromus mesomelas|Brant's Climbing Mouse|Nesomyidae|LC|2025||S||
+Dendromus mystacalis|Chestnut Climbing Mouse|Nesomyidae|LC|2025||S||
+Desmodillus auricularis|Short-tailed Gerbil|Muridae|LC|2025||S||
+@black-rhino|Diceros bicornis||2025||S||bicornis EN, michaeli CR, minor EN
+Eidolon helvum|African Straw-colored Fruit Bat|Pteropodidae|NT|2025||S||
+Elephantulus brachyrhynchus|Short-snouted Elephant-shrew|Macroscelididae|LC|2025||S||
+Elephantulus edwardii|Cape Rock Elephant-shrew|Macroscelididae|LC|2025|e|S||
+Elephantulus intufi|Bushveld Elephant-shrew|Macroscelididae|LC|2025||S||
+Elephantulus myurus|Rock Elephant-shrew|Macroscelididae|LC|2025||S||
+Elephantulus pilicaudus|Karoo Rock Elephant-Shrew|Macroscelididae|DD|2025|e|S||
+Elephantulus rupestris|Western Rock Elephant Shrew|Macroscelididae|LC|2025||S||
+Epomophorus crypturus|Peter's Epauletted Fruit Bat|Pteropodidae|LC|2025||S||
+@wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi|LC|2025||S||
+@burchells-zebra|Equus quagga|LC|2025||S||
+Equus zebra|Hartmann's Mountain Zebra|Equidae||2025||S||hartmannae NT, zebra LC
+Eremitalpa granti|Grant's Golden Mole|Chrysochloridae|VU|2025||S||
+Eubalaena australis|Southern Right Whale|Balaenidae|LC|2025||S||
+Felis nigripes|Black-footed Cat|Felinae|VU|2025||S||
+@african-wildcat|Felis silvestris|LC|2025||S||
+Feresa attenuata|Pygmy Killer Whale|Delphinidae|LC|2025||S||
+Fukomys damarensis|Damaraland Mole-rat|Bathyergidae|LC|2025||S||
+@lesser-galago-bush-baby|Galago moholi|LC|2025||S||
+@small-spotted-genet|Genetta genetta|LC|2025||S||
+@large-spotted-genet|Genetta maculata|LC|2025||S||
+Genetta tigrina|South African Large-spotted Genet (Cape Genet)|Viverridae|LC|2025|e|S||
+Georychus capensis|Cape Mole-rat|Bathyergidae|LC|2025|e|S||
+Geosciurus inauris|Cape Ground Squirrel|Sciuridae|LC|2025||S||
+Gerbilliscus afer|Cape Gerbil|Muridae|LC|2025|e|S|Gerbilliscus afra|
+Gerbilliscus brantsii|Highveld Gerbil|Muridae|LC|2025||S||
+@bushveld-gerbil|Gerbilliscus leucogaster|LC|2025||S||
+Gerbilliscus paeba|Hairy-footed Gerbil|Muridae|LC|2025||S||
+Gerbilliscus vallinus|Brush-tailed Hairy-footed Gerbil|Muridae|LC|2025||S||
+@giraffe|Giraffa camelopardalis|LC|2025||S||
+Glauconycteris variegata|Butterfly Bat|Vespertilionidae|LC|2025||S||
+Globicephala macrorhynchus|Short-finned Pilot Whale|Delphinidae|LC|2025||S||
+Globicephala melas|Long-finned Pilot Whale|Delphinidae|LC|2025||S||
+Grammomys cometes|Mozambique Woodland Mouse|Muridae|LC|2025||S||
+Grammomys dolichurus|Woodland Mouse|Muridae|LC|2025||S||
+Grampus griseus|Risso's Dolphin|Delphinidae|LC|2025||S||
+Graphiurus microtis|Small-eared Dormouse|Gliridae|LC|2025||S||
+@woodland-dormouse|Graphiurus murinus|LC|2025||S||
+Graphiurus ocularis|Spectacled Dormouse|Gliridae|NT|2025|e|S||
+Graphiurus platyops|Rock Dormouse|Gliridae|LC|2025||S||
+Graphiurus rupicola|Stone Dormouse|Gliridae|NT|2025||S||
+@dwarf-mongoose|Helogale parvula|LC|2025||S||
+Herpestes ichneumon|Large Grey Mongoose|Herpestinae|LC|2025||S||
+Herpestes pulverulentus|Cape Grey Mongoose|Herpestinae|LC|2025||S||
+@slender-mongoose|Herpestes sanguineus|LC|2025||S||
+Heterohyrax brucei|Yellow-spotted Rock Hyrax|Procaviidae|LC|2025||S||
+@hippopotamus|Hippopotamus amphibius|LC|2025||S||
+Hipposideros caffer|Sundevall's Leaf-nosed Bat|Hipposideridae|LC|2025||S||
+Hippotragus equinus|Roan Antelope|Hippotragini|VU|2025||S||
+Hippotragus leucophaeus|Blue Antelope|Hippotragini|EX|2025|ex|S||
+Hippotragus niger|Sable Antelope|Hippotragini|VU|2025||S||
+Homo sapiens|Human|Hominidae|LC|2025||S||
+Hydrictis maculicollis|Spotted-necked Otter|Mustelidae|VU|2025||S||
+Hyperoodon planifrons|Southern Bottlenose Whale|Ziphiidae|LC|2025||S||
+@cape-porcupine|Hystrix africaeaustralis|LC|2025||S||
+@white-tailed-mongoose|Ichneumia albicauda|LC|2025||S||
+@striped-polecat|Ictonyx striatus|LC|2025||S||
+Indopacetus pacificus|Longman's Beaked Whale|Ziphiidae|DD|2025||S||
+Kerivoula argentata|Damara Woolly Bat|Vespertilionidae|NT|2025||S||
+Kerivoula lanosa|Lesser Woolly Bat|Vespertilionidae|LC|2025||S||
+@waterbuck|Kobus ellipsiprymnus|LC|2025||S||
+Kogia breviceps|Pygmy Sperm Whale|Kogiidae|DD|2025||S||
+Kogia sima|Dwarf Sperm Whale|Kogiidae|DD|2025||S||
+@cape-serotine-bat|Laephotis capensis|LC|2025||S||
+Laephotis namibensis|Namib Long-eared Bat|Vespertilionidae|VU|2025||S||
+Laephotis stanleyi|Stanley's Serotine|Vespertilionidae|DD|2025||S||
+Laephotis wintoni|De Winton's Long-eared Bat|Vespertilionidae|VU|2025||S||
+Lagenodelphis hosei|Fraser's Dolphin|Delphinidae|LC|2025||S||
+Lemniscomys rosalia|Single-striped Mouse|Muridae|LC|2025||S||
+@serval|Leptailurus serval|NT|2025||S||
+Lepus capensis|Cape Hare|Leporidae|LC|2025||S||
+@scrub-hare|Lepus saxatilis|LC|2025||S||
+Lepus victoriae|African Savanna Hare|Leporidae|LC|2025||S||
+Lissodelphis peronii|Southern Right Whale Dolphin|Delphinidae|LC|2025||S||
+@elephant|Loxodonta africana|LC|2025||S||
+@side-striped-jackal|Lupulella adusta|LC|2025||S|Canis adustus|
+@black-backed-jackal|Lupulella mesomelas|LC|2025||S|Canis mesomelas|
+@cape-clawless-otter|Lutra capensis|NT|2025||S|Aonyx capensis|
+@african-wild-dog|Lycaon pictus|EN|2025||S||
+Macronycteris vittata|Striped Leaf-nosed Bat|Hipposideridae|NT|2025||S||
+Macroscelides proboscideus|Round-eared Elephant-shrew|Macroscelididae|LC|2025||S||
+Malacothrix typica|Large-eared Mouse|Nesomyidae|LC|2025||S||
+Mastomys coucha|Multimammate Mouse|Muridae|LC|2025||S||
+Mastomys natalensis|Natal Multimammate Mouse|Muridae|LC|2025||S||
+Megaptera novaeangliae|Humpback Whale|Balaenopteridae|LC|2025||S||
+@honey-badger|Mellivora capensis|LC|2025||S||
+Mesoplodon densirostris|Blainville's Beaked Whale|Ziphiidae|DD|2025||S||
+Mesoplodon grayi|Gray's Beaked Whale|Ziphiidae|DD|2025||S||
+Mesoplodon hectori|Hector's Beaked Whale|Ziphiidae|DD|2025||S||
+Mesoplodon layardii|Strap-toothed Whale|Ziphiidae|DD|2025||S||
+Mesoplodon mirus|True's Beaked Whale|Ziphiidae|DD|2025||S||
+Micaelamys granti|Grant's Rock Mouse|Muridae|LC|2025|e|S||
+Micaelamys namaquensis|Namaqua Rock Mouse|Muridae|LC|2025||S||
+Miniopterus fraterculus|Lesser Long-fingered Bat|Miniopteridae|NT|2025||S||
+Miniopterus inflatus|Greater Long-fingered bat|Miniopteridae|NT|2025||S||
+@schreibers-long-fingered-bat|Miniopterus natalensis|NT|2025||S||
+Mirounga leonina|Southern Elephant Seal|Phocidae|LC|2025||S||
+Mops ansorgei|Ansorge's Free-tailed Bat|Molossidae|LC|2025||S||
+@angola-free-tailed-bat|Mops condylurus|LC|2025||S||
+Mops midas|Midas Free-tailed Bat|Molossidae|LC|2025||S||
+Mops pumilus|Little Free-tailed Bat|Molossidae|LC|2025||S||
+@banded-mongoose|Mungos mungo|LC|2025||S||
+Mus indutus|Desert Pygmy Mouse|Muridae|LC|2025||S||
+@pygmy-mouse|Mus minutoides|LC|2025||S||
+Mus neavei|Thomas' Pygmy Mouse|Muridae|DD|2025||S||
+Myomyscus verreauxi|Verreaux's Mouse|Muridae|LC|2025|e|S|Myomyscus verreauxii|
+Myosorex cafer|Dark-Footed Forest Shrew|Soricidae|VU|2025|e|S||
+Myosorex longicaudatus|Long-tailed Forest Shrew|Soricidae|EN|2025|e|S||
+Myosorex sclateri|Sclater's Forest Shrew|Soricidae|VU|2025|e|S||
+Myosorex tenuis|Thin Mouse Shrew|Soricidae|EN|2025|e|S||
+Myosorex varius|Forest Shrew|Soricidae|LC|2025|e|S||
+Myotis bocagii|Rufous Hairy Bat|Vespertilionidae|LC|2025||S||
+Myotis tricolor|Temminck's Hairy Bat|Vespertilionidae|LC|2025||S||
+Myotis welwitschii|Welwitsch's Hairy Bat|Vespertilionidae|LC|2025||S||
+Mystromys albicaudatus|White-tailed Rat|Nesomyidae|VU|2025|e|S||
+Neamblysomus gunningi|Gunning's Golden Mole|Chrysochloridae|EN|2025|e|S||
+Neamblysomus julianae|Juliana's Golden Mole|Chrysochloridae|EN|2025|e|S||
+Neoromicia hlandzeni|Lowveld Serotine Bat|Vespertilionidae|LC|2025||S||
+Neoromicia zuluensis|Zulu Pipistrelle Bat / Aloe Bat|Vespertilionidae|LC|2025||S||
+Nesotragus moschatus|Suni|Nesotragini|EN|2025||S||
+Nycteris hispida|Hairy Slit-faced Bat|Nycteridae|LC|2025||S||
+@egyptian-slit-faced-bat|Nycteris thebaica|LC|2025||S||
+Nycteris woodi|Wood's Slit-faced Bat|Nycteridae|NT|2025||S||
+@schlieffens-bat|Nycticeinops schlieffenii|LC|2025||S|Nycticeinops schlieffeni|
+Nyctinomus aegyptiacus|Egyptian Free-tailed Bat|Molossidae|LC|2025||S|Tadarida aegyptiaca|
+Orcinus orca|Killer Whale|Delphinidae|LC|2025||S||
+@klipspringer|Oreotragus oreotragus|LC|2025||S||
+@aardvark|Orycteropus afer|NT|2025||S||
+Oryx gazella|Gemsbok|Hippotragini|LC|2025||S||
+Otocyon megalotis|Bat-eared Fox|Canidae|LC|2025||S||
+@greater-galago-bush-baby|Otolemur crassicaudatus|NT|2025||S||
+Otomops martiensseni|Large-eared free-tailed bat|Molossidae|NT|2025||S||
+Otomys angoniensis|Angoni Vlei Rat|Muridae|LC|2025||S||
+Otomys auratus|Vlei Rat (Grassland type)|Muridae|NT|2025||S||
+Otomys brantsii|Brants' Whistling Rat|Muridae|LC|2025||S|Parotomys brantsii|
+Otomys irroratus|Vlei Rat (Fynbos type)|Muridae|LC|2025|e|S||
+Otomys karoensis|Robert's Vlei Rat|Muridae|LC|2025|e|S||
+Otomys laminatus|Laminate Vlei Rat|Muridae|VU|2025|e|S||
+Otomys littledalei|Littledale's Whistling Rat|Muridae|NT|2025||S|Parotomys littledalei|
+Otomys sloggetti|Sloggett's Rat|Muridae|LC|2025|e|S||
+Otomys unisulcatus|Karoo Bush Rat|Muridae|LC|2025|e|S||
+Otomys willani|Willan's Vlei Rat|Muridae|LC|2025|e|S||
+Ourebia ourebi|Oribi|Antilopini|EN|2025||S||
+@lion|Panthera leo|LC|2025||S||
+@leopard|Panthera pardus|VU|2025||S||
+@chacma-baboon|Papio ursinus|LC|2025||S||
+Paracynictis selousi|Selous' Mongoose|Herpestinae|LC|2025||S||
+Paragalago granti|Mozambique dwarf galago|Galagidae|DD|2025||S|Galagoides granti|
+Parahyaena brunnea|Brown Hyaena|Hyaenidae|NT|2025||S||
+@smiths-bush-squirrel|Paraxerus cepapi|LC|2025||S||
+Paraxerus palliatus|Red Squirrel|Sciuridae|NT|2025||S||
+Pedetes capensis|Springhare|Pedetidae|LC|2025||S||
+Pelea capreolus|Grey Rhebok|Reduncini|NT|2025|e|S||
+Peponocephala electra|Melonheaded Whale|Delphinidae|LC|2025||S||
+Petrodromus tetradactylus|Four-toed Elephant-shrew|Macroscelididae|NT|2025||S||
+Petromus typicus|Dassie Rat|Petromuridae|LC|2025||S||
+Petromyscus barbouri|Barbour's Rock Mouse|Nesomyidae|LC|2025|e|S||
+Petromyscus collinus|Pygmy Rock Mouse|Nesomyidae|LC|2025||S||
+Petromyscus monticularis|Brukkaros Pygmy Rock Mouse|Nesomyidae|LC|2025||S||
+@warthog|Phacochoerus africanus|LC|2025||S||
+Philantomba monticola|Blue Duiker|Cephalophini|VU|2025||S||
+Physeter macrocephalus|Sperm Whale|Physeteridae|VU|2025||S||
+Pipistrellus hesperidus|African Pipistrelle|Vespertilionidae|LC|2025||S||
+Pipistrellus rusticus|Rusty Bat|Vespertilionidae|LC|2025||S||
+Poecilogale albinucha|African Striped Weasel|Mustelidae|NT|2025||S||
+Poemys melanotis|Grey Climbing Mouse|Nesomyidae|LC|2025||S||
+Poemys nyikae|Nyika Climbing Mouse|Nesomyidae|DD|2025||S||
+Potamochoerus larvatus|Bushpig|Suidae|LC|2025||S||
+Procavia capensis|Rock Hyrax|Procaviidae|LC|2025||S||
+Pronolagus crassicaudatus|Natal Red Rock Rabbit|Leporidae|LC|2025||S||
+Pronolagus randensis|Jameson's Red Rock Rabbit|Leporidae|LC|2025||S||
+Pronolagus rupestris|Smith's Red Rock Rabbit|Leporidae|LC|2025||S||
+Pronolagus saundersiae|Hewitt's Red Rock Rabbit|Leporidae|LC|2025|e|S||
+Proteles cristatus|Aardwolf|Hyaenidae|LC|2025||S|Proteles cristata|
+Pseudorca crassidens|False Killer Whale|Delphinidae|LC|2025||S||
+Pseudoromicia rendalli|Rendall's Serotine Bat|Vespertilionidae|VU|2025||S||
+@steenbok|Raphicerus campestris|LC|2025||S||
+Raphicerus melanotis|Cape Grysbok|Antilopini|LC|2025|e|S||
+Raphicerus sharpei|Sharpe's Grysbok|Antilopini|LC|2025||S||
+@common-reedbuck|Redunca arundinum|LC|2025||S||
+Redunca fulvorufula|Mountain Reedbuck|Reduncini|EN|2025||S||
+Rhabdomys bechuanae|West-central Four-striped Grass Rat|Muridae|LC|2025||S||
+Rhabdomys dilectus|Mesic Four-striped Grass Rat|Muridae|LC|2025||S||
+Rhabdomys intermedius|Karoo Four-striped Grass Rat|Muridae|LC|2025|e|S||
+Rhabdomys pumilio|Xeric Four-striped Grass Rat|Muridae|LC|2025|e|S||
+Rhinolophus acrotis|Geoffroy's Horseshoe Bat|Rhinolophidae|LC|2025||S||
+Rhinolophus blasii|Peak-saddle Horseshoe Bat|Rhinolophidae|NT|2025||S||
+Rhinolophus capensis|Cape Horseshoe Bat|Rhinolophidae|LC|2025|e|S||
+Rhinolophus cervenyi|Cerveny’s Horseshoe Bat|Rhinolophidae|EN|2025|e|S||
+Rhinolophus cohenae|Cohen's Horseshoe Bat|Rhinolophidae|VU|2025|e|S||
+Rhinolophus damarensis|Damara Horseshoe Bat|Rhinolophidae|VU|2025||S||
+Rhinolophus darlingi|Darling's Horseshoe Bat|Rhinolophidae|LC|2025||S||
+Rhinolophus denti|Dent's Horseshoe Bat|Rhinolophidae|VU|2025||S||
+Rhinolophus fumigatus|Rüppell's Horseshoe Bat|Rhinolophidae|LC|2025||S||
+Rhinolophus lobatus|Peters's (Lander's) Horseshoe Bat|Rhinolophidae|LC|2025||S||
+Rhinolophus rhodesiae|Rhodesia Horseshoe Bat|Rhinolophidae|VU|2025||S||
+Rhinolophus simulator|Bushveld Horseshoe Bat|Rhinolophidae|LC|2025||S||
+Rhinolophus smithersi|Smither's Horseshoe bat|Rhinolophidae|NT|2025||S||
+Rhinolophus swinnyi|Swinny's Horseshoe Bat|Rhinolophidae|VU|2025||S||
+@mellers-mongoose|Rhynchogale melleri|LC|2025||S||
+Rousettus aegyptiacus|Egyptian Fruit Bat|Pteropodidae|LC|2025||S||
+@pouched-mouse|Saccostomus campestris|LC|2025||S||
+Sauromys petrophilus|Flat-headed Free-tail Bat|Molossidae|LC|2025||S||
+Scotoecus albofuscus|Thomas' House Bat|Vespertilionidae|NT|2025||S||
+Scotophilus alvenslebni|Giant Yellow House Bat|Vespertilionidae|NT|2025||S||
+@yellow-house-bat|Scotophilus dinganii|LC|2025||S||
+Scotophilus leucogaster|White-bellied House Bat|Vespertilionidae|LC|2025||S||
+Scotophilus viridis|Lesser Yellow House Bat|Vespertilionidae|LC|2025||S||
+@ground-pangolin|Smutsia temminckii|VU|2025||S||
+Sousa plumbea|Indian Humpback Dolphin|Delphinidae|EN|2025||S||
+Steatomys krebsii|Krebs' Fat Mouse|Nesomyidae|LC|2025||S||
+Steatomys pratensis|Fat Mouse|Nesomyidae|LC|2025||S||
+Stenella attenuata|Pantropical Spotted Dolphin|Delphinidae|LC|2025||S||
+Stenella coeruleoalba|Striped Dolphin|Delphinidae|LC|2025||S||
+Stenella longirostris|Spinner Dolphin|Delphinidae|LC|2025||S||
+Suncus infinitesimus|Least Dwarf Shrew|Soricidae|LC|2025||S||
+Suncus lixus|Greater Dwarf Shrew|Soricidae|LC|2025||S||
+Suncus varilla|Lesser Dwarf Shrew|Soricidae|LC|2025||S||
+Suricata suricatta|Suricate|Mungosinae|LC|2025||S||
+@common-duiker|Sylvicapra grimmia|LC|2025||S||
+@buffalo|Syncerus caffer|LC|2025||S||
+Tadarida fulminans|Malagasy Free-tailed Bat|Molossidae|DD|2025||S||
+Tadarida ventralis|Giant Free-tailed Bat|Molossidae|VU|2025||S||
+@mauritian-tomb-bat|Taphozous mauritianus|LC|2025||S||
+Taphozous perforatus|Egyptian Tomb Bat|Emballonuridae|NT|2025||S||
+Tasmacetus shepherdi|Shepherd's Beaked Whale|Ziphiidae|DD|2025||S||
+Thallomys nigricauda|Black-tailed Tree Rat|Muridae|LC|2025||S||
+Thallomys paedulcus|Tree Rat|Muridae|LC|2025||S||
+Thallomys shortridgei|Shortridge's Rat|Muridae|DD|2025|e|S||
+@greater-cane-rat|Thryonomys swinderianus|LC|2025||S||
+@nyala|Tragelaphus angasii|LC|2025||S||
+@eland|Tragelaphus oryx|LC|2025||S||
+@kudu|Tragelaphus strepsiceros|LC|2025||S||
+@bushbuck|Tragelaphus sylvaticus|LC|2025||S||
+Tursiops aduncus|Indian Ocean Bottlenose Dolphin (Ifafa-False Bay subpopulation)|Delphinidae|NT|2025||S||
+Tursiops truncatus|Common Bottlenose Dolphin|Delphinidae|LC|2025||S||
+Vansonia rueppellii|Rüppel's Pipistrelle|Vespertilionidae|NT|2025||S|Pipistrellus rueppellii|
+Vulpes chama|Cape Fox|Canidae|LC|2025||S||
+Zelotomys woosnami|Woosnam's Desert Rat|Muridae|NT|2025||S||
+Ziphius cavirostris|Cuvier's Beaked Whale|Ziphiidae|DD|2025||S||

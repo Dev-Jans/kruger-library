@@ -1,0 +1,28 @@
+name: Research request
+description: Ask for an article on a species, or for more research on a topic
+title: "Research: "
+labels: ["research"]
+body:
+  - type: input
+    id: about
+    attributes:
+      label: Where it belongs
+      description: The species, group or topic. Filled in for you when you press a Research button.
+      placeholder: Birds › Bateleur
+    validations:
+      required: true
+  - type: textarea
+    id: focus
+    attributes:
+      label: Anything you especially want covered?
+      description: Optional for a species. For a topic, say what should be researched.
+  - type: input
+    id: ref
+    attributes:
+      label: Section code
+      description: Filled in for you. Please leave it as it is, so the article goes to the right page.
+  - type: input
+    id: page
+    attributes:
+      label: Page you were on
+      description: Filled in for you.

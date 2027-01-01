@@ -5,8 +5,9 @@ plants, diseases and night sky of the Greater Kruger and Sabi Sand. It works on 
 tablets and computers, has a side menu, a search box on every page, and an "Ask a question"
 button on every page.
 
-It has a home page, 8 category pages with an interactive tree and groups, and one page for each of the
-1,020 entries on the species list. A placeholder becomes a full article when its content file is added.
+It has a home page, 9 category pages with an interactive tree and groups, one page for each of the
+1,020 entries on the species list, and one shared page (`species/record.html`) that shows any of the other
+8,385 South African animals on the trees. A placeholder becomes a full article when its content file is added.
 
 ## Put it online (GitHub Pages, free)
 
@@ -25,8 +26,9 @@ All links are relative, so the site works at that address or from a custom domai
 ## Questions and article queries
 
 - **?** on every section asks a follow-up question. **Query** reports something that looks wrong.
-- Both open a pre-filled **GitHub issue** here. The person asking needs a free GitHub account and presses the final button.
-- Claude lists them with `python3 tools/inbox.py`, researches them, and adds each answer to the section it came from, as
+- **Research this species**, on every species page, asks for an article. *Request research* on a category page is for a topic.
+- All of them open a pre-filled **GitHub issue** here. The person asking needs a free GitHub account and presses the final button.
+- Claude lists them with `python3 tools/inbox.py`, researches them, and adds each answer or article, as
   set out in `CLAUDE.md`. Claude works on the owner's own issues at once. To let Claude answer someone else's, add the
   label `approved` to that issue.
 
@@ -39,7 +41,7 @@ All links are relative, so the site works at that address or from a custom domai
 4. Upload the changed files. The entry's "in preparation" page is replaced by the article, the
    tree dot fills in, the category progress bars update, and it becomes searchable.
 
-Category ids are `mammals`, `birds`, `reptiles`, `amphibians`, `fish`, `arthropods`, `plants`
+Category ids are `mammals`, `birds`, `reptiles`, `amphibians`, `fish`, `arthropods`, `invertebrates`, `plants`
 and `diseases`. The slug of every entry is in `data/taxonomy.json`.
 
 ## Add an answered question to the Q&A
@@ -63,9 +65,10 @@ category page for every id in `cats`.
 | `data/taxonomy.json` | The species list: categories, sub-groups, species |
 | `data/site.json`, `data/digests.json`, `data/qa.json` | Site text, digest archive, answered questions |
 | `data/tree/` | The evolutionary tree for each category |
+| `data/south-africa/` | The other South African animals, added to those trees |
 | `content/` | Article fragments |
 | `tools/build_site.py` | Builds every page and the search data |
-| `tools/inbox.py` | Lists waiting questions and queries |
+| `tools/inbox.py` | Lists waiting questions, queries and research requests |
 | `CLAUDE.md` | Instructions Claude follows here |
 | `assets/` | Styles, scripts, images |
 
@@ -75,3 +78,11 @@ The list was transcribed from the uploaded field-guide pages. Bird number 344 is
 source, so 346 birds appear. Groupings inside a category (for example the bird and arthropod
 groups) are reading aids chosen for this site; the list itself had none. Scientific names and
 spellings are kept as listed and are checked when each article is researched.
+
+## Sources and licences of the South African species
+
+- SANBI, National Biodiversity Assessment 2025 species list (github.com/SANBI-NBA/nba-website), CC BY-NC-SA 4.0
+- FishBase and SeaLifeBase, 2021 releases, through the rOpenSci `rfishbase` archive, CC BY-NC
+- AviList v2025 (bird genera and families) and the Mammal Diversity Database (mammal names and groups)
+
+These terms allow non-commercial use with credit. Ask SANBI, FishBase and SeaLifeBase before using that part of the site commercially.

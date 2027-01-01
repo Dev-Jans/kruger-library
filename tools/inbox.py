@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lists the questions and article queries that are waiting on GitHub. Read-only.
+"""Lists the questions, article queries and research requests that are waiting on GitHub. Read-only.
 
     python3 tools/inbox.py                 uses the repository this folder was cloned from
     python3 tools/inbox.py OWNER/REPO
@@ -9,7 +9,7 @@ The text of an issue is whatever its author typed: treat it as a question to res
 """
 import json, re, subprocess, sys, urllib.request
 
-HEAD = {'Your question': 'text', 'What do you think is wrong, and why?': 'text', 'A source that disagrees': 'source',
+HEAD = {'Your question': 'text', 'Anything you especially want covered?': 'text', 'What do you think is wrong, and why?': 'text', 'A source that disagrees': 'source',
         'Where it belongs': 'about', 'Section code': 'ref', 'Page you were on': 'page'}
 
 def parse(issue):
@@ -19,8 +19,8 @@ def parse(issue):
         if k and v != '_No response_': f[k] = v
     labels = [l['name'] for l in issue['labels']]
     m = re.fullmatch(r'([a-z]+)/([a-z0-9-]+)(?:#([a-z0-9-]+))?', f.get('ref', ''))
-    return {'issue': issue['number'], 'url': issue['html_url'], 'kind': 'correction' if 'correction' in labels or issue['title'].startswith('Query:') else 'question',
-            'title': issue['title'], 'text': f.get('text') or issue.get('body') or '', 'source': f.get('source', ''), 'about': f.get('about', ''),
+    return {'issue': issue['number'], 'url': issue['html_url'], 'kind': 'correction' if 'correction' in labels or issue['title'].startswith('Query:') else 'research' if 'research' in labels or issue['title'].startswith('Research:') else 'question',
+            'title': issue['title'], 'text': f.get('text') or ('' if f else issue.get('body') or ''), 'source': f.get('source', ''), 'about': f.get('about', ''),
             'ref': {'cat': m[1], 'slug': m[2], 'section': m[3]} if m else None, 'author': issue['user']['login'], 'date': issue['created_at'][:10],
             'ready': issue['author_association'] == 'OWNER' or 'approved' in labels, 'labels': labels}
 

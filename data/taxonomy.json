@@ -2529,8 +2529,8 @@
   },
   {
    "id": "arthropods",
-   "name": "Arthropods and other invertebrates",
-   "blurb": "Spiders, scorpions, ticks, mantids and the insect orders from the list.",
+   "name": "Arthropods: spiders, scorpions, insects and crustaceans",
+   "blurb": "Spiders, scorpions, ticks, insects, crabs and their relatives.",
    "subcats": [
     {
      "id": "spiders-araneomorphae",
@@ -3635,6 +3635,12 @@
      ]
     }
    ]
+  },
+  {
+   "id": "invertebrates",
+   "name": "Other invertebrates: shells, corals, worms and starfishes",
+   "blurb": "South African animals without a backbone that are not arthropods, most of them from the sea.",
+   "subcats": []
   },
   {
    "id": "plants",
