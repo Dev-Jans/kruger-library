@@ -196,7 +196,7 @@
       'This site is not connected to a GitHub repository here, so this cannot be sent. Use <em>Copy text</em> instead.';
     $('#ask-send').style.display = r ? '' : 'none';
     if (d.showModal) d.showModal(); else d.setAttribute('open', '');
-    setTimeout(function () { $('#ask-q').focus(); }, 30);
+    $('#ask-q').focus();
   }
   /* "Research this species" always asks for the full article, so there is nothing to type: it goes straight to GitHub */
   function research(b) {
