@@ -52,6 +52,8 @@ Live at https://dev-jans.github.io/kruger-library/. Run `python3 tools/build_sit
 - South African English, metric units, technical but clear to a lay reader. No tourism content.
 - Cultural beliefs and local names where a reliable source exists, Tsonga first.
 
+`PLAN.md` holds the queue for the plant articles, group by group. Update it when a group is finished.
+
 ## Article format
 
 `content/mammals/hippopotamus.html` is the model. A `name-box` ("How it got its name"), then `<h2 id="short-id">`
