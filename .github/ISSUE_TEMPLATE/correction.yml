@@ -1,0 +1,31 @@
+name: Query an article
+description: Something in an article looks wrong or needs checking
+title: "Query: "
+labels: ["correction"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: What do you think is wrong, and why?
+      description: Quote the sentence if you can.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: A source that disagrees
+      description: Optional. A link, book or paper.
+  - type: input
+    id: about
+    attributes:
+      label: Where it belongs
+  - type: input
+    id: ref
+    attributes:
+      label: Section code
+      description: Filled in for you. Please leave it as it is, so the answer goes to the right section.
+  - type: input
+    id: page
+    attributes:
+      label: Page you were on
+      description: Filled in for you.

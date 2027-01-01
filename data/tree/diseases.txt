@@ -1,0 +1,29 @@
+Causes of disease|Grouped by what causes them
+ Viruses|Viruses (many separate origins, not one family)
+  @foot-and-mouth-disease|Aphthovirus
+  @rabies|Lyssavirus
+  @covid-19-coronaviruses|Coronaviruses
+  @?bmc|Abbreviation on the list not explained
+ Prions|Misfolded proteins, not living things
+  @bse|Prion disease
+ Bacteria|Bacteria
+  Bacillota|Spore-forming bacteria
+   @anthrax|Bacillus anthracis
+   @botulism|Clostridium botulinum
+  Actinomycetota|Tuberculosis group
+   @tuberculosis|Mycobacterium bovis group
+  Alphaproteobacteria|Brucella and tick-borne Ehrlichia
+   @brucellosis|Brucella
+   @heartwater|Ehrlichia ruminantium
+ Eukaryotes|Protozoa and mites
+  Protozoa|Single-celled parasites
+   Apicomplexa|Babesia and Theileria
+    @babesiosis|Babesia
+    @corridor-disease|Theileria parva
+   Kinetoplastea|Trypanosomes
+    @nagana|Trypanosoma
+  Arthropoda|Mites
+   @demodectic-mange|Demodex
+ Overviews|Articles about disease in general
+  @mechanisms-of-infection|Overview
+  @zoonotic-diseases|Overview

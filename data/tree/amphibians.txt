@@ -1,0 +1,43 @@
+Anura|Frogs and toads
+ Pipidae|Platannas
+  @mullers-platanna|Xenopus muelleri
+  @?tropical-platanna|Xenopus sp.
+ Neobatrachia|Modern frogs
+  Bufonidae|True toads
+   @red-toad|Schismaderma carens
+   @northern-pygmy-toad|Poyntonophrynus fenoulheti
+   @eastern-olive-toad|Sclerophrys garmani
+   @flat-backed-toad|Sclerophrys pusilla
+   @guttural-toad|Sclerophrys gutturalis
+   @raucous-toad|Sclerophrys capensis
+  Ranoidea|Frogs of the ranoid branch
+   Microhylidae|Rubber frogs
+    @banded-rubber-frog|Phrynomantis bifasciatus
+   Afrobatrachia|Rain frogs, reed frogs and tree frogs
+    Brevicipitidae|Rain frogs
+     @bushveld-rain-frog|Breviceps adspersus
+    Hemisotidae|Shovel-nosed frogs
+     @mottled-shovel-nosed-frog|Hemisus marmoratus
+    Arthroleptidae|Leaf-dwelling tree frogs
+     @brown-backed-tree-frog|Leptopelis mossambicus
+    Hyperoliidae|Reed frogs and kassinas
+     @bubbling-kassina|Kassina senegalensis
+     @golden-leaf-folding-frog|Afrixalus aureus
+     @painted-reed-frog|Hyperolius marmoratus
+     @waterlily-reed-frog|Hyperolius pusillus
+     @?painted-tree-frog|Name on the list unclear
+   Natatanura|Grass, puddle, river and sand frogs
+    Ptychadenidae|Grass frogs
+     @broad-banded-grass-frog|Ptychadena mossambica
+     @plain-grass-frog|Ptychadena anchietae
+     @sharp-nosed-grass-frog|Ptychadena oxyrhynchus
+    Phrynobatrachidae|Puddle frogs
+     @dwarf-puddle-frog|Phrynobatrachus mababiensis
+     @snoring-puddle-frog|Phrynobatrachus natalensis
+    Pyxicephalidae|Bullfrogs, river frogs, cacos and sand frogs
+     @african-bullfrog|Pyxicephalus edulis
+     @boettgers-caco|Cacosternum boettgeri
+     @common-river-frog|Amietia sp.
+     @natal-sand-frog|Tomopterna natalensis
+     @russet-backed-sand-frog|Tomopterna marmorata
+     @tremolo-sand-frog|Tomopterna cryptotis

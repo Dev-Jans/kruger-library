@@ -12,7 +12,10 @@ summary, date and reading time used on the page and in search:
 Use `{{ROOT}}` at the start of image and link paths so they work from any folder, e.g.
 `<img src="{{ROOT}}assets/img/hippo-call.svg" alt="...">`.
 
-Suggested structure: a "How it got its name" box (`<div class="name-box">`), then `<h2>` sections,
-figures as `<figure><img ...><figcaption>...</figcaption></figure>`, evidence notes as
-`<div class="evidence">`, references at the end of each paragraph as `<sup class="ref">[1]</sup>`,
-and a numbered `<ol class="refs">` list at the bottom.
+Structure: a "How it got its name" box (`<div class="name-box"><h3>How it got its name</h3>`), then `<h2 id="short-id">`
+sections, figures as `<figure><img ...><figcaption>...</figcaption></figure>`, evidence notes as `<div class="evidence">`,
+references at the end of each paragraph as `<sup class="ref">[1]</sup>`, and a final `<h2 id="references">` with a numbered
+`<ol class="refs">` list. `hippopotamus.html` is the model.
+
+Every `<h2>` section gets a **?** and a **Query** button by itself. Keep each `id` unchanged once the article is published:
+answers to questions are attached to it (see `CLAUDE.md`).

@@ -1,0 +1,342 @@
+Arthropoda|Arthropods
+ Chelicerata|Spiders, scorpions, ticks and sunspiders
+  Solifugae|Sunspiders
+   @sunspider-solifuge|Solifugae
+  Ixodidae|Hard ticks
+   @red-eartick|Rhipicephalus sp.
+   @red-legged-tick|Rhipicephalus evertsi
+   @blue-tick|Rhipicephalus (Boophilus) sp.
+   @bont-tick|Amblyomma hebraeum
+   @bont-legged-tick|Hyalomma sp.
+  Scorpiones|Scorpions
+   Buthidae|Thick-tailed scorpions
+    @olive-thick-tailed-scorpion|Buthidae
+   Hormuridae|Rock and creeping scorpions
+    @giant-rock-scorpion|Hadogenes sp.
+    @jones-burrowing-scorpion|Cheloctonus jonesii
+    @?yellow-legged-tree-scorpion|Opisthacanthus sp.
+   Scorpionidae|Burrowing scorpions
+    @shiny-burrowing-scorpion|Opistophthalmus glabrifrons
+    @transvaal-burrowing-scorpion|Opistophthalmus sp.
+  Araneae|Spiders
+   Mygalomorphae|Baboon spiders and kin
+    @baboon-spider|Theraphosidae
+   Araneomorphae|All other spiders on the list
+    Pholcidae|Daddy long-legs spiders
+     @daddy-long-legs-spider|Pholcidae
+    Sicariidae|Violin spiders
+     @violin-spider|Loxosceles sp.
+    Deinopidae|Net-casting spiders
+     @net-casting-spider|Deinopidae
+    Araneoidea|Orb-web builders and comb-footed spiders
+     Theridiidae|Comb-footed spiders
+      @dew-drop-spider|Argyrodinae
+     Araneidae|Orb-web spiders
+      @african-bolas-spider|Cladomelea sp.
+      @banded-argiope-community-nest|Argiope sp.
+      @banded-legged-nephila|Trichonephila senegalensis
+      @bark-spider|Caerostris sp.
+      @bird-dropping-spider|Araneidae
+      @garden-orb-web-spider-common|Araneidae
+      @hedgehog-spider|Pycnacantha sp.
+      @kite-spider|Gasteracanthinae
+      @orb-weaver|Araneidae
+      @tropical-tent-spider|Cyrtophora sp.
+    RTA clade|Hunting spiders
+     Selenopidae|Flatties
+      @wall-crab-flattie-spider|Selenops sp.
+     Lycosidae|Wolf spiders
+      @wolf-spider|Lycosidae (listed under Mygalomorpha)
+     Oxyopidae|Lynx spiders
+      @lynx-spider|Oxyopidae
+     Thomisidae|Crab spiders
+      @crab-spider|Thomisidae
+     Cheiracanthiidae|Sac spiders
+      @sac-spider|Cheiracanthium sp.
+    Family not settled|Common names used for more than one family
+     @?cannibal-spider|To be confirmed
+     @?dome-web-spider|To be confirmed
+     @?hackled-web-spider|To be confirmed
+ Mandibulata|Millipedes, centipedes, crustaceans and insects
+  Myriapoda|Millipedes and centipedes
+   @millipede|Diplopoda
+   @centipede|Chilopoda
+  Pancrustacea|Crustaceans and insects
+   Malacostraca|Woodlice and crabs
+    @woodlouse|Isopoda
+    @freshwater-crab|Potamonautes sp.
+   Insecta|Insects
+    Odonata|Dragonflies and damselflies
+     Zygoptera|Damselflies
+      Calopterygidae|Demoiselles
+       @glistening-demoiselle|Phaon iridipennis
+      Chlorocyphidae|Jewels
+       @dancing-jewel|Platycypha caligata
+      Lestoidea|Spreadwings and malachites
+       @spreadwings|Lestidae
+       @white-malachite|Chlorolestes sp.
+      Platycnemididae|Threadtails and featherlegs
+       @grey-threadtail|Elattoneura glauca
+       @gold-tail-featherlegs|Allocnemis leucosticta
+      Coenagrionidae|Pond damsels, sprites and bluets
+       @common-pond-damsel|Ceriagrion glabrum
+       @painted-sprite|Pseudagrion hageni
+       @riffle-sprite|Pseudagrion sublacteum
+       @kerstens-sprite|Pseudagrion kersteni
+       @march-bluetail|Ischnura senegalensis
+       @swamp-bluet|Africallagma glaucum
+     Anisoptera|Dragonflies
+      Aeshnidae|Hawkers and emperors
+       @friendly-hawkers|Zosteraeschna sp.
+       @blue-emperor|Anax imperator
+      Gomphidae|Clubtails
+       @common-tigertail|Ictinogomphus ferox
+       @common-thorntail|Ceratogomphus pictus
+      Libellulidae|Skimmers and dropwings
+       @piedspot-skimmer|Hemistigma albipunctum
+       @red-veined-dropwing|Trithemis arteriosa
+       @dark-dropwing|Trithemis sp.
+       @jaunty-dropwing|Trithemis stictica
+       @violet-dropwing|Trithemis annulata
+       @small-scarlet|Crocothemis sanguinolenta
+       @grizzled-pintail|Acisoma sp.
+       @julia-skimmer|Orthetrum julia
+       @banded-groundling|Brachythemis leucosticta
+    Polyneoptera|Mantids, stick insects, crickets and grasshoppers
+     Mantodea|Mantids
+      @bark-mantid|Mantodea
+      @common-green-giant-mantid|Sphodromantis sp.
+      @flower-mantid|Hymenopodidae
+      @grass-mantid|Mantodea
+      @sybillid-mantid|Sibyllidae
+      @cone-headed-mantid|Empusidae
+     Phasmatodea|Stick insects
+      @grass-stick-insect|Phasmatodea
+      @giant-stick-insect|Phasmatodea
+     Orthoptera|Crickets, katydids and grasshoppers
+      Ensifera|Katydids and crickets
+       Tettigoniidae|Katydids
+        @leaf-katydid|Tettigoniidae
+        @meadow-katydid|Tettigoniidae
+        @cone-headed-katydid|Tettigoniidae
+        @winged-predatory-katydid|Tettigoniidae
+        @armoured-ground-cricket|Hetrodinae
+       Stenopelmatoidea|King and leaf-rolling crickets
+        @king-cricket|Anostostomatidae
+        @leaf-rolling-cricket|Gryllacrididae
+       Grylloidea|True and mole crickets
+        @brown-cricket|Gryllidae
+        @common-garden-cricket|Gryllidae
+        @tree-crickets|Oecanthinae
+        @mole-cricket|Gryllotalpidae
+      Caelifera|Grasshoppers and locusts
+       Pyrgomorphidae|Milkweed locusts and foam grasshoppers
+        @common-milkweed-locust|Phymateus sp.
+        @green-milkweed-locust|Phymateus viridipes
+        @elegant-grasshopper|Zonocerus elegans
+        @koppie-foam-grasshopper|Dictyophorus spumans
+       Pamphagidae|Rain locusts
+        @rain-locust|Pamphagidae
+       Acrididae|Short-horned grasshoppers and locusts
+        @desert-locust|Schistocerca gregaria
+        @red-locust|Nomadacris septemfasciata
+        @green-tree-locust|Cyrtacanthacridinae
+        @garden-locust|Acanthacris ruficornis
+        @common-stick-grasshopper|Acrida sp.
+        @grass-mimicking-grasshopper|Acrididae
+        @short-horned-grasshopper|Acrididae
+        @yellow-wings-hopper|Oedipodinae
+        @?tmetanota-grasshopper|Tmetonota sp.
+       Bush hoppers|Family to be confirmed
+        @?bush-hopper|To be confirmed
+    Hemiptera|True bugs
+     Auchenorrhyncha|Leafhoppers and spittle bugs
+      @leafhoppers|Cicadellidae
+      @spittle-bugs|Cercopoidea
+     Heteroptera|Typical bugs
+      Gerromorpha|Surface bugs
+       @water-strider|Gerridae
+      Nepomorpha|Underwater bugs
+       @backswimmers|Notonectidae
+       @water-boatmen|Corixidae
+       @water-scorpions|Nepidae
+      Cimicomorpha|Assassin bugs
+       @assassin-bug|Reduviidae
+      Pentatomomorpha|Plant bugs
+       @cotton-stainer|Dysdercus sp.
+       @ground-bug|Lygaeoidea
+       @twig-wilters|Coreidae
+    Holometabola|Insects with a pupa
+     Hymenoptera|Wasps, bees and ants
+      Chalcidoidea|Tiny gall and fig wasps
+       @acacia-gall-wasp|Chalcidoidea
+       @fig-wasp|Agaonidae
+      Aculeata|Stinging wasps, bees and ants
+       @cuckoo-wasp|Chrysididae
+       @paper-wasp|Vespidae
+       @spider-hunting-wasp|Pompilidae
+       @velvet-ant|Mutillidae
+       Formicidae|Ants
+        @fire-ant|Formicidae
+        @red-driver-ant|Dorylus sp.
+       Apidae|Bees
+        @carpenter-bee|Xylocopa sp.
+        @honey-bee|Apis mellifera
+     Neuropteroidea|Lacewings, antlions and beetles
+      Neuroptera|Lacewings, antlions and mantidflies
+       @dusty-winged-lacewing|Coniopterygidae
+       @brown-lacewing|Hemerobiidae
+       @green-lacewing|Chrysopidae
+       @?yellow-lacewing|To be confirmed
+       @giant-mantispid|Mantispidae
+       Myrmeleontidae|Antlions
+        @bark-antlions|Myrmeleontidae
+        @tree-hole-antlions|Myrmeleontidae
+        @gregarious-antlions|Myrmeleontidae
+        @pit-building-antlions|Myrmeleontidae
+        @white-tip-grassland-antlion|Myrmeleontidae
+        @dotted-mottled-veld-antlion|Myrmeleontidae
+        @blotched-long-horned-antlion|Ascalaphinae
+      Coleoptera|Beetles
+       Adephaga|Ground, tiger, diving and whirligig beetles
+        Carabidae|Ground beetles
+         @ant-mimicking-ground-beetle|Carabidae
+         @starred-ground-beetle|Carabidae
+         @peaceful-giant-ground-beetle|Carabidae
+         @two-spotted-ground-beetle|Carabidae
+         @marsh-ground-beetle|Carabidae
+         @yellow-spotted-ground-beetle|Carabidae
+         @ants-guest-beetle|Paussinae
+        Cicindelidae|Tiger beetles
+         @royal-tiger-beetle|Cicindelidae
+         @monster-tiger-beetle|Manticora sp.
+        Dytiscidae|Diving beetles
+         @predaceous-water-beetle|Dytiscidae
+        Gyrinidae|Whirligigs
+         @whirligig-beetle|Gyrinidae
+       Polyphaga|All other beetles
+        Hydrophiloidea|Water scavengers and steel beetles
+         @water-scavenger-beetle|Hydrophilidae
+         @steel-beetle|Histeridae
+        Staphylinoidea|Rove and carrion beetles
+         @rove-beetle|Staphylinidae
+         @carrion-beetle|Silphinae
+        Scarabaeidae|Scarabs
+         Scarabaeinae|Dung beetles
+          @green-dung-beetle|Scarabaeinae
+          @bronze-dung-beetle|Scarabaeinae
+          @spider-dung-beetle|Scarabaeinae
+          @trident-dung-beetle|Scarabaeinae
+          @three-horned-dung-beetle|Scarabaeinae
+          @plum-dung-beetle|Scarabaeinae
+          @large-copper-dung-beetle|Scarabaeinae
+          @flattened-giant-dung-beetle|Scarabaeinae
+         Cetoniinae|Fruit and flower chafers
+          @flower-chafer|Cetoniinae
+          @wild-potato-fruit-chafer|Cetoniinae
+          @garden-fruit-chafer|Cetoniinae
+          @yellow-belted-fruit-chafer|Cetoniinae
+          @gleaming-fruit-chafer|Cetoniinae
+          @regal-fruit-chafer|Cetoniinae
+         Dynastinae|Rhino beetles
+          @fork-horned-rhino-beetle|Dynastinae
+          @rhinoceros-beetle|Dynastinae
+        Buprestidae|Jewel beetles
+         @protea-borer-jewel-beetle|Buprestidae
+         @glittering-jewel-beetle|Buprestidae
+        Elateroidea|Click beetles, fireflies and net-winged beetles
+         @click-beetle|Elateridae
+         @fireflies-glow-worms|Lampyridae
+         @net-winged-beetle|Lycidae
+        Cucujiformia|Ladybirds, darkling, blister and longhorn beetles
+         @ladybird|Coccinellidae
+         @spotted-maize-beetle|Astylus atromaculatus
+         @blister-beetle|Meloidae
+         @darkling-beetle|Tenebrionidae
+         @white-legged-toktokkie|Tenebrionidae
+         @longhorn-beetle|Cerambycidae
+         @fungus-weevil|Anthribidae
+        Parasitic beetles|Family to be confirmed
+         @?parasitic-comb-beetle|To be confirmed
+     Mecopterida|Flies, moths and butterflies
+      Diptera|Flies, midges and mosquitoes
+       Long-horned flies|Crane flies, mosquitoes and midges
+        @crane-fly|Tipulidae
+        Culicidae|Mosquitoes
+         @bush-mosquito|Aedes sp.
+         @house-mosquito|Culex sp.
+         @anopheles-mosquito-malaria|Anopheles sp.
+        @biting-midge|Ceratopogonidae
+        @harlequin-midge|Chironomidae
+       Brachycera|Short-horned flies
+        @horsefly|Tabanidae
+        @robber-fly|Asilidae
+        @bee-fly|Bombyliidae
+        Schizophora|House-fly branch
+         @stalk-eyed-fly|Diopsidae
+         @natal-fruit-fly|Tephritidae
+         @bromophila-fly|Bromophila caffra
+         @louse-fly|Hippoboscidae
+         @nasal-fly|Oestridae
+         @flesh-fly|Sarcophagidae
+      Lepidoptera|Moths and butterflies
+       Hepialidae|Swift moths
+        @swift-moths|Hepialidae
+       Adelidae|Long-horn moths
+        @long-horn-moths|Adelidae
+       Ditrysia|The great majority of moths, and butterflies
+        @clothes-moths|Tineidae
+        @bagworm-moths|Psychidae
+        @diamond-back-moths|Plutellidae
+        @goat-moths|Cossidae
+        @clear-wing-moths|Sesiidae
+        Zygaenoidea|Burnets and slug moths
+         @burnets|Zygaenidae
+         @slug-moths|Limacodidae
+        @window-wings|Thyrididae
+        Papilionoidea|Butterflies
+         Papilionidae|Swallowtails
+          @citrus-swallowtail|Papilio demodocus
+          @green-banded-swallowtail|Papilio nireus
+         Pieridae|Whites and tips
+          @common-dotted-border|Mylothris agathina
+          @orange-tip|Colotis evenina
+          @purple-tip|Colotis sp.
+          @scarlet-tip|Colotis annae
+          @sulphur-orange-tip|Colotis auxo
+          @autumn-leaf-vagrant|Afrodryas leda
+          @brown-veined-white|Belenois aurota
+          @meadow-white|Pontia helice
+         Lycaenidae|Blues and coppers
+          @apricot-playboy|Deudorix dinochares (listed under moths)
+         Nymphalidae|Brush-footed butterflies
+          @african-monarch|Danaus chrysippus
+          @common-bush-brown|Bicyclus safitza
+          @evening-brown|Melanitis leda
+          @pearl-spotted-charaxes|Charaxes jahlusa
+          @white-barred-charaxes|Charaxes brutus
+          @spotted-joker|Byblia ilithyia
+          @common-leopard|Phalanta phalantha
+          @blue-pansy|Junonia oenone
+          @yellow-pansy|Junonia hierta
+          Acraeini|Acraeas
+           @dancing-acraea|Acraea eponina
+           @dusky-acraea|Acraea esebria
+           @garden-acraea|Acraea horta
+           @natal-acraea|Acraea natalica
+        Pyraloidea|Snout and grass moths
+         @snout-moths|Pyralidae
+         @grass-moths|Crambidae
+        Macroheterocera|Large moths
+         @loopers|Geometridae
+         @emperor-moths|Saturniidae
+         @monkey-moths|Eupterotidae
+         @hawk-moths|Sphingidae
+         @processionary-moths|Notodontidae
+         @owlet-moths|Noctuidae
+         Arctiinae|Tiger and handmaiden moths
+          @tiger-moths|Arctiinae
+          @handmaidens|Syntomini
+        Family not settled|Common names to be confirmed
+         @?flower-moths|To be confirmed
+         @?little-bear-moths|To be confirmed

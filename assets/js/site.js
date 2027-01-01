@@ -37,30 +37,12 @@
       var href = ROOT + p[1]; h += '<li><a href="' + href + '"' + (same(href) ? ' aria-current="page"' : '') + '>' + p[0] + '</a></li>';
     });
     h += '</ul><h2>Species and topics</h2>';
+    h += '<ul>';
     SITE.cats.forEach(function (c) {
-      var chref = ROOT + 'species/' + c.id + '/index.html';
-      var open = location.pathname.indexOf('/species/' + c.id + '/') !== -1 ? ' open' : '';
-      h += '<details class="cat" data-cat="' + c.id + '"' + open + '><summary>' + esc(c.name) + '<span class="count">' + c.done + '/' + c.n + '</span></summary>';
-      h += '<a class="catlink" href="' + chref + '"' + (same(chref) ? ' aria-current="page"' : '') + '>All of ' + esc(c.name.toLowerCase().split(':')[0]) + ' &rarr;</a><div class="sub">';
-      c.subs.forEach(function (s) {
-        var curSub = open && s.sp.some(function (x) { return same(ROOT + 'species/' + c.id + '/' + x[0] + '.html'); });
-        h += '<details data-sub="' + c.id + '/' + s.id + '"' + (curSub ? ' open' : '') + '><summary>' + esc(s.name) + '<span class="count">' + s.sp.length + '</span></summary><ul class="sp"></ul></details>';
-      });
-      h += '</div></details>';
+      var chref = ROOT + 'species/' + c.id + '/index.html', inside = location.pathname.indexOf('/species/' + c.id + '/') !== -1;
+      h += '<li><a class="cat' + (inside ? ' inside' : '') + '" href="' + chref + '"' + (same(chref) ? ' aria-current="page"' : '') + '>' + esc(c.name.split(':')[0]) + '<span class="count" title="articles published">' + c.done + '/' + c.n + '</span></a></li>';
     });
-    h += '</nav>';
-    host.innerHTML = h;
-    function fill(d) {
-      var ul = $('ul.sp', d); if (ul.children.length) return;
-      var k = d.getAttribute('data-sub').split('/'); var c = SITE.cats.filter(function (x) { return x.id === k[0]; })[0];
-      var s = c.subs.filter(function (x) { return x.id === k[1]; })[0];
-      ul.innerHTML = s.sp.map(function (x) {
-        var href = ROOT + 'species/' + c.id + '/' + x[0] + '.html';
-        return '<li><a href="' + href + '"' + (x[2] ? ' class="done"' : '') + (same(href) ? ' aria-current="page"' : '') + '>' + esc(x[1]) + '</a></li>';
-      }).join('');
-    }
-    $$('details[data-sub]', host).forEach(function (d) { if (d.open) fill(d); d.addEventListener('toggle', function () { if (d.open) fill(d); }); });
-    var cur = $('a[aria-current="page"]', host); if (cur && cur.scrollIntoView) { try { cur.scrollIntoView({ block: 'center' }); } catch (e) { } }
+    host.innerHTML = h + '</ul></nav>';
   }
 
   function menuToggle() {
@@ -146,12 +128,18 @@
     if (!seg || /\.html$/.test(seg) || ['species', 'qa', 'digests', 'sky', 'search', 'about', 'assets'].indexOf(seg) !== -1) return owner + '/' + owner + '.github.io';
     return owner + '/' + seg;
   }
-  function openAsk(about, text) {
-    var d = $('#ask-dlg'); if (!d) return;
-    $('#ask-q').value = text || ''; $('#ask-about').value = about || '';
-    var note = $('#ask-note'); var r = repo();
-    note.innerHTML = r ? 'Your question opens as a new GitHub issue in <strong>' + esc(r) + '</strong> (a free GitHub account is needed to press the final button there). It is then researched and the answer is added to the Q&amp;A.' :
-      'This site is not connected to a GitHub repository yet, so the question cannot be sent. Use <em>Copy question</em>, and see the README to set the repository.';
+  var mode = 'question', ref = '';
+  function openAsk(about, text, m, r0) {
+    var d = $('#ask-dlg'); if (!d) return; mode = m || 'question'; ref = r0 || '';
+    var fix = mode === 'correction', r = repo();
+    d.classList.toggle('fix', fix);
+    $('#ask-h').textContent = fix ? 'Query something in this article' : (ref ? 'Ask a follow-up question' : 'Ask a research question');
+    $('#ask-q-l').textContent = fix ? 'What do you think is wrong, and why?' : 'Your question';
+    $('#ask-q').placeholder = fix ? 'For example: the 2015 count looks too high, because\u2026' : 'For example: why do hippos make their distinct call, and how?';
+    $('#ask-q').value = text || ''; $('#ask-src').value = ''; $('#ask-about').value = about || ''; $('#ask-about').readOnly = !!ref;
+    $('#ask-copy').textContent = 'Copy text';
+    $('#ask-note').innerHTML = r ? (fix ? 'Your query opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then checks the claim against the sources and adds the result, with more detail, to this section.' : 'Your question opens as a GitHub issue in <strong>' + esc(r) + '</strong>. Claude then researches it and adds the answer ' + (ref ? 'to this section and ' : '') + 'to the Q&amp;A.') + ' You need a free GitHub account to press the final button there.' :
+      'This site is not connected to a GitHub repository here, so this cannot be sent. Use <em>Copy text</em> instead.';
     $('#ask-send').style.display = r ? '' : 'none';
     if (d.showModal) d.showModal(); else d.setAttribute('open', '');
     setTimeout(function () { $('#ask-q').focus(); }, 30);
@@ -163,19 +151,21 @@
     dl.innerHTML = names.map(function (n) { return '<option value="' + esc(n) + '">'; }).join('');
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-ask]'); if (!b || b.classList.contains('ask-row')) return;
-      e.preventDefault(); openAsk(b.getAttribute('data-about') || '', b.getAttribute('data-ask') || '');
+      e.preventDefault(); openAsk(b.getAttribute('data-about') || '', b.getAttribute('data-ask') || '', b.getAttribute('data-mode'), b.getAttribute('data-ref'));
     });
     $('#ask-cancel').addEventListener('click', function () { d.close ? d.close() : d.removeAttribute('open'); });
     $('#ask-copy').addEventListener('click', function () {
-      var t = 'Question: ' + $('#ask-q').value + '\nAbout: ' + $('#ask-about').value + '\nPage: ' + location.href;
+      var t = (mode === 'correction' ? 'Query: ' : 'Question: ') + $('#ask-q').value + ($('#ask-src').value ? '\nSource: ' + $('#ask-src').value : '') + '\nAbout: ' + $('#ask-about').value + (ref ? '\nSection: ' + ref : '') + '\nPage: ' + location.href;
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { $('#ask-copy').textContent = 'Copied'; }); else { $('#ask-q').select(); }
     });
     $('#ask-send').addEventListener('click', function () {
       var q = $('#ask-q').value.trim(); if (q.length < 8) { $('#ask-q').focus(); return; }
       var r = repo(); if (!r) return;
-      var u = 'https://github.com/' + r + '/issues/new?template=' + encodeURIComponent(CFG.issueTemplate || 'question.yml') +
-        '&title=' + encodeURIComponent('Question: ' + q.slice(0, 80)) + '&question=' + encodeURIComponent(q.slice(0, 3000)) +
-        '&about=' + encodeURIComponent($('#ask-about').value) + '&page=' + encodeURIComponent(location.href);
+      var fix = mode === 'correction', ab = $('#ask-about').value, pg = location.href.split('#')[0] + (ref.split('#')[1] ? '#' + ref.split('#')[1] : '');
+      var u = 'https://github.com/' + r + '/issues/new?template=' + (fix ? 'correction.yml' : encodeURIComponent(CFG.issueTemplate || 'question.yml')) +
+        '&title=' + encodeURIComponent((fix ? 'Query: ' : 'Question: ') + (fix && ab ? ab.split(' \u203A ').slice(1).join(' \u203A ') || ab : q.slice(0, 80))) +
+        (fix ? '&claim=' : '&question=') + encodeURIComponent(q.slice(0, 3000)) + (fix ? '&source=' + encodeURIComponent($('#ask-src').value) : '') +
+        '&about=' + encodeURIComponent(ab) + '&ref=' + encodeURIComponent(ref) + '&page=' + encodeURIComponent(pg);
       window.open(u, '_blank', 'noopener');
     });
   }
@@ -186,7 +176,7 @@
     var hs = $$('h2', a); if (hs.length < 3) return;
     var h = '<details class="toc" open><summary>On this page</summary><ol>';
     hs.forEach(function (x, i) { if (!x.id) x.id = 's' + i + '-' + norm(x.textContent).replace(/ /g, '-').slice(0, 40); h += '<li><a href="#' + x.id + '">' + esc(x.textContent) + '</a></li>'; });
-    h += '</ol></details>'; hs[0].insertAdjacentHTML('beforebegin', h);
+    h += '</ol></details>'; (hs[0].closest('section') || hs[0]).insertAdjacentHTML('beforebegin', h);
   }
   function qaBlocks() {
     $$('[data-qa]').forEach(function (el) {

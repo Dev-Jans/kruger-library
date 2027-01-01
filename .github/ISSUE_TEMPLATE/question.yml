@@ -14,9 +14,14 @@ body:
   - type: input
     id: about
     attributes:
-      label: Species or group it belongs to
-      description: Optional. Where should the answer be filed?
+      label: Where it belongs
+      description: Species, section or group. Filled in for you when you ask from a section.
       placeholder: Mammals › Hippopotamus
+  - type: input
+    id: ref
+    attributes:
+      label: Section code
+      description: Filled in for you. Please leave it as it is, so the answer goes to the right section.
   - type: input
     id: page
     attributes:

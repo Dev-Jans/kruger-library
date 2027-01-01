@@ -1,0 +1,18 @@
+Teleostei|Bony fishes
+ Ostariophysi|Carps, barbs, labeos and catfishes
+  Cypriniformes|Carps and barbs
+   @carp|Cyprinus carpio
+   @mudfish|Labeo sp.
+   @?bard|Probably a barb; name on the list unclear
+  Siluriformes|Catfishes
+   @sharptooth-catfish|Clarias gariepinus
+ Euteleostei|Trout, bass and tilapias
+  Salmoniformes|Trout and salmon
+   @trout|Oncorhynchus or Salmo
+  Acanthomorpha|Spiny-rayed fishes
+   Centrarchidae|Bass
+    @bass|Micropterus sp.
+   Cichlidae|Tilapias
+    @banded-tilapia|Tilapia sparrmanii
+    @mozambique-tilapia|Oreochromis mossambicus
+    @red-breasted-tilapia|Coptodon rendalli

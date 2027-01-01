@@ -1,0 +1,130 @@
+Mammalia|Mammals
+ Afrotheria|African-born lineage
+  Proboscidea|Elephants
+   @elephant|Loxodonta africana
+  Tubulidentata|Aardvark
+   @aardvark|Orycteropus afer
+ Boreoeutheria|Northern-born lineage
+  Euarchontoglires|Primates, rodents and hares
+   Primates|Primates
+    Galagidae|Bushbabies
+     @lesser-galago-bush-baby|Galago moholi
+     @greater-galago-bush-baby|Otolemur crassicaudatus
+    Cercopithecidae|Old World monkeys
+     @chacma-baboon|Papio ursinus
+     @vervet-monkey|Chlorocebus pygerythrus
+   Glires|Rodents and hares
+    Lagomorpha|Hares
+     @scrub-hare|Lepus saxatilis
+    Rodentia|Rodents
+     Sciuromorpha|Squirrels and dormice
+      @smiths-bush-squirrel|Paraxerus cepapi
+      @woodland-dormouse|Graphiurus murinus
+     Hystricomorpha|Porcupine, cane-rat and mole-rat
+      @cape-porcupine|Hystrix africaeaustralis
+      @greater-cane-rat|Thryonomys swinderianus
+      @common-molerat|Cryptomys hottentotus
+     Muroidea|Rats, mice and gerbils
+      Nesomyidae|Pouched mice
+       @pouched-mouse|Saccostomus campestris
+      Muridae|True rats, mice and gerbils
+       @bushveld-gerbil|Gerbilliscus leucogaster
+       @multimammate-mouse|Mastomys sp.
+       @pygmy-mouse|Mus minutoides
+       @house-rat|Rattus rattus
+       @vlei-rat|Otomys sp.
+  Laurasiatheria|Shrews, bats, carnivores and hoofed mammals
+   Eulipotyphla|Shrews
+    @musk-shrew|Crocidura sp.
+   Chiroptera|Bats
+    Pteropodidae|Fruit bats
+     @wahlbergs-epauletted-fruit-bat|Epomophorus wahlbergi
+    Yangochiroptera|Insect-eating bats
+     Emballonuridae|Sheath-tailed bats
+      @mauritian-tomb-bat|Taphozous mauritianus
+     Nycteridae|Slit-faced bats
+      @egyptian-slit-faced-bat|Nycteris thebaica
+     Vespertilionoidea|Free-tailed, long-fingered and vesper bats
+      Molossidae|Free-tailed bats
+       @angola-free-tailed-bat|Mops condylurus
+      Miniopteridae|Long-fingered bats
+       @schreibers-long-fingered-bat|Miniopterus natalensis
+      Vespertilionidae|Vesper bats
+       @cape-serotine-bat|Laephotis capensis
+       @schlieffens-bat|Nycticeinops schlieffenii
+       @yellow-house-bat|Scotophilus dinganii
+   Ferae|Pangolins and carnivores
+    Pholidota|Pangolins
+     @ground-pangolin|Smutsia temminckii
+    Carnivora|Carnivores
+     Feliformia|Cat branch
+      Felidae|Cats
+       Pantherinae|Roaring cats
+        @lion|Panthera leo
+        @leopard|Panthera pardus
+       Felinae|Cheetah and small cats
+        @cheetah|Acinonyx jubatus
+        @caracal|Caracal caracal
+        @serval|Leptailurus serval
+        @african-wildcat|Felis lybica
+      Viverridae|Civets and genets
+       @civet|Civettictis civetta
+       @large-spotted-genet|Genetta maculata group
+       @small-spotted-genet|Genetta genetta
+      Hyaenidae|Hyenas
+       @spotted-hyena|Crocuta crocuta
+      Herpestidae|Mongooses
+       Mungotinae|Social mongooses
+        @banded-mongoose|Mungos mungo
+        @dwarf-mongoose|Helogale parvula
+       Herpestinae|Solitary mongooses
+        @mellers-mongoose|Rhynchogale melleri
+        @slender-mongoose|Herpestes sanguineus
+        @white-tailed-mongoose|Ichneumia albicauda
+     Caniformia|Dog branch
+      Canidae|Dogs and jackals
+       @african-wild-dog|Lycaon pictus
+       @black-backed-jackal|Lupulella mesomelas
+       @side-striped-jackal|Lupulella adusta
+      Mustelidae|Badger, polecat and otter
+       @honey-badger|Mellivora capensis
+       @striped-polecat|Ictonyx striatus
+       @cape-clawless-otter|Aonyx capensis
+   Perissodactyla|Odd-toed hoofed mammals
+    Equidae|Zebras
+     @burchells-zebra|Equus quagga
+    Rhinocerotidae|Rhinos
+     @black-rhino|Diceros bicornis
+     @white-rhino|Ceratotherium simum
+   Artiodactyla|Even-toed hoofed mammals
+    Suidae|Pigs
+     @warthog|Phacochoerus africanus
+    Cetruminantia|Hippos, whales and ruminants
+     Whippomorpha|Hippos (and, off this list, whales)
+      @hippopotamus|Hippopotamus amphibius
+     Ruminantia|Ruminants
+      Giraffidae|Giraffes
+       @giraffe|Giraffa giraffa
+      Bovidae|Buffalo and antelope
+       Bovinae|Buffalo and spiral-horned antelope
+        @buffalo|Syncerus caffer
+        Tragelaphini|Spiral-horned antelope
+         @bushbuck|Tragelaphus scriptus
+         @eland|Tragelaphus oryx
+         @kudu|Tragelaphus strepsiceros
+         @nyala|Tragelaphus angasii
+       Antilopinae|The other antelope
+        Aepycerotini|Impala
+         @impala|Aepyceros melampus
+        Cephalophini|Duikers
+         @common-duiker|Sylvicapra grimmia
+        Oreotragini|Klipspringer
+         @klipspringer|Oreotragus oreotragus
+        Antilopini|Steenbok and relatives
+         @steenbok|Raphicerus campestris
+        Reduncini|Reedbuck and waterbuck
+         @common-reedbuck|Redunca arundinum
+         @waterbuck|Kobus ellipsiprymnus
+        Alcelaphini|Tsessebe and wildebeest
+         @tsessebe|Damaliscus lunatus
+         @blue-wildebeest|Connochaetes taurinus

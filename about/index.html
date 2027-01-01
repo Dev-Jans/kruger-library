@@ -7,7 +7,7 @@
 <meta name="description" content="How the articles are researched and written.">
 <meta name="theme-color" content="#1f4d3a">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=e928884a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +38,9 @@
 <li><strong>Diagrams.</strong> Drawings are labelled as schematic when they are not to scale or not measured, and they show only what the sources support.</li>
 </ol>
 <h2>Asking questions</h2>
-<p>The <em>Ask a question</em> button is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. It is researched, and the answer is added to the Q&amp;A and attached to the species or group you chose.</p>
+<p>Every section of an article has a <b>?</b> button for a follow-up question, and <em>Ask a question</em> is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. Claude researches it, and the answer is added to the section it came from and to the Q&amp;A.</p>
+<h2>Querying an article</h2>
+<p>If something looks wrong, press <b>Query</b> in that section. Claude checks the claim against the sources, goes into more detail, and adds the result to the section. It says whether the article was wrong, partly right, still right, or whether the evidence is unclear. Nothing is removed silently.</p>
 <h2>Where the list comes from</h2>
 <p>The categories and species follow a field-guide species list for the Sabi Sand area of the Greater Kruger. Spellings follow that list and are checked when each article is researched. Groupings inside a category are reading aids chosen for this site. In the list as supplied, bird number 344 is missing, so 346 birds appear.</p>
 <p class="small">1020 entries in total; 1 articles published. Built 2027-01-01.</p>
@@ -49,14 +51,15 @@
   <form method="dialog" onsubmit="return false">
     <h2 id="ask-h">Ask a research question</h2>
     <p class="small" id="ask-note"></p>
-    <label for="ask-q">Your question</label>
+    <label for="ask-q" id="ask-q-l">Your question</label>
     <textarea id="ask-q" placeholder="For example: why do hippos make their distinct call, and how?"></textarea>
-    <label for="ask-about">Species or group it belongs to (optional)</label>
+    <div class="fix-only"><label for="ask-src">A source that disagrees (optional)</label><input id="ask-src" placeholder="Link, book or paper"></div>
+    <label for="ask-about">Where it belongs</label>
     <input id="ask-about" list="ask-list" placeholder="e.g. Birds › Vultures, or a species name">
     <datalist id="ask-list"></datalist>
     <div class="row">
       <button type="button" class="btn ghost" id="ask-cancel">Cancel</button>
-      <button type="button" class="btn ghost" id="ask-copy">Copy question</button>
+      <button type="button" class="btn ghost" id="ask-copy">Copy text</button>
       <button type="button" class="btn primary" id="ask-send">Send as GitHub issue</button>
     </div>
   </form>
@@ -64,6 +67,6 @@
 <script src="../assets/js/config.js"></script>
 <script src="../assets/js/data.js"></script>
 <script src="../assets/js/qa-data.js"></script>
-<script src="../assets/js/site.js"></script>
+<script src="../assets/js/site.js?v=e928884a"></script>
 </body>
 </html>

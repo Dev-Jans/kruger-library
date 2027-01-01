@@ -12,7 +12,7 @@ Inputs
 
 Outputs: index.html, species/**, qa/**, digests/, sky/, about/, search/, 404.html, assets/js/data.js, assets/js/qa-data.js
 """
-import json, os, re, html, datetime, shutil, sys
+import json, os, re, html, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -23,6 +23,8 @@ QA = J('data/qa.json') if os.path.exists('data/qa.json') else []
 DIG = J('data/digests.json') if os.path.exists('data/digests.json') else []
 E = html.escape
 TODAY = datetime.date.today().isoformat()
+# changes only when a style or script changes, so browsers fetch the new one
+VER = hashlib.md5(b''.join(open('assets/' + f, 'rb').read() for f in ('css/site.css', 'js/site.js', 'js/tree.js'))).hexdigest()[:8]
 
 OUTLINE = {
  'mammals': ['How it got its name', 'Identification and anatomy', 'Behaviour and social life', 'Diet and foraging', 'Ecological role and niche', 'Symbiotic and other relationships', 'Movement, range and population history', 'Local names and beliefs', 'Diagrams and references'],
@@ -63,7 +65,7 @@ TOTAL, DONE = len(flat), sum(1 for x in flat if x['_art'])
 # ------------------------------------------------------------------ shell
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24h26" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M16 24V13" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M5 13c2-5 7-6 11-3 4-3 9-2 11 3-4-1-8 0-11 2-3-2-7-3-11-2z" fill="#b8892b"/></svg>'
 
-def shell(title, depth, body, desc='', about=''):
+def shell(title, depth, body, desc='', about='', wide=False, script=''):
     r = '../' * depth or './'
     cats_nojs = ''.join(f'<li><a href="{r}species/{c["id"]}/index.html">{E(c["name"])}</a></li>' for c in TAX)
     d = desc or SITE['tagline']
@@ -76,7 +78,7 @@ def shell(title, depth, body, desc='', about=''):
 <meta name="description" content="{E(d)}">
 <meta name="theme-color" content="#1f4d3a">
 <link rel="icon" href="{r}assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{r}assets/css/site.css">
+<link rel="stylesheet" href="{r}assets/css/site.css?v={VER}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -94,7 +96,7 @@ def shell(title, depth, body, desc='', about=''):
 <div class="layout">
   <aside class="sidebar" id="sidebar" aria-label="Menu"><nav><ul>{cats_nojs}</ul></nav></aside>
   <div class="scrim"></div>
-  <main id="main"><div class="wrap">
+  <main id="main"><div class="wrap{' wide' if wide else ''}">
 {body}
   </div></main>
 </div>
@@ -103,14 +105,15 @@ def shell(title, depth, body, desc='', about=''):
   <form method="dialog" onsubmit="return false">
     <h2 id="ask-h">Ask a research question</h2>
     <p class="small" id="ask-note"></p>
-    <label for="ask-q">Your question</label>
+    <label for="ask-q" id="ask-q-l">Your question</label>
     <textarea id="ask-q" placeholder="For example: why do hippos make their distinct call, and how?"></textarea>
-    <label for="ask-about">Species or group it belongs to (optional)</label>
+    <div class="fix-only"><label for="ask-src">A source that disagrees (optional)</label><input id="ask-src" placeholder="Link, book or paper"></div>
+    <label for="ask-about">Where it belongs</label>
     <input id="ask-about" list="ask-list" placeholder="e.g. Birds › Vultures, or a species name">
     <datalist id="ask-list"></datalist>
     <div class="row">
       <button type="button" class="btn ghost" id="ask-cancel">Cancel</button>
-      <button type="button" class="btn ghost" id="ask-copy">Copy question</button>
+      <button type="button" class="btn ghost" id="ask-copy">Copy text</button>
       <button type="button" class="btn primary" id="ask-send">Send as GitHub issue</button>
     </div>
   </form>
@@ -118,7 +121,7 @@ def shell(title, depth, body, desc='', about=''):
 <script src="{r}assets/js/config.js"></script>
 <script src="{r}assets/js/data.js"></script>
 <script src="{r}assets/js/qa-data.js"></script>
-<script src="{r}assets/js/site.js"></script>
+<script src="{r}assets/js/site.js?v={VER}"></script>{script}
 </body>
 </html>
 '''
@@ -128,6 +131,81 @@ def write(path, s):
     open(path, 'w', encoding='utf-8').write(s)
 
 def fix_root(s, depth): return s.replace('{{ROOT}}', '../' * depth or './')
+
+# ------------------------------------------------------------------ trees (data/tree/<category>.txt)
+def read_tree(cat):
+    """One node per line, one space of indent per level: `Scientific name|plain name`; a tip is `@slug|scientific name`
+    (`@?slug` marks a placement that still has to be confirmed)."""
+    bysl = {x['slug']: x for x in flat if x['_cat']['id'] == cat}; stack = []; root = None; seen = set()
+    for ln in open(f'data/tree/{cat}.txt', encoding='utf-8'):
+        if not ln.strip(): continue
+        d = len(ln) - len(ln.lstrip(' ')); a, _, b = ln.strip().partition('|')
+        if a[0] == '@':
+            u = a[1] == '?'; sl = a[2:] if u else a[1:]; sp = bysl[sl]; assert sl not in seen, f'{cat}: {sl} twice in tree'; seen.add(sl)
+            node = {'s': sl, 'n': sp['name'], 'i': b}
+            if sp['_art']: node['p'] = 1
+            sp['_line'] = [x for _, x in stack[:d]]; sp['_sci'] = b; sp['_unsure'] = u
+        else: node = {'n': a, 'c': b, 'k': []}
+        del stack[d:]
+        if stack: stack[-1][1]['k'].append(node)
+        else: root = node
+        if a[0] != '@': stack.append((d, node))
+    assert seen == set(bysl), f'{cat}: missing from tree {set(bysl) - seen}'
+    return root
+TREES = {c['id']: read_tree(c['id']) for c in TAX}
+def tips(n): return [n] if 's' in n else [t for k in n['k'] for t in tips(k)]
+def tree_list(n):
+    if 's' in n: return f'<li><a href="{n["s"]}.html">{E(n["n"])}</a>' + (f' <em>{E(n["i"])}</em>' if n['i'] else '') + '</li>'
+    return f'<li>{E(n["c"])} <em>{E(n["n"])}</em><ul>' + ''.join(tree_list(k) for k in n['k']) + '</ul></li>'
+
+def lineage(sp):
+    """'On the tree' strip on a species page, with its nearest relatives on the list."""
+    path = sp['_line']; cid = sp['_cat']['id']
+    chain = [n for i, n in enumerate(path) if i == 0 or len(tips(n)) != len(tips(path[i-1]))]
+    near = next((n for n in reversed(path) if len(tips(n)) > 1), None)
+    kin = [t for t in tips(near) if t['s'] != sp['slug']][:6] if near else []
+    more = len(tips(near)) - 1 - len(kin) if near else 0
+    h = f'<div class="lineage"><strong>{"By cause" if cid == "diseases" else "On the tree"}</strong> ' + ' &rsaquo; '.join(E(n['c'].split(' (')[0]) for n in chain) + f' &rsaquo; <b>{E(sp["name"])}</b>. <a href="index.html?focus={sp["slug"]}">See it on the tree</a>'
+    if kin: h += f'<br><span class="small">Nearest on the list: ' + ', '.join(f'<a href="{t["s"]}.html">{E(t["n"])}</a>' for t in kin) + (f' and {more} more' if more > 0 else '') + '.</span>'
+    if sp['_unsure']: h += '<br><span class="small">Its place on the tree still has to be confirmed.</span>'
+    return h + '</div>'
+
+# ------------------------------------------------------------------ article sections, each with a question and a query button
+def slugify(t): return re.sub(r'[^a-z0-9]+', '-', re.sub(r'<[^>]+>|&[a-z]+;', ' ', t).lower()).strip('-')[:48]
+def tools(sp, sid, title):
+    ab = E(f'{sp["_cat"]["name"].split(":")[0]} › {sp["name"]} › {title}'); rf = E(f'{sp["_cat"]["id"]}/{sp["slug"]}#{sid}')
+    return (f'<span class="sec-tools"><button type="button" class="sec-btn" data-ask="" data-about="{ab}" data-ref="{rf}" title="Ask a follow-up question about this section" aria-label="Ask a follow-up question about: {E(title)}">?</button>'
+            f'<button type="button" class="sec-btn fix" data-ask="" data-mode="correction" data-about="{ab}" data-ref="{rf}" title="Query something here that looks wrong" aria-label="Query something in: {E(title)}">Query</button></span>')
+def plain(t): return html.unescape(re.sub(r'<[^>]+>', '', t)).strip()
+OUTCOME = {'confirmed': 'Article was wrong: corrected', 'partly': 'Partly right: clarified', 'not-supported': 'Checked: article stands', 'open': 'Checked: still uncertain'}
+def followups(sp, sid, depth=2):
+    h = ''
+    for e in QA:
+        r = e.get('ref') or {}
+        if r.get('cat') != sp['_cat']['id'] or r.get('slug') != sp['slug'] or r.get('section') != sid: continue
+        fix = e.get('kind') == 'correction'
+        h += f'<details class="followup{" fix" if fix else ""}" id="{E(e["id"])}" open><summary><span class="k">{OUTCOME.get(e.get("outcome"), "Query checked") if fix else "Follow-up question"}</span> {E(e["question"])} <span class="small">{E(e.get("date", ""))}</span></summary><div>{fix_root(e.get("answer_html", ""), depth)}'
+        if e.get('sources'): h += '<p class="small">Sources: ' + '; '.join(f'<a href="{E(x["url"])}">{E(x["title"])}</a>' for x in e['sources']) + '</p>'
+        h += '</div></details>'
+    return h
+def sections(sp, body):
+    """Wraps every <h2> part of an article in a section with its own buttons, and appends answered questions to it."""
+    parts = re.split(r'(?=<h2[ >])', body); out = []; ids = {'name'}
+    head = parts[0]
+    m = re.search(r'<h3>(How it got its name)</h3>', head)
+    if m:
+        head = head.replace(m.group(0), f'<div class="sec-head"><h3 id="name">{m.group(1)}</h3>{tools(sp, "name", m.group(1))}</div>')
+        fu = followups(sp, 'name'); i = head.rindex('</div>'); head = head[:i] + fu + head[i:]
+    out.append(head)
+    for p in parts[1:]:
+        m = re.match(r'<h2(?: id="([^"]+)")?[^>]*>(.*?)</h2>', p, re.S); t = plain(m.group(2)); sid = m.group(1) or slugify(t)
+        assert sid not in ids, f'{sp["slug"]}: two sections called {sid}'; ids.add(sid)
+        tl = '' if t == 'References' else tools(sp, sid, t)
+        out.append(f'<section class="sec"><div class="sec-head"><h2 id="{sid}">{m.group(2)}</h2>{tl}</div>{p[m.end():]}{followups(sp, sid)}</section>')
+    for e in QA:
+        r = e.get('ref') or {}
+        if r.get('slug') == sp['slug'] and r.get('cat') == sp['_cat']['id']: assert r.get('section') in ids, f'{e["id"]}: no section {r.get("section")} in {sp["slug"]}'
+    return ''.join(out)
 
 # ------------------------------------------------------------------ species pages
 def tags_html(sp):
@@ -140,7 +218,7 @@ def tags_html(sp):
 def crumbs(sp, depth):
     r = '../' * depth
     c, s = sp['_cat'], sp['_sub']
-    return f'<div class="crumbs"><a href="{r}index.html">Home</a> &rsaquo; <a href="{r}species/{c["id"]}/index.html">{E(c["name"].split(":")[0])}</a> &rsaquo; {E(s["name"])}</div>'
+    return f'<div class="crumbs"><a href="{r}index.html">Home</a> &rsaquo; <a href="{r}species/{c["id"]}/index.html">{E(c["name"].split(":")[0])}</a> &rsaquo; <a href="{r}species/{c["id"]}/index.html#{s["id"]}">{E(s["name"])}</a></div>'
 
 catflat = {}
 for c in TAX:
@@ -158,7 +236,7 @@ def species_page(sp):
     c, s = sp['_cat'], sp['_sub']
     art = sp['_art']
     body = crumbs(sp, 2) + f'<h1>{E(sp["name"])}</h1>'
-    sci = sp.get('sci') or (art['meta'].get('sci') if art else '')
+    sci = (art['meta'].get('sci') if art else '') or sp.get('sci')
     if sci: body += f'<p class="sci">{E(sci)}</p>'
     body += tags_html(sp)
     if art:
@@ -168,9 +246,11 @@ def species_page(sp):
         if m.get('read'): body += f'<span>{int(m["read"])} min read</span>'
         body += '</div>'
         if m.get('summary'): body += f'<p class="lede">{E(m["summary"])}</p>'
-        body += '<div class="article">' + fix_root(art['body'], 2) + '</div>'
+        body += lineage(sp)
+        body += '<p class="small tools-note">Every section has two buttons. <b>?</b> asks a follow-up question, and the answer is added to that section. <b>Query</b> reports something that looks wrong, so it can be checked.</p>'
+        body += '<div class="article">' + sections(sp, fix_root(art['body'], 2)) + '</div>'
     else:
-        body += '<p><span class="status todo">Article in preparation</span></p>'
+        body += '<p><span class="status todo">Article in preparation</span></p>' + lineage(sp)
         facts = {}
         if sp.get('listed_as'): facts['As written in your list'] = sp['listed_as']
         facts['Group'] = f'{c["name"].split(":")[0]} › {s["name"]}'
@@ -178,8 +258,8 @@ def species_page(sp):
         body += '<div class="card"><h2 style="margin-top:0;border:0">From your species list</h2><dl class="facts">' + ''.join(f'<dt>{E(k)}</dt><dd>{E(v)}</dd>' for k, v in facts.items()) + '</dl>'
         if sp.get('note'): body += f'<p class="small" style="margin-bottom:0">Note: {E(sp["note"])}</p>'
         body += '</div>'
-        body += '<h2>What this article will cover</h2><ol class="outline">' + ''.join(f'<li>{E(x)}</li>' for x in OUTLINE[c['id']]) + '</ol>'
-        body += '<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. You can ask a question about this species below and it will be researched sooner.</div>'
+        body += '<h2>What this article will cover</h2><ol class="outline">' + ''.join(f'<li>{E(x)} <button type="button" class="sec-btn" data-ask="" data-about="{E(c["name"].split(":")[0] + " › " + sp["name"] + " › " + x)}" data-ref="{c["id"]}/{sp["slug"]}#{slugify(x)}" title="Ask a question for this section" aria-label="Ask a question about: {E(x)}">?</button></li>' for x in OUTLINE[c['id']] if x != 'Diagrams and references') + '</ol>'
+        body += '<div class="notice"><strong>This article has not been written yet.</strong> Each article is researched from peer-reviewed papers and official sources, with diagrams, and added one at a time. Use a <b>?</b> button to say what you would like a section to answer.</div>'
     body += f'<h2>Questions about this {"topic" if c["id"]=="diseases" else "species"}</h2><div data-qa="{sp["slug"]}" data-label="{E(sp["name"])}" data-about="{E(c["name"].split(":")[0])} › {E(sp["name"])}"></div>'
     body += pager(sp)
     desc = (art['meta'].get('summary') if art else '') or f'{sp["name"]}: {c["name"].split(":")[0].lower()} of the Greater Kruger and Sabi Sand. Article in preparation.'
@@ -188,18 +268,37 @@ def species_page(sp):
 for sp in flat: species_page(sp)
 
 # ------------------------------------------------------------------ category pages
+def A(u, t): return f'<a href="{u}">{t}</a>'
+SIMPLE = ' The tree shows who is related to whom, not when they split. Single-branch steps are folded together. Scientific names are checked again when each article is written.'
+TREE_NOTES = {
+ 'mammals': 'Main branches follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC6892540', 'Upham et al. (2019)') + '. Names and families were checked against the ' + A('https://www.mammaldiversity.org/', 'Mammal Diversity Database') + '.' + SIMPLE,
+ 'birds': 'Main branches follow the genome tree of ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC11111414/', 'Stiller et al. (2024)') + ', whose authors say some deep branches remain hard to resolve. The order of families among songbirds is simplified.' + SIMPLE,
+ 'reptiles': 'Lizard and snake branches follow ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC5627172', 'Streicher and Wiens (2017)') + ', who place snakes beside agamas, chameleons and monitors. Birds belong beside crocodiles but have their own page.' + SIMPLE,
+ 'amphibians': 'Families follow ' + A('https://amphibiansoftheworld.amnh.org/', 'Amphibian Species of the World') + '. Branches above the family level are simplified and still need a reference.' + SIMPLE,
+ 'fish': 'A simplified tree. Its branches still need a reference.' + SIMPLE,
+ 'arthropods': 'Insect orders follow ' + A('https://pubmed.ncbi.nlm.nih.gov/25378627/', 'Misof et al. (2014)') + ' and ' + A('https://pmc.ncbi.nlm.nih.gov/articles/PMC4000048', 'Peters et al. (2014)') + '. The spider, scorpion and tick branches are simplified and still need references. Many entries are groups, so the tip shows a family.' + SIMPLE,
+ 'plants': 'Orders and families follow ' + A('https://doi.org/10.1111/boj.12385', 'APG IV (2016)') + ', with each genus looked up in the ' + A('https://github.com/traitecoevo/taxonlookup', 'taxonlookup') + ' list. Obvious misspellings of genera on the original list are corrected here.' + SIMPLE,
+ 'diseases': 'This is not an evolutionary tree. It groups each disease by what causes it: a virus, a prion, a bacterium or a parasite.',
+}
 for c in TAX:
     pct = round(100 * c['done'] / c['n']) if c['n'] else 0
     b = f'<div class="crumbs"><a href="../../index.html">Home</a> &rsaquo; {E(c["name"])}</div><h1>{E(c["name"])}</h1><p class="lede">{E(c["blurb"])}</p>'
     b += f'<p><span class="status {"done" if c["done"] else "todo"}">{c["done"]} of {c["n"]} articles published</span></p><div class="bar" style="max-width:340px"><i style="width:{pct}%"></i></div>'
-    b += '<p class="small">A filled dot means the article is published. Subgroups are reading aids chosen for this site; they are not a formal classification.</p>'
+    dis = c['id'] == 'diseases'
+    b += f'<h2 id="tree-h">{"What causes them" if dis else "Evolutionary tree"}</h2>'
+    b += f'<div id="tree" class="tree"></div><script type="application/json" id="tree-data">{json.dumps(TREES[c["id"]], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>'
+    b += f'<details class="tree-list"><summary>About this tree, and a plain list</summary><p class="small">{TREE_NOTES[c["id"]]}</p><ul>{tree_list(TREES[c["id"]])}</ul></details>'
+    b += f'<h2 id="groups">Browse by group</h2><p class="small">These groups are reading aids for field use, not a formal classification. A filled dot means the article is published.</p><div class="groups">'
     for s in c['subcats']:
-        b += f'<div class="subgroup" id="{s["id"]}"><h2>{E(s["name"])}</h2><span class="small">{len(s["species"])}</span></div><ul class="splist">'
+        done = sum(1 for x in s['species'] if x['_art'])
+        b += f'<details class="group" id="{s["id"]}"><summary>{E(s["name"])}<span class="count">{f"{done} of " if done else ""}{len(s["species"])}</span></summary><ul class="splist">'
         for sp in s['species']:
-            b += f'<li><a href="{sp["slug"]}.html"><span>{E(sp["name"])}' + (f'<br><span class="small">{E(sp["sci"])}</span>' if sp.get('sci') else '') + f'</span><span class="dot{" on" if sp["_art"] else ""}" title="{"article published" if sp["_art"] else "article in preparation"}"></span></a></li>'
-        b += '</ul>'
+            sc = sp.get('sci') or ''
+            b += f'<li><a href="{sp["slug"]}.html"><span>{E(sp["name"])}' + (f'<br><span class="small">{E(sc)}</span>' if sc else '') + f'</span><span class="dot{" on" if sp["_art"] else ""}" title="{"article published" if sp["_art"] else "article in preparation"}"></span></a></li>'
+        b += '</ul></details>'
+    b += '</div>'
     b += f'<h2>Questions about {E(c["name"].split(":")[0].lower())}</h2><div data-qa="" data-qa-cat="{c["id"]}" data-label="{E(c["name"].split(":")[0].lower())}" data-about="{E(c["name"].split(":")[0])}"></div>'
-    write(f'species/{c["id"]}/index.html', shell(f'{c["name"]} | {SITE["title"]}', 2, b, c['blurb'], about=c['name'].split(':')[0]))
+    write(f'species/{c["id"]}/index.html', shell(f'{c["name"]} | {SITE["title"]}', 2, b, c['blurb'], about=c['name'].split(':')[0], wide=True, script=f'<script src="../../assets/js/tree.js?v={VER}"></script>'))
 
 # ------------------------------------------------------------------ Q&A pages
 def qa_preview(e):
@@ -214,6 +313,9 @@ for e in QA:
     qa_js.append({'id': e['id'], 'q': e['question'], 'species': e.get('species', []), 'cats': cats, 'date': e.get('date', ''), 'preview': qa_preview(e), 'labels': labels})
     b = f'<div class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Questions and answers</a></div><h1>{E(e["question"])}</h1>'
     b += '<div class="tags">' + ''.join(f'<a class="tag" href="../species/{x["_cat"]["id"]}/{x["slug"]}.html">{E(x["name"])}</a>' for x in sps) + f'<span class="tag">{E(e.get("date",""))}</span></div>'
+    r = e.get('ref') or {}
+    if e.get('kind') == 'correction': b += f'<p><span class="status done">{OUTCOME.get(e.get("outcome"), "Query checked")}</span></p>'
+    if r.get('section'): b += f'<p class="small">This belongs to a section of <a href="../species/{r["cat"]}/{r["slug"]}.html#{r["section"]}">{E(slug2sp[r["slug"]]["name"])}</a>.</p>'
     b += '<div class="article">' + fix_root(e.get('answer_html', ''), 1) + '</div>'
     if e.get('sources'):
         b += '<h2>Sources</h2><ol class="refs">' + ''.join(f'<li><a href="{E(s["url"])}">{E(s["title"])}</a></li>' for s in e['sources']) + '</ol>'
@@ -264,7 +366,9 @@ b = f'''<h1>About and method</h1>
 <li><strong>Diagrams.</strong> Drawings are labelled as schematic when they are not to scale or not measured, and they show only what the sources support.</li>
 </ol>
 <h2>Asking questions</h2>
-<p>The <em>Ask a question</em> button is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. It is researched, and the answer is added to the Q&amp;A and attached to the species or group you chose.</p>
+<p>Every section of an article has a <b>?</b> button for a follow-up question, and <em>Ask a question</em> is on every page. A question opens as a GitHub issue in this site&rsquo;s repository. Claude researches it, and the answer is added to the section it came from and to the Q&amp;A.</p>
+<h2>Querying an article</h2>
+<p>If something looks wrong, press <b>Query</b> in that section. Claude checks the claim against the sources, goes into more detail, and adds the result to the section. It says whether the article was wrong, partly right, still right, or whether the evidence is unclear. Nothing is removed silently.</p>
 <h2>Where the list comes from</h2>
 <p>The categories and species follow a field-guide species list for the Sabi Sand area of the Greater Kruger. Spellings follow that list and are checked when each article is researched. Groupings inside a category are reading aids chosen for this site. In the list as supplied, bird number 344 is missing, so 346 birds appear.</p>
 <p class="small">{TOTAL} entries in total; {DONE} articles published. Built {TODAY}.</p>'''
@@ -313,12 +417,12 @@ idx = []
 for c in TAX:
     subs = []
     for s in c['subcats']:
-        subs.append({'id': s['id'], 'name': s['name'], 'sp': [[x['slug'], x['name'], 1 if x['_art'] else 0] for x in s['species']]})
+        subs.append({'id': s['id'], 'name': s['name'], 'n': len(s['species'])})
         for x in s['species']:
             text = ' '.join([x.get('listed_as', ''), ' '.join(x.get('tags', [])), x.get('note', ''), ' '.join(str(v) for v in x.get('facts', {}).values())])
             if x['_art']:
                 text += ' ' + x['_art']['meta'].get('summary', '') + ' ' + ' '.join(re.findall(r'<h[23][^>]*>(.*?)</h[23]>', x['_art']['body']))
-            idx.append([x['name'], slug_url(c['id'], x['slug']), c['name'].split(':')[0], s['name'], x.get('sci', ''), 1 if x['_art'] else 0, re.sub(r'<[^>]+>', '', text), 'sp'])
+            idx.append([x['name'], slug_url(c['id'], x['slug']), c['name'].split(':')[0], s['name'], x.get('sci') or (x['_sci'] if c['id'] != 'diseases' and not x['_unsure'] else ''), 1 if x['_art'] else 0, re.sub(r'<[^>]+>', '', text), 'sp'])
     cats_js.append({'id': c['id'], 'name': c['name'], 'blurb': c['blurb'], 'n': c['n'], 'done': c['done'], 'subs': subs})
 for e in qa_js:
     idx.append([e['q'], f'qa/{e["id"]}.html', 'Q&A', '', '', 1, e['preview'], 'qa'])

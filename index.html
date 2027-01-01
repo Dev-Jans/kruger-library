@@ -7,7 +7,7 @@
 <meta name="description" content="Researched articles on the animals, plants, diseases and night sky of the Greater Kruger and Sabi Sand.">
 <meta name="theme-color" content="#1f4d3a">
 <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./assets/css/site.css">
+<link rel="stylesheet" href="./assets/css/site.css?v=e928884a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -47,14 +47,15 @@
   <form method="dialog" onsubmit="return false">
     <h2 id="ask-h">Ask a research question</h2>
     <p class="small" id="ask-note"></p>
-    <label for="ask-q">Your question</label>
+    <label for="ask-q" id="ask-q-l">Your question</label>
     <textarea id="ask-q" placeholder="For example: why do hippos make their distinct call, and how?"></textarea>
-    <label for="ask-about">Species or group it belongs to (optional)</label>
+    <div class="fix-only"><label for="ask-src">A source that disagrees (optional)</label><input id="ask-src" placeholder="Link, book or paper"></div>
+    <label for="ask-about">Where it belongs</label>
     <input id="ask-about" list="ask-list" placeholder="e.g. Birds › Vultures, or a species name">
     <datalist id="ask-list"></datalist>
     <div class="row">
       <button type="button" class="btn ghost" id="ask-cancel">Cancel</button>
-      <button type="button" class="btn ghost" id="ask-copy">Copy question</button>
+      <button type="button" class="btn ghost" id="ask-copy">Copy text</button>
       <button type="button" class="btn primary" id="ask-send">Send as GitHub issue</button>
     </div>
   </form>
@@ -62,6 +63,6 @@
 <script src="./assets/js/config.js"></script>
 <script src="./assets/js/data.js"></script>
 <script src="./assets/js/qa-data.js"></script>
-<script src="./assets/js/site.js"></script>
+<script src="./assets/js/site.js?v=e928884a"></script>
 </body>
 </html>

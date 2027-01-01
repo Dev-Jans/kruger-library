@@ -5,9 +5,8 @@ plants, diseases and night sky of the Greater Kruger and Sabi Sand. It works on 
 tablets and computers, has a side menu, a search box on every page, and an "Ask a question"
 button on every page.
 
-Right now it is the **framework**: a home page, a menu of 8 categories and their sub-groups,
-and one placeholder page for each of the 1,020 entries on the species list. Each placeholder
-becomes a full article when its content file is added.
+It has a home page, 8 category pages with an interactive tree and groups, and one page for each of the
+1,020 entries on the species list. A placeholder becomes a full article when its content file is added.
 
 ## Put it online (GitHub Pages, free)
 
@@ -23,17 +22,13 @@ becomes a full article when its content file is added.
 
 All links are relative, so the site works at that address or from a custom domain.
 
-## Make the question button send questions to you
+## Questions and article queries
 
-The button opens a pre-filled **GitHub issue** in your repository. The site finds the repository
-itself when it is hosted at `OWNER.github.io/REPO`. If you use a custom domain, open
-`assets/js/config.js` and set `repo: "OWNER/REPO"`.
-
-- The person asking needs a free GitHub account to press the final "Submit new issue" button.
-- Questions arrive as issues with the label `question`. They are **not** sent to Claude
-  automatically. Bring them to a Claude session (or paste the issue link) and ask for them to be
-  researched.
-- Until the repository is set, the dialog offers "Copy question" instead.
+- **?** on every section asks a follow-up question. **Query** reports something that looks wrong.
+- Both open a pre-filled **GitHub issue** here. The person asking needs a free GitHub account and presses the final button.
+- Claude lists them with `python3 tools/inbox.py`, researches them, and adds each answer to the section it came from, as
+  set out in `CLAUDE.md`. Claude works on the owner's own issues at once. To let Claude answer someone else's, add the
+  label `approved` to that issue.
 
 ## Add an article
 
@@ -42,7 +37,7 @@ itself when it is hosted at `OWNER.github.io/REPO`. If you use a custom domain, 
 2. Put its diagrams in `assets/img/`.
 3. Run `python3 tools/build_site.py` (Python 3 only, no packages to install).
 4. Upload the changed files. The entry's "in preparation" page is replaced by the article, the
-   menu dots turn on, the category progress bars update, and it becomes searchable.
+   tree dot fills in, the category progress bars update, and it becomes searchable.
 
 Category ids are `mammals`, `birds`, `reptiles`, `amphibians`, `fish`, `arthropods`, `plants`
 and `diseases`. The slug of every entry is in `data/taxonomy.json`.
@@ -67,8 +62,11 @@ category page for every id in `cats`.
 | `index.html`, `species/`, `qa/`, `digests/`, `sky/`, `about/`, `search/`, `404.html` | Generated pages (do not edit by hand) |
 | `data/taxonomy.json` | The species list: categories, sub-groups, species |
 | `data/site.json`, `data/digests.json`, `data/qa.json` | Site text, digest archive, answered questions |
+| `data/tree/` | The evolutionary tree for each category |
 | `content/` | Article fragments |
 | `tools/build_site.py` | Builds every page and the search data |
+| `tools/inbox.py` | Lists waiting questions and queries |
+| `CLAUDE.md` | Instructions Claude follows here |
 | `assets/` | Styles, scripts, images |
 
 ## Notes on the species list

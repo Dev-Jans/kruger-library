@@ -1,0 +1,72 @@
+Reptilia|Reptiles
+ Testudines|Tortoises and terrapins
+  Pelomedusidae|Side-necked terrapins
+   @marsh-helmeted-terrapin|Pelomedusa sp.
+   @serrated-hinged-terrapin|Pelusios sinuatus
+  Testudinidae|Tortoises
+   @leopard-tortoise|Stigmochelys pardalis
+   @spekes-hinged-tortoise|Kinixys spekii
+ Archosauria|Crocodiles (and, off this page, birds)
+  @nile-crocodile|Crocodylus niloticus
+ Squamata|Lizards and snakes
+  Gekkota|Geckos
+   @wahlbergs-velvet-gecko|Homopholis wahlbergii
+   @thick-toed-gecko|Pachydactylus sp.
+  Scincoidea|Skinks and plated lizards
+   Scincidae|Skinks
+    @legless-skink|Acontias sp.
+    @burrowing-writhing-skink|Mochlus sundevallii
+    @rainbow-skink|Trachylepis margaritifera
+    @striped-skink|Trachylepis striata
+    @variable-skink|Trachylepis varia
+   Gerrhosauridae|Plated lizards
+    @black-lined-plated-lizard|Gerrhosaurus intermedius
+    @giant-plated-lizard|Matobosaurus validus
+    @rough-scaled-plated-lizard|Broadleysaurus major
+  Lacertoidea|Typical lizards
+   @sandveld-lizard|Nucras sp.
+  Toxicofera|Snakes, monitors, agamas and chameleons
+   Iguania and Anguimorpha|Agamas, chameleons and monitors
+    Varanidae|Monitors
+     @rock-monitor|Varanus albigularis
+     @nile-monitor|Varanus niloticus
+    Acrodonta|Agamas and chameleons
+     @southern-tree-agama|Acanthocercus atricollis
+     @?sun-basking-agama|Agama sp.
+     @flap-necked-chameleon|Chamaeleo dilepis
+   Serpentes|Snakes
+    Leptotyphlopidae|Thread snakes
+     @peters-thread-snake|Leptotyphlops scutifrons
+    Pythonidae|Pythons
+     @southern-african-python|Python natalensis
+    Viperidae|Adders
+     @puff-adder|Bitis arietans
+     @rhombic-night-adder|Causus rhombeatus
+     @snouted-night-adder|Causus defilippii
+    Elapoidea|Cobras, mambas, house snakes and relatives
+     Elapidae|Cobras and mambas
+      @black-mamba|Dendroaspis polylepis
+      @snouted-cobra|Naja annulifera
+      @mozambique-spitting-cobra|Naja mossambica
+     Atractaspididae|Stiletto and purple-glossed snakes
+      @bibrons-stiletto-snake|Atractaspis bibronii
+      @common-purple-glossed-snake|Amblyodipsas polylepis
+     Lamprophiidae|House and file snakes
+      @brown-house-snake|Boaedon capensis
+      @black-file-snake|Gracililima nyassae
+     Pseudaspididae|Mole snake
+      @mole-snake|Pseudaspis cana
+     Psammophiidae|Sand snakes and skaapstekers
+      @western-yellow-bellied-sand-snake|Psammophis subtaeniatus
+      @spotted-skaapsteker|Psammophylax rhombeatus
+    Colubridae|Boomslang, bush snakes and egg-eaters
+     @boomslang|Dispholidus typus
+     @vine-snake|Thelotornis capensis
+     @rhombic-egg-eater|Dasypeltis scabra
+     @common-egg-eater|Dasypeltis scabra (listed twice)
+     @spotted-bush-snake|Philothamnus semivariegatus
+     @natal-green-snake|Philothamnus natalensis
+     @green-water-snake|Philothamnus hoplogaster
+     @eastern-tiger-snake|Telescopus semiannulatus
+     @marbled-tree-snake|Dipsadoboa aulica
+     @red-lipped-herald|Crotaphopeltis hotamboeia
