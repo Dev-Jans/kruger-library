@@ -11,8 +11,8 @@ publish a group before starting the next. Articles follow the standards in `CLAU
 | 2 | Euphorbias | 3 | done 2027-01-01 |
 | 3 | Parasitic plants | 3 | done 2027-01-01 |
 | 4 | Figs | 5 | done 2027-01-01 |
-| 5 | Corkwoods | 5 | next |
-| 6 | Other succulents | 5 | |
+| 5 | Corkwoods | 5 | done 2027-01-01 |
+| 6 | Other succulents | 5 | next |
 | 7 | Reeds, bulrushes, sedges and waterlilies | 7 | |
 | 8 | Bushwillows, leadwood and cluster-leaves | 12 | |
 | 9 | Thorn trees (acacias) | 13 | |
@@ -28,8 +28,12 @@ say where each study was done, and mark each source as full text, extract or abs
 Helpline (0861 555 777) at the top of any poisonous plant.
 
 Still to check: whether "Matches" in the reserve is *Agelanthus transvaalensis* (the list has the old name *Tapinanthus kraussianus*; a
-flowering specimen or photograph would settle it); a Xitsonga name for the bushveld candelabra, naboom and red-leaved fig (none found in a reliable source); whether
-*xirhomberhombe* is used for the common wild fig, large-leaved rock fig and Lowveld fig alike; and the three Xitsonga names Tree SA gives for rubber hedge-euphorbia.
+flowering specimen or photograph would settle it); a Xitsonga name for the bushveld
+candelabra, naboom, red-leaved fig, and the poison-grub, glossy-leaved and tall firethorn corkwoods (none found in a reliable source); whether
+*xifata* means the common corkwood, the tall firethorn corkwood or both; whether arrow-poison beetles (*Diamphidia*) live on corkwoods in the
+reserve (photographs of beetles, grubs or cocoons would help); and the three Xitsonga names Tree SA gives for rubber hedge-euphorbia.
 
 Useful for the groups to come: Tshikalange et al. 2016 (PMC5412206) lists Xitsonga names and uses, recorded in the villages next to the
 Sabi Sand, for 82 plants; Ribeiro et al. 2010 (doi 10.1186/1746-4269-6-33) does the same for Canhane, near Massingir.
+Liengme 1981 (doi 10.4102/abc.v13i3/4.1357) gives Xitsonga names and everyday uses recorded near Giyani and Malamulele in 1977. Siebert &
+Eckhardt 2008 (doi 10.4102/koedoe.v50i1.138) lists the plants of Nkhuhlu, 18 km downstream of Skukuza, by slope position.

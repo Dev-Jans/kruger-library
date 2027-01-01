@@ -48,5 +48,35 @@
    }
   ],
   "issue": 3
+ },
+ {
+  "id": "strangler-fig",
+  "kind": "question",
+  "question": "Add the strangler fig",
+  "date": "2027-01-01",
+  "species": [
+   "common-wild-fig"
+  ],
+  "cats": [],
+  "answer_html": "<p><strong>It is here already, under the name common wild fig, <em>Ficus burkei</em>.</strong> In Afrikaans it is <em>wurgvy</em>, “strangler fig”. A search for “strangler” now finds it.</p>\n<p><strong>Strangling is a way of growing, not one species.</strong> A bird drops a seed on a branch. Roots hang down, join up and close round the host tree. Of the five figs on the Sabi Sand list, the common wild fig and the Lowveld fig can both do this, and the red-leaved fig does it now and then. The sycomore fig does not. A strangler in the veld may therefore be the common wild fig or the Lowveld fig. The common wild fig has a smooth leaf, or nearly so. The Lowveld fig has hairs on both faces of the leaf.</p>\n<p>If you have a tree that fits neither, send its scientific name, or describe the leaf and the figs, and it can get its own article.</p>",
+  "sources": [
+   {
+    "title": "Becking, D. Tree SA. Ficus burkei (full page)",
+    "url": "https://treesa.org/ficus-burkei/"
+   },
+   {
+    "title": "Plants of the World Online, Kew. Ficus stuhlmannii, with the floras’ descriptions (full page)",
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853758-1/general-information"
+   },
+   {
+    "title": "Becking, D. Tree SA. Ficus ingens (full page)",
+    "url": "https://treesa.org/ficus-ingens/"
+   },
+   {
+    "title": "Becking, D. Tree SA. Ficus sycomorus (full page)",
+    "url": "https://treesa.org/ficus-sycomorus/"
+   }
+  ],
+  "issue": 6
  }
 ]
