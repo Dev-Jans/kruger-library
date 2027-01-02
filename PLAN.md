@@ -15,8 +15,8 @@ publish a group before starting the next. Articles follow the standards in `CLAU
 | 6 | Other succulents | 5 | done 2027-01-01 |
 | 7 | Reeds, bulrushes, sedges and waterlilies | 7 | done 2027-01-02 |
 | 8 | Bushwillows, leadwood and cluster-leaves | 12 | done 2027-01-02 |
-| 9 | Thorn trees (acacias) | 13 | next |
-| 10 | Lilies, bulbs and orchids | 13 | |
+| 9 | Thorn trees (acacias) | 13 | done 2027-01-02 |
+| 10 | Lilies, bulbs and orchids | 13 | next |
 | 11 | Climbers and creepers | 20 | |
 | 12 | Wildflowers | 38 | |
 | 13 | Grasses | 43 | |
@@ -39,7 +39,10 @@ waterside plants: Xitsonga names for blue waterlily, bulrush, giant sedge, white
 the "yellow sedge" in the reserve has yellow heads (*Cyperus sphaerocephalus*) or white ones (*Cyperus obtusiflorus*); and whether *Cyperus
 thorncroftii* is a species (Kew) or belongs in *C. semitrifidus* (SANBI checklist). For the bushwillows: Xitsonga
 names for knobbly creeper, purple-pod cluster-leaf and Lebombo cluster-leaf; whether *mpotsa* means the red bushwillow, the russet
-bushwillow or both; and where the velvet and weeping bushwillows and the purple-pod and Lebombo cluster-leaves grow in the reserve.
+bushwillow or both; and where the velvet and weeping bushwillows and the purple-pod and Lebombo cluster-leaves grow in the reserve. For the
+thorn trees: Xitsonga names for the three-hooked, flaky-barked, horned, river and sticky thorns; whether *nsasani* means the red thorn, the
+umbrella thorn or both, and whether the red thorn is also *bota*; *mugamazu* or *nxangwa* for the scented-pod acacia; *munga* or *rizaza* for
+the sweet thorn; when sticky thorn and horned thorn flower here; and whether the local sweet thorn is the white-barked *natalitia* form.
 
 Useful for the groups to come: Tshikalange et al. 2016 (PMC5412206) lists Xitsonga names and uses, recorded in the villages next to the
 Sabi Sand, for 82 plants; Ribeiro et al. 2010 (doi 10.1186/1746-4269-6-33) does the same for Canhane, near Massingir.

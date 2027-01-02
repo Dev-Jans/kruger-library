@@ -3662,7 +3662,7 @@
       {
        "slug": "bushy-three-hooked-thorn",
        "name": "Bushy three-hooked thorn",
-       "sci": "Senegalia senegal rostrata",
+       "sci": "Senegalia senegal var. rostrata",
        "note": "Listed as \"Acacia = Senegalia senegal rostrata\"; now placed in a different genus.",
        "listed_as": "Acacia = Senegalia senegal rostrata"
       },
@@ -3711,7 +3711,7 @@
       {
        "slug": "river-thorn",
        "name": "River thorn",
-       "sci": "Vachillia robusta clavigera",
+       "sci": "Vachellia robusta subsp. clavigera",
        "note": "Listed as \"Acacia = Vachillia robusta clavigera\"; now placed in a different genus.",
        "listed_as": "Acacia = Vachillia robusta clavigera"
       },
@@ -3725,7 +3725,7 @@
       {
        "slug": "sticky-thorn",
        "name": "Sticky thorn",
-       "sci": "Vachillia borleae",
+       "sci": "Vachellia borleae",
        "note": "Listed as \"Acacia = Vachillia borleae\"; now placed in a different genus.",
        "listed_as": "Acacia = Vachillia borleae"
       },

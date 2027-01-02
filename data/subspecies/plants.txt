@@ -19,7 +19,9 @@ Nymphaea nouchali|Nymphaea nouchali var. caerulea|Blue water lily||the variety w
 Ocimum americanum|Ocimum americanum var. americanum||||Y
 Senegalia senegal|Senegalia senegal var. rostrata||||Y
 Senna italica|Senna italica subsp. arachoides||||Y
+Vachellia gerrardii|Vachellia gerrardii var. gerrardii||||L
 Vachellia nilotica|Vachellia nilotica subsp. kraussiana||LC||S
 Vachellia robusta|Vachellia robusta subsp. clavigera||||Y
 Vachellia robusta|Vachellia robusta subsp. robusta||LC||S
+Vachellia tortilis|Vachellia tortilis subsp. heteracantha||||L
 Vigna unguiculata|Vigna unguiculata subsp. dekindtiana||LC||S
