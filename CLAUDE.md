@@ -64,12 +64,21 @@ sure the evidence is; then `<h2 id="references">`. Every `<h2>` automatically ge
 
 ### Figures
 
-The figures are painted: a detailed art layer is rendered once with Playwright and embedded as WebP, and every label, number and scale bar stays
-sharp vector text on top. `tools/figures/art2.py` has the trees, grass, soil, sky, giraffe, elephant and insects, `plantbits.py` the pods, thorns,
-leaflets and flowers, and `thorn_figs.py` is the model for a new group. `repaint.py` renders the older figures, whose drawings are in
-`tools/figures/flat/` (`python3 tools/figures/repaint.py bush_figs bush-leaves` does one). Set `FIGOUT` to a scratch folder first and look at every
-figure at full size before it goes into `assets/img/`. Draw only what the sources say, keep numbers and proportions exact, give each figure a
-`title` and `desc`, keep labels at 20 px or more on a 1000 px width, and end the caption with "Schematic."
+**Style (chosen by the owner, 2 January 2027): a naturalist's field sketch.** Fine black pen and light watercolour on cream sketchbook paper, loose lines,
+cross-hatching for shade, almost no background, white space at the edges, and handwritten pencil notes and measurement lines. The hippo figures are
+the model. Figures in the older painted style are replaced group by group. Charts stay charts, drawn by hand on the same paper with exact values.
+
+- The tools are in `tools/figures/fieldsketch/`: `pen.py` turns a photograph and an outline into pen lines, even hatching and wash, and adds labels as sharp
+  vector handwriting; `hippo_parts.py` and the `hippo_*.py` files show how a figure is put together; `outlines.py` holds the traced outlines and `photos/` the
+  source pictures. Run one with `FIGOUT=/tmp/x python3 tools/figures/fieldsketch/hippo_call.py`, look at it at full size, then copy it to `assets/img/`.
+- Draw animals and plants from real pictures, never from memory. Use the owner's own photographs, the public domain, CC0, CC BY or CC BY-SA. Check the licence
+  on the file's own page. Never use pictures marked NC or ND, or with no licence. Credit each one in the caption in `<span class="credit">`, with a link to the file, the
+  licence and what was changed. A drawing made from a CC BY-SA picture is itself CC BY-SA, and the caption says so.
+- Do not invent what the picture hides: leave it unfinished and say so. Keep numbers, distances and proportions exact and draw only what the sources say.
+- Keep labels at 18 px or more on a 1000 px width, give each figure a `title` and `desc`, and keep "Schematic" in the caption.
+
+The older painted figures come from `tools/figures/art2.py`, `plantbits.py`, `thorn_figs.py` and `repaint.py` (drawings in `tools/figures/flat/`). Do not run `repaint.py` for a
+figure that has already been redrawn as a field sketch.
 
 ## Trees
 

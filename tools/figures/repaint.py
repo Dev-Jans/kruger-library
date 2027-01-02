@@ -7,6 +7,7 @@ from lxml import etree
 from PIL import Image
 NS='http://www.w3.org/2000/svg'
 OUT=os.environ.get('FIGOUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../assets/img/'))
+# hippo-* are now field sketches (tools/figures/fieldsketch); do not repaint them
 CHART=set('aloe-birds aloe-fruit bush-calendar fever-tea-oils hippo-counts hippo-origins mamba-family mamba-year mistletoe-decline naboom-dieoff rubber-hedge-sap succ-year sycomore-bats viscum-hosts'.split())
 JOBS=[]
 GR={} # name -> grass strips painted right after the ground
