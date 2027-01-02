@@ -62,6 +62,15 @@ with numbered markers explained in the caption; numbered references at the end o
 sure the evidence is; then `<h2 id="references">`. Every `<h2>` automatically gets a **?** and a **Query** button.
 **Never change or reuse a section `id` once published**, because answers are attached to it.
 
+### Figures
+
+The figures are painted: a detailed art layer is rendered once with Playwright and embedded as WebP, and every label, number and scale bar stays
+sharp vector text on top. `tools/figures/art2.py` has the trees, grass, soil, sky, giraffe, elephant and insects, `plantbits.py` the pods, thorns,
+leaflets and flowers, and `thorn_figs.py` is the model for a new group. `repaint.py` renders the older figures, whose drawings are in
+`tools/figures/flat/` (`python3 tools/figures/repaint.py bush_figs bush-leaves` does one). Set `FIGOUT` to a scratch folder first and look at every
+figure at full size before it goes into `assets/img/`. Draw only what the sources say, keep numbers and proportions exact, give each figure a
+`title` and `desc`, keep labels at 20 px or more on a 1000 px width, and end the caption with "Schematic."
+
 ## Trees
 
 `data/tree/<category>.txt` holds one node per line, one space of indent per level: `Scientific name|plain name|rank`,
