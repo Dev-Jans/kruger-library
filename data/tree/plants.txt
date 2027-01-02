@@ -225,7 +225,7 @@ Angiosperms|Flowering plants|clade
         @russet-bushwillow|Combretum hereroense
         @leadwood|Combretum imberbe
         @flamecreeper-bushwillow|Combretum microphyllum
-        @velvet-bushwillow|Combretum mole
+        @velvet-bushwillow|Combretum molle
         @knobbly-creeper-bushwillow|Combretum mossambicense
         @large-fruited-bushwillow|Combretum zeyheri
        Terminalia|Cluster-leaves|genus

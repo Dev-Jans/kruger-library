@@ -328,7 +328,7 @@ def lineage(sp):
     if sp['_unsure']: h += '<br><span class="small">Its place on the tree still has to be confirmed.</span>'
     return h + '</div>'
 
-SUBSRC = {'K': 'Klopper et al. (2020), a review of the aloes of KwaZulu-Natal, PhytoKeys 142', 'S': 'SANBI, National Biodiversity Assessment 2025 species list', 'V': 'AviList 2025 (the range is for the whole subspecies)', 'A': 'African Snakebite Institute checklist, 2025', 'E': 'Endangered Wildlife Trust, Mammal Red List 2025', 'Y': 'the form named on the Sabi Sand list', 'T': 'Tölken (1979), a re-evaluation of the Cotyledon orbiculata complex, Bothalia 12', 'B': 'SANBI Biodiversity Advisor species pages'}
+SUBSRC = {'K': 'Klopper et al. (2020), a review of the aloes of KwaZulu-Natal, PhytoKeys 142', 'S': 'SANBI, National Biodiversity Assessment 2025 species list', 'V': 'AviList 2025 (the range is for the whole subspecies)', 'A': 'African Snakebite Institute checklist, 2025', 'E': 'Endangered Wildlife Trust, Mammal Red List 2025', 'Y': 'the form named on the Sabi Sand list', 'T': 'Tölken (1979), a re-evaluation of the Cotyledon orbiculata complex, Bothalia 12', 'B': 'SANBI Biodiversity Advisor species pages', 'L': 'Liengme (1981), plants used by the Tsonga people of Gazankulu, Bothalia 13 (specimens from near Giyani and Malamulele)'}
 def subs_html(sp):
     """The subspecies known from South Africa, on the page of a species."""
     b = next((t['b'] for t in tips(FULL[sp['_cat']['id']] or TREES[sp['_cat']['id']]) if t['s'] == sp['slug'] and t.get('b')), None)

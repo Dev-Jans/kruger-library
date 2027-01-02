@@ -1,9 +1,12 @@
 # Subspecies and varieties shown on the plant tree: Species|full name|common name|status|where it lives, or a note|source
 # Y the form named on the Sabi Sand list; S SANBI National Biodiversity Assessment 2025 list; K Klopper et al. 2020, PhytoKeys 142 (aloes);
-# T Tölken 1979, Bothalia 12 (pig's ears; only varieties that Kew accepts in 2027); B SANBI Biodiversity Advisor species page
+# T Tölken 1979, Bothalia 12 (pig's ears; only varieties that Kew accepts in 2027); B SANBI Biodiversity Advisor species page;
+# L Liengme 1981, Bothalia 13 (specimens from near Giyani and Malamulele)
 Aloe marlothii|Aloe marlothii subsp. marlothii||LC|tall, single-stemmed inland form|K
 Aloe marlothii|Aloe marlothii subsp. orientalis||LC|short form of coastal sandy grassland in northern KwaZulu-Natal|K
+Combretum apiculatum|Combretum apiculatum subsp. apiculatum||||L
 Combretum collinum|Combretum collinum subsp. suluense||||Y
+Combretum hereroense|Combretum hereroense subsp. hereroense||||L
 Cotyledon orbiculata|Cotyledon orbiculata var. dactylopsis||||T
 Cotyledon orbiculata|Cotyledon orbiculata var. oblonga|||widespread in the summer-rainfall region; the form to expect here|T
 Cotyledon orbiculata|Cotyledon orbiculata var. orbiculata||||T

@@ -78,5 +78,44 @@
    }
   ],
   "issue": 6
+ },
+ {
+  "id": "the-two-wasps-of-the-large-leaved-rock-fig",
+  "kind": "question",
+  "question": "Can you explain more about the two wasp species and their relationship with the figs, and how they pollinate?",
+  "date": "2027-01-02",
+  "ref": {
+   "cat": "plants",
+   "slug": "large-leaved-rock-fig",
+   "section": "growth"
+  },
+  "species": [
+   "large-leaved-rock-fig"
+  ],
+  "cats": [],
+  "answer_html": "<p><strong>Both wasps breed inside the fig, but only one pays for its stay.</strong> In our part of Africa <em>Elisabethiella comptoni</em> carries the pollen. <em>Seres rotundus</em>, called <em>Philocaenus rotundus</em> in older books, uses the fig as a nursery and gives nothing back. Figweb, the fig site of the Iziko museums, gives the large-leaved rock fig as the only host of each, and records both in South Africa, Botswana, Zimbabwe and Malawi. The pollinator has been photographed at Mopani Camp in Kruger.</p>\n<p><strong>How does the pollinator do it?</strong> Figweb describes the steps for fig wasps in general:</p>\n<ol>\n<li><strong>Finding a fig.</strong> When a fig is ready, it gives off a scent that suits its own wasp. The female lives for only a few days, and very few out of thousands find a tree.</li>\n<li><strong>Getting in.</strong> The only way in is a tiny opening blocked by scales. Her head and body are flat, and rows of teeth under her head point backwards, so she can push forward but not slip back. Her wings and antennae usually break off on the way.</li>\n<li><strong>Pollinating and laying.</strong> Inside, she puts pollen on the flowers and pushes her egg-laying tube down the styles. Where the style is short enough, she lays an egg and a wasp grows. Where it is too long, she cannot reach, and that flower makes a seed. So the fig gets seeds and the wasp gets young.</li>\n<li><strong>The next generation.</strong> The young grow in galls for 3 to 20 weeks, depending on the kind of fig. The wingless males come out first, mate, chew a hole through the wall and die.</li>\n<li><strong>Carrying the pollen.</strong> The young females collect pollen before they leave through the hole. In some species they pack it into special pockets, and in others they are simply dusted with it. I found no source that says which one <em>Elisabethiella comptoni</em> does.</li>\n</ol>\n<p><strong>What does the second wasp do?</strong> It belongs to a group of wasps that also crawl in through the opening. Most other non-pollinating wasps stay outside and drill through the wall. Figweb has a photograph of this species laying eggs inside an opened fig. Its group makes galls, so its young use up flowers that could have fed a pollinator&rsquo;s young or made seeds. Figweb calls such wasps unwanted guests from the fig&rsquo;s point of view. The two wasps are not close relatives. They belong to different families, and have similar tools for squeezing in because they face the same narrow door.</p>\n<p><strong>Is there a third wasp?</strong> Yes, but not here. The trees from Guinea to Somalia have their own pollinator, <em>Nigeriella fusciceps</em>. That is one reason to think that the northern and southern trees may be two species.</p>\n<p><strong>What is not known.</strong> I found no study that measured how many seeds or pollinators the second wasp costs this fig. African figs usually have 3 to 15 kinds of non-pollinating wasp. Only one is listed for this tree, so there may be more to find. If you open a ripening fig and see wasps with very long tails, a photograph would be worth sending to the specialists at Iziko.</p>",
+  "sources": [
+   {
+    "title": "van Noort, S. & Rasplus, J.-Y. Figweb, Iziko Museums of South Africa. Ficus abutilifolia (full page)",
+    "url": "https://www.figweb.org/Ficus/Subgenus_Urostigma/Section_Galoglychia/Subsection_Platyphyllae/Ficus_abutilifolia.htm"
+   },
+   {
+    "title": "van Noort, S. & Rasplus, J.-Y. Figweb, Iziko Museums of South Africa. How fig trees are pollinated (full page)",
+    "url": "https://www.figweb.org/Interaction/How_do_fig_wasps_pollinate/index.htm"
+   },
+   {
+    "title": "van Noort, S. & Rasplus, J.-Y. Figweb, Iziko Museums of South Africa. Non-pollinating fig wasps (full page)",
+    "url": "https://www.figweb.org/Interaction/Nonpollinating_fig_wasps/index.htm"
+   },
+   {
+    "title": "van Noort, S. & Rasplus, J.-Y. Figweb, Iziko Museums of South Africa. Elisabethiella comptoni (full page)",
+    "url": "https://www.figweb.org/Fig_wasps/Agaonidae/Agaoninae/Elisabethiella/Elisabethiella_comptoni.htm"
+   },
+   {
+    "title": "van Noort, S. & Rasplus, J.-Y. Figweb, Iziko Museums of South Africa. Seres rotundus (full page)",
+    "url": "https://www.figweb.org/Fig_wasps/Pteromalidae/Pteromalinae/Otitesellini/Sycoecina/Seres/Seres_rotundus.htm"
+   }
+  ],
+  "issue": 7
  }
 ]
