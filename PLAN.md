@@ -13,8 +13,8 @@ publish a group before starting the next. Articles follow the standards in `CLAU
 | 4 | Figs | 5 | done 2027-01-01 |
 | 5 | Corkwoods | 5 | done 2027-01-01 |
 | 6 | Other succulents | 5 | done 2027-01-01 |
-| 7 | Reeds, bulrushes, sedges and waterlilies | 7 | next |
-| 8 | Bushwillows, leadwood and cluster-leaves | 12 | |
+| 7 | Reeds, bulrushes, sedges and waterlilies | 7 | done 2027-01-02 |
+| 8 | Bushwillows, leadwood and cluster-leaves | 12 | next |
 | 9 | Thorn trees (acacias) | 13 | |
 | 10 | Lilies, bulbs and orchids | 13 | |
 | 11 | Climbers and creepers | 20 | |
@@ -34,7 +34,10 @@ candelabra, naboom, red-leaved fig, and the poison-grub, glossy-leaved and tall 
 reserve (photographs of beetles, grubs or cocoons would help); and the three Xitsonga names Tree SA gives for rubber hedge-euphorbia. For the
 succulents: Xitsonga names for kudu lily, pig's ears, white crassula and common kalanchoe; where each grows in the reserve; whether the local
 "white" crassula has red, white or yellow flowers (yellow or white could be *Crassula vaginata*); and which forms of the *Kalanchoe rotundifolia*
-complex are here (photographs of leaves and flowers together).
+complex are here (photographs of leaves and flowers together). For the
+waterside plants: Xitsonga names for blue waterlily, bulrush, giant sedge, white button sedge, yellow sedge and Thorncroft's sedge; whether
+the "yellow sedge" in the reserve has yellow heads (*Cyperus sphaerocephalus*) or white ones (*Cyperus obtusiflorus*); and whether *Cyperus
+thorncroftii* is a species (Kew) or belongs in *C. semitrifidus* (SANBI checklist).
 
 Useful for the groups to come: Tshikalange et al. 2016 (PMC5412206) lists Xitsonga names and uses, recorded in the villages next to the
 Sabi Sand, for 82 plants; Ribeiro et al. 2010 (doi 10.1186/1746-4269-6-33) does the same for Canhane, near Massingir.

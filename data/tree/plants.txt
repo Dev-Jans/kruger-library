@@ -44,8 +44,8 @@ Angiosperms|Flowering plants|clade
     Cyperaceae|Sedges|family
      Cyperus|Flat-sedges|genus
       @giant-sedge|Cyperus dives
-      @yellow-sedge|Cyperus obtusiflorus
-      @thornicroft-sedge|Cyperus thornicroftii
+      @yellow-sedge|Cyperus sphaerocephalus
+      @thornicroft-sedge|Cyperus thorncroftii
      @white-button-sedge|Kyllinga alba
     Poaceae|Grasses|family
      Aristida|Three-awns|genus
